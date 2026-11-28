@@ -102,7 +102,8 @@ export function markdownToHtml(md: string): string {
     flushList();
   };
 
-  for (const raw of lines) {
+  for (let i = 0; i < lines.length; i++) {
+    const raw = lines[i];
     const line = raw.trimEnd();
 
     if (line.trim().startsWith("```")) {
@@ -123,6 +124,41 @@ export function markdownToHtml(md: string): string {
     }
 
     const trimmed = line.trim();
+
+    if (/^\|.*\|$/.test(trimmed)) {
+      const nextLine = (lines[i + 1] || "").trim();
+      if (/^\|[\s:|-]+\|$/.test(nextLine) && nextLine.includes("-")) {
+        flushAll();
+        const rows: string[] = [trimmed];
+        let j = i + 1;
+        j++;
+        while (j < lines.length && /^\|.*\|$/.test(lines[j].trim())) {
+          rows.push(lines[j].trim());
+          j++;
+        }
+        const parseCells = (r: string) =>
+          r
+            .replace(/^\|/, "")
+            .replace(/\|$/, "")
+            .split("|")
+            .map((c) => inline(c.trim()));
+        const headerCells = parseCells(rows[0]);
+        const bodyRows = rows.slice(1).map(parseCells);
+        let tableHtml = "<table><thead><tr>";
+        for (const c of headerCells) tableHtml += "<th>" + c + "</th>";
+        tableHtml += "</tr></thead><tbody>";
+        for (const row of bodyRows) {
+          tableHtml += "<tr>";
+          for (const c of row) tableHtml += "<td>" + c + "</td>";
+          tableHtml += "</tr>";
+        }
+        tableHtml += "</tbody></table>";
+        out += tableHtml;
+        i = j - 1;
+        continue;
+      }
+    }
+
     if (!trimmed) {
       flushAll();
       continue;
