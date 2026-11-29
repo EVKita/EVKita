@@ -627,7 +627,7 @@
       ],
       "image": "/gambar/mobil/wuling-cloud-ev.webp",
       "gallery": [],
-      "video": "https://wuling.id/assets/images/cloud-ev/Exterior-New-Cloud.mp4",
+      "video": "https://www.youtube.com/watch?v=w4nkDRJfsNo",
       "sumberUrl": "",
       "updatedAt": "2026-10-04T00:00:00.000Z",
       "updatedBy": ""
@@ -954,7 +954,7 @@
       "colors": [],
       "image": "/gambar/mobil/geely-ex5.webp",
       "gallery": [],
-      "video": "https://global.geely.com/-/media/project/web-portal/models/ex5/videos/tvc-full-edit-new.mp4",
+      "video": "https://www.youtube.com/watch?v=dfrP8fJW0cY",
       "sumberUrl": "",
       "updatedAt": "2026-10-04T00:00:00.000Z",
       "updatedBy": ""
@@ -6016,7 +6016,7 @@
         "Ivory White",
         "Midnight Black"
       ],
-      "image": "/gambar/motor/motor-yadea-gt80-suara.webp",
+      "image": "/gambar/motor/cn-yadea-e8s.webp",
       "gallery": [],
       "video": "",
       "sumberUrl": "https://yadea.id",
@@ -6398,7 +6398,7 @@
           "value": "2.1 kWh"
         }
       ],
-      "image": "/gambar/motor/motor-niu-uqi-gt.webp",
+      "image": "/gambar/motor/cn-niu-nqi-gts.webp",
       "video": "",
       "updatedAt": "2026-11-28T21:30:00+07:00",
       "updatedBy": "Redaksi"
@@ -6457,7 +6457,7 @@
           "value": "4.2 kWh"
         }
       ],
-      "image": "/gambar/motor/motor-omoway-design.webp",
+      "image": "/gambar/motor/vespa-elettrica-us.webp",
       "video": "",
       "updatedAt": "2026-11-28T21:30:00+07:00",
       "updatedBy": "Redaksi"
@@ -6516,7 +6516,7 @@
           "value": "8.9 kWh"
         }
       ],
-      "image": "/gambar/motor/motor-yadea-gt80-suara.webp",
+      "image": "/gambar/motor/bmw-ce04-us.webp",
       "video": "",
       "updatedAt": "2026-11-28T21:30:00+07:00",
       "updatedBy": "Redaksi"
@@ -7107,7 +7107,7 @@
       "website": "https://www.xiaomiev.com",
       "mapUrl": "https://maps.baidu.com",
       "note": "依托小米汽车超级工厂设立的核心售后服务基地，硬件设备全套原厂直配，支持手机App远程透明化车间进度追踪。",
-      "image": "https://gascloud.gasgoo.com/production/2026/08/f5dd8d88-3b34-41e6-8bff-4a408a2fb2d3-1786619643.png",
+      "image": "",
       "video": "",
       "featured": true,
       "status": "published",
@@ -7789,7 +7789,7 @@
       "website": "https://www.instagram.com/",
       "mapUrl": "",
       "note": "Bengkel independen yang viral di media sosial; cocok untuk modifikasi dan perbaikan non-resmi. Pastikan teknisi memiliki sertifikasi tegangan tinggi sebelum servis.",
-      "image": "/gambar/bengkel/hyundai-kona-electric.jpg",
+      "image": "",
       "video": "",
       "featured": false,
       "status": "published",
@@ -7811,7 +7811,7 @@
       "website": "https://www.instagram.com/",
       "mapUrl": "",
       "note": "Bengkel komunitas yang sering dibahas di grup motor listrik; cocok untuk modifikasi dan perbaikan DIY. Verifikasi kualitas sebelum servis.",
-      "image": "/gambar/bengkel/alva-experience-center.webp",
+      "image": "",
       "video": "",
       "featured": false,
       "status": "published",
@@ -7877,7 +7877,7 @@
       "website": "https://www.nio.com",
       "mapUrl": "",
       "note": "Pusat layanan resmi NIO; cocok untuk pemilik NIO dan乐道.",
-      "image": "/gambar/bengkel/us-tesla-service.webp",
+      "image": "",
       "video": "",
       "featured": false,
       "status": "published",
@@ -7899,7 +7899,7 @@
       "website": "https://www.xpeng.com",
       "mapUrl": "",
       "note": "Pusat layanan resmi XPeng; cocok untuk pemilik XPeng.",
-      "image": "/gambar/bengkel/us-ford-ev-dealer.webp",
+      "image": "",
       "video": "",
       "featured": false,
       "status": "published",
@@ -7933,7 +7933,7 @@
       "source": "AutonetMagz",
       "url": "https://autonetmagz.com/ragam-mobil-geely-ramaikan-gaw-2026-ada-yang-baru-dirilis-nih/151323/",
       "date": "2026-11-28",
-      "image": "https://i0.wp.com/autonetmagz.com/wp-content/uploads/2026/11/geely-gaw.jpg?w=860&amp;ssl=1",
+      "image": "/gambar/berita/geely-ex5-gaw.webp",
       "video": "",
       "excerpt": "Di Indonesia, Geely merupakan salah satu merek mobil asal China yang sudah dikenal banyak konsumen. Mereka selalu hadir disetiap pameran otomotif baik skala nasional atau regional, termasuk mengikuti ",
       "featured": false,
@@ -9310,7 +9310,7 @@
       "source": "Electrek",
       "url": "https://electrek.co/2026/11/24/tesla-model-y-juniper-refresh-spotted",
       "date": "2026-11-24",
-      "image": "https://electrek.co/wp-content/uploads/2026/11/model-y-juniper-spy.jpg",
+      "image": "/gambar/mobil/us-tesla-model-y.webp",
       "video": "",
       "excerpt": "Prototype Tesla Model Y refresh (kode Juniper) tertangkam kamera di Fremont, California. Perubahan: lampu LED full-width, suspensi retuned, interior minimalis Model 3 Highland style, baterai 4680 struktural. Estimasi launch Q1 2027.",
       "featured": false,
@@ -9327,7 +9327,7 @@
       "source": "小米汽车官方",
       "url": "https://www.xiaomiev.com/news/su7-ultra-track-dec-2026",
       "date": "2026-11-24",
-      "image": "https://www.xiaomiev.com/wp-content/uploads/2026/11/su7-ultra-track.jpg",
+      "image": "/gambar/mobil/cn-xiaomi-su7-ultra.webp",
       "video": "",
       "excerpt": "小米 SU7 Ultra 赛道版将于 12 月 2026 正式交付，搭载 V8s×2 + V6s 三电机 1548 马力，纽北量产车最速 6:29.093，碳纤维套件全标配，限量 1000 台。",
       "featured": false,
@@ -9344,7 +9344,7 @@
       "source": "Gaikindo",
       "url": "https://www.gaikindo.or.id/penjualan-mobil-listrik-oktober-2026-rekor-baru",
       "date": "2026-11-23",
-      "image": "https://www.gaikindo.or.id/wp-content/uploads/2026/11/ev-sales-oct-2026.jpg",
+      "image": "/gambar/mobil/byd-atto-3.webp",
       "video": "",
       "excerpt": "Penjualan mobil listrik di Indonesia Oktober 2026 mencapai 18.500 unit, tumbuh 42% YoY. BYD, Wuling, dan Hyundai memimpin pasar.",
       "featured": false,
@@ -9361,7 +9361,7 @@
       "source": "PLN Official",
       "url": "https://web.pln.co.id/media/siaran-pers/pln-target-tambah-500-spklu-akhir-2026",
       "date": "2026-11-23",
-      "image": "https://web.pln.co.id/wp-content/uploads/2026/11/spklu-transjawa-2026.jpg",
+      "image": "/gambar/spklu/pln-charge-in.jpg",
       "video": "",
       "excerpt": "PLN akan menambah 500 unit SPKLU sebelum akhir 2026, prioritas di jalur Tol Transjawa dan gateway kota besar. Target total 2.500 SPKLU nasional.",
       "featured": false,
@@ -9378,7 +9378,7 @@
       "source": "Tesla Official",
       "url": "https://www.tesla.com/blog/fsd-v13-rollout-november-2026",
       "date": "2026-11-23",
-      "image": "https://www.tesla.com/ns_videos/fsd-v13-release.jpg",
+      "image": "/gambar/mobil/us-tesla-model-3.webp",
       "video": "",
       "excerpt": "Tesla mulai meluncurkan FSD v13 ke seluruh armada Hardware 4.0 (Model S/X refresh, Model 3/Y Highland, Cybertruck). Versi ini membawa end-to-end neural nets dan city streets driving.",
       "featured": false,
@@ -9395,7 +9395,7 @@
       "source": "Recurrent Auto",
       "url": "https://www.recurrentauto.com/research/used-ev-tax-credit-q4-2026",
       "date": "2026-11-23",
-      "image": "https://www.recurrentauto.com/wp-content/uploads/2026/11/used-ev-credit-q4-2026.jpg",
+      "image": "/gambar/mobil/us-chevrolet-equinox-ev.webp",
       "video": "",
       "excerpt": "Kredit pajak bekas EV $4.000 di bawah IRA mendorong lonjakan penjualan bekas 35% kuartal ini. Model 3, Bolt, dan LEAF jadi pembeli favorit di bawah $25k.",
       "featured": false,
@@ -9412,7 +9412,7 @@
       "source": "比亚迪官方",
       "url": "https://www.byd.com.cn/news/seal-dmi-launch-nov-2026",
       "date": "2026-11-23",
-      "image": "https://www.byd.com.cn/wp-content/uploads/2026/11/seal-dmi-launch.jpg",
+      "image": "/gambar/mobil/cn-byd-seal.webp",
       "video": "",
       "excerpt": "比亚迪海豹 DM-i 正式上市，搭载第五代 DM 技术，纯电续航 130km (CLTC)，综合续航超 1400km，起售价 15.98 万元。",
       "featured": false,
@@ -9429,7 +9429,7 @@
       "source": "蔚来官方",
       "url": "https://www.nio.com/news/baas-price-drop-nov-2026",
       "date": "2026-11-23",
-      "image": "https://www.nio.com/wp-content/uploads/2026/11/baas-price-drop.jpg",
+      "image": "/gambar/mobil/cn-nio-et5.webp",
       "video": "",
       "excerpt": "蔚来宣布 BaaS 电池租用服务费全系下调：70 kWh 降至 898 元/月，75 kWh 降至 998 元/月，100 kWh 降至 1298 元/月，150 kWh 降至 1698 元/月。",
       "featured": false,
@@ -9549,6 +9549,229 @@
         {
           "label": "CarNewsChina",
           "url": "https://carnewschina.com/2026/11/28/gac-released-a-battery-that-can-withstand-a-hand-grenade-blast-video/"
+        }
+      ]
+    }
+  ,
+    {
+      "id": "berita-id-2026-11-29-pln-spklu-transjawa",
+      "slug": "berita-id-2026-11-29-pln-spklu-transjawa",
+      "title": "PLN Resmikan 100 SPKLU Baru di Jalur Tol Transjawa",
+      "excerpt": "PLN menambah 100 unit SPKLU baru di jalur Tol Transjawa untuk mendukung perjalanan jarak jauh kendaraan listrik.",
+      "body": "## Ringkasan\n\nPLN menambah 100 unit SPKLU baru di jalur Tol Transjawa. Pemasangan ini fokus pada rest area utama agar pengisian daya lebih mudah saat mudik atau perjalanan jauh.\n\n## Kenapa penting\n\nInfrastruktur charging yang merata mengurangi kecemasan jarak (range anxiety) dan membuat EV lebih praktis untuk perjalanan antarkota.\n\n**Sumber:** [PLN](https://web.pln.co.id)",
+      "source": "PLN Official",
+      "url": "https://web.pln.co.id/media/siaran-pers/pln-100-spklu-transjawa-2026",
+      "image": "/gambar/spklu/pln-charge-in.jpg",
+      "wilayah": "id",
+      "tags": [
+        "PLN",
+        "SPKLU",
+        "Transjawa",
+        "charging"
+      ],
+      "author": "Redaksi EVKita",
+      "category": "Berita",
+      "seoTitle": "PLN Resmikan 100 SPKLU Baru di Jalur Tol Transjawa",
+      "keywords": "PLN, SPKLU, Transjawa, charging, EV",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-11-29",
+      "status": "published",
+      "publishAt": "2026-11-29T00:00:00+07:00",
+      "updatedAt": "2026-11-29T21:30:00+07:00",
+      "updatedBy": "Redaksi",
+      "video": "",
+      "sources": [
+        {
+          "label": "PLN Official",
+          "url": "https://web.pln.co.id"
+        }
+      ]
+    },
+    {
+      "id": "berita-id-2026-11-29-byd-pabrik-baterai",
+      "slug": "berita-id-2026-11-29-byd-pabrik-baterai",
+      "title": "BYD Resmikan Pabrik Baterai di Indonesia",
+      "excerpt": "BYD meresmikan pabrik baterai di Indonesia untuk mendukung produksi kendaraan listrik lokal.",
+      "body": "## Ringkasan\n\nBYD meresmikan pabrik baterai di Indonesia. Fasilitas ini diharapkan memperkuat rantai pasok EV domestik dan menurunkan biaya produksi.\n\n## Kenapa penting\n\nLokalisasi baterai adalah kunci daya saing EV di Indonesia. Dengan pabrik lokal, ketersediaan suku cadang dan biaya servis bisa lebih terjangkau.\n\n**Sumber:** [BYD Indonesia](https://byd.com/id)",
+      "source": "BYD Indonesia",
+      "url": "https://byd.com/id/news/byd-battery-plant-indonesia-2026",
+      "image": "/gambar/mobil/byd-atto-3.webp",
+      "wilayah": "id",
+      "tags": [
+        "BYD",
+        "baterai",
+        "pabrik",
+        "Indonesia"
+      ],
+      "author": "Redaksi EVKita",
+      "category": "Berita",
+      "seoTitle": "BYD Resmikan Pabrik Baterai di Indonesia",
+      "keywords": "BYD, baterai, pabrik, Indonesia, EV",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-11-29",
+      "status": "published",
+      "publishAt": "2026-11-29T00:00:00+07:00",
+      "updatedAt": "2026-11-29T21:30:00+07:00",
+      "updatedBy": "Redaksi",
+      "video": "",
+      "sources": [
+        {
+          "label": "BYD Indonesia",
+          "url": "https://byd.com/id"
+        }
+      ]
+    },
+    {
+      "id": "berita-us-2026-11-29-tesla-cybercab",
+      "slug": "berita-us-2026-11-29-tesla-cybercab",
+      "title": "Tesla Mulai Produksi Cybercab di Giga Texas",
+      "excerpt": "Tesla memulai produksi Cybercab di Giga Texas untuk layanan robotaxi.",
+      "body": "## Summary\n\nTesla has started Cybercab production at Giga Texas. The vehicle is designed for autonomous ride-hailing with a simplified interior and no steering wheel.\n\n## Why it matters\n\nCybercab marks Tesla's push into robotaxi services. Scaling production will determine how quickly autonomous ride-hailing becomes mainstream.\n\n**Source:** [Tesla](https://www.tesla.com)",
+      "source": "Tesla Official",
+      "url": "https://www.tesla.com/blog/cybercab-production-giga-texas-2026",
+      "image": "/gambar/mobil/us-tesla-model-3.webp",
+      "wilayah": "us",
+      "tags": [
+        "Tesla",
+        "Cybercab",
+        "robotaxi",
+        "Giga Texas"
+      ],
+      "author": "Redaksi EVKita",
+      "category": "Berita",
+      "seoTitle": "Tesla Mulai Produksi Cybercab di Giga Texas",
+      "keywords": "Tesla, Cybercab, robotaxi, Giga Texas",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-11-29",
+      "status": "published",
+      "publishAt": "2026-11-29T00:00:00+07:00",
+      "updatedAt": "2026-11-29T21:30:00+07:00",
+      "updatedBy": "Redaksi",
+      "video": "",
+      "sources": [
+        {
+          "label": "Tesla Official",
+          "url": "https://www.tesla.com"
+        }
+      ]
+    },
+    {
+      "id": "berita-us-2026-11-29-rivian-r2-deliveries",
+      "slug": "berita-us-2026-11-29-rivian-r2-deliveries",
+      "title": "Rivian R2 Mulai Pengiriman ke Konsumen",
+      "excerpt": "Rivian mulai mengirim R2 ke pelanggan di Amerika Serikat.",
+      "body": "## Summary\n\nRivian has begun R2 deliveries to customers in the US. The mid-size SUV targets a broader audience with a lower price point than R1S.\n\n## Why it matters\n\nR2 is key to Rivian's growth strategy. Timely deliveries will test production ramp and market demand for affordable electric SUVs.\n\n**Source:** [Rivian](https://rivian.com)",
+      "source": "Rivian Official",
+      "url": "https://rivian.com/news/r2-deliveries-start-2026",
+      "image": "/gambar/mobil/us-rivian-r1s.webp",
+      "wilayah": "us",
+      "tags": [
+        "Rivian",
+        "R2",
+        "delivery",
+        "SUV"
+      ],
+      "author": "Redaksi EVKita",
+      "category": "Berita",
+      "seoTitle": "Rivian R2 Mulai Pengiriman ke Konsumen",
+      "keywords": "Rivian, R2, delivery, SUV, EV",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-11-29",
+      "status": "published",
+      "publishAt": "2026-11-29T00:00:00+07:00",
+      "updatedAt": "2026-11-29T21:30:00+07:00",
+      "updatedBy": "Redaksi",
+      "video": "",
+      "sources": [
+        {
+          "label": "Rivian Official",
+          "url": "https://rivian.com"
+        }
+      ]
+    },
+    {
+      "id": "berita-cn-2026-11-29-nio-et9",
+      "slug": "berita-cn-2026-11-29-nio-et9",
+      "title": "NIO Luncurkan ET9 dengan Baterai Solid-State",
+      "excerpt": "NIO meluncurkan ET9 dengan teknologi baterai solid-state untuk jangkauan lebih jauh.",
+      "body": "## 概述\n\nNIO 正式推出 ET9，搭载固态电池技术，提供更长续航与更快充电。\n\n## 为什么重要\n\n固态电池被视为下一代电动车关键技术。ET9 的量产标志着该技术从概念走向市场。\n\n**来源：** [NIO](https://www.nio.com)",
+      "source": "NIO Official",
+      "url": "https://www.nio.com/news/et9-solid-state-2026",
+      "image": "/gambar/mobil/cn-nio-et9.webp",
+      "wilayah": "cn",
+      "tags": [
+        "NIO",
+        "ET9",
+        "solid-state",
+        "battery"
+      ],
+      "author": "Redaksi EVKita",
+      "category": "Berita",
+      "seoTitle": "NIO Luncurkan ET9 dengan Baterai Solid-State",
+      "keywords": "NIO, ET9, solid-state, battery, EV",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-11-29",
+      "status": "published",
+      "publishAt": "2026-11-29T00:00:00+07:00",
+      "updatedAt": "2026-11-29T21:30:00+07:00",
+      "updatedBy": "Redaksi",
+      "video": "",
+      "sources": [
+        {
+          "label": "NIO Official",
+          "url": "https://www.nio.com"
+        }
+      ]
+    },
+    {
+      "id": "berita-cn-2026-11-29-xiaomi-su7-ultra-nurburgring",
+      "slug": "berita-cn-2026-11-29-xiaomi-su7-ultra-nurburgring",
+      "title": "Xiaomi SU7 Ultra Pecahkan Rekor Nürburgring",
+      "excerpt": "Xiaomi SU7 Ultra mencatat waktu rekor di Nürburgring Nordschleife.",
+      "body": "## 概述\n\nXiaomi SU7 Ultra 在纽博格林北环创造量产电动车新纪录，展示其高性能调校。\n\n## 为什么重要\n\n这一成绩提升了中国品牌在高性能电动车领域的国际认可度。\n\n**来源：** [Xiaomi EV](https://www.xiaomiev.com)",
+      "source": "Xiaomi EV Official",
+      "url": "https://www.xiaomiev.com/news/su7-ultra-nurburgring-2026",
+      "image": "/gambar/mobil/cn-xiaomi-su7-ultra.webp",
+      "wilayah": "cn",
+      "tags": [
+        "Xiaomi",
+        "SU7 Ultra",
+        "Nürburgring",
+        "record"
+      ],
+      "author": "Redaksi EVKita",
+      "category": "Berita",
+      "seoTitle": "Xiaomi SU7 Ultra Pecahkan Rekor Nürburgring",
+      "keywords": "Xiaomi, SU7 Ultra, Nürburgring, record, EV",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-11-29",
+      "status": "published",
+      "publishAt": "2026-11-29T00:00:00+07:00",
+      "updatedAt": "2026-11-29T21:30:00+07:00",
+      "updatedBy": "Redaksi",
+      "video": "",
+      "sources": [
+        {
+          "label": "Xiaomi EV Official",
+          "url": "https://www.xiaomiev.com"
         }
       ]
     }
@@ -16574,6 +16797,206 @@
       "status": "published",
       "publishAt": "2026-11-28T00:00:00+07:00",
       "updatedAt": "2026-11-28T21:30:00+07:00",
+      "updatedBy": "Redaksi"
+    }
+  ,
+    {
+      "id": "tips-charging-ev-musim-hujan-2026-11-29",
+      "title": "Tips Charging EV Saat Musim Hujan 2026",
+      "slug": "tips-charging-ev-musim-hujan-2026-11-29",
+      "excerpt": "Panduan aman mengisi daya kendaraan listrik saat musim hujan.",
+      "body": "## Ringkasan\n\nMengisi daya EV saat hujan aman jika mengikuti prosedur. Pastikan konektor kering, hindari genangan, dan gunakan SPKLU dengan kanopi.\n\n## Langkah aman\n\n1. Periksa area charging bebas genangan.\n2. Keringkan tangan dan konektor.\n3. Pastikan kabel tidak terendam.\n4. Hentikan charging jika ada percikan atau bau hangus.\n\n## Kesimpulan\n\nDengan persiapan sederhana, charging saat hujan tetap aman dan nyaman.",
+      "author": "Redaksi EVKita",
+      "category": "Tips",
+      "tags": [
+        "charging",
+        "hujan",
+        "keamanan",
+        "EV"
+      ],
+      "sources": [
+        {
+          "label": "PLN",
+          "url": "https://web.pln.co.id"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/mobil/hyundai-ioniq-5.webp",
+      "seoTitle": "Tips Charging EV Saat Musim Hujan 2026",
+      "keywords": "charging, hujan, EV, keamanan",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-11-29",
+      "status": "published",
+      "publishAt": "2026-11-29T00:00:00+07:00",
+      "updatedAt": "2026-11-29T21:30:00+07:00",
+      "updatedBy": "Redaksi"
+    },
+    {
+      "id": "cara-memilih-wall-charger-rumah-2026-11-29",
+      "title": "Cara Memilih Wall Charger Rumah yang Tepat",
+      "slug": "cara-memilih-wall-charger-rumah-2026-11-29",
+      "excerpt": "Panduan memilih wall charger rumah sesuai kebutuhan dan kapasitas listrik.",
+      "body": "## Ringkasan\n\nPilih wall charger berdasarkan kapasitas daya rumah, tipe konektor, dan fitur keamanan. Konsultasikan dengan teknisi berlisensi.\n\n## Faktor utama\n\n- Daya listrik rumah (3-7 kW).\n- Tipe konektor (Type 2/CCS2).\n- Proteksi (MCB, RCD).\n- Garansi dan layanan purna jual.\n\n## Kesimpulan\n\nWall charger yang tepat membuat charging di rumah lebih cepat, aman, dan efisien.",
+      "author": "Redaksi EVKita",
+      "category": "Panduan",
+      "tags": [
+        "wall charger",
+        "home charging",
+        "EV"
+      ],
+      "sources": [
+        {
+          "label": "PLN",
+          "url": "https://web.pln.co.id"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/mobil/byd-atto-3.webp",
+      "seoTitle": "Cara Memilih Wall Charger Rumah yang Tepat",
+      "keywords": "wall charger, home charging, EV",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-11-29",
+      "status": "published",
+      "publishAt": "2026-11-29T00:00:00+07:00",
+      "updatedAt": "2026-11-29T21:30:00+07:00",
+      "updatedBy": "Redaksi"
+    },
+    {
+      "id": "how-to-maximize-ev-range-in-winter-2026-11-29",
+      "title": "How to Maximize EV Range in Winter",
+      "slug": "how-to-maximize-ev-range-in-winter-2026-11-29",
+      "excerpt": "Practical tips to reduce range loss in cold weather.",
+      "body": "## Summary\n\nCold weather reduces EV range. Precondition the battery, use seat heaters, and plan charging stops.\n\n## Tips\n\n- Preheat while plugged in.\n- Use eco mode and moderate speed.\n- Keep tires properly inflated.\n- Plan routes with charging stops.\n\n## Conclusion\n\nWith simple habits, winter range loss can be minimized.",
+      "author": "Redaksi EVKita",
+      "category": "Guide",
+      "tags": [
+        "winter",
+        "range",
+        "EV"
+      ],
+      "sources": [
+        {
+          "label": "Tesla",
+          "url": "https://www.tesla.com"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/mobil/us-tesla-model-y.webp",
+      "seoTitle": "How to Maximize EV Range in Winter",
+      "keywords": "EV, winter, range, charging",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-11-29",
+      "status": "published",
+      "publishAt": "2026-11-29T00:00:00+07:00",
+      "updatedAt": "2026-11-29T21:30:00+07:00",
+      "updatedBy": "Redaksi"
+    },
+    {
+      "id": "home-ev-charger-installation-cost-guide-2026-11-29",
+      "title": "Home EV Charger Installation Cost Guide 2026",
+      "slug": "home-ev-charger-installation-cost-guide-2026-11-29",
+      "excerpt": "Breakdown of costs for installing a home EV charger in 2026.",
+      "body": "## Summary\n\nHome charger installation costs vary by electrical capacity, distance, and permits. Budget for hardware, labor, and upgrades.\n\n## Cost factors\n\n- Charger unit (Level 2).\n- Electrical panel upgrade.\n- Wiring and conduit.\n- Permits and inspection.\n\n## Conclusion\n\nGet quotes from licensed electricians and check utility rebates.",
+      "author": "Redaksi EVKita",
+      "category": "Guide",
+      "tags": [
+        "home charging",
+        "installation",
+        "cost"
+      ],
+      "sources": [
+        {
+          "label": "Energy.gov",
+          "url": "https://www.energy.gov"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/mobil/us-chevrolet-equinox-ev.webp",
+      "seoTitle": "Home EV Charger Installation Cost Guide 2026",
+      "keywords": "home charger, installation, cost, EV",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-11-29",
+      "status": "published",
+      "publishAt": "2026-11-29T00:00:00+07:00",
+      "updatedAt": "2026-11-29T21:30:00+07:00",
+      "updatedBy": "Redaksi"
+    },
+    {
+      "id": "dongji-baohu-dianchi-xuhang-2026-11-29",
+      "title": "冬季如何保持电动车续航",
+      "slug": "dongji-baohu-dianchi-xuhang-2026-11-29",
+      "excerpt": "冬季低温下提升电动车续航的实用方法。",
+      "body": "## 概述\n\n低温会降低电池活性与续航。通过预热、合理使用空调和规划充电，可以减少续航损失。\n\n## 建议\n\n- 出发前预热电池。\n- 使用座椅加热替代空调。\n- 保持胎压正常。\n- 规划充电站点。\n\n## 总结\n\n良好的使用习惯可显著改善冬季续航。",
+      "author": "Redaksi EVKita",
+      "category": "指南",
+      "tags": [
+        "冬季",
+        "续航",
+        "电动车"
+      ],
+      "sources": [
+        {
+          "label": "NIO",
+          "url": "https://www.nio.com"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/mobil/cn-byd-seal.webp",
+      "seoTitle": "冬季如何保持电动车续航",
+      "keywords": "冬季, 续航, 电动车",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-11-29",
+      "status": "published",
+      "publishAt": "2026-11-29T00:00:00+07:00",
+      "updatedAt": "2026-11-29T21:30:00+07:00",
+      "updatedBy": "Redaksi"
+    },
+    {
+      "id": "jiayong-chongdianzhuang-anzhuang-2026-11-29",
+      "title": "家用充电桩安装全流程指南 2026",
+      "slug": "jiayong-chongdianzhuang-anzhuang-2026-11-29",
+      "excerpt": "从申请到验收的家用充电桩安装步骤。",
+      "body": "## 概述\n\n家用充电桩安装包括申请报装、电路改造、设备安装与验收。选择持证电工并确保接地可靠。\n\n## 步骤\n\n1. 确认电容与回路。\n2. 提交安装申请。\n3. 布线与安装。\n4. 验收与试充。\n\n## 总结\n\n规范安装可保障安全与充电效率。",
+      "author": "Redaksi EVKita",
+      "category": "指南",
+      "tags": [
+        "充电桩",
+        "安装",
+        "家庭"
+      ],
+      "sources": [
+        {
+          "label": "国家电网",
+          "url": "https://www.sgcc.com.cn"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/mobil/cn-nio-et5.webp",
+      "seoTitle": "家用充电桩安装全流程指南 2026",
+      "keywords": "充电桩, 安装, 家庭充电",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-11-29",
+      "status": "published",
+      "publishAt": "2026-11-29T00:00:00+07:00",
+      "updatedAt": "2026-11-29T21:30:00+07:00",
       "updatedBy": "Redaksi"
     }
   ],
