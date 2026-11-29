@@ -1,5 +1,5 @@
 {
-  "revision": "mx0ivvuo-9f64a185",
+  "revision": "NaN",
   "site": {
     "brandText": "EVKita",
     "brandSuffix": ".com",
@@ -9551,8 +9551,7 @@
           "url": "https://carnewschina.com/2026/11/28/gac-released-a-battery-that-can-withstand-a-hand-grenade-blast-video/"
         }
       ]
-    }
-  ,
+    },
     {
       "id": "berita-id-2026-11-29-pln-spklu-transjawa",
       "slug": "berita-id-2026-11-29-pln-spklu-transjawa",
@@ -9774,6 +9773,108 @@
           "url": "https://www.xiaomiev.com"
         }
       ]
+    },
+    {
+      "id": "berita-id-2026-11-29-pln-spklu-mudik",
+      "title": "PLN Tambah 50 SPKLU Baru di Jalur Mudik 2026",
+      "source": "PLN Official",
+      "url": "https://www.pln.co.id/",
+      "date": "2026-11-29",
+      "image": "/gambar/spklu/pln-charge-in.webp",
+      "video": "",
+      "excerpt": "PLN menambah 50 SPKLU baru di jalur mudik 2026 untuk mendukung perjalanan EV antar kota.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-11-29T00:00:00+07:00",
+      "updatedAt": "2026-11-29T19:18:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-id-2026-11-29-byd-jaringan-dealer",
+      "title": "BYD Indonesia Perluas Jaringan Dealer dan Servis",
+      "source": "BYD Indonesia",
+      "url": "https://www.byd.com/id",
+      "date": "2026-11-29",
+      "image": "/gambar/mobil/byd-atto-3.webp",
+      "video": "",
+      "excerpt": "BYD Indonesia memperluas jaringan dealer dan bengkel resmi untuk mendukung penjualan EV.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-11-29T00:00:00+07:00",
+      "updatedAt": "2026-11-29T19:18:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-us-2026-11-29-tesla-supercharger-texas",
+      "title": "Tesla Expands Supercharger Network Across Texas",
+      "source": "Tesla Official",
+      "url": "https://www.tesla.com/supercharger",
+      "date": "2026-11-29",
+      "image": "/gambar/spklu/us-tesla-supercharger.webp",
+      "video": "",
+      "excerpt": "Tesla adds new Supercharger sites across Texas to support growing EV adoption.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-11-29T00:00:00+07:00",
+      "updatedAt": "2026-11-29T19:18:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-us-2026-11-29-rivian-charging-partners",
+      "title": "Rivian Announces New Charging Partnerships",
+      "source": "Rivian Official",
+      "url": "https://rivian.com",
+      "date": "2026-11-29",
+      "image": "/gambar/mobil/us-rivian-r1s.webp",
+      "video": "",
+      "excerpt": "Rivian partners with major charging networks to expand access for R1 owners.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-11-29T00:00:00+07:00",
+      "updatedAt": "2026-11-29T19:18:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-cn-2026-11-29-nio-swap-stations",
+      "title": "NIO Opens 100 New Battery Swap Stations",
+      "source": "NIO Official",
+      "url": "https://www.nio.com",
+      "date": "2026-11-29",
+      "image": "/gambar/spklu/cn-nio-power.webp",
+      "video": "",
+      "excerpt": "NIO expands its battery swap network with 100 new stations across China.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-11-29T00:00:00+07:00",
+      "updatedAt": "2026-11-29T19:18:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-cn-2026-11-29-byd-charging-network",
+      "title": "BYD Launches New Charging Network in China",
+      "source": "比亚迪官方",
+      "url": "https://www.byd.com",
+      "date": "2026-11-29",
+      "image": "/gambar/mobil/cn-byd-seal.webp",
+      "video": "",
+      "excerpt": "BYD launches a new high-power charging network to serve its growing EV fleet.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-11-29T00:00:00+07:00",
+      "updatedAt": "2026-11-29T19:18:00+07:00",
+      "updatedBy": "Redaksi EVKita"
     }
   ],
   "komunitas": [
@@ -9944,6 +10045,84 @@
       "wilayah": "cn",
       "publishAt": "",
       "updatedAt": "2026-11-03T23:28:36.907Z",
+      "updatedBy": ""
+    },
+    {
+      "id": "komunitas-byd-indonesia",
+      "name": "Komunitas BYD Indonesia",
+      "source": "BYD Indonesia",
+      "url": "https://www.byd.com/id",
+      "note": "Komunitas pengguna BYD: diskusi perawatan, charging, tips jarak tempuh, dan servis resmi.",
+      "featured": true,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "",
+      "updatedAt": "",
+      "updatedBy": ""
+    },
+    {
+      "id": "komunitas-hyundai-ev-indonesia",
+      "name": "Komunitas Hyundai EV Indonesia",
+      "source": "Hyundai Indonesia",
+      "url": "https://www.hyundai.com/id",
+      "note": "Komunitas pengguna mobil listrik Hyundai: IONIQ 5, Kona Electric, dan tips pengisian daya.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "",
+      "updatedAt": "",
+      "updatedBy": ""
+    },
+    {
+      "id": "tesla-owners-club-america",
+      "name": "Tesla Owners Club America",
+      "source": "Tesla Official",
+      "url": "https://www.tesla.com",
+      "note": "Community of Tesla owners sharing charging tips, road trips, and service experiences.",
+      "featured": true,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "",
+      "updatedAt": "",
+      "updatedBy": ""
+    },
+    {
+      "id": "rivian-owners-forum",
+      "name": "Rivian Owners Forum",
+      "source": "Rivian Official",
+      "url": "https://rivian.com",
+      "note": "Rivian owner community for R1T/R1S tips, charging, and off-road adventures.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "",
+      "updatedAt": "",
+      "updatedBy": ""
+    },
+    {
+      "id": "nio-user-community",
+      "name": "NIO User Community",
+      "source": "NIO Official",
+      "url": "https://www.nio.com",
+      "note": "NIO 用户社区：换电、充电、保养与长途出行经验分享。",
+      "featured": true,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "",
+      "updatedAt": "",
+      "updatedBy": ""
+    },
+    {
+      "id": "byd-ev-owners-china",
+      "name": "BYD EV Owners China",
+      "source": "比亚迪官方",
+      "url": "https://www.byd.com",
+      "note": "比亚迪车主社区：充电、保养、软件更新与用车技巧交流。",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "",
+      "updatedAt": "",
       "updatedBy": ""
     }
   ],
@@ -16798,8 +16977,7 @@
       "publishAt": "2026-11-28T00:00:00+07:00",
       "updatedAt": "2026-11-28T21:30:00+07:00",
       "updatedBy": "Redaksi"
-    }
-  ,
+    },
     {
       "id": "tips-charging-ev-musim-hujan-2026-11-29",
       "title": "Tips Charging EV Saat Musim Hujan 2026",
@@ -16998,6 +17176,204 @@
       "publishAt": "2026-11-29T00:00:00+07:00",
       "updatedAt": "2026-11-29T21:30:00+07:00",
       "updatedBy": "Redaksi"
+    },
+    {
+      "id": "panduan-memilih-mobil-listrik-keluarga-indonesia-2026-11-29",
+      "title": "Panduan Memilih Mobil Listrik untuk Keluarga Indonesia 2026",
+      "slug": "panduan-memilih-mobil-listrik-keluarga-indonesia-2026-11-29",
+      "excerpt": "Hal-hal penting saat memilih mobil listrik untuk keluarga di Indonesia: jarak tempuh, charging, biaya, dan servis.",
+      "body": "## Ringkasan\n\nMemilih mobil listrik untuk keluarga membutuhkan pertimbangan jarak harian, akses charging, dan biaya perawatan.\n\n## Poin Utama\n\n- Pastikan jarak tempuh harian < 80% dari klaim WLTP.\n- Cek ketersediaan SPKLU di rute utama.\n- Pertimbangkan biaya servis dan garansi baterai.\n\n## Kesimpulan\n\nSesuaikan pilihan dengan kebutuhan keluarga dan infrastruktur di kota Anda.",
+      "author": "Redaksi EVKita",
+      "category": "Panduan",
+      "tags": [
+        "EV",
+        "Keluarga",
+        "Indonesia"
+      ],
+      "sources": [
+        {
+          "label": "PLN",
+          "url": "https://www.pln.co.id/"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/mobil/byd-atto-3.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": true,
+      "date": "2026-11-29",
+      "status": "published",
+      "publishAt": "2026-11-29T00:00:00+07:00",
+      "updatedAt": "2026-11-29T19:18:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "biaya-servis-perawatan-ev-indonesia-2026-11-29",
+      "title": "Biaya Servis dan Perawatan EV di Indonesia",
+      "slug": "biaya-servis-perawatan-ev-indonesia-2026-11-29",
+      "excerpt": "Perkiraan biaya servis rutin, penggantian komponen, dan tips merawat EV di Indonesia.",
+      "body": "## Ringkasan\n\nBiaya servis EV umumnya lebih rendah dari mobil konvensional, namun perlu perhatian pada baterai dan software.\n\n## Biaya Rutin\n\n- Servis berkala: oli transmisi (jika ada), rem, filter kabin.\n- Rotasi ban dan pengecekan tekanan.\n\n## Tips\n\n- Gunakan bengkel resmi untuk kalibrasi baterai.\n- Pantau SOH baterai secara berkala.",
+      "author": "Redaksi EVKita",
+      "category": "Perawatan",
+      "tags": [
+        "EV",
+        "Servis",
+        "Indonesia"
+      ],
+      "sources": [
+        {
+          "label": "BYD Indonesia",
+          "url": "https://www.byd.com/id"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/mobil/byd-dolphin.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": true,
+      "date": "2026-11-29",
+      "status": "published",
+      "publishAt": "2026-11-29T00:00:00+07:00",
+      "updatedAt": "2026-11-29T19:18:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "ev-winter-range-tips-usa-2026-11-29",
+      "title": "EV Winter Range Tips for US Drivers",
+      "slug": "ev-winter-range-tips-usa-2026-11-29",
+      "excerpt": "Practical ways to reduce winter range loss for EV drivers in the United States.",
+      "body": "## Summary\n\nCold weather reduces EV range. Preconditioning and efficient heating help.\n\n## Tips\n\n- Precondition the cabin and battery while plugged in.\n- Use seat heaters instead of cabin heat when possible.\n- Plan charging stops with extra margin.\n\n## Conclusion\n\nSmall habits can recover 10-20% of winter range.",
+      "author": "Redaksi EVKita",
+      "category": "Tips",
+      "tags": [
+        "EV",
+        "Winter",
+        "USA"
+      ],
+      "sources": [
+        {
+          "label": "Tesla",
+          "url": "https://www.tesla.com"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/mobil/us-tesla-model-3.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": true,
+      "date": "2026-11-29",
+      "status": "published",
+      "publishAt": "2026-11-29T00:00:00+07:00",
+      "updatedAt": "2026-11-29T19:18:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "home-ev-charger-installation-cost-usa-2026-11-29",
+      "title": "Home EV Charger Installation Cost Guide USA",
+      "slug": "home-ev-charger-installation-cost-usa-2026-11-29",
+      "excerpt": "What to expect when installing a Level 2 home charger in the US.",
+      "body": "## Summary\n\nLevel 2 home charging is the most convenient option for most EV owners.\n\n## Costs\n\n- Charger unit: $400-$800\n- Installation: $500-$2,000 depending on panel capacity.\n\n## Tips\n\n- Check utility rebates.\n- Use a licensed electrician.",
+      "author": "Redaksi EVKita",
+      "category": "Guide",
+      "tags": [
+        "EV",
+        "Charging",
+        "USA"
+      ],
+      "sources": [
+        {
+          "label": "ChargePoint",
+          "url": "https://www.chargepoint.com"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/spklu/us-chargepoint.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": true,
+      "date": "2026-11-29",
+      "status": "published",
+      "publishAt": "2026-11-29T00:00:00+07:00",
+      "updatedAt": "2026-11-29T19:18:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "dongji-chongdian-zhinan-cn-2026-11-29",
+      "title": "冬季电动车充电指南",
+      "slug": "dongji-chongdian-zhinan-cn-2026-11-29",
+      "excerpt": "冬季低温下电动车充电与续航保持的实用建议。",
+      "body": "## 摘要\n\n低温会降低电池效率，合理充电可减少续航损失。\n\n## 建议\n\n- 出发前预热电池。\n- 优先直流快充并避免电量过低。\n- 保持胎压与能耗监控。\n\n## 结论\n\n做好冬季充电规划，出行更安心。",
+      "author": "Redaksi EVKita",
+      "category": "指南",
+      "tags": [
+        "EV",
+        "冬季",
+        "充电"
+      ],
+      "sources": [
+        {
+          "label": "NIO",
+          "url": "https://www.nio.com"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/spklu/cn-nio-power.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": true,
+      "date": "2026-11-29",
+      "status": "published",
+      "publishAt": "2026-11-29T00:00:00+07:00",
+      "updatedAt": "2026-11-29T19:18:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "jiayong-chongdianzhuang-baoyang-cn-2026-11-29",
+      "title": "家用充电桩保养与安全指南",
+      "slug": "jiayong-chongdianzhuang-baoyang-cn-2026-11-29",
+      "excerpt": "家庭充电桩的安装、保养与安全使用要点。",
+      "body": "## 摘要\n\n家用充电桩需要定期检查与安全使用。\n\n## 要点\n\n- 使用合格电缆与断路器。\n- 定期检查接口与防水。\n- 避免长时间满负荷运行。\n\n## 结论\n\n规范使用可延长设备寿命并保障安全。",
+      "author": "Redaksi EVKita",
+      "category": "指南",
+      "tags": [
+        "EV",
+        "充电",
+        "安全"
+      ],
+      "sources": [
+        {
+          "label": "BYD",
+          "url": "https://www.byd.com"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/mobil/cn-byd-seal.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": true,
+      "date": "2026-11-29",
+      "status": "published",
+      "publishAt": "2026-11-29T00:00:00+07:00",
+      "updatedAt": "2026-11-29T19:18:00+07:00",
+      "updatedBy": "Redaksi EVKita"
     }
   ],
   "media": {}

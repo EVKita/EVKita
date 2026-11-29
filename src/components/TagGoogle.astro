@@ -36,9 +36,9 @@ const pakaiGa = cfg.gaAktif && !!cfg.gaId && !(cfg.gaAbaikanAdmin && admin);
 const pakaiAdsense = cfg.adsenseAktif && !!cfg.adsenseId;
 const pakaiGsc = pakaiTagGsc(cfg);
 
-const gaSrc = `https://www.googletagmanager.com/gtag/js?id=${cfg.gaId}`;
-const adsenseSrc = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${cfg.adsenseId}`;
-const gaInit = `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${cfg.gaId}');`;
+const gaSrc = "https://www.googletagmanager.com/gtag/js?id=" + cfg.gaId;
+const adsenseSrc = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" + cfg.adsenseId;
+const gaInit = "window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','" + cfg.gaId + "');";
 ---
 {pakaiGsc && <meta name="google-site-verification" content={cfg.gscToken} />}
 {cfg.baiduToken && <meta name="baidu-site-verification" content={cfg.baiduToken} />}
