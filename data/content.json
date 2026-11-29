@@ -9923,7 +9923,7 @@
       "autoFeatured": false,
       "status": "published",
       "wilayah": "us",
-      "publishAt": "2026-11-30T010:00:00+07:00",
+      "publishAt": "2026-11-30T10:00:00+07:00",
       "updatedAt": "2026-11-30T08:00:00+07:00",
       "updatedBy": "Redaksi EVKita"
     },
@@ -9940,7 +9940,7 @@
       "autoFeatured": false,
       "status": "published",
       "wilayah": "us",
-      "publishAt": "2026-11-30T011:00:00+07:00",
+      "publishAt": "2026-11-30T11:00:00+07:00",
       "updatedAt": "2026-11-30T08:00:00+07:00",
       "updatedBy": "Redaksi EVKita"
     },
@@ -9957,7 +9957,7 @@
       "autoFeatured": false,
       "status": "published",
       "wilayah": "cn",
-      "publishAt": "2026-11-30T012:00:00+07:00",
+      "publishAt": "2026-11-30T12:00:00+07:00",
       "updatedAt": "2026-11-30T08:00:00+07:00",
       "updatedBy": "Redaksi EVKita"
     },
@@ -9974,7 +9974,7 @@
       "autoFeatured": false,
       "status": "published",
       "wilayah": "cn",
-      "publishAt": "2026-11-30T013:00:00+07:00",
+      "publishAt": "2026-11-30T13:00:00+07:00",
       "updatedAt": "2026-11-30T08:00:00+07:00",
       "updatedBy": "Redaksi EVKita"
     }
@@ -11436,7 +11436,7 @@
         }
       ],
       "wilayah": "cn",
-      "image": "/gambar/motor/cn-yadea-g6.webp",
+      "image": "/gambar/motor/motor-yadea-g6-alt.webp",
       "seoTitle": "电动车保修保养常见问题指南",
       "keywords": "电动车保修, 电动车保养, 维权指南, 避坑",
       "noindex": false,
@@ -11845,7 +11845,7 @@
         }
       ],
       "wilayah": "cn",
-      "image": "/gambar/motor/cn-segway-e125s.webp",
+      "image": "/gambar/motor/motor-segway-e125s-alt.webp",
       "seoTitle": "电动车家用充电桩安全指南",
       "keywords": "家用充电桩, 安全安装, 电动车用电防护",
       "noindex": false,
@@ -12016,7 +12016,7 @@
         }
       ],
       "wilayah": "cn",
-      "image": "/gambar/motor/cn-supersoco-cux.webp",
+      "image": "/gambar/motor/motor-supersoco-cux-alt.webp",
       "seoTitle": "电动摩托车不启动自检指南",
       "keywords": "电动摩托车, 不启动, 自检, 修复",
       "noindex": false,
@@ -12291,7 +12291,7 @@
         }
       ],
       "wilayah": "cn",
-      "image": "/gambar/motor/cn-niu-uqi-gt.webp",
+      "image": "/gambar/motor/motor-niu-uqi-gt.webp",
       "seoTitle": "电动摩托车日常维护指南",
       "keywords": "电动摩托车维护, 电池保养, 刹车轮胎",
       "noindex": false,
@@ -16490,7 +16490,7 @@
         }
       ],
       "wilayah": "cn",
-      "image": "/gambar/motor/omoway-m1.webp",
+      "image": "/gambar/motor/omoway-omo-x.webp",
       "seoTitle": "电动车雨季电池保养全攻略：防潮防水应急处理 2026",
       "keywords": "电动车雨季电池保养, 电池防水, 高压绝缘故障, 涉水应急, 梅雨季用车",
       "noindex": false,
@@ -16533,7 +16533,7 @@
         }
       ],
       "wilayah": "cn",
-      "image": "/gambar/motor/yadea-oris.webp",
+      "image": "/gambar/motor/yadea-gt80.webp",
       "seoTitle": "电动车充电枪故障自查维修指南：接触不良到内部短路 2026",
       "keywords": "充电枪故障, 充电枪维修, 接触不良, 枪锁卡滞, 绝缘测试, 国标充电枪",
       "noindex": false,
