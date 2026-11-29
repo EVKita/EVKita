@@ -9875,6 +9875,108 @@
           "url": "https://www.xiaomiev.com"
         }
       ]
+    },
+    {
+      "id": "berita-id-2026-11-30-1",
+      "title": "PLN Resmikan SPKLU Ultra-Fast di Rest Area Tol Cipali",
+      "source": "PLN Official",
+      "url": "https://www.pln.co.id/",
+      "date": "2026-11-30",
+      "image": "/gambar/spklu/voltron.webp",
+      "video": "",
+      "excerpt": "PLN meresmikan SPKLU ultra-fast di rest area Tol Cipali untuk mendukung perjalanan jarak jauh kendaraan listrik.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-11-30T08:00:00+07:00",
+      "updatedAt": "2026-11-30T08:00:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-id-2026-11-30-2",
+      "title": "Hyundai Indonesia Luncurkan Program Garansi Baterai 10 Tahun",
+      "source": "Hyundai Indonesia",
+      "url": "https://www.hyundai.com/id",
+      "date": "2026-11-30",
+      "image": "/gambar/mobil/hyundai-ioniq-5.webp",
+      "video": "",
+      "excerpt": "Hyundai Indonesia memberikan garansi baterai hingga 10 tahun untuk lini kendaraan listriknya.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-11-30T09:00:00+07:00",
+      "updatedAt": "2026-11-30T08:00:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-us-2026-11-30-3",
+      "title": "ChargePoint Opens 500 New DC Fast Chargers Across California",
+      "source": "ChargePoint",
+      "url": "https://www.chargepoint.com/",
+      "date": "2026-11-30",
+      "image": "/gambar/spklu/us-chargepoint.webp",
+      "video": "",
+      "excerpt": "ChargePoint expands its DC fast charging network with 500 new stalls across California.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-11-30T010:00:00+07:00",
+      "updatedAt": "2026-11-30T08:00:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-us-2026-11-30-4",
+      "title": "Ford Announces OTA Update Boosting Mustang Mach-E Range",
+      "source": "Ford",
+      "url": "https://www.ford.com/",
+      "date": "2026-11-30",
+      "image": "/gambar/mobil/us-ford-mustang-mach-e.webp",
+      "video": "",
+      "excerpt": "Ford releases an over-the-air update that improves real-world range for Mustang Mach-E owners.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-11-30T011:00:00+07:00",
+      "updatedAt": "2026-11-30T08:00:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-cn-2026-11-30-5",
+      "title": "CATL Starts Mass Production of Sodium-Ion Batteries",
+      "source": "CATL",
+      "url": "https://www.catl.com/",
+      "date": "2026-11-30",
+      "image": "/gambar/mobil/cn-zeekr-007.webp",
+      "video": "",
+      "excerpt": "CATL begins mass production of sodium-ion battery cells for affordable EVs.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-11-30T012:00:00+07:00",
+      "updatedAt": "2026-11-30T08:00:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-cn-2026-11-30-6",
+      "title": "XPeng Launches Nationwide 800V Charging Network",
+      "source": "XPeng",
+      "url": "https://www.xpeng.com/",
+      "date": "2026-11-30",
+      "image": "/gambar/mobil/cn-xpeng-g6.webp",
+      "video": "",
+      "excerpt": "XPeng deploys a nationwide 800V ultra-fast charging network across major cities.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-11-30T013:00:00+07:00",
+      "updatedAt": "2026-11-30T08:00:00+07:00",
+      "updatedBy": "Redaksi EVKita"
     }
   ],
   "komunitas": [
@@ -10124,6 +10226,84 @@
       "publishAt": "",
       "updatedAt": "2026-11-03T23:28:36.907Z",
       "updatedBy": ""
+    },
+    {
+      "id": "komunitas-id-2026-11-30-1",
+      "name": "Komunitas IONIQ Indonesia",
+      "source": "Hyundai Indonesia",
+      "url": "https://www.hyundai.com/id",
+      "note": "Komunitas pengguna Hyundai IONIQ di Indonesia: diskusi perawatan, charging, dan servis resmi.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "",
+      "updatedAt": "2026-11-30T08:00:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-id-2026-11-30-2",
+      "name": "Komunitas Wuling Air EV Indonesia",
+      "source": "Wuling Indonesia",
+      "url": "https://www.wuling.id",
+      "note": "Komunitas pengguna Wuling Air EV: tips efisiensi, charging rumah, dan servis.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "",
+      "updatedAt": "2026-11-30T08:00:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-us-2026-11-30-3",
+      "name": "Lucid Owners Club",
+      "source": "Lucid Motors",
+      "url": "https://www.lucidmotors.com",
+      "note": "Community for Lucid Air owners: charging tips, software updates, and service experiences.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "",
+      "updatedAt": "2026-11-30T08:00:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-us-2026-11-30-4",
+      "name": "Chevrolet EV Owners Forum",
+      "source": "Chevrolet",
+      "url": "https://www.chevrolet.com",
+      "note": "Forum for Chevrolet EV owners: Bolt, Blazer EV, and Equinox EV discussions.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "",
+      "updatedAt": "2026-11-30T08:00:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-cn-2026-11-30-5",
+      "name": "Leapmotor Owners Club",
+      "source": "Leapmotor",
+      "url": "https://www.leapmotor.com",
+      "note": "社区：零跑车主交流充电、保养与软件更新。",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "",
+      "updatedAt": "2026-11-30T08:00:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-cn-2026-11-30-6",
+      "name": "Geely EX5 Owners China",
+      "source": "Geely",
+      "url": "https://www.geely.com",
+      "note": "吉利EX5车主社区：充电、保养与用车经验分享。",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "",
+      "updatedAt": "2026-11-30T08:00:00+07:00",
+      "updatedBy": "Redaksi EVKita"
     }
   ],
   "halaman": [
@@ -17374,6 +17554,198 @@
       "publishAt": "2026-11-29T00:00:00+07:00",
       "updatedAt": "2026-11-29T21:30:00+07:00",
       "updatedBy": "Redaksi"
+    },
+    {
+      "id": "artikel-id-2026-11-30-1",
+      "title": "Panduan Memilih SPKLU untuk Perjalanan Jarak Jauh di Indonesia",
+      "slug": "panduan-memilih-spklu-untuk-perjalanan-jarak-jauh-di-indonesia-2026-11-30",
+      "excerpt": "Tips memilih SPKLU yang tepat untuk perjalanan antar kota di Indonesia.",
+      "body": "## Ringkasan\n\nPerjalanan jarak jauh dengan EV membutuhkan perencanaan charging yang matang.\n\n## Poin Utama\n\n- Cek ketersediaan SPKLU di rute utama.\n- Pilih daya charging sesuai waktu istirahat.\n- Siapkan aplikasi pembayaran charging.\n\n## Kesimpulan\n\nRencanakan charging sebelum berangkat agar perjalanan lebih nyaman.",
+      "author": "Redaksi EVKita",
+      "category": "Panduan",
+      "tags": [
+        "EV",
+        "ID"
+      ],
+      "sources": [
+        {
+          "label": "PLN",
+          "url": "https://www.pln.co.id/"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/id-komunitas-charging.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-11-30",
+      "status": "published",
+      "publishAt": "2026-11-30T09:00:00+07:00",
+      "updatedAt": "2026-11-30T08:00:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-id-2026-11-30-2",
+      "title": "Cara Merawat Baterai EV di Cuaca Tropis Indonesia",
+      "slug": "cara-merawat-baterai-ev-di-cuaca-tropis-indonesia-2026-11-30",
+      "excerpt": "Panduan perawatan baterai EV agar awet di iklim tropis Indonesia.",
+      "body": "## Ringkasan\n\nCuaca panas dan lembap dapat mempengaruhi kesehatan baterai EV.\n\n## Poin Utama\n\n- Hindari parkir di bawah terik matahari terlalu lama.\n- Jaga SoC antara 20-80% untuk harian.\n- Lakukan servis berkala sesuai rekomendasi pabrikan.\n\n## Kesimpulan\n\nPerawatan tepat memperpanjang umur baterai EV.",
+      "author": "Redaksi EVKita",
+      "category": "Panduan",
+      "tags": [
+        "EV",
+        "ID"
+      ],
+      "sources": [
+        {
+          "label": "Hyundai Indonesia",
+          "url": "https://www.hyundai.com/id"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/id-storage-ev.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-11-30",
+      "status": "published",
+      "publishAt": "2026-11-30T09:00:00+07:00",
+      "updatedAt": "2026-11-30T08:00:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-us-2026-11-30-3",
+      "title": "How to Choose a Home Level 2 Charger in the US",
+      "slug": "how-to-choose-a-home-level-2-charger-in-the-us-2026-11-30",
+      "excerpt": "Guide to selecting the right Level 2 home charger for US EV owners.",
+      "body": "## Summary\n\nChoosing a Level 2 charger depends on your electrical panel and daily mileage.\n\n## Key Points\n\n- Check your panel capacity.\n- Consider smart charging features.\n- Verify UL certification.\n\n## Conclusion\n\nMatch charger capacity to your home and driving needs.",
+      "author": "Redaksi EVKita",
+      "category": "Panduan",
+      "tags": [
+        "EV",
+        "US"
+      ],
+      "sources": [
+        {
+          "label": "ChargePoint",
+          "url": "https://www.chargepoint.com/"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/us-home-wallbox.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-11-30",
+      "status": "published",
+      "publishAt": "2026-11-30T09:00:00+07:00",
+      "updatedAt": "2026-11-30T08:00:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-us-2026-11-30-4",
+      "title": "Winter Driving Tips for Electric Vehicles",
+      "slug": "winter-driving-tips-for-electric-vehicles-2026-11-30",
+      "excerpt": "Practical tips to maximize EV range and safety in winter conditions.",
+      "body": "## Summary\n\nCold weather reduces EV range; preparation helps.\n\n## Key Points\n\n- Precondition the cabin while plugged in.\n- Use seat heaters instead of cabin heat.\n- Plan charging stops with buffer.\n\n## Conclusion\n\nWith planning, winter EV driving remains comfortable.",
+      "author": "Redaksi EVKita",
+      "category": "Panduan",
+      "tags": [
+        "EV",
+        "US"
+      ],
+      "sources": [
+        {
+          "label": "Tesla",
+          "url": "https://www.tesla.com"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/us-winter-road.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-11-30",
+      "status": "published",
+      "publishAt": "2026-11-30T09:00:00+07:00",
+      "updatedAt": "2026-11-30T08:00:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-cn-2026-11-30-5",
+      "title": "如何选择家用充电桩：中国车主指南",
+      "slug": "-2026-11-30",
+      "excerpt": "为中国车主提供家用充电桩选购与安装建议。",
+      "body": "## 摘要\n\n家用充电桩的选择需考虑功率、安装条件与智能功能。\n\n## 要点\n\n- 确认电表容量。\n- 选择支持预约充电的桩。\n- 关注安全认证。\n\n## 结论\n\n根据家庭与用车需求匹配充电桩。",
+      "author": "Redaksi EVKita",
+      "category": "Panduan",
+      "tags": [
+        "EV",
+        "CN"
+      ],
+      "sources": [
+        {
+          "label": "XPeng",
+          "url": "https://www.xpeng.com/"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/cn-home-wallbox.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-11-30",
+      "status": "published",
+      "publishAt": "2026-11-30T09:00:00+07:00",
+      "updatedAt": "2026-11-30T08:00:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-cn-2026-11-30-6",
+      "title": "冬季电动汽车续航优化技巧",
+      "slug": "-2026-11-30",
+      "excerpt": "冬季提升电动汽车续航的实用技巧。",
+      "body": "## 摘要\n\n低温会降低电动车续航，提前准备可缓解。\n\n## 要点\n\n- 出发前预热座舱。\n- 使用座椅加热替代暖风。\n- 规划充电停靠点。\n\n## 结论\n\n合理规划下冬季用车依然安心。",
+      "author": "Redaksi EVKita",
+      "category": "Panduan",
+      "tags": [
+        "EV",
+        "CN"
+      ],
+      "sources": [
+        {
+          "label": "NIO",
+          "url": "https://www.nio.com"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/cn-expressway.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-11-30",
+      "status": "published",
+      "publishAt": "2026-11-30T09:00:00+07:00",
+      "updatedAt": "2026-11-30T08:00:00+07:00",
+      "updatedBy": "Redaksi EVKita"
     }
   ],
   "media": {}
