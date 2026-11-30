@@ -6666,31 +6666,6 @@
       "updatedBy": "Redaksi"
     },
     {
-      "id": "pln-charge-in",
-      "name": "PLN / Charge.IN",
-      "operator": "PT PLN (Persero)",
-      "jenis": "Mobil",
-      "area": "Nasional (jaringan SPKLU PLN di seluruh Indonesia)",
-      "address": "",
-      "power": "",
-      "connector": "",
-      "arus": "AC & DC",
-      "baruSampai": "",
-      "count": null,
-      "hours": "",
-      "price": "",
-      "website": "https://www.pln.co.id",
-      "mapUrl": "",
-      "note": "",
-      "image": "/gambar/spklu/pln-charge-in.jpg",
-      "featured": false,
-      "status": "published",
-      "wilayah": "id",
-      "publishAt": "",
-      "updatedAt": "",
-      "updatedBy": ""
-    },
-    {
       "id": "starvo",
       "name": "Starvo",
       "operator": "PT Starvo Global Energi",
@@ -6888,31 +6863,6 @@
       "wilayah": "id",
       "publishAt": "",
       "updatedAt": "",
-      "updatedBy": ""
-    },
-    {
-      "id": "us-tesla-supercharger",
-      "name": "Tesla Supercharger",
-      "operator": "Tesla",
-      "jenis": "Mobil",
-      "area": "United States",
-      "address": "",
-      "power": "",
-      "connector": "NACS",
-      "arus": "DC",
-      "baruSampai": "",
-      "count": null,
-      "hours": "",
-      "price": "",
-      "website": "https://www.tesla.com/charging",
-      "mapUrl": "https://www.tesla.com/findus",
-      "note": "Tesla's fast-charging network across America — now open to other EV brands with NACS ports.",
-      "image": "/gambar/spklu/us-tesla-supercharger.webp",
-      "featured": true,
-      "status": "published",
-      "wilayah": "us",
-      "publishAt": "",
-      "updatedAt": "2026-10-11T00:00:00.000Z",
       "updatedBy": ""
     },
     {
@@ -7128,7 +7078,7 @@
       "mapUrl": "https://maps.google.com/?q=Rivian+Service+Center+Costa+Mesa",
       "note": "Comprehensive Southern California service hub equipped with drive-in alignment racks and mobile service van dispatch.",
       "image": "/gambar/mobil/us-rivian-r1s.webp",
-      "video": "https://www.youtube.com/watch?v=qt5p-_tE8d0",
+      "video": "",
       "featured": true,
       "status": "published",
       "wilayah": "us",
@@ -7753,50 +7703,6 @@
       "updatedBy": ""
     },
     {
-      "id": "us-unplugged-performance",
-      "name": "Unplugged Performance",
-      "type": "Mobil",
-      "brand": "Tesla",
-      "area": "California, USA",
-      "address": "",
-      "phone": "",
-      "hours": "",
-      "services": "Tesla tuning, suspension, wheels, brakes, wraps, and collision repair.",
-      "website": "https://unpluggedperformance.com",
-      "mapUrl": "https://unpluggedperformance.com/authorized-installers",
-      "note": "The world's #1 Tesla aftermarket specialist since 2013 — Hawthorne, CA.",
-      "image": "/gambar/bengkel/us-unplugged-performance.webp",
-      "video": "https://www.youtube.com/watch?v=k9mLF-V1vBM",
-      "featured": false,
-      "status": "published",
-      "wilayah": "us",
-      "publishAt": "",
-      "updatedAt": "2026-10-12T00:00:00.000Z",
-      "updatedBy": ""
-    },
-    {
-      "id": "us-ev-west",
-      "name": "EV West",
-      "type": "Mobil",
-      "brand": "",
-      "area": "California, USA",
-      "address": "",
-      "phone": "",
-      "hours": "",
-      "services": "EV conversions, conversion kits, parts, and service.",
-      "website": "https://evwest.com",
-      "mapUrl": "https://evwest.com",
-      "note": "EV conversion pioneer in San Marcos, CA — service is their business.",
-      "image": "/gambar/bengkel/us-evwest.webp",
-      "video": "https://www.youtube.com/watch?v=mOx5uCufB2Q",
-      "featured": false,
-      "status": "published",
-      "wilayah": "us",
-      "publishAt": "",
-      "updatedAt": "2026-10-12T00:00:00.000Z",
-      "updatedBy": ""
-    },
-    {
       "id": "cn-nio-service",
       "name": "NIO Service",
       "type": "Mobil",
@@ -7952,40 +7858,6 @@
     }
   ],
   "berita": [
-    {
-      "id": "berita-id-2026-11-30-1",
-      "title": "PLN Resmikan SPKLU Ultra-Fast di Rest Area Tol Cipali",
-      "source": "PLN Official",
-      "url": "https://www.pln.co.id/",
-      "date": "2026-11-30",
-      "image": "/gambar/spklu/voltron.webp",
-      "video": "",
-      "excerpt": "PLN meresmikan SPKLU ultra-fast di rest area Tol Cipali untuk mendukung perjalanan jarak jauh kendaraan listrik.",
-      "featured": false,
-      "autoFeatured": false,
-      "status": "published",
-      "wilayah": "id",
-      "publishAt": "2026-11-30T08:00:00+07:00",
-      "updatedAt": "2026-11-30T08:00:00+07:00",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
-      "id": "berita-id-2026-11-30-2",
-      "title": "Hyundai Indonesia Luncurkan Program Garansi Baterai 10 Tahun",
-      "source": "Hyundai Indonesia",
-      "url": "https://www.hyundai.com/id",
-      "date": "2026-11-30",
-      "image": "/gambar/mobil/hyundai-ioniq-5.webp",
-      "video": "",
-      "excerpt": "Hyundai Indonesia memberikan garansi baterai hingga 10 tahun untuk lini kendaraan listriknya.",
-      "featured": false,
-      "autoFeatured": false,
-      "status": "published",
-      "wilayah": "id",
-      "publishAt": "2026-11-30T09:00:00+07:00",
-      "updatedAt": "2026-11-30T08:00:00+07:00",
-      "updatedBy": "Redaksi EVKita"
-    },
     {
       "id": "hematnya-motor-listrik-tyranno-pp-jakarta-depok-nggak-sampai-rp-3-ribu",
       "title": "Hematnya Motor Listrik Tyranno, PP Jakarta-Depok Nggak sampai Rp 3 Ribu",
@@ -8582,40 +8454,6 @@
       "updatedBy": ""
     },
     {
-      "id": "berita-us-2026-11-30-3",
-      "title": "ChargePoint Opens 500 New DC Fast Chargers Across California",
-      "source": "ChargePoint",
-      "url": "https://www.chargepoint.com/",
-      "date": "2026-11-30",
-      "image": "/gambar/spklu/us-chargepoint.webp",
-      "video": "",
-      "excerpt": "ChargePoint expands its DC fast charging network with 500 new stalls across California.",
-      "featured": false,
-      "autoFeatured": false,
-      "status": "published",
-      "wilayah": "us",
-      "publishAt": "2026-11-30T10:00:00+07:00",
-      "updatedAt": "2026-11-30T08:00:00+07:00",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
-      "id": "berita-us-2026-11-30-4",
-      "title": "Ford Announces OTA Update Boosting Mustang Mach-E Range",
-      "source": "Ford",
-      "url": "https://www.ford.com/",
-      "date": "2026-11-30",
-      "image": "/gambar/mobil/us-ford-mustang-mach-e.webp",
-      "video": "",
-      "excerpt": "Ford releases an over-the-air update that improves real-world range for Mustang Mach-E owners.",
-      "featured": false,
-      "autoFeatured": false,
-      "status": "published",
-      "wilayah": "us",
-      "publishAt": "2026-11-30T11:00:00+07:00",
-      "updatedAt": "2026-11-30T08:00:00+07:00",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
       "id": "europe-s-new-emissions-rule-has-something-to-say-about-ev-batteries",
       "title": "Europe’s New Emissions Rule Has Something To Say About EV Batteries",
       "source": "InsideEVs",
@@ -8699,40 +8537,6 @@
       "publishAt": "",
       "updatedAt": "2026-11-30T15:18:47.154Z",
       "updatedBy": ""
-    },
-    {
-      "id": "berita-cn-2026-11-30-5",
-      "title": "CATL Starts Mass Production of Sodium-Ion Batteries",
-      "source": "CATL",
-      "url": "https://www.catl.com/",
-      "date": "2026-11-30",
-      "image": "/gambar/mobil/cn-zeekr-007.webp",
-      "video": "",
-      "excerpt": "CATL begins mass production of sodium-ion battery cells for affordable EVs.",
-      "featured": false,
-      "autoFeatured": false,
-      "status": "published",
-      "wilayah": "cn",
-      "publishAt": "2026-11-30T12:00:00+07:00",
-      "updatedAt": "2026-11-30T08:00:00+07:00",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
-      "id": "berita-cn-2026-11-30-6",
-      "title": "XPeng Launches Nationwide 800V Charging Network",
-      "source": "XPeng",
-      "url": "https://www.xpeng.com/",
-      "date": "2026-11-30",
-      "image": "/gambar/mobil/cn-xpeng-g6.webp",
-      "video": "",
-      "excerpt": "XPeng deploys a nationwide 800V ultra-fast charging network across major cities.",
-      "featured": false,
-      "autoFeatured": false,
-      "status": "published",
-      "wilayah": "cn",
-      "publishAt": "2026-11-30T13:00:00+07:00",
-      "updatedAt": "2026-11-30T08:00:00+07:00",
-      "updatedBy": "Redaksi EVKita"
     },
     {
       "id": "zeekr-rolls-out-1-millionth-production-vehicle-as-deliveries-nearly-double-this-year",
@@ -9835,80 +9639,80 @@
     },
     {
       "id": "komunitas-id-2026-11-30-1",
-      "name": "Komunitas IONIQ Indonesia",
-      "source": "Hyundai Indonesia",
-      "url": "https://www.hyundai.com/id",
-      "note": "Komunitas pengguna Hyundai IONIQ di Indonesia: diskusi perawatan, charging, dan servis resmi.",
+      "name": "Komunitas VinFast Indonesia",
+      "source": "VinFast Indonesia",
+      "url": "https://vinfastauto.id/",
+      "note": "Wadah pemilik VinFast di Indonesia: info dealer, garansi baterai, dan tips pengisian daya harian.",
       "featured": false,
       "status": "published",
       "wilayah": "id",
-      "publishAt": "",
-      "updatedAt": "2026-11-30T08:00:00+07:00",
+      "publishAt": "2026-11-30T10:00:00+07:00",
+      "updatedAt": "2026-11-30T20:00:00+07:00",
       "updatedBy": "Redaksi EVKita"
     },
     {
       "id": "komunitas-id-2026-11-30-2",
-      "name": "Komunitas Wuling Air EV Indonesia",
+      "name": "Komunitas Wuling EV Indonesia",
       "source": "Wuling Indonesia",
-      "url": "https://www.wuling.id",
-      "note": "Komunitas pengguna Wuling Air EV: tips efisiensi, charging rumah, dan servis.",
+      "url": "https://www.wuling.id/",
+      "note": "Komunitas pengguna Wuling Air EV dan Cloud EV: perawatan baterai, biaya pengisian, dan layanan purna jual.",
       "featured": false,
       "status": "published",
       "wilayah": "id",
-      "publishAt": "",
-      "updatedAt": "2026-11-30T08:00:00+07:00",
+      "publishAt": "2026-11-30T10:00:00+07:00",
+      "updatedAt": "2026-11-30T20:00:00+07:00",
       "updatedBy": "Redaksi EVKita"
     },
     {
       "id": "komunitas-us-2026-11-30-3",
       "name": "Lucid Owners Club",
       "source": "Lucid Motors",
-      "url": "https://www.lucidmotors.com",
-      "note": "Community for Lucid Air owners: charging tips, software updates, and service experiences.",
+      "url": "https://lucidmotors.com/",
+      "note": "Owner community for Lucid Air drivers: charging tips, software updates, and service experiences in the US.",
       "featured": false,
       "status": "published",
       "wilayah": "us",
-      "publishAt": "",
-      "updatedAt": "2026-11-30T08:00:00+07:00",
+      "publishAt": "2026-11-30T10:00:00+07:00",
+      "updatedAt": "2026-11-30T20:00:00+07:00",
       "updatedBy": "Redaksi EVKita"
     },
     {
       "id": "komunitas-us-2026-11-30-4",
-      "name": "Chevrolet EV Owners Forum",
+      "name": "Chevrolet EV Owners Community",
       "source": "Chevrolet",
-      "url": "https://www.chevrolet.com",
-      "note": "Forum for Chevrolet EV owners: Bolt, Blazer EV, and Equinox EV discussions.",
+      "url": "https://www.chevrolet.com/",
+      "note": "Chevrolet Bolt and Equinox EV owners: home charging setup, warranty questions, and road-trip advice.",
       "featured": false,
       "status": "published",
       "wilayah": "us",
-      "publishAt": "",
-      "updatedAt": "2026-11-30T08:00:00+07:00",
+      "publishAt": "2026-11-30T10:00:00+07:00",
+      "updatedAt": "2026-11-30T20:00:00+07:00",
       "updatedBy": "Redaksi EVKita"
     },
     {
       "id": "komunitas-cn-2026-11-30-5",
-      "name": "Leapmotor Owners Club",
-      "source": "Leapmotor",
-      "url": "https://www.leapmotor.com",
-      "note": "社区：零跑车主交流充电、保养与软件更新。",
+      "name": "零跑车主社区",
+      "source": "零跑汽车 Leapmotor",
+      "url": "https://www.leapmotor.com/",
+      "note": "零跑 C10、C11 车主交流：家用充电桩安装、保养周期与电池质保经验。",
       "featured": false,
       "status": "published",
       "wilayah": "cn",
-      "publishAt": "",
-      "updatedAt": "2026-11-30T08:00:00+07:00",
+      "publishAt": "2026-11-30T10:00:00+07:00",
+      "updatedAt": "2026-11-30T20:00:00+07:00",
       "updatedBy": "Redaksi EVKita"
     },
     {
       "id": "komunitas-cn-2026-11-30-6",
-      "name": "Geely EX5 Owners China",
-      "source": "Geely",
-      "url": "https://www.geely.com",
-      "note": "吉利EX5车主社区：充电、保养与用车经验分享。",
+      "name": "吉利银河车主社区",
+      "source": "吉利汽车 Geely",
+      "url": "https://www.geely.com/",
+      "note": "吉利银河与 EX5 车主交流：充电网络、OTA 升级与售后保养信息。",
       "featured": false,
       "status": "published",
       "wilayah": "cn",
-      "publishAt": "",
-      "updatedAt": "2026-11-30T08:00:00+07:00",
+      "publishAt": "2026-11-30T10:00:00+07:00",
+      "updatedAt": "2026-11-30T20:00:00+07:00",
       "updatedBy": "Redaksi EVKita"
     }
   ],
@@ -17165,22 +16969,28 @@
       "id": "artikel-id-2026-11-30-1",
       "title": "Panduan Memilih SPKLU untuk Perjalanan Jarak Jauh di Indonesia",
       "slug": "panduan-memilih-spklu-untuk-perjalanan-jarak-jauh-di-indones",
-      "excerpt": "Tips memilih SPKLU yang tepat untuk perjalanan antar kota di Indonesia.",
-      "body": "## Ringkasan\n\nPerjalanan jarak jauh dengan EV membutuhkan perencanaan charging yang matang.\n\n## Poin Utama\n\n- Cek ketersediaan SPKLU di rute utama.\n- Pilih daya charging sesuai waktu istirahat.\n- Siapkan aplikasi pembayaran charging.\n\n## Kesimpulan\n\nRencanakan charging sebelum berangkat agar perjalanan lebih nyaman.",
+      "excerpt": "Cara memilih SPKLU yang tepat untuk perjalanan antar kota: daya, konektor, aplikasi pembayaran, biaya, dan waktu istirahat.",
+      "body": "## Ringkasan\n\nPerjalanan antar kota dengan mobil listrik di Indonesia semakin mungkin, tetapi keberhasilannya bergantung pada perencanaan pengisian daya. SPKLU (Stasiun Pengisian Kendaraan Listrik Umum) kini tersedia di rest area tol, pusat perbelanjaan, dan kantor PLN. Panduan ini membantu memilih SPKLU yang tepat agar perjalanan tidak tertahan.\n\n## Sebelum berangkat\n\n- Periksa daya dan jenis konektor mobil Anda. Mobil listrik di Indonesia umumnya memakai konektor **CCS2** untuk pengisian cepat DC dan **Type 2** untuk AC.\n- Unduh aplikasi operator SPKLU (mis. PLN Mobile dan aplikasi operator swasta), lalu daftarkan metode pembayaran sebelum berangkat.\n- Tandai lebih dari satu SPKLU cadangan di rute, bukan hanya satu titik.\n\n## Memilih SPKLU di jalan\n\n- **Daya 50 kW ke atas** cocok untuk mengisi cepat saat istirahat 30-45 menit.\n- **Daya 22 kW atau AC** lebih murah per kWh, tetapi butuh beberapa jam - pilih untuk makan panjang atau menginap.\n- Prioritaskan lokasi dengan lebih dari satu unit pengisian: bila satu unit bermasalah, Anda tidak kehilangan seluruh pilihan.\n- Perhatikan jam sibuk. Akhir pekan dan musim mudik membuat antrean di rest area tol lebih panjang.\n\n## Menghitung biaya dan waktu\n\nBiaya pengisian di SPKLU dihitung per kWh ditambah biaya layanan, berbeda dari tarif listrik rumah. Untuk perjalanan 300 km, siapkan anggaran pengisian dan waktu istirahat yang cukup. Mengisi hingga 80% biasanya paling efisien karena laju pengisian melambat di atas angka itu.\n\n## Kesimpulan\n\nRencanakan rute, siapkan aplikasi dan pembayaran, lalu pilih SPKLU dengan daya serta jumlah unit yang memadai. Perencanaan sederhana ini membuat perjalanan jauh dengan EV tetap nyaman.",
       "author": "Redaksi EVKita",
       "category": "Panduan",
       "tags": [
-        "EV",
-        "ID"
+        "SPKLU",
+        "Charging",
+        "Road Trip",
+        "Indonesia"
       ],
       "sources": [
         {
-          "label": "PLN",
+          "label": "PLN - SPKLU",
           "url": "https://www.pln.co.id/"
+        },
+        {
+          "label": "Foto: Arief1802 / Wikimedia Commons (CC BY-SA 4.0)",
+          "url": "https://commons.wikimedia.org/wiki/File:Stasiun_Pengisian_Bahan_Bakar_Listrik_Kendaraan.jpg"
         }
       ],
       "wilayah": "id",
-      "image": "",
+      "image": "/gambar/artikel/id-spklu-jarak-jauh.jpg",
       "seoTitle": "",
       "keywords": "",
       "noindex": false,
@@ -17190,29 +17000,39 @@
       "date": "2026-11-30",
       "status": "published",
       "publishAt": "2026-11-30T09:00:00+07:00",
-      "updatedAt": "2026-11-30T08:00:00+07:00",
+      "updatedAt": "2026-11-30T20:00:00+07:00",
       "updatedBy": "Redaksi EVKita"
     },
     {
       "id": "artikel-id-2026-11-30-2",
       "title": "Cara Merawat Baterai EV di Cuaca Tropis Indonesia",
       "slug": "cara-merawat-baterai-ev-di-cuaca-tropis-indonesia-2026-11-30",
-      "excerpt": "Panduan perawatan baterai EV agar awet di iklim tropis Indonesia.",
-      "body": "## Ringkasan\n\nCuaca panas dan lembap dapat mempengaruhi kesehatan baterai EV.\n\n## Poin Utama\n\n- Hindari parkir di bawah terik matahari terlalu lama.\n- Jaga SoC antara 20-80% untuk harian.\n- Lakukan servis berkala sesuai rekomendasi pabrikan.\n\n## Kesimpulan\n\nPerawatan tepat memperpanjang umur baterai EV.",
+      "excerpt": "Panas dan kelembapan mempercepat penuaan baterai. Ini kebiasaan pengisian dan perawatan yang membuat baterai EV awet di iklim tropis.",
+      "body": "## Ringkasan\n\nBaterai lithium pada kendaraan listrik paling nyaman bekerja pada suhu sedang. Suhu udara Indonesia yang panas dan lembap membuat manajemen suhu baterai bekerja lebih keras, terutama saat pengisian cepat di siang hari.\n\n## Kebiasaan pengisian yang dianjurkan\n\n- Jaga **state of charge (SoC) harian di 20-80%**. Mengisi penuh 100% sesekali tidak masalah, tetapi jangan dijadikan kebiasaan.\n- Hindari pengisian DC cepat berulang kali saat baterai masih panas setelah perjalanan jauh. Beri waktu dingin sebelum mengisi.\n- Untuk pemakaian harian, pengisian AC di rumah lebih lembut bagi baterai daripada pengisian cepat.\n\n## Parkir dan suhu\n\n- Parkir di tempat teduh atau garasi. Paparan sinar matahari langsung dalam waktu lama menaikkan suhu kabin dan baterai.\n- Jangan meninggalkan kendaraan dengan SoC sangat rendah atau sangat penuh dalam waktu lama.\n- Nyalakan pendingin kabin saat masih terhubung ke pengisi daya bila kendaraan mendukungnya, agar baterai tidak bekerja ekstra.\n\n## Perawatan berkala\n\n- Ikuti jadwal servis pabrikan dan minta pemeriksaan sistem manajemen baterai (BMS).\n- Perhatikan pesan peringatan suhu atau penurunan jarak tempuh yang tiba-tiba, lalu segera periksa ke bengkel resmi.\n- Simpan kendaraan di tempat kering saat musim hujan; kelembapan tinggi dapat mempercepat korosi pada konektor.\n\n## Kesimpulan\n\nBaterai EV tidak perlu perlakuan rumit, tetapi konsistensi membantu: SoC sedang, hindari panas berlebih, dan servis sesuai jadwal. Dengan begitu masa pakai baterai di iklim tropis tetap optimal.",
       "author": "Redaksi EVKita",
-      "category": "Panduan",
+      "category": "Perawatan",
       "tags": [
-        "EV",
-        "ID"
+        "Baterai",
+        "Perawatan",
+        "Iklim Tropis",
+        "Indonesia"
       ],
       "sources": [
         {
           "label": "Hyundai Indonesia",
           "url": "https://www.hyundai.com/id"
+        },
+        {
+          "label": "PLN - Pengisian Daya",
+          "url": "https://www.pln.co.id/"
+        },
+        {
+          "label": "Foto: MRWikiTankenTai / Wikimedia Commons (CC0)",
+          "url": "https://commons.wikimedia.org/wiki/File:Wuling_Airev_Charging_20250730063332.jpg"
         }
       ],
       "wilayah": "id",
-      "image": "",
+      "image": "/gambar/artikel/id-baterai-tropis.jpg",
       "seoTitle": "",
       "keywords": "",
       "noindex": false,
@@ -17222,29 +17042,39 @@
       "date": "2026-11-30",
       "status": "published",
       "publishAt": "2026-11-30T09:00:00+07:00",
-      "updatedAt": "2026-11-30T08:00:00+07:00",
+      "updatedAt": "2026-11-30T20:00:00+07:00",
       "updatedBy": "Redaksi EVKita"
     },
     {
       "id": "artikel-us-2026-11-30-3",
       "title": "How to Choose a Home Level 2 Charger in the US",
       "slug": "how-to-choose-a-home-level-2-charger-in-the-us-2026-11-30",
-      "excerpt": "Guide to selecting the right Level 2 home charger for US EV owners.",
-      "body": "## Summary\n\nChoosing a Level 2 charger depends on your electrical panel and daily mileage.\n\n## Key Points\n\n- Check your panel capacity.\n- Consider smart charging features.\n- Verify UL certification.\n\n## Conclusion\n\nMatch charger capacity to your home and driving needs.",
+      "excerpt": "A practical checklist for US drivers: electrical panel capacity, amperage, installation cost, rebates, and smart-charging features.",
+      "body": "## Summary\n\nA Level 2 charger is the difference between plugging in overnight and waiting most of a day. Most US EV owners can charge fully at home with a 240-volt circuit, but the right choice depends on your panel, your daily mileage, and your utility's rates.\n\n## Check your electrical capacity first\n\n- Confirm the amperage of your main panel and whether it has spare capacity for a dedicated 240-volt circuit.\n- A 40-amp circuit supports roughly 32 amps of charging; a 60-amp circuit supports up to 48 amps.\n- If your panel is full, ask an electrician about a load-management device instead of a costly service upgrade.\n\n## Match the charger to your driving\n\n- **32 A (about 7.7 kW)** adds roughly 25-30 miles of range per hour and is enough for most commuters.\n- **48 A (about 11.5 kW)** suits larger batteries and shorter overnight windows.\n- If you drive less than 40 miles a day, even a standard outlet may be sufficient - a Level 2 unit mainly buys convenience.\n\n## Installation and safety\n\n- Use a licensed electrician and a hardwired or NEMA 14-50 installation that meets local code.\n- Choose a charger with a safety certification such as UL or ETL listing.\n- Ask your utility about off-peak rates, rebates, and any permit requirements before buying.\n\n## Smart features worth paying for\n\nScheduled charging, usage reporting, and the ability to share a circuit with other appliances can lower bills and avoid panel upgrades. Weather-rated enclosures matter if the charger is installed outdoors.\n\n## Conclusion\n\nStart with your panel and daily mileage, then pick amperage, certification, and smart features. A correctly sized Level 2 charger is safer and cheaper than an oversized one that forces an electrical upgrade.",
       "author": "Redaksi EVKita",
-      "category": "Panduan",
+      "category": "Guide",
       "tags": [
-        "EV",
-        "US"
+        "Home Charging",
+        "Level 2",
+        "Installation",
+        "United States"
       ],
       "sources": [
         {
           "label": "ChargePoint",
           "url": "https://www.chargepoint.com/"
+        },
+        {
+          "label": "Tesla - Charging",
+          "url": "https://www.tesla.com"
+        },
+        {
+          "label": "Photo: Ken Fields / Wikimedia Commons (CC BY-SA 2.0)",
+          "url": "https://commons.wikimedia.org/wiki/File:ChargePoint_Home_Charger.jpg"
         }
       ],
       "wilayah": "us",
-      "image": "",
+      "image": "/gambar/artikel/us-level2-garasi.jpg",
       "seoTitle": "",
       "keywords": "",
       "noindex": false,
@@ -17254,29 +17084,39 @@
       "date": "2026-11-30",
       "status": "published",
       "publishAt": "2026-11-30T09:00:00+07:00",
-      "updatedAt": "2026-11-30T08:00:00+07:00",
+      "updatedAt": "2026-11-30T20:00:00+07:00",
       "updatedBy": "Redaksi EVKita"
     },
     {
       "id": "artikel-us-2026-11-30-4",
-      "title": "Winter Driving Tips for Electric Vehicles",
+      "title": "Tesla Supercharger and NACS in 2026: What US Drivers Need to Know",
       "slug": "winter-driving-tips-for-electric-vehicles-2026-11-30",
-      "excerpt": "Practical tips to maximize EV range and safety in winter conditions.",
-      "body": "## Summary\n\nCold weather reduces EV range; preparation helps.\n\n## Key Points\n\n- Precondition the cabin while plugged in.\n- Use seat heaters instead of cabin heat.\n- Plan charging stops with buffer.\n\n## Conclusion\n\nWith planning, winter EV driving remains comfortable.",
+      "excerpt": "NACS is becoming the default connector in the US. Here is what the change means for road trips, adapters, and charging speed.",
+      "body": "## Summary\n\nThe North American Charging Standard (NACS) has moved from a Tesla-only plug to the connector most US automakers now support. For drivers, the practical questions are simple: which cars can use which stations, and do you need an adapter?\n\n## What changed\n\n- NACS uses the same physical connector Tesla built its Supercharger network around.\n- Major US automakers have announced NACS ports on new models, while older EVs keep CCS1 ports and rely on adapters.\n- Public networks are adding NACS cables alongside CCS, so a single road-trip route may mix both.\n\n## Adapters and compatibility\n\n- A CCS-to-NACS adapter lets a CCS-equipped car use NACS stalls where the network allows it.\n- Always check the network's app before relying on a station: compatibility and access rules vary by site and by vehicle brand.\n- Keep the adapter in the car. Renting or borrowing one at the last minute is the most common road-trip mistake.\n\n## Charging speed in practice\n\nPeak charging speed depends on the car's battery, state of charge, and temperature - not only the station's rating. Arriving with a warm battery and a low state of charge usually delivers the fastest session. Charging past 80% is slower by design and rarely worth the wait on a long trip.\n\n## Planning a route\n\n- Use the car's built-in navigation or a charging app that filters by connector type.\n- Plan a backup stop every 100-150 miles on rural routes.\n- In cold weather, precondition the battery before arriving at a fast charger.\n\n## Conclusion\n\nNACS simplifies the plug, not the planning. Check compatibility, carry the right adapter, and treat 80% as the practical ceiling on road trips.",
       "author": "Redaksi EVKita",
-      "category": "Panduan",
+      "category": "Guide",
       "tags": [
-        "EV",
-        "US"
+        "NACS",
+        "Supercharger",
+        "Public Charging",
+        "United States"
       ],
       "sources": [
         {
-          "label": "Tesla",
+          "label": "Tesla - Supercharger",
           "url": "https://www.tesla.com"
+        },
+        {
+          "label": "ChargePoint",
+          "url": "https://www.chargepoint.com/"
+        },
+        {
+          "label": "Photo: Daniel Lu / Wikimedia Commons (CC BY-SA 4.0)",
+          "url": "https://commons.wikimedia.org/wiki/File:Tesla_Supercharger_Inyokern_California_2026_dllu.jpg"
         }
       ],
       "wilayah": "us",
-      "image": "",
+      "image": "/gambar/artikel/us-supercharger-nacs.jpg",
       "seoTitle": "",
       "keywords": "",
       "noindex": false,
@@ -17286,29 +17126,39 @@
       "date": "2026-11-30",
       "status": "published",
       "publishAt": "2026-11-30T09:00:00+07:00",
-      "updatedAt": "2026-11-30T08:00:00+07:00",
+      "updatedAt": "2026-11-30T20:00:00+07:00",
       "updatedBy": "Redaksi EVKita"
     },
     {
       "id": "artikel-cn-2026-11-30-5",
       "title": "如何选择家用充电桩：中国车主指南",
       "slug": "2026-11-30",
-      "excerpt": "为中国车主提供家用充电桩选购与安装建议。",
-      "body": "## 摘要\n\n家用充电桩的选择需考虑功率、安装条件与智能功能。\n\n## 要点\n\n- 确认电表容量。\n- 选择支持预约充电的桩。\n- 关注安全认证。\n\n## 结论\n\n根据家庭与用车需求匹配充电桩。",
+      "excerpt": "从电表容量、功率选择到安装与安全认证，一份面向中国新能源车主的家用充电桩选购清单。",
+      "body": "## 摘要\n\n家用充电桩决定了日常补能的便利程度。中国居民小区普遍可以申请安装私人充电桩，但是否顺利，取决于车位、电表容量和物业配合。选购前先把这三件事确认清楚，比比较品牌更重要。\n\n## 先确认安装条件\n\n- 是否有固定产权车位或长期租赁车位，并取得物业同意。\n- 小区配电容量是否支持新增 7 kW 或 11 kW 的充电回路。\n- 是否可以从国家电网申请独立电表，享受居民电价与峰谷分时电价。\n\n## 功率怎么选\n\n- **7 kW** 适合大多数家庭，夜间 8 小时可补充约 50-60 kWh，满足日常通勤。\n- **11 kW** 适合电池容量较大或夜间充电时间较短的用户，但需要三相电支持。\n- 不要盲目追求更高功率：车辆车载充电机（OBC）的上限往往低于充电桩功率。\n\n## 安全与功能\n\n- 选择通过国家强制性认证（CCC）并具备过流、过温、漏电保护的产品。\n- 预约充电、电量统计和远程启停功能可以配合峰谷电价省钱。\n- 室外安装需确认防护等级（建议 IP54 以上）和防雷接地。\n\n## 安装与验收\n\n安装应由具备资质的电工完成，验收时检查接地电阻、线缆规格和漏电保护动作是否正常。保留施工与验收记录，便于日后保修和物业备案。\n\n## 结论\n\n先确认车位、电表和物业，再按车辆 OBC 上限选择功率，最后看安全认证与预约功能。条件合适时，家用充电桩是成本最低、体验最好的补能方式。",
       "author": "Redaksi EVKita",
-      "category": "Panduan",
+      "category": "指南",
       "tags": [
-        "EV",
-        "CN"
+        "家用充电桩",
+        "安装",
+        "中国",
+        "充电"
       ],
       "sources": [
         {
-          "label": "XPeng",
+          "label": "国家电网",
+          "url": "https://www.sgcc.com.cn"
+        },
+        {
+          "label": "XPeng - 充电",
           "url": "https://www.xpeng.com/"
+        },
+        {
+          "label": "图片：Air7538 / 维基共享资源（CC BY-SA 4.0）",
+          "url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E7%94%B5%E7%BD%91%E5%85%85%E7%94%B5%E6%A1%A9.jpg"
         }
       ],
       "wilayah": "cn",
-      "image": "",
+      "image": "/gambar/artikel/cn-chongdianzhuang-jia.jpg",
       "seoTitle": "",
       "keywords": "",
       "noindex": false,
@@ -17318,29 +17168,39 @@
       "date": "2026-11-30",
       "status": "published",
       "publishAt": "2026-11-30T09:00:00+07:00",
-      "updatedAt": "2026-11-30T08:00:00+07:00",
+      "updatedAt": "2026-11-30T20:00:00+07:00",
       "updatedBy": "Redaksi EVKita"
     },
     {
       "id": "artikel-cn-2026-11-30-6",
-      "title": "冬季电动汽车续航优化技巧",
+      "title": "中国超快充网络：1000kW 闪充意味着什么",
       "slug": "2026-11-30-2",
-      "excerpt": "冬季提升电动汽车续航的实用技巧。",
-      "body": "## 摘要\n\n低温会降低电动车续航，提前准备可缓解。\n\n## 要点\n\n- 出发前预热座舱。\n- 使用座椅加热替代暖风。\n- 规划充电停靠点。\n\n## 结论\n\n合理规划下冬季用车依然安心。",
+      "excerpt": "兆瓦级闪充正在中国落地。它真的能缩短充电时间吗？车主需要了解的车端条件、电网影响与使用建议。",
+      "body": "## 摘要\n\n中国充电网络正在从 120 kW、250 kW 向 480 kW 甚至 1000 kW 迈进。充电桩功率的数字很吸引人，但实际充电速度由车辆、电池温度和电量状态共同决定，桩的峰值功率只是上限。\n\n## 桩快不等于车快\n\n- 车辆必须支持高电压平台（如 800V）和高倍率电芯，才能接近桩的峰值功率。\n- 电池温度过低或过高都会限制功率，出发前预热或预冷电池很关键。\n- 电量超过 80% 后，为保护电池，功率会明显下降，这是正常策略。\n\n## 对日常用车的影响\n\n- 在高速服务区，超快充可以把补能时间压缩到十几分钟，但排队时间往往比充电时间更长。\n- 日常通勤仍以家用慢充为主，超快充更适合长途和应急。\n- 频繁使用超大功率快充对电池寿命的影响，取决于车企的热管理与电芯设计。\n\n## 电网与成本\n\n兆瓦级充电站需要配套储能和增容，建设成本高，因此电价和服务费通常高于普通快充。选择站点时，除了看功率，也要看价格、可用率和是否支持预约。\n\n## 结论\n\n1000kW 闪充是基础设施的进步，但车主真正需要的是稳定可用的站点、匹配的车辆平台和合理的充电习惯。把超快充当作长途工具，而不是日常唯一选择。",
       "author": "Redaksi EVKita",
-      "category": "Panduan",
+      "category": "指南",
       "tags": [
-        "EV",
-        "CN"
+        "超快充",
+        "闪充",
+        "800V",
+        "中国"
       ],
       "sources": [
         {
-          "label": "NIO",
-          "url": "https://www.nio.com"
+          "label": "BYD - 闪充",
+          "url": "https://www.byd.com"
+        },
+        {
+          "label": "XPeng - 超快充",
+          "url": "https://www.xpeng.com/"
+        },
+        {
+          "label": "图片：iMoD Official / 维基共享资源（CC BY 3.0）",
+          "url": "https://commons.wikimedia.org/wiki/File:BYD_1000_kW_charging_station.png"
         }
       ],
       "wilayah": "cn",
-      "image": "",
+      "image": "/gambar/artikel/cn-flash-charging.png",
       "seoTitle": "",
       "keywords": "",
       "noindex": false,
@@ -17350,7 +17210,7 @@
       "date": "2026-11-30",
       "status": "published",
       "publishAt": "2026-11-30T09:00:00+07:00",
-      "updatedAt": "2026-11-30T08:00:00+07:00",
+      "updatedAt": "2026-11-30T20:00:00+07:00",
       "updatedBy": "Redaksi EVKita"
     }
   ],
