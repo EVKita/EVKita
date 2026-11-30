@@ -14,6 +14,7 @@ import { jadwalkanPantauan } from "./lib/pemantau";
 import { jadwalkanPenjualan } from "./lib/penjualan-bulanan";
 import { jadwalkanPenjualanAmerika } from "./lib/penjualan-amerika";
 import { jadwalkanPenjualanChina } from "./lib/penjualan-china";
+import { jadwalkanKontenOtomatis } from "./lib/konten-otomatis";
 import { SESSION_COOKIE } from "./lib/auth";
 import { bahasaDariNegara, normalizeLangParam, PUB_COOKIE } from "./lib/i18n/pub.js";
 import { wilayahDariPath } from "./lib/region.js";
@@ -231,6 +232,8 @@ function mulaiPenjadwalInterval(): void {
         jadwalkanPenjualanAmerika();
         /* Penjualan China bulanan: menandai angka CPCA yang basi. */
         jadwalkanPenjualanChina();
+        /* Satu pintu harian: berita + artikel + usulan komunitas/direktori. */
+        jadwalkanKontenOtomatis();
         jadwalkanGeoip();
       } catch {
         /* tidak ada yang boleh menjatuhkan proses */
@@ -392,6 +395,8 @@ export const onRequest: MiddlewareHandler = async (context, next) => {
   jadwalkanPenjualanAmerika();
   /* Penjualan China bulanan: menandai angka CPCA yang basi untuk putaran riset. */
   jadwalkanPenjualanChina();
+  /* Satu pintu harian: berita + artikel + usulan komunitas/direktori. */
+  jadwalkanKontenOtomatis();
 
   return response;
 };

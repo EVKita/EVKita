@@ -6327,6 +6327,42 @@ body:has(.modal-backdrop.open) .fab {
   white-space: nowrap;
 }
 
+/* --- Konten otomatis: rincian putaran & antrean usulan --- */
+
+.ai-steps > li {
+  padding: 6px 0;
+  font-size: 13.5px;
+  color: var(--text-muted);
+}
+
+.ai-steps > li.ai-step-warn {
+  color: var(--adm-warn);
+}
+
+.konten-antrean {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.konten-antrean-item {
+  display: grid;
+  gap: 6px;
+  padding: 12px 14px;
+  border: 1px solid color-mix(in srgb, var(--text) 12%, transparent);
+  border-radius: var(--adm-r-sm);
+  background: var(--adm-surface);
+}
+
+.konten-antrean-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
 /* --- Linimasa progres --- */
 
 .ai-steps {

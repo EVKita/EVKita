@@ -7216,6 +7216,7 @@ async function loadAi(opts) {
   }
   renderAi();
   loadPembaruan();
+  loadKontenAuto();
 }
 
 /* Empat karakter terakhir saja yang nyata; sisanya titik. Panjang titiknya
@@ -7393,7 +7394,8 @@ function renderAi() {
     ${terpasang ? aiModelHtml() : ""}
     ${terpasang ? aiBalanceHtml() : ""}
     ${aiGeminiHtml()}
-    <section class="panel form-section" id="pembaruan-root"></section>`;
+    <section class="panel form-section" id="pembaruan-root"></section>
+    <section class="panel form-section" id="konten-auto-root"></section>`;
 
   if (showForm) {
     const input = $("ai-key");
@@ -7404,6 +7406,7 @@ function renderAi() {
   }
 
   renderPembaruan();
+  renderKontenAuto();
 }
 
 async function saveAiKey(form) {
@@ -7726,6 +7729,295 @@ function renderPembaruan() {
   if (btn) btn.addEventListener("click", jalankanPembaruanSekarang);
 
   if (pembaruan.jalan) mulaiPollPembaruan();
+}
+
+/* ------------------------------------------------------------------ *
+ * 25b4. Konten otomatis harian
+ *
+ * Satu putaran yang menjalankan penarik berita, penulis artikel, dan pencari
+ * komunitas/direktori baru — lalu menahan yang terakhir di antrean sampai
+ * disetujui di sini. Endpoint-nya `/api/konten-otomatis`; Editor mendapat 403,
+ * dan wadahnya dikosongkan diam-diam seperti blok artikel otomatis.
+ * ------------------------------------------------------------------ */
+
+let kontenAuto = null;
+let kontenAutoTimer = null;
+
+async function loadKontenAuto() {
+  try {
+    const res = await fetch("/api/konten-otomatis");
+    const data = await bacaJson(res);
+    if (!data || !data.ok) throw new Error(apiMessage(data, "err.badJson"));
+    kontenAuto = data;
+  } catch {
+    kontenAuto = null;
+  }
+  renderKontenAuto();
+}
+
+async function simpanKontenAuto(parsial) {
+  try {
+    const res = await fetch("/api/konten-otomatis", {
+      method: "PUT",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(parsial),
+    });
+    const data = await bacaJson(res);
+    if (!data || !data.ok) throw new Error(apiMessage(data, "err.badJson"));
+    kontenAuto = data;
+    renderKontenAuto();
+    toast(t("kontenauto.saved"), "success");
+  } catch (err) {
+    toast(err.message, "error");
+    loadKontenAuto();
+  }
+}
+
+async function jalankanKontenSekarang() {
+  try {
+    const res = await fetch("/api/konten-otomatis", { method: "POST" });
+    const data = await bacaJson(res);
+    if (!data || !data.ok) throw new Error(apiMessage(data, "err.badJson"));
+    toast(t("kontenauto.running"), "success");
+    kontenAuto = { ...(kontenAuto || {}), jalan: true };
+    renderKontenAuto();
+    mulaiPollKontenAuto();
+  } catch (err) {
+    toast(err.message, "error");
+  }
+}
+
+/**
+ * Menyetujui atau menolak satu usulan.
+ *
+ * Persetujuan menulis `content.json` di server, jadi dokumen panel menjadi
+ * basi — `muatUlangSesudahJob()` yang menyegarkannya, sama seperti sesudah
+ * putaran otomatis selesai.
+ */
+async function putuskanUsulan(id, aksi) {
+  try {
+    const res = await fetch("/api/konten-otomatis", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ aksi, id }),
+    });
+    const data = await bacaJson(res);
+    if (!data || !data.ok) throw new Error(apiMessage(data, "err.badJson"));
+    kontenAuto = data;
+    renderKontenAuto();
+    toast(t(aksi === "setujui" ? "kontenauto.approved" : "kontenauto.rejected"), "success");
+    if (aksi === "setujui") await muatUlangSesudahJob();
+  } catch (err) {
+    toast(err.message, "error");
+    loadKontenAuto();
+  }
+}
+
+/** Menanyakan kabar ke server selama putaran masih berjalan. */
+function mulaiPollKontenAuto() {
+  if (kontenAutoTimer) return;
+  let sedangTanya = false;
+  kontenAutoTimer = setInterval(async () => {
+    if (sedangTanya) return;
+    const masihJalan = kontenAuto && kontenAuto.jalan;
+    if (!masihJalan) {
+      clearInterval(kontenAutoTimer);
+      kontenAutoTimer = null;
+      return;
+    }
+    sedangTanya = true;
+    try {
+      const res = await fetch("/api/konten-otomatis");
+      const data = await bacaJson(res);
+      if (data && data.ok) {
+        kontenAuto = data;
+        renderKontenAuto();
+        if (!data.jalan) await muatUlangSesudahJob();
+      }
+    } catch {
+      /* gangguan jaringan — coba lagi di giliran berikutnya */
+    } finally {
+      sedangTanya = false;
+    }
+  }, 5000);
+}
+
+/** Nama tahap putaran dalam bahasa panel. Wilayah ditambahkan di luar kurung. */
+function tahapKonten(tahap) {
+  const [dasar, wilayah] = String(tahap || "").split(".");
+  const nama =
+    dasar === "berita" ? t("kontenauto.stage.berita")
+      : dasar === "artikel" ? t("kontenauto.stage.artikel")
+      : dasar === "komunitas" ? t("kontenauto.stage.komunitas")
+      : t("kontenauto.stage.direktori");
+  return wilayah ? `${nama} (${wilayah.toUpperCase()})` : nama;
+}
+
+/** Satu baris keterangan usulan: yang diketahui saja, tanpa field kosong. */
+function rincianUsulan(u) {
+  const d = u.data || {};
+  return [d.operator || d.brand, d.area, d.address, d.power, d.connector, d.note]
+    .filter((v) => v && String(v).trim())
+    .join(" · ");
+}
+
+function renderKontenAuto() {
+  const root = $("konten-auto-root");
+  if (!root) return;
+
+  /* Tanpa kemampuan "ai" (Editor) endpoint 403 → wadah kosong, bukan gembok. */
+  if (!kontenAuto) {
+    root.innerHTML = "";
+    return;
+  }
+
+  const p = kontenAuto.pengaturan || {};
+  const terakhir = kontenAuto.terakhir || {};
+  const usulan = Array.isArray(kontenAuto.usulan) ? kontenAuto.usulan : [];
+  const siap = !!kontenAuto.siap;
+
+  const statusHtml = kontenAuto.jalan
+    ? `<p class="ai-note ai-note-info">${esc(t("kontenauto.running"))}</p>`
+    : terakhir.tanggal
+      ? `<p class="hint">${esc(
+          t("kontenauto.lastSummary", {
+            tanggal: terakhir.tanggal,
+            berita: terakhir.berita || 0,
+            artikel: terakhir.artikel || 0,
+            usulan: terakhir.usulan || 0,
+            gagal: terakhir.gagal || 0,
+            biaya: formatRupiahKecil(terakhir.biayaRupiah || 0),
+          })
+        )}</p>`
+      : `<p class="hint">${esc(t("kontenauto.lastEmpty"))}</p>`;
+
+  const rincian = Array.isArray(terakhir.rincian) ? terakhir.rincian : [];
+  const rincianHtml = rincian.length
+    ? `<ul class="ai-steps">${rincian
+        .map((r) => {
+          const isi = r.errorKey ? t(r.errorKey) : String(r.detail || "");
+          return `<li class="${r.ok ? "" : "ai-step-warn"}">${esc(tahapKonten(r.tahap))}${
+            isi ? ` — ${esc(isi)}` : ""
+          }</li>`;
+        })
+        .join("")}</ul>`
+    : "";
+
+  const antreanHtml = usulan.length
+    ? `<ul class="konten-antrean">${usulan
+        .map((u) => {
+          const detail = rincianUsulan(u);
+          const alamat = String(u.data?.url || u.data?.website || "");
+          return `<li class="konten-antrean-item">
+            <div class="konten-antrean-head">
+              <span class="badge badge-muted">${esc(t(`col.${u.col}`))}</span>
+              <span class="badge badge-muted">${esc(u.wilayah.toUpperCase())}</span>
+              <strong>${esc(u.data?.name || "—")}</strong>
+            </div>
+            ${detail ? `<p class="hint">${esc(detail)}</p>` : ""}
+            ${alamat ? `<p class="hint"><a href="${esc(alamat)}" target="_blank" rel="noopener nofollow">${esc(alamat)}</a></p>` : ""}
+            <div class="form-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-usulan-setujui="${esc(u.id)}">${esc(t("kontenauto.approve"))}</button>
+              <button type="button" class="btn btn-outline btn-sm" data-usulan-tolak="${esc(u.id)}">${esc(t("kontenauto.reject"))}</button>
+            </div>
+          </li>`;
+        })
+        .join("")}</ul>`
+    : `<p class="hint">${esc(t("kontenauto.queue.empty"))}</p>`;
+
+  root.innerHTML = `
+    <div class="form-section-head">
+      <h2>${esc(t("kontenauto.title"))}</h2>
+      <p>${esc(t("kontenauto.desc"))}</p>
+    </div>
+
+    <div class="field-grid">
+      <div class="field">
+        <label class="switch-row">
+          <input type="checkbox" id="konten-auto-aktif"${p.aktif ? " checked" : ""} />
+          <span class="switch" aria-hidden="true"></span>
+          <span>${esc(t("kontenauto.aktif"))}</span>
+        </label>
+        <div class="hint">${esc(t("kontenauto.aktif.hint"))}</div>
+      </div>
+      <div class="field">
+        <label for="konten-auto-jam">${esc(t("kontenauto.jam"))}</label>
+        <input type="number" min="0" max="23" step="1" id="konten-auto-jam" value="${esc(p.mulaiJam)}" />
+        <div class="hint">${esc(t("kontenauto.jam.hint"))}</div>
+      </div>
+      <div class="field">
+        <label class="switch-row">
+          <input type="checkbox" id="konten-auto-berita"${p.berita ? " checked" : ""} />
+          <span class="switch" aria-hidden="true"></span>
+          <span>${esc(t("kontenauto.berita"))}</span>
+        </label>
+        <div class="hint">${esc(t("kontenauto.berita.hint"))}</div>
+      </div>
+      <div class="field">
+        <label class="switch-row">
+          <input type="checkbox" id="konten-auto-artikel"${p.artikel ? " checked" : ""} />
+          <span class="switch" aria-hidden="true"></span>
+          <span>${esc(t("kontenauto.artikel"))}</span>
+        </label>
+        <div class="hint">${esc(t("kontenauto.artikel.hint"))}</div>
+      </div>
+      <div class="field">
+        <label class="switch-row">
+          <input type="checkbox" id="konten-auto-komunitas"${p.komunitas ? " checked" : ""} />
+          <span class="switch" aria-hidden="true"></span>
+          <span>${esc(t("kontenauto.komunitas"))}</span>
+        </label>
+        <div class="hint">${esc(t("kontenauto.komunitas.hint"))}</div>
+      </div>
+      <div class="field">
+        <label class="switch-row">
+          <input type="checkbox" id="konten-auto-direktori"${p.direktori ? " checked" : ""} />
+          <span class="switch" aria-hidden="true"></span>
+          <span>${esc(t("kontenauto.direktori"))}</span>
+        </label>
+        <div class="hint">${esc(t("kontenauto.direktori.hint"))}</div>
+      </div>
+    </div>
+
+    <div class="ai-pembaruan-status">
+      <h3>${esc(t("kontenauto.lastTitle"))}</h3>
+      ${statusHtml}
+      ${rincianHtml}
+    </div>
+
+    <div class="form-actions">
+      <button type="button" class="btn btn-outline" id="konten-auto-jalan"${siap ? "" : " disabled"}>${esc(t("kontenauto.run"))}</button>
+      ${siap ? "" : `<p class="hint">${esc(t("kontenauto.tanpaKunci"))}</p>`}
+    </div>
+
+    <div class="ai-pembaruan-status">
+      <h3>${esc(t("kontenauto.queue.title"))}</h3>
+      <p class="hint">${esc(t("kontenauto.queue.desc"))}</p>
+      ${antreanHtml}
+    </div>`;
+
+  const bind = (id, fn) => {
+    const el = $(id);
+    if (el) el.addEventListener("change", fn);
+  };
+  bind("konten-auto-aktif", (e) => simpanKontenAuto({ aktif: !!e.target.checked }));
+  bind("konten-auto-jam", (e) => simpanKontenAuto({ mulaiJam: e.target.value }));
+  bind("konten-auto-berita", (e) => simpanKontenAuto({ berita: !!e.target.checked }));
+  bind("konten-auto-artikel", (e) => simpanKontenAuto({ artikel: !!e.target.checked }));
+  bind("konten-auto-komunitas", (e) => simpanKontenAuto({ komunitas: !!e.target.checked }));
+  bind("konten-auto-direktori", (e) => simpanKontenAuto({ direktori: !!e.target.checked }));
+
+  const btn = $("konten-auto-jalan");
+  if (btn) btn.addEventListener("click", jalankanKontenSekarang);
+
+  root.querySelectorAll("[data-usulan-setujui]").forEach((el) => {
+    el.addEventListener("click", () => putuskanUsulan(el.getAttribute("data-usulan-setujui"), "setujui"));
+  });
+  root.querySelectorAll("[data-usulan-tolak]").forEach((el) => {
+    el.addEventListener("click", () => putuskanUsulan(el.getAttribute("data-usulan-tolak"), "tolak"));
+  });
+
+  if (kontenAuto.jalan) mulaiPollKontenAuto();
 }
 
 /* ------------------------------------------------------------------ *

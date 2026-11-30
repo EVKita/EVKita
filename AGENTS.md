@@ -433,6 +433,28 @@ Gaikindo bulanan) tidak punya jalur sendiri — ia ikut putaran auto-update
 katalog: pemantau menandai yang tersangkut sinyal penjualan tiap jam, riset
 mendahulukan yang basi, dan nilai berkeyakinan tinggi langsung rilis.
 
+**Konten otomatis harian (`src/lib/konten-otomatis.ts`).** Satu pintu di
+**Admin → AI** untuk empat hal: menarik berita, menulis artikel, mencari
+komunitas baru, dan mencari direktori baru (SPKLU/charging station/bengkel)
+untuk ketiga edisi. Berita dan artikel memakai mesinnya sendiri
+(`berita-harian.ts`, `artikel-harian.ts`); yang benar-benar baru adalah dua
+terakhir.
+
+- **Usulan AI tidak pernah langsung terbit.** Komunitas dan direktori masuk
+  antrean `usulan` di `data/konten-otomatis.json` dan baru menjadi isi situs
+  setelah ditekan **Setujui** di panel. Tombol itulah satu-satunya jalan ke
+  `content.json`; penolakan hanya membuang usulannya.
+- **Aturannya ada di `konten-otomatis-aturan.js`** — nilai bawaan, `alamatSah()`
+  (hanya http/https, nama domain, tanpa kredensial, bukan IP/localhost),
+  `kunciUsulan()` untuk anti-ulang per koleksi+wilayah, dan `usulanKeEntri()`
+  yang menyusun entri lengkap. Berkas itu JavaScript polos supaya diuji
+  langsung di `tests/konten-otomatis.test.ts`.
+- **Sekali sehari, dan idempoten.** Tanggal WIB terakhir disimpan di berkas
+  status; `jadwalkanKontenOtomatis()` dipanggil middleware tanpa `await` dan
+  tidak pernah melempar. Tombol "Jalankan sekarang" memakai `paksa: true`.
+- **Kunci AI hilang berarti diam, bukan gagal.** Tanpa kunci, putaran yang
+  butuh AI dilewati (`alasan: "tanpaKunci"`) dan panel mematikan tombolnya.
+
 ### Yang tidak boleh dilanggar di subsistem baru
 
 Semuanya lahir dari sesi ini dan punya satu sifat yang sama: keputusannya ada

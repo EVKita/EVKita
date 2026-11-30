@@ -1,0 +1,233 @@
+import assert from "node:assert/strict";
+import { describe, it } from "node:test";
+import {
+  KONTEN_DEFAULTS,
+  normalkanKonten,
+  alamatSah,
+  kunciUsulan,
+  kunciTerpakai,
+  saringUsulan,
+  bersihkanEntri,
+  usulanKeEntri,
+  idUnik,
+} from "../src/lib/konten-otomatis-aturan.js";
+
+/**
+ * Aturan konten otomatis dipakai dua tempat: mesin server dan panel admin.
+ * Yang diuji di sini adalah bagian yang membuatnya aman berjalan sendiri —
+ * nilai bawaan, penyaringan alamat, anti-ulang, dan bentuk entri baru.
+ *
+ * Kalau salah satu uji di bawah gagal, usulan AI bisa masuk situs tanpa
+ * persetujuan atau menimpa entri yang sudah ada.
+ */
+
+describe("normalkanKonten", () => {
+  it("memakai nilai bawaan saat berkas belum ada", () => {
+    assert.deepEqual(normalkanKonten(undefined), KONTEN_DEFAULTS);
+    assert.deepEqual(normalkanKonten(null), KONTEN_DEFAULTS);
+  });
+
+  it("mengubah teks dari formulir menjadi nilai yang benar", () => {
+    const s = normalkanKonten({
+      aktif: "false",
+      mulaiJam: "7",
+      berita: "0",
+      artikel: 1,
+      komunitas: true,
+      direktori: false,
+    });
+    assert.equal(s.aktif, false);
+    assert.equal(s.mulaiJam, 7);
+    assert.equal(s.berita, false);
+    assert.equal(s.artikel, true);
+    assert.equal(s.komunitas, true);
+    assert.equal(s.direktori, false);
+  });
+
+  it("menjepit jam ke rentang 0–23 dan menolak angka aneh", () => {
+    assert.equal(normalkanKonten({ mulaiJam: 99 }).mulaiJam, 23);
+    assert.equal(normalkanKonten({ mulaiJam: -4 }).mulaiJam, 0);
+    assert.equal(normalkanKonten({ mulaiJam: "abc" }).mulaiJam, KONTEN_DEFAULTS.mulaiJam);
+    assert.equal(normalkanKonten({ mulaiJam: 6.7 }).mulaiJam, 7);
+  });
+});
+
+describe("alamatSah", () => {
+  it("menerima http/https dengan nama domain", () => {
+    assert.equal(alamatSah("https://www.pln.co.id/spklu"), "https://www.pln.co.id/spklu");
+    assert.equal(alamatSah("  http://example.com  "), "http://example.com/");
+  });
+
+  it("menolak skema selain http/https", () => {
+    for (const v of ["javascript:alert(1)", "file:///etc/passwd", "data:text/html,x", "ftp://example.com"]) {
+      assert.equal(alamatSah(v), "", v);
+    }
+  });
+
+  it("menolak alamat IP, localhost, dan alamat berkredensial", () => {
+    for (const v of [
+      "http://127.0.0.1/",
+      "http://169.254.169.254/latest/meta-data/",
+      "http://localhost:4322/api/users",
+      "https://user:pass@example.com/",
+      "https://[::1]/",
+    ]) {
+      assert.equal(alamatSah(v), "", v);
+    }
+  });
+
+  it("mengembalikan string kosong untuk nilai kosong atau rusak", () => {
+    assert.equal(alamatSah(""), "");
+    assert.equal(alamatSah(null), "");
+    assert.equal(alamatSah("bukan alamat"), "");
+  });
+});
+
+describe("kunciUsulan & kunciTerpakai", () => {
+  it("memakai alamat resmi sebagai identitas, bukan nama", () => {
+    const a = kunciUsulan("komunitas", "id", { name: "Nama Satu", url: "https://example.com/x" });
+    const b = kunciUsulan("komunitas", "id", { name: "Nama Lain", url: "https://example.com/x/" });
+    assert.equal(a, b);
+  });
+
+  it("memisahkan wilayah yang berbeda", () => {
+    const id = kunciUsulan("spklu", "id", { name: "Stasiun", url: "https://example.com" });
+    const us = kunciUsulan("spklu", "us", { name: "Stasiun", url: "https://example.com" });
+    assert.notEqual(id, us);
+  });
+
+  it("memisahkan koleksi yang berbeda", () => {
+    const a = kunciUsulan("spklu", "id", { name: "Tempat", url: "https://example.com" });
+    const b = kunciUsulan("bengkel", "id", { name: "Tempat", url: "https://example.com" });
+    assert.notEqual(a, b);
+  });
+
+  it("mengumpulkan kunci dari isi situs yang sudah ada", () => {
+    const terpakai = kunciTerpakai({
+      komunitas: [{ name: "K", url: "https://example.com/k", wilayah: "id" }],
+      spklu: [{ name: "S", website: "https://example.com/s", wilayah: "us" }],
+      bengkel: [{ name: "B", website: "", wilayah: "cn" }],
+      cars: [{ id: "x" }],
+    });
+    assert.ok(terpakai.has(kunciUsulan("komunitas", "id", { url: "https://example.com/k" })));
+    assert.ok(terpakai.has(kunciUsulan("spklu", "us", { url: "https://example.com/s" })));
+    assert.ok(terpakai.has(kunciUsulan("bengkel", "cn", { name: "B" })));
+  });
+});
+
+describe("bersihkanEntri", () => {
+  it("membuang usulan tanpa nama", () => {
+    assert.equal(bersihkanEntri("komunitas", { url: "https://example.com" }), null);
+    assert.equal(bersihkanEntri("komunitas", null), null);
+  });
+
+  it("membuang komunitas tanpa alamat resmi", () => {
+    assert.equal(bersihkanEntri("komunitas", { name: "Komunitas" }), null);
+    assert.equal(bersihkanEntri("komunitas", { name: "Komunitas", url: "http://10.0.0.1" }), null);
+  });
+
+  it("membakukan jenis dan arus ke daftar kita sendiri", () => {
+    const spklu = bersihkanEntri("spklu", {
+      name: "Stasiun",
+      jenis: "motor listrik",
+      arus: "dc",
+      website: "https://example.com",
+    });
+    assert.equal(spklu.jenis, "Motor");
+    // "dc" bukan pilihan sah — nilainya dibuang, bukan ditebak jadi "DC".
+    assert.equal(spklu.arus, "");
+
+    const bengkel = bersihkanEntri("bengkel", { name: "Bengkel", type: "Motor", website: "" });
+    assert.equal(bengkel.type, "Motor");
+    assert.equal(bengkel.website, "");
+  });
+
+  it("memotong teks yang terlalu panjang", () => {
+    const e = bersihkanEntri("bengkel", { name: "B".repeat(400), note: "N".repeat(900) });
+    assert.equal(e.name.length, 120);
+    assert.equal(e.note.length, 240);
+  });
+});
+
+describe("saringUsulan", () => {
+  it("membuang yang tidak layak dan yang sudah ada", () => {
+    const terpakai = new Set([
+      kunciUsulan("komunitas", "id", { url: "https://example.com/lama" }),
+    ]);
+    const hasil = saringUsulan(
+      "komunitas",
+      "id",
+      [
+        { name: "Lama", url: "https://example.com/lama" },
+        { name: "Baru", url: "https://example.com/baru" },
+        { name: "Baru Lagi", url: "https://example.com/baru" },
+        { name: "", url: "https://example.com/tanpa-nama" },
+        { name: "Tanpa Alamat" },
+      ],
+      terpakai
+    );
+    assert.equal(hasil.length, 1);
+    assert.equal(hasil[0].data.name, "Baru");
+  });
+
+  it("menambahkan kunci baru ke himpunan supaya putaran berikutnya tidak mengulang", () => {
+    const terpakai = new Set();
+    saringUsulan("komunitas", "us", [{ name: "A", url: "https://example.com/a" }], terpakai);
+    const kedua = saringUsulan("komunitas", "us", [{ name: "A lagi", url: "https://example.com/a" }], terpakai);
+    assert.equal(kedua.length, 0);
+  });
+
+  it("aman menerima jawaban AI yang bukan larik", () => {
+    assert.deepEqual(saringUsulan("komunitas", "id", null, new Set()), []);
+    assert.deepEqual(saringUsulan("komunitas", "id", {}, new Set()), []);
+  });
+});
+
+describe("usulanKeEntri", () => {
+  const sekarang = "2026-11-30T00:00:00.000Z";
+
+  it("menjadikan komunitas entri terbit yang lengkap", () => {
+    const e = usulanKeEntri(
+      { col: "komunitas", wilayah: "us", data: { name: "EV Club", url: "https://example.com", note: "n" } },
+      "ev-club",
+      sekarang
+    );
+    assert.equal(e.id, "ev-club");
+    assert.equal(e.status, "published");
+    assert.equal(e.wilayah, "us");
+    assert.equal(e.publishAt, sekarang);
+    assert.equal(e.featured, false);
+  });
+
+  it("mengisi field kosong direktori supaya bentuknya sama dengan entri lama", () => {
+    const spklu = usulanKeEntri({ col: "spklu", wilayah: "cn", data: { name: "站" } }, "zhan", sekarang);
+    assert.equal(spklu.image, "");
+    assert.equal(spklu.mapUrl, "");
+    assert.equal(spklu.count, null);
+
+    const bengkel = usulanKeEntri({ col: "bengkel", wilayah: "id", data: { name: "B" } }, "b", sekarang);
+    assert.equal(bengkel.video, "");
+    assert.equal(bengkel.image, "");
+  });
+
+  it("menolak wilayah dan koleksi yang tidak dikenal", () => {
+    const e = usulanKeEntri({ col: "komunitas", wilayah: "mars", data: { name: "X" } }, "x", sekarang);
+    assert.equal(e.wilayah, "id");
+    assert.equal(usulanKeEntri({ col: "cars", wilayah: "id", data: {} }, "y", sekarang), null);
+  });
+});
+
+describe("idUnik", () => {
+  it("memakai slug nama dan menambah akhiran bila sudah dipakai", () => {
+    const terpakai = new Set<string>();
+    assert.equal(idUnik("EV Community Jakarta", terpakai), "ev-community-jakarta");
+    assert.equal(idUnik("EV Community Jakarta", terpakai), "ev-community-jakarta-2");
+    assert.equal(idUnik("EV Community Jakarta", terpakai), "ev-community-jakarta-3");
+  });
+
+  it("tidak pernah mengembalikan id kosong", () => {
+    const terpakai = new Set<string>();
+    assert.equal(idUnik("!!!", terpakai), "entri");
+    assert.equal(idUnik("", terpakai), "entri-2");
+  });
+});

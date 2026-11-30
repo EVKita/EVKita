@@ -97,6 +97,17 @@ export type ActivityAction =
   | "ai.autoUpdateRun"
   | "ai.autoUpdateConfig"
   /**
+   * Konten otomatis: putaran harian dijalankan paksa, pengaturannya diubah,
+   * atau satu usulan komunitas/direktori disetujui/ditolak.
+   *
+   * Persetujuan dicatat terpisah dari `content.add` karena yang menjawab
+   * "dari mana entri ini datang?" adalah usulan AI-nya, bukan formulir panel.
+   */
+  | "ai.kontenJalan"
+  | "ai.kontenConfig"
+  | "ai.kontenSetujui"
+  | "ai.kontenTolak"
+  /**
    * Integrasi Google diubah — dinyalakan, dimatikan, atau idnya diganti.
    *
    * `meta.layanan` berisi nama layanannya (Analytics, AdSense, Search
