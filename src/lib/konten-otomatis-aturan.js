@@ -1,5 +1,5 @@
 /**
- * Aturan murni "konten otomatis" — berita, komunitas, dan direktori.
+ * Aturan murni "konten otomatis" — berita, komunitas, direktori, dan produk.
  *
  * Berkas ini sengaja JavaScript polos tanpa API Node, supaya aturannya bisa
  * diuji langsung (`tests/konten-otomatis.test.ts`) dan dipakai bersama oleh
@@ -10,6 +10,8 @@
  * dan perubahan usulan menjadi entri `content.json`.
  */
 
+import { CAR_BODY_TYPES, MOTOR_BODY_TYPES } from "./vehicle-spec.js";
+
 /** Nilai bawaan. Ditulis di sini, bukan disalin ke panel. */
 export const KONTEN_DEFAULTS = {
   aktif: true,
@@ -19,6 +21,8 @@ export const KONTEN_DEFAULTS = {
   artikel: true,
   komunitas: true,
   direktori: true,
+  /** Model mobil/motor baru yang belum ada di katalog. */
+  produk: true,
 };
 
 export const JAM_MIN = 0;
@@ -48,7 +52,23 @@ export function normalkanKonten(raw) {
     artikel: bool(s.artikel, KONTEN_DEFAULTS.artikel),
     komunitas: bool(s.komunitas, KONTEN_DEFAULTS.komunitas),
     direktori: bool(s.direktori, KONTEN_DEFAULTS.direktori),
+    produk: bool(s.produk, KONTEN_DEFAULTS.produk),
   };
+}
+
+/**
+ * Angka dalam batas wajar, atau `null` bila tidak berbentuk angka.
+ *
+ * Batasnya sama longgarnya dengan `RESEARCHABLE` di `vehicle-spec.js`: yang
+ * dibuang adalah hal yang mustahil ("baterai 3.500 kWh"), bukan kendaraan
+ * yang memang di luar kebiasaan.
+ */
+function angka(v, min, max) {
+  const s = String(v == null ? "" : v).trim();
+  if (s === "") return null;
+  const n = Number(s);
+  if (!Number.isFinite(n) || n < min || n > max) return null;
+  return n;
 }
 
 /** Alamat yang boleh disimpan: http/https, nama domain, bukan IP. */
@@ -90,13 +110,16 @@ export function slug(v) {
 /**
  * Kunci anti-ulang satu usulan.
  *
- * Alamat resmi adalah identitas terbaik; nama hanya dipakai kalau alamatnya
- * tidak ada. Wilayah ikut masuk kunci karena komunitas/charging station yang
- * sama boleh muncul di edisi yang berbeda.
+ * Alamat resmi adalah identitas terbaik; untuk produk (yang tidak punya
+ * alamat resmi) merek + model dipakai, dan nama saja untuk sisanya. Wilayah
+ * ikut masuk kunci karena komunitas/charging station yang sama boleh muncul
+ * di edisi yang berbeda.
  */
 export function kunciUsulan(col, wilayah, data) {
   const url = alamatSah(data?.url || data?.website).toLowerCase().replace(/\/+$/, "");
-  const nama = slug(data?.name || "");
+  const produk = col === "cars" || col === "motors";
+  const dasar = produk ? [data?.brand, data?.name].filter(Boolean).join(" ") : data?.name || "";
+  const nama = slug(dasar);
   return `${col}|${wilayah || "id"}|${url || nama}`;
 }
 
@@ -108,13 +131,20 @@ export function kunciTerpakai(content) {
       set.add(kunciUsulan(col, it.wilayah || "id", { url: it.url || it.website, name: it.name }));
     }
   }
+  /* Produk memakai merek + model, bukan alamat. Entri lama tanpa merek tetap
+     terhitung lewat namanya saja. */
+  for (const col of ["cars", "motors"]) {
+    for (const it of (content && content[col]) || []) {
+      set.add(kunciUsulan(col, it.wilayah || "id", { brand: it.brand, name: it.name }));
+    }
+  }
   return set;
 }
 
 /**
  * Menyaring usulan baru: bentuk aman, alamat sah, dan belum pernah ada.
  *
- * @param {string} col "komunitas" | "spklu" | "bengkel"
+ * @param {string} col "komunitas" | "spklu" | "bengkel" | "cars" | "motors"
  * @param {string} wilayah "id" | "us" | "cn"
  * @param {any[]} items jawaban AI apa adanya
  * @param {Set<string>} terpakai hasil `kunciTerpakai()` + kunci antrean
@@ -181,6 +211,33 @@ export function bersihkanEntri(col, raw) {
     };
   }
 
+  /* Produk baru: fakta saja. Deskripsi, tagline, dan sorotan tetap milik
+     manusia — sama seperti riset kendaraan di `vehicle-spec.js`. Tipe bodi
+     wajib salah satu dari daftar dropdown, bukan tebakan bebas. */
+  if (col === "cars" || col === "motors") {
+    const brand = teks(raw?.brand, 60);
+    if (!brand) return null;
+    const daftar = col === "motors" ? MOTOR_BODY_TYPES : CAR_BODY_TYPES;
+    const bodyType = teks(raw?.bodyType, 40);
+    if (!daftar.includes(bodyType)) return null;
+    /* Tanpa alamat sumber yang sah, usulan tidak bisa diperiksa manusia —
+       dan produk tanpa sumber adalah tebakan. */
+    const sumberUrl = alamatSah(raw?.sumberUrl || raw?.url);
+    if (!sumberUrl) return null;
+    return {
+      brand,
+      name,
+      bodyType,
+      year: angka(raw?.year, 2000, 2100),
+      rangeKm: angka(raw?.rangeKm, 1, 2000),
+      batteryKwh: angka(raw?.batteryKwh, 0.1, 500),
+      powerHp: angka(raw?.powerHp, 1, 3000),
+      price: angka(raw?.price, 0, 10_000_000_000),
+      priceText: teks(raw?.priceText, 40),
+      sumberUrl,
+    };
+  }
+
   return null;
 }
 
@@ -217,6 +274,59 @@ export function usulanKeEntri(u, id, sekarang) {
 
   if (u?.col === "bengkel") {
     return { ...dasar, mapUrl: "", image: "", video: "" };
+  }
+
+  /* Produk baru: entri kendaraan lengkap dengan bentuk yang sama seperti isi
+     katalog, tetapi tanpa gambar dan tanpa kalimat pemasaran — foto diunggah
+     dan deskripsi ditulis manusia lewat panel kendaraan. */
+  if (u?.col === "cars" || u?.col === "motors") {
+    const kind = u.col === "motors" ? "motor" : "mobil";
+    return {
+      id,
+      kind,
+      brand: teks(data.brand, 60),
+      name: teks(data.name, 120),
+      bodyType: teks(data.bodyType, 40) || (kind === "motor" ? "Skuter" : "Hatchback"),
+      tagline: "",
+      description: "",
+      highlights: [],
+      rangeKm: data.rangeKm ?? null,
+      rangeStandard: "",
+      batteryKwh: data.batteryKwh ?? null,
+      powerHp: data.powerHp ?? null,
+      torqueNm: null,
+      topSpeedKph: null,
+      accelSec: null,
+      seats: kind === "motor" ? 2 : 5,
+      year: data.year ?? null,
+      driveType: "",
+      chargeDcKw: null,
+      chargeAcKw: null,
+      chargeTime: "",
+      warranty: "",
+      variants: 0,
+      variantNames: [],
+      price: data.price ?? null,
+      priceText: teks(data.priceText, 40),
+      penjualan2026: null,
+      penjualanBulan: "",
+      stale: false,
+      perluCek: false,
+      featured: false,
+      autoFeatured: false,
+      status: "published",
+      wilayah: u?.wilayah === "us" || u?.wilayah === "cn" ? u.wilayah : "id",
+      publishAt: "",
+      tags: [teks(data.brand, 60)].filter(Boolean),
+      specs: [],
+      colors: [],
+      image: "",
+      gallery: [],
+      video: "",
+      sumberUrl: alamatSah(data.sumberUrl),
+      updatedAt: sekarang,
+      updatedBy: "AI (disetujui)",
+    };
   }
 
   return null;

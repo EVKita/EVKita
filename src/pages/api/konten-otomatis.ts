@@ -70,7 +70,9 @@ export const POST: APIRoute = async ({ request, cookies }) => {
     if (!hasil || !hasil.ok) return apiError(hasil?.errorKey || "err.konten.usulanTidakAda", 404);
 
     logActivity(me, aksi === "setujui" ? "ai.kontenSetujui" : "ai.kontenTolak", {
-      judul: String(hasil?.entri?.name || id),
+      judul: String(
+        [hasil?.entri?.brand, hasil?.entri?.name].filter(Boolean).join(" ") || id
+      ),
     });
     return json({ ...muatan(), entri: hasil.entri || null });
   }

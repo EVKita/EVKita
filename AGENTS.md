@@ -434,16 +434,22 @@ katalog: pemantau menandai yang tersangkut sinyal penjualan tiap jam, riset
 mendahulukan yang basi, dan nilai berkeyakinan tinggi langsung rilis.
 
 **Konten otomatis harian (`src/lib/konten-otomatis.ts`).** Satu pintu di
-**Admin → AI** untuk empat hal: menarik berita, menulis artikel, mencari
-komunitas baru, dan mencari direktori baru (SPKLU/charging station/bengkel)
-untuk ketiga edisi. Berita dan artikel memakai mesinnya sendiri
-(`berita-harian.ts`, `artikel-harian.ts`); yang benar-benar baru adalah dua
-terakhir.
+**Admin → AI** untuk lima hal: menarik berita, menulis artikel, mencari
+komunitas baru, mencari direktori baru (SPKLU/charging station/bengkel), dan
+mencari produk baru (mobil/motor yang belum ada di katalog) untuk ketiga
+edisi. Berita dan artikel memakai mesinnya sendiri (`berita-harian.ts`,
+`artikel-harian.ts`); yang benar-benar baru adalah tiga terakhir.
 
-- **Usulan AI tidak pernah langsung terbit.** Komunitas dan direktori masuk
-  antrean `usulan` di `data/konten-otomatis.json` dan baru menjadi isi situs
-  setelah ditekan **Setujui** di panel. Tombol itulah satu-satunya jalan ke
-  `content.json`; penolakan hanya membuang usulannya.
+- **Usulan AI tidak pernah langsung terbit.** Komunitas, direktori, dan produk
+  masuk antrean `usulan` di `data/konten-otomatis.json` dan baru menjadi isi
+  situs setelah ditekan **Setujui** di panel. Tombol itulah satu-satunya jalan
+  ke `content.json`; penolakan hanya membuang usulannya.
+- **Produk adalah fakta, bukan kalimat pemasaran.** Usulan produk hanya memuat
+  merek, model, tipe bodi, tahun, jarak, baterai, tenaga, harga, dan alamat
+  sumber. Deskripsi, tagline, dan sorotan tetap kosong — diisi manusia lewat
+  panel kendaraan, sama seperti `NEVER_RESEARCHED` di `vehicle-spec.js`.
+  `bersihkanEntri()` menolak produk tanpa alamat sumber yang sah, dan tipe
+  bodi wajib salah satu dari daftar dropdown untuk jenisnya.
 - **Aturannya ada di `konten-otomatis-aturan.js`** — nilai bawaan, `alamatSah()`
   (hanya http/https, nama domain, tanpa kredensial, bukan IP/localhost),
   `kunciUsulan()` untuk anti-ulang per koleksi+wilayah, dan `usulanKeEntri()`

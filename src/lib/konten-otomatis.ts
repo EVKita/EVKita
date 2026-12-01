@@ -21,23 +21,24 @@ import {
   usulanKeEntri,
   idUnik,
 } from "./konten-otomatis-aturan.js";
+import { CAR_BODY_TYPES, MOTOR_BODY_TYPES } from "./vehicle-spec.js";
 
 /**
- * Mesin konten otomatis harian: berita, komunitas, dan direktori.
+ * Mesin konten otomatis harian: berita, komunitas, direktori, dan produk.
  *
  * Berita sudah punya penarik RSS sendiri (`berita-harian.ts`) dan artikel
  * punya penulis AI sendiri (`artikel-harian.ts`). Berkas ini adalah SATU
- * pintu yang menjalankan keduanya lalu menambahkan dua hal yang belum punya
- * mesin: komunitas baru dan direktori baru (SPKLU / charging station /
- * bengkel).
+ * pintu yang menjalankan keduanya lalu menambahkan tiga hal yang belum punya
+ * mesin: komunitas baru, direktori baru (SPKLU / charging station /
+ * bengkel), dan produk baru (mobil/motor yang belum ada di katalog).
  *
  * Aturan yang membuatnya aman berjalan sendiri:
  *
  *   1. **Sekali sehari.** Tanggal (WIB) terakhir disimpan di
  *      `data/konten-otomatis.json`. Muat ulang server tidak memicu putaran
  *      kedua.
- *   2. **Usulan AI tidak langsung terbit.** Komunitas dan direktori masuk
- *      antrean `usulan` dan baru menjadi isi situs setelah disetujui di
+ *   2. **Usulan AI tidak langsung terbit.** Komunitas, direktori, dan produk
+ *      masuk antrean `usulan` dan baru menjadi isi situs setelah disetujui di
  *      Admin → AI. Berita dan artikel tetap memakai jalur lamanya.
  *   3. **Alamat diperiksa, bukan dipercaya.** `alamatSah()` di
  *      `konten-otomatis-aturan.js` menolak selain http/https, alamat IP, dan
@@ -55,7 +56,7 @@ export const WILAYAH = ["id", "us", "cn"] as const;
 
 export interface UsulanKonten {
   id: string;
-  col: "komunitas" | "spklu" | "bengkel";
+  col: "komunitas" | "spklu" | "bengkel" | "cars" | "motors";
   wilayah: string;
   dibuatPada: string;
   data: Record<string, any>;
@@ -109,7 +110,7 @@ export function bacaKontenOtomatis(): StatusKonten {
         .filter((u: any) => u && typeof u === "object" && u.id && u.col && u.data)
         .map((u: any) => ({
           id: String(u.id),
-          col: ["komunitas", "spklu", "bengkel"].includes(u.col) ? u.col : "komunitas",
+          col: ["komunitas", "spklu", "bengkel", "cars", "motors"].includes(u.col) ? u.col : "komunitas",
           wilayah: ["id", "us", "cn"].includes(u.wilayah) ? u.wilayah : "id",
           dibuatPada: String(u.dibuatPada || ""),
           data: u.data,
@@ -185,6 +186,40 @@ const SKEMA = {
   additionalProperties: false,
 };
 
+/**
+ * Skema produk baru. `bodyType` memakai gabungan kedua daftar; penyaring
+ * `bersihkanEntri()` yang memastikan daftar mana yang berlaku untuk kind-nya.
+ */
+const SKEMA_PRODUK = {
+  type: "object",
+  properties: {
+    items: {
+      type: "array",
+      maxItems: 2,
+      items: {
+        type: "object",
+        properties: {
+          kind: { type: "string", enum: ["mobil", "motor"] },
+          brand: { type: "string" },
+          name: { type: "string" },
+          bodyType: { type: "string", enum: [...CAR_BODY_TYPES, ...MOTOR_BODY_TYPES] },
+          year: { type: ["integer", "null"] },
+          rangeKm: { type: ["number", "null"] },
+          batteryKwh: { type: ["number", "null"] },
+          powerHp: { type: ["number", "null"] },
+          price: { type: ["number", "null"] },
+          priceText: { type: "string" },
+          sumberUrl: { type: "string" },
+        },
+        required: ["kind", "brand", "name", "bodyType", "sumberUrl"],
+        additionalProperties: false,
+      },
+    },
+  },
+  required: ["items"],
+  additionalProperties: false,
+};
+
 /** Instruksi per jenis usulan dan per wilayah. */
 function instruksi(col: "komunitas" | "direktori", wilayah: string, hari: string): string {
   const bahasa =
@@ -246,12 +281,59 @@ function bahan(content: any, col: "komunitas" | "direktori", wilayah: string): s
     : "Belum ada data untuk pasar ini.\n\nJawab hanya dengan JSON sesuai skema.";
 }
 
-async function panggilAi(
+/** Instruksi pencarian produk baru: fakta saja, tanpa kalimat pemasaran. */
+function instruksiProduk(wilayah: string, hari: string): string {
+  const bahasa =
+    wilayah === "us"
+      ? "Write every text field in English (United States)."
+      : wilayah === "cn"
+        ? "所有文字字段请使用简体中文。"
+        : "Tulis semua isi teks dalam Bahasa Indonesia.";
+
+  const pasar =
+    wilayah === "us"
+      ? "the United States (new battery-electric cars and motorbikes on sale there)"
+      : wilayah === "cn"
+        ? "China (已在中国上市或发布的全新纯电动汽车与摩托车)"
+        : "Indonesia (mobil dan motor listrik baru yang sudah dijual atau diumumkan resmi di Indonesia)";
+
+  return [
+    "Kamu mencari model mobil atau motor listrik yang BARU diluncurkan dan belum ada di katalog kami.",
+    `Pasar: ${pasar}. Tanggal hari ini: ${hari}.`,
+    "Keluarkan maksimal 2 model yang benar-benar baru dan sudah dijual atau diumumkan resmi.",
+    "Isi hanya fakta yang kamu yakini dari sumber resmi atau pemberitaan peluncuran. Angka yang tidak kamu yakini: kosongkan.",
+    "JANGAN menulis deskripsi, tagline, atau kalimat pemasaran — itu suara situs, ditulis manusia.",
+    "name = nama model saja tanpa merek (contoh: 'Seal', bukan 'BYD Seal'). brand = mereknya.",
+    "sumberUrl = halaman resmi pabrikan atau berita peluncuran yang memuat fakta itu.",
+    "Jangan mengulang model yang sudah ada di daftar yang diberikan.",
+    bahasa,
+    "Jawab hanya dengan JSON sesuai skema.",
+  ].join("\n");
+}
+
+/** Bahan produk: katalog mobil DAN motor edisi itu, supaya tidak diulang. */
+function bahanProduk(content: any, wilayah: string): string {
+  const baris: string[] = [];
+  for (const key of ["cars", "motors"]) {
+    for (const it of content?.[key] || []) {
+      if ((it.wilayah || "id") !== wilayah) continue;
+      baris.push(`- [${key}] ${[it.brand, it.name].filter(Boolean).join(" ")}`);
+    }
+  }
+  return baris.length
+    ? `SUDAH ADA (jangan diulang):\n${baris.join("\n")}\n\nJawab hanya dengan JSON sesuai skema.`
+    : "Belum ada data untuk pasar ini.\n\nJawab hanya dengan JSON sesuai skema.";
+}
+
+/**
+ * Satu pertanyaan ke model, termasuk jalur cadangan `rapikanJadiJson()` bila
+ * jawabannya terpotong atau tidak berbentuk JSON.
+ */
+async function tanyaAi(
   apiKey: string,
-  col: "komunitas" | "direktori",
-  wilayah: string,
-  content: any,
-  hari: string
+  instructions: string,
+  input: string,
+  schema: any
 ): Promise<{ items: any[]; biayaRupiah: number; errorKey: string }> {
   const model = modelBawaan();
   const ac = new AbortController();
@@ -264,9 +346,9 @@ async function panggilAi(
       model,
       effort: "low",
       maxOutputTokens: 4000,
-      instructions: instruksi(col, wilayah, hari),
-      input: bahan(content, col, wilayah),
-      schema: SKEMA,
+      instructions,
+      input,
+      schema,
       signal: ac.signal,
     });
     if (res.usage) biaya += biayaDariUsage(res.usage, model, new Date()).rupiah;
@@ -274,7 +356,7 @@ async function panggilAi(
     if (res.ok) return { items: res.hasil?.items || [], biayaRupiah: biaya, errorKey: "" };
 
     if (res.mentah && res.errorKey && BISA_DIRAPIKAN.has(res.errorKey)) {
-      const rapi = await rapikanJadiJson({ apiKey, schema: SKEMA, mentah: res.mentah, signal: ac.signal });
+      const rapi = await rapikanJadiJson({ apiKey, schema, mentah: res.mentah, signal: ac.signal });
       if (rapi.usage) biaya += biayaDariUsage(rapi.usage, model, new Date()).rupiah;
       if (rapi.ok) return { items: rapi.hasil?.items || [], biayaRupiah: biaya, errorKey: "" };
       return { items: [], biayaRupiah: biaya, errorKey: rapi.errorKey || "err.ai.jawabanTidakTerbaca" };
@@ -286,6 +368,25 @@ async function panggilAi(
   } finally {
     clearTimeout(batas);
   }
+}
+
+function panggilAi(
+  apiKey: string,
+  col: "komunitas" | "direktori",
+  wilayah: string,
+  content: any,
+  hari: string
+): Promise<{ items: any[]; biayaRupiah: number; errorKey: string }> {
+  return tanyaAi(apiKey, instruksi(col, wilayah, hari), bahan(content, col, wilayah), SKEMA);
+}
+
+function panggilAiProduk(
+  apiKey: string,
+  wilayah: string,
+  content: any,
+  hari: string
+): Promise<{ items: any[]; biayaRupiah: number; errorKey: string }> {
+  return tanyaAi(apiKey, instruksiProduk(wilayah, hari), bahanProduk(content, wilayah), SKEMA_PRODUK);
 }
 
 function idUsulan(col: string, wilayah: string): string {
@@ -306,7 +407,10 @@ export async function jalankanKontenOtomatis({ paksa = false }: { paksa?: boolea
   if (!paksa && status.terakhir.tanggal === hari) return { dilewati: true, alasan: "sudahHariIni" };
 
   const butuhAi =
-    status.pengaturan.artikel || status.pengaturan.komunitas || status.pengaturan.direktori;
+    status.pengaturan.artikel ||
+    status.pengaturan.komunitas ||
+    status.pengaturan.direktori ||
+    status.pengaturan.produk;
   if (butuhAi && !siapRiset()) return { dilewati: true, alasan: "tanpaKunci" };
 
   status.jalan = true;
@@ -348,8 +452,8 @@ export async function jalankanKontenOtomatis({ paksa = false }: { paksa?: boolea
       }
     }
 
-    /* 3. Komunitas & direktori — usulan yang menunggu persetujuan. */
-    if (status.pengaturan.komunitas || status.pengaturan.direktori) {
+    /* 3. Komunitas, direktori & produk — usulan yang menunggu persetujuan. */
+    if (status.pengaturan.komunitas || status.pengaturan.direktori || status.pengaturan.produk) {
       const content = readContent();
       const terpakai = kunciTerpakai(content);
       for (const u of status.usulan) terpakai.add(kunciUsulan(u.col, u.wilayah, u.data));
@@ -392,6 +496,29 @@ export async function jalankanKontenOtomatis({ paksa = false }: { paksa?: boolea
             rincian.push({ tahap: `direktori.${wilayah}`, ok: true, detail: String(diterima), errorKey: "" });
           }
         }
+
+        if (status.pengaturan.produk) {
+          const hasil = await panggilAiProduk(apiKey, wilayah, content, hari);
+          status.terakhir.biayaRupiah += hasil.biayaRupiah;
+
+          let diterima = 0;
+          for (const raw of hasil.items) {
+            const kind = String(raw?.kind || "").toLowerCase();
+            const col = kind === "motor" ? "motors" : kind === "mobil" ? "cars" : "";
+            if (!col) continue;
+            const bersih = saringUsulan(col, wilayah, [raw], terpakai);
+            for (const u of bersih) {
+              status.usulan.push({ id: idUsulan(col, wilayah), ...u, dibuatPada: new Date().toISOString() });
+              diterima++;
+            }
+          }
+          if (hasil.errorKey) {
+            status.terakhir.gagal++;
+            rincian.push({ tahap: `produk.${wilayah}`, ok: false, detail: "", errorKey: hasil.errorKey });
+          } else {
+            rincian.push({ tahap: `produk.${wilayah}`, ok: true, detail: String(diterima), errorKey: "" });
+          }
+        }
       }
     }
 
@@ -417,7 +544,21 @@ export function setujuiUsulan(id: string): any {
   const daftar = Array.isArray((content as any)[u.col]) ? (content as any)[u.col] : [];
   const ids = new Set(daftar.map((x: any) => String(x.id)));
 
-  const entri = usulanKeEntri(u, idUnik(u.data?.name || u.col, ids), new Date().toISOString());
+  /* Produk memakai id berawalan edisi (`cn-byd-seal`) seperti isi katalog yang
+     ditulis tangan. Merek ikut masuk id supaya dua model bernama sama tidak
+     saling menimpa. */
+  let idEntri: string;
+  if (u.col === "cars" || u.col === "motors") {
+    const inti = idUnik(`${u.data?.brand || ""} ${u.data?.name || u.col}`, ids);
+    const awalan = u.wilayah === "us" || u.wilayah === "cn" ? `${u.wilayah}-` : "";
+    idEntri = `${awalan}${inti}`;
+    for (let n = 2; ids.has(idEntri); n++) idEntri = `${awalan}${inti}-${n}`;
+    ids.add(idEntri);
+  } else {
+    idEntri = idUnik(u.data?.name || u.col, ids);
+  }
+
+  const entri = usulanKeEntri(u, idEntri, new Date().toISOString());
   if (!entri) return { ok: false, errorKey: "err.konten.usulanRusak" };
 
   (content as any)[u.col] = [...daftar, entri];

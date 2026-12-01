@@ -35,6 +35,7 @@ describe("normalkanKonten", () => {
       artikel: 1,
       komunitas: true,
       direktori: false,
+      produk: "false",
     });
     assert.equal(s.aktif, false);
     assert.equal(s.mulaiJam, 7);
@@ -42,6 +43,7 @@ describe("normalkanKonten", () => {
     assert.equal(s.artikel, true);
     assert.equal(s.komunitas, true);
     assert.equal(s.direktori, false);
+    assert.equal(s.produk, false);
   });
 
   it("menjepit jam ke rentang 0–23 dan menolak angka aneh", () => {
@@ -107,11 +109,14 @@ describe("kunciUsulan & kunciTerpakai", () => {
       komunitas: [{ name: "K", url: "https://example.com/k", wilayah: "id" }],
       spklu: [{ name: "S", website: "https://example.com/s", wilayah: "us" }],
       bengkel: [{ name: "B", website: "", wilayah: "cn" }],
-      cars: [{ id: "x" }],
+      cars: [{ brand: "BYD", name: "Seal", wilayah: "id" }],
+      motors: [{ brand: "Niu", name: "NQi", wilayah: "us" }],
     });
     assert.ok(terpakai.has(kunciUsulan("komunitas", "id", { url: "https://example.com/k" })));
     assert.ok(terpakai.has(kunciUsulan("spklu", "us", { url: "https://example.com/s" })));
     assert.ok(terpakai.has(kunciUsulan("bengkel", "cn", { name: "B" })));
+    assert.ok(terpakai.has(kunciUsulan("cars", "id", { brand: "BYD", name: "Seal" })));
+    assert.ok(terpakai.has(kunciUsulan("motors", "us", { brand: "Niu", name: "NQi" })));
   });
 });
 
@@ -146,6 +151,57 @@ describe("bersihkanEntri", () => {
     const e = bersihkanEntri("bengkel", { name: "B".repeat(400), note: "N".repeat(900) });
     assert.equal(e.name.length, 120);
     assert.equal(e.note.length, 240);
+  });
+
+  it("produk wajib punya merek, tipe bodi yang benar, dan sumber yang sah", () => {
+    assert.equal(bersihkanEntri("cars", { name: "Seal", bodyType: "Sedan" }), null);
+    // Tipe bodi motor tidak sah untuk mobil, dan sebaliknya.
+    assert.equal(
+      bersihkanEntri("cars", { brand: "BYD", name: "Seal", bodyType: "Skuter", sumberUrl: "https://www.byd.com/" }),
+      null
+    );
+    assert.equal(
+      bersihkanEntri("motors", { brand: "Niu", name: "NQi", bodyType: "SUV", sumberUrl: "https://www.niu.com/" }),
+      null
+    );
+    // Tanpa sumber yang sah, usulan dibuang — bukan disimpan tanpa jejak.
+    assert.equal(bersihkanEntri("cars", { brand: "BYD", name: "Seal", bodyType: "Sedan" }), null);
+
+    const mobil = bersihkanEntri("cars", {
+      brand: "BYD",
+      name: "Seal",
+      bodyType: "Sedan",
+      sumberUrl: "https://www.byd.com/",
+    });
+    assert.equal(mobil.brand, "BYD");
+    assert.equal(mobil.bodyType, "Sedan");
+    const motor = bersihkanEntri("motors", {
+      brand: "Niu",
+      name: "NQi",
+      bodyType: "Skuter",
+      sumberUrl: "https://www.niu.com/",
+    });
+    assert.equal(motor.bodyType, "Skuter");
+  });
+
+  it("produk membuang angka mustahil dan menyaring alamat sumber", () => {
+    const e = bersihkanEntri("cars", {
+      brand: "BYD",
+      name: "Seal",
+      bodyType: "Sedan",
+      rangeKm: 99999,
+      batteryKwh: "82.5",
+      powerHp: "530",
+      year: "2026",
+      price: 750_000_000,
+      sumberUrl: "https://www.byd.com/seal",
+    });
+    assert.equal(e.rangeKm, null);
+    assert.equal(e.batteryKwh, 82.5);
+    assert.equal(e.powerHp, 530);
+    assert.equal(e.year, 2026);
+    assert.equal(e.price, 750_000_000);
+    assert.equal(e.sumberUrl, "https://www.byd.com/seal");
   });
 });
 
@@ -210,10 +266,41 @@ describe("usulanKeEntri", () => {
     assert.equal(bengkel.image, "");
   });
 
+  it("menjadikan produk entri kendaraan lengkap tanpa kalimat pemasaran", () => {
+    const e = usulanKeEntri(
+      {
+        col: "motors",
+        wilayah: "cn",
+        data: {
+          brand: "Niu",
+          name: "NQi",
+          bodyType: "Skuter",
+          year: 2026,
+          rangeKm: 90,
+          batteryKwh: 2.4,
+          powerHp: 3,
+          price: 12000,
+          priceText: "¥12,000",
+          sumberUrl: "https://www.niu.com/",
+        },
+      },
+      "cn-niu-nqi",
+      sekarang
+    );
+    assert.equal(e.kind, "motor");
+    assert.equal(e.wilayah, "cn");
+    assert.equal(e.status, "published");
+    assert.equal(e.bodyType, "Skuter");
+    assert.equal(e.rangeKm, 90);
+    assert.equal(e.image, "");
+    assert.equal(e.description, "");
+    assert.deepEqual(e.highlights, []);
+  });
+
   it("menolak wilayah dan koleksi yang tidak dikenal", () => {
     const e = usulanKeEntri({ col: "komunitas", wilayah: "mars", data: { name: "X" } }, "x", sekarang);
     assert.equal(e.wilayah, "id");
-    assert.equal(usulanKeEntri({ col: "cars", wilayah: "id", data: {} }, "y", sekarang), null);
+    assert.equal(usulanKeEntri({ col: "berita", wilayah: "id", data: {} }, "y", sekarang), null);
   });
 });
 

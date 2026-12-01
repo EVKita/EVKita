@@ -7849,6 +7849,7 @@ function tahapKonten(tahap) {
     dasar === "berita" ? t("kontenauto.stage.berita")
       : dasar === "artikel" ? t("kontenauto.stage.artikel")
       : dasar === "komunitas" ? t("kontenauto.stage.komunitas")
+      : dasar === "produk" ? t("kontenauto.stage.produk")
       : t("kontenauto.stage.direktori");
   return wilayah ? `${nama} (${wilayah.toUpperCase()})` : nama;
 }
@@ -7856,6 +7857,12 @@ function tahapKonten(tahap) {
 /** Satu baris keterangan usulan: yang diketahui saja, tanpa field kosong. */
 function rincianUsulan(u) {
   const d = u.data || {};
+  if (u.col === "cars" || u.col === "motors") {
+    const satuan = (v, s) => (v === null || v === undefined || v === "" ? "" : `${v}${s}`);
+    return [d.brand, d.bodyType, d.year, satuan(d.rangeKm, " km"), satuan(d.batteryKwh, " kWh"), d.priceText]
+      .filter((v) => v && String(v).trim())
+      .join(" · ");
+  }
   return [d.operator || d.brand, d.area, d.address, d.power, d.connector, d.note]
     .filter((v) => v && String(v).trim())
     .join(" · ");
@@ -7907,14 +7914,20 @@ function renderKontenAuto() {
     ? `<ul class="konten-antrean">${usulan
         .map((u) => {
           const detail = rincianUsulan(u);
-          const alamat = String(u.data?.url || u.data?.website || "");
+          const alamat = String(u.data?.url || u.data?.website || u.data?.sumberUrl || "");
+          const produk = u.col === "cars" || u.col === "motors";
           return `<li class="konten-antrean-item">
             <div class="konten-antrean-head">
               <span class="badge badge-muted">${esc(t(`col.${u.col}`))}</span>
               <span class="badge badge-muted">${esc(u.wilayah.toUpperCase())}</span>
-              <strong>${esc(u.data?.name || "—")}</strong>
+              <strong>${esc(
+                produk
+                  ? [u.data?.brand, u.data?.name].filter(Boolean).join(" ") || "—"
+                  : u.data?.name || "—"
+              )}</strong>
             </div>
             ${detail ? `<p class="hint">${esc(detail)}</p>` : ""}
+            ${produk ? `<p class="hint">${esc(t("kontenauto.produk.photoHint"))}</p>` : ""}
             ${alamat ? `<p class="hint"><a href="${esc(alamat)}" target="_blank" rel="noopener nofollow">${esc(alamat)}</a></p>` : ""}
             <div class="form-actions">
               <button type="button" class="btn btn-primary btn-sm" data-usulan-setujui="${esc(u.id)}">${esc(t("kontenauto.approve"))}</button>
@@ -7977,6 +7990,14 @@ function renderKontenAuto() {
         </label>
         <div class="hint">${esc(t("kontenauto.direktori.hint"))}</div>
       </div>
+      <div class="field">
+        <label class="switch-row">
+          <input type="checkbox" id="konten-auto-produk"${p.produk ? " checked" : ""} />
+          <span class="switch" aria-hidden="true"></span>
+          <span>${esc(t("kontenauto.produk"))}</span>
+        </label>
+        <div class="hint">${esc(t("kontenauto.produk.hint"))}</div>
+      </div>
     </div>
 
     <div class="ai-pembaruan-status">
@@ -8006,6 +8027,7 @@ function renderKontenAuto() {
   bind("konten-auto-artikel", (e) => simpanKontenAuto({ artikel: !!e.target.checked }));
   bind("konten-auto-komunitas", (e) => simpanKontenAuto({ komunitas: !!e.target.checked }));
   bind("konten-auto-direktori", (e) => simpanKontenAuto({ direktori: !!e.target.checked }));
+  bind("konten-auto-produk", (e) => simpanKontenAuto({ produk: !!e.target.checked }));
 
   const btn = $("konten-auto-jalan");
   if (btn) btn.addEventListener("click", jalankanKontenSekarang);
