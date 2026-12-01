@@ -433,6 +433,29 @@ export function sampulArtikel(content: any, topik: TopikArtikel, hari: string): 
   return pilihan[indeks % pilihan.length];
 }
 
+/**
+ * Sampul yang tidak kembar dengan isi situs yang lain.
+ *
+ * `sampulArtikel()` menjaga agar dua ARTIKEL satu edisi tidak memakai foto
+ * sama. Aturan situs ini lebih ketat: satu berkas foto hanya boleh dipakai
+ * SATU entri, termasuk katalog, direktori, dan berita. Selama pemilih masih
+ * mencetak foto milik kendaraan katalog — yang memang sudah tampil di
+ * kartunya sendiri — sampul artikelnya dikosongkan. Kartu teks tanpa foto
+ * lebih jujur daripada foto ganda yang membuat dua halaman terlihat sama.
+ *
+ * Murni: hanya membaca objek `content` yang diberikan.
+ */
+export function sampulUnik(content: any, gambar: string): string {
+  const g = String(gambar || "").trim();
+  if (!g) return "";
+  for (const col of ["cars", "motors", "spklu", "bengkel", "berita", "artikel"]) {
+    for (const it of (content && content[col]) || []) {
+      if (String((it && it.image) || "").trim() === g) return "";
+    }
+  }
+  return g;
+}
+
 const SKEMA_DRAF = {
   type: "object",
   properties: {
@@ -657,8 +680,14 @@ export async function jalankanArtikel({ paksa = false }: { paksa?: boolean } = {
               wilayah: edisi,
               /* Sampul relevan otomatis supaya kartu artikel langsung terlihat
                  menarik di /artikel dan beranda. Gambar milik sendiri, tanpa
-                 mengunduh apa pun. */
-              image: sampulArtikel(segar, topik, hasil.tanggal),
+                 mengunduh apa pun.
+                 `sampulUnik()` memasang aturan redaksi yang lebih keras
+                 daripada `sampulArtikel()` saja: satu berkas foto hanya boleh
+                 dipakai SATU entri di seluruh situs. Kalau pemilih mencetak
+                 foto yang sudah dipakai katalog, berita, atau direktori,
+                 sampulnya dikosongkan — kartu teks lebih baik daripada foto
+                 kembar. */
+              image: sampulUnik(segar, sampulArtikel(segar, topik, hasil.tanggal)),
               updatedAt: kini,
               updatedBy: "auto",
             });

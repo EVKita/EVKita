@@ -19,6 +19,7 @@ import {
   umurHari,
   normalkanPengaturanArtikel,
   sampulArtikel,
+  sampulUnik,
   MAKS_DRAF_TUNGGU,
   UMUR_HAPUS_HARI,
   UMUR_AMAN_HARI,
@@ -247,6 +248,34 @@ describe("sampulArtikel", () => {
     };
     const topik = { strategi: "panduan", kunci: "panduan:x", judulKerja: "X", bahan: "", sumberBoleh: [], wilayah: "id" } as any;
     assert.equal(sampulArtikel(isi, topik, "2026-10-07"), "/api/uploads/a.webp");
+  });
+});
+
+/* Aturan situs: satu berkas foto hanya boleh dipakai satu entri. Sampul yang
+   sudah dipakai katalog, direktori, atau berita dikosongkan, bukan dipasang
+   dua kali. */
+describe("sampulUnik", () => {
+  const isi = {
+    cars: [{ id: "a", image: "/api/uploads/a.webp" }],
+    motors: [{ id: "m", image: "/api/uploads/m.webp" }],
+    spklu: [{ id: "s", image: "/api/uploads/s.webp" }],
+    bengkel: [{ id: "b", image: "/api/uploads/b.webp" }],
+    berita: [{ id: "n", image: "/api/uploads/n.webp" }],
+    artikel: [{ id: "t", image: "/api/uploads/t.webp" }],
+  };
+
+  it("meloloskan foto yang belum dipakai isi situs", () => {
+    assert.equal(sampulUnik(isi, "/api/uploads/baru.webp"), "/api/uploads/baru.webp");
+  });
+
+  it("mengosongkan foto yang sudah dipakai koleksi lain", () => {
+    for (const g of ["/api/uploads/a.webp", "/api/uploads/m.webp", "/api/uploads/s.webp", "/api/uploads/b.webp", "/api/uploads/n.webp", "/api/uploads/t.webp"]) {
+      assert.equal(sampulUnik(isi, g), "");
+    }
+  });
+
+  it("kosong tetap kosong", () => {
+    assert.equal(sampulUnik(isi, ""), "");
   });
 });
 

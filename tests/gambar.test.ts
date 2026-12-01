@@ -100,3 +100,53 @@ describe("gambar kendaraan", () => {
     assert.deepEqual(kosong, []);
   });
 });
+
+/**
+ * Foto artikel harus unik — di dalam satu edisi maupun lintas edisi.
+ *
+ * Ini aturan yang tertulis di AGENTS.md ("Standar Gambar Artikel"), dan
+ * pelanggarannya tidak terlihat dari kode: dua artikel yang memakai berkas
+ * yang sama tetap tampil "benar" satu per satu, baru terasa berulang saat
+ * halaman indeks dibuka. Karena itu diperiksa di sini.
+ *
+ * Foto katalog TIDAK ikut aturan ini. Satu model yang muncul di edisi
+ * berbeda memang memakai foto model itu sendiri; yang dilarang adalah
+ * artikel menumpang foto entri lain.
+ */
+describe("foto artikel", () => {
+  const KOLOM = ["cars", "motors", "spklu", "bengkel", "berita", "artikel"] as const;
+
+  const peta = new Map<string, { kolom: string; id: string }[]>();
+  for (const kolom of KOLOM) {
+    for (const it of content[kolom] || []) {
+      for (const field of ["image", "video"] as const) {
+        const nilai = String((it as any)?.[field] || "").trim().toLowerCase();
+        if (!nilai) continue;
+        const kunci = `${field}|${nilai}`;
+        if (!peta.has(kunci)) peta.set(kunci, []);
+        peta.get(kunci)!.push({ kolom, id: String(it.id || it.name || "") });
+      }
+    }
+  }
+
+  it("tidak ada artikel yang berbagi berkas dengan entri lain", () => {
+    const bentrok: string[] = [];
+    for (const [kunci, daftar] of peta) {
+      if (daftar.length < 2) continue;
+      const artikel = daftar.filter((d) => d.kolom === "artikel");
+      if (!artikel.length) continue;
+      bentrok.push(`${kunci.split("|")[1]} → ${daftar.map((d) => `${d.kolom}:${d.id}`).join(", ")}`);
+    }
+    assert.deepEqual(bentrok, [], `foto artikel yang dipakai entri lain: ${bentrok.join(" | ")}`);
+  });
+
+  it("tidak ada dua berita yang memakai berkas yang sama", () => {
+    const bentrok: string[] = [];
+    for (const [kunci, daftar] of peta) {
+      if (daftar.filter((d) => d.kolom === "berita").length > 1) {
+        bentrok.push(`${kunci.split("|")[1]} → ${daftar.map((d) => d.id).join(", ")}`);
+      }
+    }
+    assert.deepEqual(bentrok, [], `foto berita kembar: ${bentrok.join(" | ")}`);
+  });
+});
