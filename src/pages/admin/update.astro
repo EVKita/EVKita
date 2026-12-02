@@ -170,7 +170,9 @@ const texts = {
                 <h2 class="upd-version">{latest.tag_name}</h2>
                 <p class="upd-meta">
                   {t("update.releasedOn", { date: tanggal(latest.published_at) })}
-                  {zipOf(latest) && <> · {zipOf(latest)!.name} · {mb(zipOf(latest)!.size)}</>}
+                  {zipOf(latest) && (
+                    <> · {zipOf(latest)!.name}{zipOf(latest)!.size ? ` · ${mb(zipOf(latest)!.size as number)}` : ""}</>
+                  )}
                 </p>
               </div>
               <div class="upd-nowbox">
