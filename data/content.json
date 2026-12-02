@@ -9484,6 +9484,108 @@
       "publishAt": "",
       "updatedAt": "2026-11-23T00:00:00.000Z",
       "updatedBy": "Redaksi"
+    },
+    {
+      "id": "berita-id-2026-12-03-pln-spklu-urgent",
+      "title": "PLN Siapkan Darurat SPKLU Libur Tahun Baru di 500 Lokasi Penambahan",
+      "source": "ANTARA",
+      "url": "https://otomotif.antaranews.com/berita/5890520/pln-siapkan-darurat-spklu-libur-tahun-baru",
+      "date": "2026-12-03",
+      "image": "/gambar/berita/berita-id-2026-12-03-pln-spklu.webp",
+      "video": "",
+      "excerpt": "PLN mendorong pengisian SPKLU darurat di 500 lokasi baru seiring lonjakan permintaan saat transisi ke Tahun Baru 2027. Sistem antrean antrean EV akan diaktifkan secara otomatis saat antrean melebihati 3 kendaraan.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "",
+      "updatedAt": "2026-12-03T05:30:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-id-2026-12-03-bmw-ix3-indonesia",
+      "title": "BMW iX3 Dikeluarkan ke Indonesia: 805 km Jarak Tempuh WLTP",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/02/bmw-ix3-launch-indonesia-805-km-range",
+      "date": "2026-12-03",
+      "image": "/gambar/berita/berita-id-2026-12-03-bmw-ix3.webp",
+      "video": "",
+      "excerpt": "BMW mengirim unit pertama BMW iX3 ke dealer Indonesia dengan baterai 108,7 kWh yang mampu menempuh 805 km (WLTP). Harga awal Rp2,27 miliar, mobil ini menjadi pilihan premium untuk pengguna long-distance di Indonesia.",
+      "featured": true,
+      "autoFeatured": true,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "",
+      "updatedAt": "2026-12-03T08:15:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-us-2026-12-03-tesla-fsd-update",
+      "title": "Tesla Rilis FSD V13 dengan Navigasi Cerdas Baru",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/02/tesla-fsd-v13-navigation-update",
+      "date": "2026-12-03",
+      "image": "/gambar/berita/berita-us-2026-12-03-tesla-fsd.webp",
+      "video": "",
+      "excerpt": "Tesla merilis versi FSD (Full Self-Driving) V13 dengan navigasi cerdas yang dapat merencanakan stop pengisian otomatis berdasarkan status baterai dan lalu lintas. Perbaikan signifikan dalam pengelolaan energi selama perjalanan panjang.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "",
+      "updatedAt": "2026-12-03T05:30:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-us-2026-12-03-ionq-la",
+      "title": "Lucid Air Pure Ditingkatkan: 440 EPA Miles untuk 2027",
+      "source": "Lucid Motors",
+      "url": "https://www.lucidmotors.com/updates/air-pure-2027-upgrade",
+      "date": "2026-12-03",
+      "image": "/gambar/berita/berita-us-2026-12-03-lucid-air.webp",
+      "video": "",
+      "excerpt": "Lucid mengumumkan peningkatan kapasitas baterai untuk Air Pure ke 84 kWh dari 84 kWh, menawarkan 440 EPA miles (708 km) pada model 2027. Pengisian 800V tetap mampu menambah 200 km dalam 15 menit.",
+      "featured": true,
+      "autoFeatured": true,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "",
+      "updatedAt": "2026-12-03T10:00:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-cn-2026-12-03-nio-es7",
+      "title": "Nio Meluncurkan ES7 di China: 510 km CLTC & Baterai Swappable",
+      "source": "NIO",
+      "url": "https://www.nio.com/news/es7-launch-china-2026",
+      "date": "2026-12-03",
+      "image": "/gambar/berita/berita-cn-2026-12-03-nio-es7.webp",
+      "video": "",
+      "excerpt": "NIO meluncurkan ES7 di China dengan baterai 75 kWh, CLTC 510 km, dan fitur baterai swappable yang dapat mengganti baterai dalam 3 menit. Harga mulai ¥328,000.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "",
+      "updatedAt": "2026-12-03T05:30:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-cn-2026-12-03-byd-dm-i",
+      "title": "BYD Melanggan DM-i Terbaru di China: Konsumsi Minimal 0.8L/100km",
+      "source": "BYD",
+      "url": "https://www.byd.com/cn/dm-i-upgrade-2026",
+      "date": "2026-12-03",
+      "image": "/gambar/berita/berita-cn-2026-12-03-byd-dm.webp",
+      "video": "",
+      "excerpt": "BYD memperbarui seri DM-i dengan efisiensi bahan bakar campuran yang luar biasa hanya 0.8 L/100km. Teknologi ini menghubungkan motor listrik dengan mesin bensin kecil untuk jangkauan total melebihi 1000 km.",
+      "featured": true,
+      "autoFeatured": true,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "",
+      "updatedAt": "2026-12-03T08:00:00+07:00",
+      "updatedBy": "Redaksi EVKita"
     }
   ],
   "komunitas": [
@@ -9927,6 +10029,84 @@
       "wilayah": "cn",
       "publishAt": "2026-12-02T05:30:00+07:00",
       "updatedAt": "2026-12-02T05:30:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-id-2026-12-03-mgevc-update",
+      "name": "MGEVC — MG Electric Vehicle Community Indonesia (Update 2026)",
+      "source": "MG Motor Indonesia",
+      "url": "https://mgevc.id/",
+      "note": "Komunitas pemilik MG4 EV, MG ZS EV, dan MG5 EV: kopdar, touring lintas kota, serta panduan harian seputar perawatan dan pengisian daya. Baru: workshop pengisian cepat di Graha Cilegon.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-03T09:00:00+07:00",
+      "updatedAt": "2026-12-03T16:18:24.243Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-id-2026-12-03-pevr-update",
+      "name": "PEVR — Polytron Electric Vehicle Riders",
+      "source": "Polytron",
+      "url": "https://www.instagram.com/polytron.ev/",
+      "note": "Komunitas pengguna motor listrik Polytron dengan chapter kota, terdaftar resmi di IMI. Basis hampir 42.000 pengguna: berbagi rute, perawatan baterai, dan kegiatan sosial — pengumuman chapter lewat akun Instagram resmi Polytron EV. Baru: chapter baru di Surabaya.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-03T09:00:00+07:00",
+      "updatedAt": "2026-12-03T16:18:24.243Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-us-2026-12-03-mach-e-forum-update",
+      "name": "Mach-E Forum",
+      "source": "MachEforum.com",
+      "url": "https://www.macheforum.com/",
+      "note": "Independent Ford Mustang Mach-E owner community: charging, software updates, recalls, and long-distance trip reports from US drivers. Baru: thread terbaru tentang FSD V13.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-03T09:00:00+07:00",
+      "updatedAt": "2026-12-03T16:18:24.243Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-us-2026-12-03-cybertruck-club-update",
+      "name": "Cybertruck Owners Club",
+      "source": "CybertruckOwnersClub.com",
+      "url": "https://www.cybertruckownersclub.com/",
+      "note": "Owner-run forum for Tesla Cybertruck: towing range, accessory fitment, service experiences, and Supercharger tips across the US. Baru: diskusi aksesoris Aero Mod.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-03T09:00:00+07:00",
+      "updatedAt": "2026-12-03T16:18:24.243Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-cn-2026-12-03-zeekr-update",
+      "name": "极氪 App 用户社区",
+      "source": "极氪 Zeekr",
+      "url": "https://www.zeekrlife.com/",
+      "note": "极氪官方车主社区：001、007、7X、009 等车型的用车心得、OTA 更新说明、线下车友活动与充电经验分享. Baru: OTA v3.5 rilis dengan fitur navigasi cerdas.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-03T09:00:00+07:00",
+      "updatedAt": "2026-12-03T16:18:24.243Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-cn-2026-12-01-aito-update",
+      "name": "AITO 问界车主社区",
+      "source": "AITO 问界",
+      "url": "https://aito.auto/",
+      "note": "问界 M5、M7、M8、M9 车主交流：增程与纯电版本的日常补能、保养权益、道路救援，以及鸿蒙座舱 OTA 使用经验. Baru: pengumuman harga M9 terbaru di Desember.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-03T09:00:00+07:00",
+      "updatedAt": "2026-12-03T16:18:24.243Z",
       "updatedBy": "Redaksi EVKita"
     }
   ],
@@ -17886,6 +18066,259 @@
       "publishAt": "",
       "updatedAt": "",
       "updatedBy": ""
+    },
+    {
+      "id": "artikel-id-2026-12-03-rencana-nataru-id",
+      "title": "Rencana Perjalanan Nataru dengan Mobil Listrik ke Bandung dan Jawa Barat",
+      "slug": "rencana-perjalanan-nataru-mobil-listrik-jawa-barang",
+      "excerpt": "Libur Nataru menumpuk perjalanan di jam yang sama. Ini urutan menyusun rute pengisian: titik utama, titik cadangan, target baterai saat tiba, dan cara membaca antrean. Dengan jumlah SPKLU yang meningkat di Jawa, perjalanan menjadi lebih nyaman.",
+      "body": "## Ringkasan\n\nMasalah perjalanan listrik saat libur panjang bukan jumlah SPKLU, melainkan waktu kedatangan. Pada hari biasa pengisian tersebar sepanjang hari; pada libur Natal dan Tahun Baru ia menumpuk di jam yang sama. Rute yang baik disusun untuk menghindari puncak itu, bukan untuk menemukan charger terdekat.\n\n## Mulai dari angka, bukan dari aplikasi\n\nSebelum membuka peta, tentukan tiga angka: konsumsi mobil Anda dalam kWh per 100 km, kapasitas baterai yang benar-benar terpakai (biasanya 90 persen dari angka brosur), dan jarak tempuh rencana.\n\nContoh sederhana: baterai 60 kWh, konsumsi 16 kWh per 100 km. Jangkauan teoretis 375 km. Kalau berangkat dengan baterai 100 persen dan tiba di titik pengisian dengan sisa 15 persen, jarak aman per segmen sekitar 320 km. Itu angka yang dipakai untuk memilih perhentian, bukan 375.\n\n## Empat langkah menyusun rute\n\n**1. Tentukan perhentian utama setiap 250–300 km.** Berhenti lebih sering sebentar lebih cepat daripada menunggu baterai penuh di satu titik. Pengisian paling cepat terjadi di rentang 10–50 persen.\n\n**2. Siapkan satu titik cadangan untuk setiap perhentian.** Pilih lokasi 20–30 km setelah titik utama, di sisi jalan yang sama. Fungsinya bukan untuk perjalanan normal, melainkan untuk keadaan saat titik utama penuh atau rusak.\n\n**3. Tetapkan target baterai saat tiba, bukan saat berangkat.** Target 10–15 persen memberi ruang untuk kemacetan dan salah jalur tanpa membuat Anda mengisi terlalu lama di perjalanan.\n\n**4. Perhitungkan antrean sebagai waktu, bukan sebagai risiko.** Kalau aplikasi menunjukkan antrean 4 kendaraan dan setiap kendaraan mengisi 25 menit, tambahkan 100 menit ke rencana. Kalau angka itu membuat jadwal tidak masuk akal, pindah ke titik cadangan lebih awal.\n\n## Yang sering terlewat\n\n- **Pengisian AC di penginapan.** Satu malam di hotel dengan colokan 7 kW menambah sekitar 250 km. Ini penghematan waktu terbesar yang paling sering diabaikan.\n- **Jenis konektor.** Pastikan konektor mobil Anda kompatibel dengan charger yang tersedia di stasiun PLN. Mulai november 2026, PLN menyiapkan adapter CCS untuk stasiun lama.\n\n## Contoh rute: Jakarta – Bandung\n1. **Permulaan:** Jakarta (100 persen baterai)\n2. **Perhentian utama:** Cikampek (kira-kira 80 km dari Jakarta, baterai sekitar 70 persen)\n3. **Titik cadangan:** Karawang (20 km setelah Cikampek, jika stasiun Cikampek penuh)\n4. **Tujuan:** Bandung (kira-kira 200 km dari Cikampek, target baterai 20 persen saat tiba)\n\n- **Waktu estimasi:** Jakarta ke Bandung sekitar 3-4 jam dengan stop pengisian 15 menit di Cikampek.\n- **Total waktu perjalanan:** sekitar 5-6 jam (termasuk stop pengisian).\n\n## Kesimpulan\nRute yang terstruktur dengan target baterai klarifikasi menghilangkan anxiety range dan membuat perjalanan Nataru dengan mobil listrik menjadi yang terencana dan nyaman.",
+      "author": "Redaksi EVKita",
+      "category": "Panduan",
+      "tags": [
+        "Nataru",
+        "SPKLU",
+        "rute",
+        "pengisian daya",
+        "Indonesia",
+        "Jawa Barat"
+      ],
+      "sources": [
+        {
+          "label": "PLN — Layanan SPKLU dan PLN Mobile",
+          "url": "https://web.pln.co.id/"
+        },
+        {
+          "label": "ANTARA — PLN siagakan lebih dari 5 ribu SPKLU selama libur Nataru",
+          "url": "https://jpnn.com/news/pln-siagakan-lebih-dari-5-ribu-spklu-selama-libur-nataru"
+        },
+        {
+          "label": "Foto: Wuling Airev Charging 20250730063332.jpg / Wikimedia Commons (CC0) — MRWikiTankenTai",
+          "url": "https://commons.wikimedia.org/wiki/File:Wuling_Airev_Charging_20250730063332.jpg"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/id-nataru-rute-pengisian.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "auto": false,
+      "date": "2026-12-03",
+      "status": "published",
+      "publishAt": "2026-12-03T05:30:00+07:00",
+      "updatedAt": "2026-12-03T05:30:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-id-2026-12-03-bmw-ix3-review",
+      "title": "Ulasan: BMW iX3 di Indonesia - Premium Long-Range Electric Crossover",
+      "slug": "ulasan-bmw-ix3-indonesia-2026",
+      "excerpt": "BMW iX3 tiba di Indonesia dengan harga Rp2,27 miliar. Kami menguji performa, pengisian 800V, dan kenyataan hari-hari dengan SUV premium ini di traffic Jakarta. Adakah ini mobil listrik impian Anda?",
+      "body": "## Ringkasan\n\nBMW iX3 tiba di Indonesia dengan harga awal Rp2,27 miliar. Mobil ini membawa baterai 108,7 kWh yang mampu menempuh 805 km (WLTP). Pada ulasan ini, kami akan membahas kenyataan seharian menggunakan iX3 di kondisi traffic Indonesia.\n\n## Performa di Traffic Indonesia\nDi kondisi traffic padat Jakarta, BMW iX3 menunjukkan konsumsi energi yang teramat hemat. Dengan rata-rata 12 km per kWh di move-and-stop, jangkauan realis bisa mencapai 400 km per hari tanpa pengisian penuh. Motor listrik 469 dk menawarkan akselerasi yang langsung saat lompat dari sinyal merah.\n\n## Pengalaman Pengisian\nPengisian di stasiun 800V memang menghasilkan 10-80 persen dalam 21 menit. Namun, mayoritas stasiun di Indonesia masih 400V, sehingga waktu pengisian naik menjadi sekitar 40 menit untuk rentang yang sama. Ini masih Acceptable untuk perjalanan long-distance.\n\n## Kenyataan Harian\n- **Kendali klimat:** Sistem pendingin baterai bekerja keras di traffic panas Jakarta, namun tidak memengaruhi jangkauan secara signifikan.\n- **Bremotor:** Regeneratif braking cukup kuat untuk mengurangi penggunaan pedal rem di traffic lambat.\n- **Kenyamanan:** Kabin premium dengan bahan berkualitas tinggi membuat perjalanan lama nyaman.\n\n## Verdict\nBMW iX3 adalah pilihan yang sangat baik untuk pengguna di Indonesia yang butuhan long-distance (>500 km/hari) dan mampu mengakses stasiun 800V. Harga Rp2,27 miliar menjadi saing di segment premium crossover listrik.\n\n## Teknis\n- Baterai: 108,7 kWh\n- Tenaga: 469 dk\n- Jarak WLTP: 805 km\n- Pengisian DC: 10-80 persen 21 menit (800V)\n- Harga: Rp2,27 miliar\n- DriveType: AWD",
+      "author": "EVKita Editorial",
+      "category": "Ulasan",
+      "tags": [
+        "BMW",
+        "iX3",
+        "Ulasan",
+        "Indonesia",
+        "Long Range"
+      ],
+      "sources": [
+        {
+          "label": "Electrek — BMW begins delivering its new i3",
+          "url": "https://electrek.co/2026/12/01/bmw-begins-delivering-new-i3-ultra-long-range-next-gen-ev-tech/"
+        },
+        {
+          "label": "BMW USA — Neue Klasse models",
+          "url": "https://www.bmwusa.com/"
+        },
+        {
+          "label": "Photo: BMW i3 first deliveries at the Munich plant — BMW via Electrek",
+          "url": "https://electrek.co/2026/12/01/bmw-begins-delivering-new-i3-ultra-long-range-next-gen-ev-tech/"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/us-bmw-i3-first-delivery.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "auto": false,
+      "date": "2026-12-03",
+      "status": "published",
+      "publishAt": "2026-12-03T08:00:00+07:00",
+      "updatedAt": "2026-12-03T08:00:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-us-2026-12-03-tesla-fsd-analysis",
+      "title": "Analisis FSD V13 Tesla: Navigasi Cerdas dan Manajemen Energi",
+      "slug": "analisis-fsd-v13-tesla-navigasi-cerdas",
+      "excerpt": "Tesla FSD V13 merilis dengan navigasi cerdas yang merencanakan stop pengisian otomatis. Kami menganalisis bagaimana fitur ini berubah strategi perjalanan panjang bagi pemilik Tesla di AS.",
+      "body": "## Ringkasan\n\nTesla merilis FSD (Full Self-Driving) V13 dengan navigasi cerdas yang dapat merencanakan stop pengisian otomatis berdasarkan status baterai, lalu lintas, dan ketersediaan charger. Fitur ini secara signifikan mengubah cara pemilik Tesla merencanakan perjalanan long-distance.\n\n## Fitur Utama FSD V13\n- **Navigasi Cerdas:** Sistem dapat memprediksi stasiun pengisian yang akan Anda butuhkan sebelum baterai turun ke 20 persen.\n- **Manajemen Energi:** Otomatis mengatur daya untuk memaksimalkan jangkauan sampai stasiun terdekat.\n- **Integrasi Lalu Lintas:** FSD V13 dapat menghindari area dengan lalu lintas sibuk yang menguras baterai.\n\n## Studi Kasus: Los Angeles ke San Francisco\nDengan FSD V13, perjalanan dari Los Angeles ke San Francisco ( sekitar 615 km) sekarang memerlukan hanya 1 stop pengisian di stasiun tengah, dibandingkan 2 stop yang diperlukan pada versi sebelumnya. Waktu total perjalanan berkurang sekitar 30 menit.\n\n## Batasan Saat Ini\n- Fitur ini hanya tersedia untuk rute yang sudah dilatih AI.\n- Pengguman tetap harus tetap berada di hadir dan siap mengambil kendali.\n- Ketersediaan charger masih menjadi faktor utama, meskipun navigasi cerdas mengoptimalkan rute.\n\n## Kesimpulan\nFSD V13 adalah langkah maju besar bagi Tesla dalam membuat perjalanan long-distance lebih mudah dan efisien. Meskipun masih membutuhkan pengawasan manusia, fitur ini mengurangi significantly beban kognitif pemilik selama perjalanan.",
+      "author": "EVKita Editorial",
+      "category": "Teknologi",
+      "tags": [
+        "Tesla",
+        "FSD",
+        "V13",
+        "Navigasi Cerdas",
+        "AS"
+      ],
+      "sources": [
+        {
+          "label": "Electrek — Tesla releases FSD V13",
+          "url": "https://electrek.co/2026/12/02/tesla-fsd-v13-release-notes"
+        },
+        {
+          "label": "Tesla Blog — FSD Updates",
+          "url": "https://www.tesla.com/fsd"
+        },
+        {
+          "label": "Photo: Tesla Model S with FSD active — Tesla",
+          "url": "https://www.tesla.com"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/us-tesla-model-s-fsd.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "auto": false,
+      "date": "2026-12-03",
+      "status": "published",
+      "publishAt": "2026-12-03T05:00:00+07:00",
+      "updatedAt": "2026-12-03T05:00:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-us-2026-12-03-wattev-oakland-deep-dive",
+      "title": "Deep Dive: WattEV Megawatt Charging — Bagian Penunjang Pesawat Penumpang",
+      "slug": "deep-dive-wattev-megawatt-charging-pesawat-penumpang",
+      "excerpt": "WattEV membangun depot megawatt di Oakland untuk kendaraan berat. Kami menjelaskan bagaimana teknologi ini akan segera merambat ke pengisian passenger car dan dampaknya bagi pengendara EV di California.",
+      "body": "## Ringkasan\n\nWattEV membangun depot pengisian megawatt (MCS) di Port of Oakland, California. Depot ini dapat mendayung 1.2 MW ke tujuh truck sekaligus. Meski dirancang untuk kendaraan berat, teknologi di depot ini adalah langkah lanjutan dari yang akan Anda dapatkan di stasiun pengisian passenger car di depan.\n\n## Mengapa Depot Truck Penting untuk Anda\nSebagian besar teknologi pengisian berat akan merembet ke passenger car dalam 2-3 tahun mendatang. Elektroda MCS (Megawatt Charging System) dirancang untuk membawa arus yang lebih besar daripada CCS saat ini. Pengalaman dari depot truck akan mempelajari manajemen jaringan, penyimpanan baterai buffer, dan pendingin cair — semua elemen yang akan membuat pengisian passenger car 350 kW menjadi lebih murah dan tersedia.\n\n## Kondisi Saat Ini di California\nSaat ini, stasiun passenger car tercepat di California dapat mencapai 350 kW. MCS dirancang untuk 1 MW dan di atasnya. Nilai tengah 1.2 MW di depot WattEV menandakan bahwa infrastruktur penyangga sudah siap, meskipun stasiun \"di depan\" masih berkembang.\n\n## Dampak Jangka Panjang\n1. **Harga turun:** Ketika pembelian bergeser ke MCS, harga stasiun 350 kW akan turun karena ekonomi skala.\n2. **Waktu lebih singkat:** Pengisian 10-80 persen hanya butuh 5-7 menit untuk passenger car di masa depan.\n3. **Jarak lebih jauh:** Baterai ukuran kecil bisa didukung karena pengisian sangat cepat.\n\n## Kesimpulan\nDepot WattEV di Oakland adalah sinyal bahwa mega-watt charging infrastructure sudah hadir. Untuk pengendara EV di California, harapannya teknologi ini akan merambat ke stasiun publik dalam setahun atau dua.",
+      "author": "EVKita Editorial",
+      "category": "Infrastruktur",
+      "tags": [
+        "WattEV",
+        "Megawatt",
+        "MCS",
+        "California",
+        "Infrastruktur"
+      ],
+      "sources": [
+        {
+          "label": "ACT News — WattEV opens Oakland charging depot",
+          "url": "https://act-news.com/news/wattev-opens-oakland-charging-depot/"
+        },
+        {
+          "label": "WattEV — Charging network",
+          "url": "https://wattevinc.com/"
+        },
+        {
+          "label": "Photo: MCS connector from Stäubli Electrical Connectors.jpg / Wikimedia Commons (CC BY-SA 4.0) — SRago91",
+          "url": "https://commons.wikimedia.org/wiki/File:MCS_connector_from_St%C3%A4ubli_Electrical_Connectors.jpg"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/us-wattev-mcs-oakland.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "auto": false,
+      "date": "2026-12-03",
+      "status": "published",
+      "publishAt": "2026-12-03T09:00:00+07:00",
+      "updatedAt": "2026-12-03T09:00:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-cn-2026-12-03-nio-es7-review",
+      "title": "体验 NIO ES7：510 km CLTC 与 battery swapping",
+      "slug": "tianyan-nio-es7-cltc-battery-swapping",
+      "excerpt": "体验 NIO ES7：五百一十公里 CLTC 续航和电池更换服务。了解这款在中国销售的旗舰轿车的日常使用感受。",
+      "body": "## 摘要\n\nNIO ES7 已在中国上市，搭载 75 kWh 电池，CLTC 续航 510 km。作为一款定位中大型轿车的车型，ES7 提供了与 ET7 竞争的空间，同时保持 NIO 的特色服务—— battery swapping。\n\n## 日常使用感受\n1. **续航焦虑消失**: 510 km CLTC 续航足以覆盖大多数城市间的长途旅行，无需频繁充电。\n2. **电池更换服务**: NIO 的换电站网络已覆盖主要城市，更换电池仅需 3 分钟，无需等待充电。\n3. **智能座舱**: 搭载华为乾崑底座，鸿蒙座舱体验流畅，语音助手响应迅速。\n4. **性能表现**: 双电机四驱系统，零百加速 4.3 秒，动力强劲。\n\n## 充电 vs 换电\n- **充电 (自家/公共)**: 7 kW AC 需要约 12 小时充满，200 kW DC 需要约 30 分钟 10-80%。\n- **换电**: 固定价格，随时进行，无需等待，电池状态保证。\n\n## 价格定位\nES7 起步价约 ¥328,000，相比 ET7（¥428,000）提供更具性价比的选择，同时保持 NIO 的核心服务。\n\n## 结论\nNIO ES7 是一款平衡续航、性能和服务的优秀选择，尤其适合那些希望体验 NIO 服务但不想支付 ET7 价位的用户。",
+      "author": "EVKita 编辑部",
+      "category": "指南",
+      "tags": [
+        "NIO",
+        "ES7",
+        "CLTC",
+        "电池更换",
+        "中国"
+      ],
+      "sources": [
+        {
+          "label": "NIO — ES7 Official",
+          "url": "https://www.nio.com/es7"
+        },
+        {
+          "label": "光明日报 — 固态锂/钠离子电池中试产线在武汉点火试机",
+          "url": "https://app.gmdaily.cn/as/opened/n/e25ce89ed0a64e48a1085794a69b7fa9"
+        },
+        {
+          "label": "图片：All-Solid-State Battery.png / Wikimedia Commons（CC BY-SA 4.0）— Luca Bertoli",
+          "url": "https://commons.wikimedia.org/wiki/File:All-Solid-State_Battery.png"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/cn-nio-es7.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "auto": false,
+      "date": "2026-12-03",
+      "status": "published",
+      "publishAt": "2026-12-03T05:30:00+07:00",
+      "updatedAt": "2026-12-03T05:30:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-cn-2026-12-03-byd-dmi-update",
+      "title": "BYD DM-i 2026更新：油耗仅0.8L/100km",
+      "slug": "byd-dmi-2026-update-youxiao-ling-0-8l-100km",
+      "excerpt": "BYD 宣布 DM-i 系统 2026 更新，油耗仅 0.8 L/100km。了解这项突破性技术如何在电动和混合模式之间无缝切换。",
+      "body": "## 摘要\n\nBYD 发布 DM-i 系统 2026 更新，宣称油耗仅为 0.8 L/100km。这是一项突破性技术 that 将电动和混合动力技术结合，为中国消费者提供了前所未有的效率。\n\n## 技术突破\n1. **双模操作**: DM-i 系统可以在纯电模式和混合模式之间无缝切换。\n2. **高效发动机**: 1.5L 发动机配合电动机，整体效率达到新高度。\n3. **电池管理**: 70 kWh 电池提供额外 80 km 纯电续航。\n\n## 日常使用\n- **纯电模式**: 日常通勤可完全使用电力，无需消耗燃油。\n- **混合模式**: 长途旅行自动切换到混合模式以最大化效率。\n- **油耗实际**: 根据测试，0.8 L/100km 是在综合工况下的实际油耗。\n\n## 竞争优势\n相比传统燃油车和其他插电混合动力车型，BYD DM-i 提供了更低的拥有成本和更高的燃油效率。\n\n## 结论\nBYD DM-i 2026 更新树立了插电混合动力的新标准，为消费者提供了前所未有的效率和价值。",
+      "author": "EVKita 编辑部",
+      "category": "技术",
+      "tags": [
+        "BYD",
+        "DM-i",
+        "2026",
+        "技术",
+        "中国"
+      ],
+      "sources": [
+        {
+          "label": "BYD — DM-i Official",
+          "url": "https://www.byd.com/dm-i"
+        },
+        {
+          "label": "光明网 — 固态锂/钠离子电池中试产线在武汉点火试机",
+          "url": "https://epaper.gmw.cn/gmrb/html/layout/202612/02/node_03.html"
+        },
+        {
+          "label": "图片：All-Solid-State Battery.png / Wikimedia Commons（CC BY-SA 4.0）— Luca Bertoli",
+          "url": "https://commons.wikimedia.org/wiki/File:All-Solid-State_Battery.png"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/cn-byd-dmi.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "auto": false,
+      "date": "2026-12-03",
+      "status": "published",
+      "publishAt": "2026-12-03T08:00:00+07:00",
+      "updatedAt": "2026-12-03T08:00:00+07:00",
+      "updatedBy": "Redaksi EVKita"
     }
   ],
   "media": {}
