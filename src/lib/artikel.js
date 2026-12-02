@@ -232,7 +232,15 @@ export function tanggalArtikel(artikel) {
   if (ditulis) return ditulis;
   const at = teks(artikel && artikel.publishAt).trim() || teks(artikel && artikel.updatedAt).trim();
   const t = Date.parse(at);
-  return Number.isFinite(t) ? new Date(t).toISOString().slice(0, 10) : "";
+  // Dihitung dalam WIB, bukan UTC. `toISOString()` memotong di tengah malam
+  // UTC, sehingga artikel yang terjadwal pukul 05.30 WIB tertulis sehari
+  // lebih awal.
+  return Number.isFinite(t) ? tanggalWib(new Date(t)) : "";
+}
+
+/** `YYYY-MM-DD` menurut kalender WIB, dari sebuah `Date`. */
+function tanggalWib(d) {
+  return new Date(d.getTime() + 7 * 3600 * 1000).toISOString().slice(0, 10);
 }
 
 /**
@@ -244,6 +252,30 @@ export function tanggalArtikel(artikel) {
 export function tanggalIso(artikel) {
   const tanggal = tanggalArtikel(artikel);
   return tanggal ? `${tanggal}T00:00:00+07:00` : "";
+}
+
+/**
+ * Tanggal terbit sebagai teks, mis. "2 Desember 2026".
+ *
+ * `tanggalArtikel()` menghasilkan hari menurut kalender WIB, jadi saat
+ * diubah menjadi `Date` ia berpangkal di tengah malam WIB. Memformatnya
+ * TANPA `timeZone` membuat hasilnya bergantung pada zona waktu mesin —
+ * dan server produksi berjalan di UTC, sehingga 2 Desember tertulis
+ * 1 Desember. Zona WIB disebut eksplisit di sini supaya tanggalnya sama
+ * di mesin mana pun.
+ */
+export function tanggalTeks(artikel, locale = "id-ID", opsi = {}) {
+  const tanggal = tanggalArtikel(artikel);
+  if (!tanggal) return "";
+  const d = new Date(`${tanggal}T00:00:00+07:00`);
+  if (Number.isNaN(d.getTime())) return "";
+  return d.toLocaleDateString(locale, {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+    timeZone: "Asia/Jakarta",
+    ...opsi,
+  });
 }
 
 /** Nama domain dari sebuah alamat — dipakai saat label sumber kosong. */

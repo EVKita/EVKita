@@ -14,6 +14,7 @@ import {
   sumberTampil,
   tanggalArtikel,
   tanggalIso,
+  tanggalTeks as formatTanggalArtikel,
 } from "../../lib/artikel.js";
 import { slugLaman } from "../../lib/laman.js";
 import { safeUrl } from "../../lib/url.js";
@@ -91,18 +92,20 @@ const lainnya = artikel
     ].slice(0, 4)
   : [];
 
-const tanggalTeks = (iso: string) =>
-  new Date(`${iso}T00:00:00+07:00`).toLocaleDateString(localeTanggal, {
-    day: "numeric",
-    month: "long",
-    year: "numeric",
-  });
+const tanggalTeks = (iso: string) => formatTanggalArtikel({ date: iso }, localeTanggal);
 
 const terbit = artikel ? tanggalArtikel(artikel) : "";
 const diperbarui = artikel && artikel.updatedAt ? new Date(artikel.updatedAt) : null;
 const diperbaruiTeks =
   diperbarui && !Number.isNaN(diperbarui.getTime())
-    ? diperbarui.toLocaleDateString(localeTanggal, { day: "numeric", month: "long", year: "numeric" })
+    ? diperbarui.toLocaleDateString(localeTanggal, {
+        day: "numeric",
+        month: "long",
+        year: "numeric",
+        // Hari editorial situs ini adalah WIB; tanpa zona eksplisit,
+        // server UTC menuliskan tanggal sehari lebih awal.
+        timeZone: "Asia/Jakarta",
+      })
     : "";
 
 const kataKunci = artikel

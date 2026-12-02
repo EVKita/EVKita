@@ -91,7 +91,14 @@ const lainnya = semua
 const diperbarui = laman && laman.updatedAt ? new Date(laman.updatedAt) : null;
 const diperbaruiTeks =
   diperbarui && !Number.isNaN(diperbarui.getTime())
-    ? diperbarui.toLocaleDateString(localeTanggal, { day: "numeric", month: "long", year: "numeric" })
+    ? diperbarui.toLocaleDateString(localeTanggal, {
+        day: "numeric",
+        month: "long",
+        year: "numeric",
+        // Hari editorial situs ini adalah WIB; tanpa zona eksplisit,
+        // server UTC bisa menuliskan tanggal sehari lebih awal.
+        timeZone: "Asia/Jakarta",
+      })
     : "";
 
 const jsonLd = laman

@@ -13,6 +13,7 @@ import {
   sumberTampil,
   tanggalArtikel,
   tanggalIso,
+  tanggalTeks,
 } from "../src/lib/artikel.js";
 
 /**
@@ -160,6 +161,23 @@ describe("tanggalArtikel & tanggalIso", () => {
   it("membawa zona WIB di tanggal yang dikirim ke mesin pencari", () => {
     assert.equal(tanggalIso({ date: "2026-09-20" }), "2026-09-20T00:00:00+07:00");
     assert.equal(tanggalIso({}), "");
+  });
+
+  it("jadwal dini hari tetap jatuh pada hari yang sama di WIB", () => {
+    // 05.30 WIB = 22.30 UTC hari sebelumnya; dulu tertulis sehari lebih awal.
+    assert.equal(tanggalArtikel({ publishAt: "2026-12-02T05:30:00+07:00" }), "2026-12-02");
+    assert.equal(tanggalArtikel({ publishAt: "2026-12-02T05:30:00Z" }), "2026-12-02");
+  });
+});
+
+describe("tanggalTeks", () => {
+  it("menuliskan tanggal menurut kalender WIB, bukan zona mesin", () => {
+    // Server produksi berjalan di UTC. Tanpa `timeZone` eksplisit, tanggal
+    // 2 Desember tertulis 1 Desember di sana — dan itulah yang membuat
+    // artikel 2 Desember tampak tidak pernah terbit.
+    assert.equal(tanggalTeks({ date: "2026-12-02" }, "id-ID"), "2 Desember 2026");
+    assert.equal(tanggalTeks({ date: "2026-12-02" }, "en-US"), "December 2, 2026");
+    assert.equal(tanggalTeks({}, "id-ID"), "");
   });
 });
 
