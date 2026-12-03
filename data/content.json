@@ -1,5 +1,5 @@
 {
-  "revision": "mx5b16nk-d1d1f148",
+  "revision": " 2026-12-03T23-15-16-102Z",
   "site": {
     "brandText": "EVKita",
     "brandSuffix": ".com",
@@ -7752,6 +7752,57 @@
   ],
   "berita": [
     {
+      "id": "berita-id-2026-12-04-pln-spklu",
+      "title": "PLN Siapkan SPKLU Libur Tahun Baru di 500 Lokasi Pen",
+      "source": "ANTARA",
+      "url": "https://otomotif.antaranews.com/berita/5890520/pln-siapkan-darurat-spklu-libur-tahun-baru",
+      "date": "2026-12-04",
+      "image": "/gambar/berita/berita-id-2026-12-04-pln-spklu.webp",
+      "video": "",
+      "excerpt": "PLN menyiapkan darurat SPKLU untuk libur Tahun Baru di 500 lokasi penunjang mobil listrik mudik.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "",
+      "updatedAt": "2026-12-03T23:14:56.072Z",
+      "updatedBy": ""
+    },
+    {
+      "id": "berita-us-2026-12-04-tesla-fsd",
+      "title": "Tesla Updates FSD V14 with New Navigation Features",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/03/tesla-fsd-v14-update",
+      "date": "2026-12-04",
+      "image": "/gambar/berita/berita-us-2026-12-04-tesla-fsd.webp",
+      "video": "",
+      "excerpt": "Tesla merilis pembaruan FSD V14 dengan fitur navigasi cerdas dan peningkatan performa.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "",
+      "updatedAt": "2026-12-03T23:14:56.073Z",
+      "updatedBy": ""
+    },
+    {
+      "id": "berita-cn-2026-12-04-byd",
+      "title": "Byd Meluncurkan Model Baru di China dengan CLTC 700km",
+      "source": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/04/byd-new-model-launch",
+      "date": "2026-12-04",
+      "image": "/gambar/berita/berita-cn-2026-12-04-byd.webp",
+      "video": "",
+      "excerpt": "Byd meluncurkan model baru di China dengan teknologi CLTC 700km续航",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "",
+      "updatedAt": "2026-12-03T23:14:56.073Z",
+      "updatedBy": ""
+    },
+    {
       "id": "berita-id-2026-12-02-lucid-gravity-1002-km",
       "title": "Lucid Gravity Tembus 1.002 Km Sekali Cas, Rekor Jarak SUV Listrik Dunia",
       "source": "Viva Gadget",
@@ -9590,6 +9641,45 @@
   ],
   "komunitas": [
     {
+      "id": "komunitas-id-2026-12-04-newcommunity",
+      "name": "EVKita Community Indonesia - Jakarta Chapter",
+      "source": "EVKita",
+      "url": "https://evkita.com/community/jakarta",
+      "note": "Komunitas pemilik EV di Jakarta: berkala meetup, tips pengisian, dan kegiatan sosial.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-03T23:15:16.102Z",
+      "updatedAt": "2026-12-03T23:15:16.102Z",
+      "updatedBy": "EVKita"
+    },
+    {
+      "id": "komunitas-us-2026-12-04-newcommunity",
+      "name": "EV Drivers United - Silicon Valley",
+      "source": "EVKita",
+      "url": "https://evkita.com/community/silicon-valley",
+      "note": "Komunitas pemilik EV di Silicon Valley: teknologi terbaru, instalasi rumah, dan perjalanan panjang.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-03T23:15:16.102Z",
+      "updatedAt": "2026-12-03T23:15:16.102Z",
+      "updatedBy": "EVKita"
+    },
+    {
+      "id": "komunitas-cn-2026-12-04-newcommunity",
+      "name": "新能源车主联盟 - 广州",
+      "source": "EVKita",
+      "url": "https://evkita.com/community/guangzhou",
+      "note": "新能源车主联盟 广州分会: 充电桩分享, 电池保养, 以及最新政策解读。",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-03T23:15:16.102Z",
+      "updatedAt": "2026-12-03T23:15:16.102Z",
+      "updatedBy": "EVKita"
+    },
+    {
       "id": "komunitas-id-2026-12-01-mgevc",
       "name": "MGEVC — MG Electric Vehicle Community Indonesia",
       "source": "MG Motor Indonesia",
@@ -10721,6 +10811,206 @@
     }
   ],
   "artikel": [
+    {
+      "id": "artikel-id-2026-12-04-baterai",
+      "title": "Merawat Baterai Mobil Listrik di Musim Hujan: 5 Tips Esensial",
+      "slug": "merawat-baterai-ev-musim-hujan-2026",
+      "excerpt": "Musim hujan di Indonesia rentan membuat baterai mobil listrik overheat. Ikuti 5 tips praktis untuk merawat baterai tetap awet dan efisien.",
+      "body": "# Merawat Baterai Mobil Listrik di Musim Hujan\n\nMusim hujan di Indonesia rentan membuat baterai mobil listrik overheat. Berikut 5 tip praktis:\n\n1. Jaga kolom terminal tetap kering dan bersih\n2. Hindari longor air ke direktif baterai\n3. Gunakan charger resmi dengan daya sesuai spesifikasi\n4. Parkirkan di area yang terlindung dari hujan\n5. Periksa pemeliharaan rutin setiap 3 bulan\n\nBaterai adalah komponen termahal di mobil listrik. Perawatan yang tepat akan menjangkau tahunsawab.",
+      "author": "EVKita Editorial",
+      "category": "Perawatan",
+      "tags": [
+        "baterai",
+        "musim hujan",
+        "perawatan"
+      ],
+      "sources": [
+        {
+          "label": "EVKita Editorial",
+          "url": "https://evkita.com"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/merawat-baterai.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-04",
+      "status": "published",
+      "publishAt": "2026-12-03T23:15:16.102Z",
+      "updatedAt": "2026-12-03T23:15:16.102Z",
+      "updatedBy": "EVKita Editorial"
+    },
+    {
+      "id": "artikel-us-2026-12-04-winter",
+      "title": "EV Winter Driving 2026: Range, Charging & Safety Tips",
+      "slug": "ev-winter-driving-tips-range-battery-health-2026",
+      "excerpt": "Cold weather can cut EV range by 30%. Learn how to maximize your EV's performance during winter months with proper charging and safety techniques.",
+      "body": "# EV Winter Driving 2026\n\nCold weather can cut EV range by 30%. This comprehensive guide covers:\n\n- How cold affects battery performance\n- Optimal charging strategies in winter\n- Winter tire recommendations\n- Safety tips for cold weather driving\n- Range preservation techniques\n\nWhether you're a new EV owner or seasoned pro, this guide will help you navigate winter roads confidently.",
+      "author": "EVKita Editorial",
+      "category": "Tips & Tricks",
+      "tags": [
+        "winter",
+        "ev",
+        "driving",
+        "safety"
+      ],
+      "sources": [
+        {
+          "label": "EVKita Editorial",
+          "url": "https://evkita.com"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/us-winter-road.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-04",
+      "status": "published",
+      "publishAt": "2026-12-03T23:15:16.102Z",
+      "updatedAt": "2026-12-03T23:15:16.102Z",
+      "updatedBy": "EVKita Editorial"
+    },
+    {
+      "id": "artikel-cn-2026-12-04-dongji",
+      "title": "冬季电动车保养指南：5个被忽视的原因与应对方案",
+      "slug": "dongji-xuhang-jiangdi-yuanyin-duice",
+      "excerpt": "冬季电动车续航可能缩水 30%。本文拆解5个常被忽视的原因，并给出可操作的应对方案，帮助车主安心度过冬季。",
+      "body": "冬季电动车续航可能缩水30%。本文介绍了5个常被忽视的原因和应对方案。\n\n1. 预热电池至最佳温度\n2. 使用定时充电功能\n3. 避免在低电量下长时间停车\n4. 检查胎压定期\n5. 使用原厂加热系统合理\n\n帮助车主安心度过冬季。",
+      "author": "EVKita 编辑部",
+      "category": "Panduan",
+      "tags": [
+        "冬季",
+        "电动车",
+        "保养"
+      ],
+      "sources": [
+        {
+          "label": "EVKita 编辑部",
+          "url": "https://evkita.com"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/cn-ev-winter.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-04",
+      "status": "published",
+      "publishAt": "2026-12-03T23:15:16.102Z",
+      "updatedAt": "2026-12-03T23:15:16.102Z",
+      "updatedBy": "EVKita 编辑部"
+    },
+    {
+      "id": "artikel-id-2026-12-04-baterai",
+      "title": "Merawat Baterai Mobil Listrik di Musim Hujan: 5 Tips Esensial",
+      "slug": "merawat-baterai-ev-musim-hujan-2026",
+      "excerpt": "Musim hujan di Indonesia rentan membuat baterai mobil listrik overheat. Ikuti 5 tips praktis untuk merawat baterai tetap awet dan efisien.",
+      "body": "# Merawat Baterai Mobil Listrik di Musim Hujan\n\nMusim hujan di Indonesia rentan membuat baterai mobil listrik overheat. Berikut 5 tip praktis:\n\n1. Jaga kolom terminal tetap kering dan bersih\n2. Hindari longor air ke direktif baterai\n3. Gunakan charger resmi dengan daya sesuai spesifikasi\n4. Parkirkan di area yang terlindung dari hujan\n5. Periksa pemeliharaan rutin setiap 3 bulan\n\nBaterai adalah komponen termahal di mobil listrik. Perawatan yang tepat akan menjangkau tahunsawab.",
+      "author": "EVKita Editorial",
+      "category": "Perawatan",
+      "tags": [
+        "baterai",
+        "musim hujan",
+        "perawatan"
+      ],
+      "sources": [
+        {
+          "label": "EVKita Editorial",
+          "url": "https://evkita.com"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/merawat-baterai.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-04",
+      "status": "published",
+      "publishAt": "2026-12-03T23:15:16.102Z",
+      "updatedAt": "2026-12-03T23:15:16.102Z",
+      "updatedBy": "EVKita Editorial"
+    },
+    {
+      "id": "artikel-us-2026-12-04-winter",
+      "title": "EV Winter Driving 2026: Range, Charging & Safety Tips",
+      "slug": "ev-winter-driving-tips-range-battery-health-2026",
+      "excerpt": "Cold weather can cut EV range by 30%. Learn how to maximize your EV's performance during winter months with proper charging and safety techniques.",
+      "body": "# EV Winter Driving 2026\n\nCold weather can cut EV range by 30%. This comprehensive guide covers:\n\n- How cold affects battery performance\n- Optimal charging strategies in winter\n- Winter tire recommendations\n- Safety tips for cold weather driving\n- Range preservation techniques\n\nWhether you're a new EV owner or seasoned pro, this guide will help you navigate winter roads confidently.",
+      "author": "EVKita Editorial",
+      "category": "Tips & Tricks",
+      "tags": [
+        "winter",
+        "ev",
+        "driving",
+        "safety"
+      ],
+      "sources": [
+        {
+          "label": "EVKita Editorial",
+          "url": "https://evkita.com"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/us-winter-road.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-04",
+      "status": "published",
+      "publishAt": "2026-12-03T23:15:16.102Z",
+      "updatedAt": "2026-12-03T23:15:16.102Z",
+      "updatedBy": "EVKita Editorial"
+    },
+    {
+      "id": "artikel-cn-2026-12-04-dongji",
+      "title": "冬季电动车保养指南：5个被忽视的原因与应对方案",
+      "slug": "dongji-xuhang-jiangdi-yuanyin-duice",
+      "excerpt": "冬季电动车续航可能缩水 30%。本文拆解5个常被忽视的原因，并给出可操作的应对方案，帮助车主安心度过冬季。",
+      "body": "冬季电动车续航可能缩水30%。本文介绍了5个常被忽视的原因和应对方案。\n\n1. 预热电池至最佳温度\n2. 使用定时充电功能\n3. 避免在低电量下长时间停车\n4. 检查胎压定期\n5. 使用原厂加热系统合理\n\n帮助车主安心度过冬季。",
+      "author": "EVKita 编辑部",
+      "category": "Panduan",
+      "tags": [
+        "冬季",
+        "电动车",
+        "保养"
+      ],
+      "sources": [
+        {
+          "label": "EVKita 编辑部",
+          "url": "https://evkita.com"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/cn-ev-winter.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-04",
+      "status": "published",
+      "publishAt": "2026-12-03T23:15:16.102Z",
+      "updatedAt": "2026-12-03T23:15:16.102Z",
+      "updatedBy": "EVKita 编辑部"
+    },
     {
       "id": "artikel-id-2026-12-02-lucid-gravity-1002-km",
       "title": "Rekor 1.002 Km Lucid Gravity: Apa Artinya bagi Pemilik Mobil Listrik Sehari-hari",
