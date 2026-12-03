@@ -495,7 +495,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": true,
-      "perluCek": false,
+      "perluCek": true,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -514,8 +514,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-04T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-03T08:00:00.000Z",
+      "updatedBy": "Redaksi"
     },
     {
       "id": "toyota-bz4x",
@@ -554,7 +554,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": false,
+      "perluCek": true,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -609,7 +609,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": true,
-      "perluCek": false,
+      "perluCek": true,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -629,8 +629,8 @@
       "gallery": [],
       "video": "https://www.youtube.com/watch?v=w4nkDRJfsNo",
       "sumberUrl": "",
-      "updatedAt": "2026-10-04T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-03T08:00:00.000Z",
+      "updatedBy": "Redaksi"
     },
     {
       "id": "mini-cooper-se",
@@ -833,7 +833,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": false,
+      "perluCek": true,
       "featured": false,
       "autoFeatured": false,
       "status": "draft",
@@ -1056,7 +1056,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": true,
-      "perluCek": false,
+      "perluCek": true,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -1075,8 +1075,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-04T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-03T08:00:00.000Z",
+      "updatedBy": "Redaksi"
     },
     {
       "id": "hyundai-ioniq-6",
@@ -1114,7 +1114,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": true,
-      "perluCek": false,
+      "perluCek": true,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -1135,8 +1135,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-04T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-03T08:00:00.000Z",
+      "updatedBy": "Redaksi"
     },
     {
       "id": "bmw-ix3",
@@ -1478,7 +1478,7 @@
       "penjualan2026": 6694,
       "penjualanBulan": "",
       "stale": true,
-      "perluCek": false,
+      "perluCek": true,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -1491,8 +1491,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-04T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-03T08:00:00.000Z",
+      "updatedBy": "Redaksi"
     },
     {
       "id": "mg4-ev",
@@ -1801,7 +1801,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": false,
+      "perluCek": true,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -1919,7 +1919,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": true,
-      "perluCek": false,
+      "perluCek": true,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -1940,8 +1940,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-04T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-03T08:00:00.000Z",
+      "updatedBy": "Redaksi"
     },
     {
       "id": "us-tesla-model-y",
@@ -4414,7 +4414,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": true,
-      "perluCek": false,
+      "perluCek": true,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -4427,8 +4427,8 @@
       "gallery": [],
       "video": "https://cdn.alvaauto.com/ALVA_CERVO_15s_OK.mp4",
       "sumberUrl": "",
-      "updatedAt": "2026-10-04T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-03T08:00:00.000Z",
+      "updatedBy": "Redaksi"
     },
     {
       "id": "honda-cuv-e",
@@ -4749,7 +4749,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": true,
-      "perluCek": false,
+      "perluCek": true,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -4762,8 +4762,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-04T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-03T08:00:00.000Z",
+      "updatedBy": "Redaksi"
     },
     {
       "id": "gesits-g1",
@@ -4801,7 +4801,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": true,
-      "perluCek": false,
+      "perluCek": true,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -4818,8 +4818,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-04T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-03T08:00:00.000Z",
+      "updatedBy": "Redaksi"
     },
     {
       "id": "honda-icon-e",
@@ -4915,7 +4915,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": true,
-      "perluCek": false,
+      "perluCek": true,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -4934,8 +4934,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-04T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-03T08:00:00.000Z",
+      "updatedBy": "Redaksi"
     },
     {
       "id": "alva-one",
@@ -4973,7 +4973,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": true,
-      "perluCek": false,
+      "perluCek": true,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -4986,8 +4986,8 @@
       "gallery": [],
       "video": "https://cdn.alvaauto.com/ALVA_ONE_XP_30s_OK.mp4",
       "sumberUrl": "",
-      "updatedAt": "2026-10-04T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-03T08:00:00.000Z",
+      "updatedBy": "Redaksi"
     },
     {
       "id": "smoot-tempur",
@@ -5025,7 +5025,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": true,
-      "perluCek": false,
+      "perluCek": true,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -5038,8 +5038,8 @@
       "gallery": [],
       "video": "https://video.wixstatic.com/video/dc3d7c_608ad9222ef24464a5d75d0743594d3f/1080p/mp4/file.mp4",
       "sumberUrl": "",
-      "updatedAt": "2026-10-04T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-03T08:00:00.000Z",
+      "updatedBy": "Redaksi"
     },
     {
       "id": "alessa-forte",
