@@ -7882,6 +7882,10 @@ function renderKontenAuto() {
   const terakhir = kontenAuto.terakhir || {};
   const usulan = Array.isArray(kontenAuto.usulan) ? kontenAuto.usulan : [];
   const siap = !!kontenAuto.siap;
+  /* Berita memakai RSS, bukan AI. Tanpa kunci pun tombol ini harus tetap
+     bisa ditekan selama saklar berita menyala — kalau tidak, satu-satunya
+     bagian yang tidak butuh kunci ikut terkunci. */
+  const bisaJalan = siap || !!p.berita;
 
   const statusHtml = kontenAuto.jalan
     ? `<p class="ai-note ai-note-info">${esc(t("kontenauto.running"))}</p>`
@@ -8007,8 +8011,8 @@ function renderKontenAuto() {
     </div>
 
     <div class="form-actions">
-      <button type="button" class="btn btn-outline" id="konten-auto-jalan"${siap ? "" : " disabled"}>${esc(t("kontenauto.run"))}</button>
-      ${siap ? "" : `<p class="hint">${esc(t("kontenauto.tanpaKunci"))}</p>`}
+      <button type="button" class="btn btn-outline" id="konten-auto-jalan"${bisaJalan ? "" : " disabled"}>${esc(t("kontenauto.run"))}</button>
+      ${siap ? "" : `<p class="hint">${esc(t("kontenauto.tanpaKunciBerita"))}</p>`}
     </div>
 
     <div class="ai-pembaruan-status">

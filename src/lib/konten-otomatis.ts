@@ -406,12 +406,11 @@ export async function jalankanKontenOtomatis({ paksa = false }: { paksa?: boolea
   const hari = tanggalWib();
   if (!paksa && status.terakhir.tanggal === hari) return { dilewati: true, alasan: "sudahHariIni" };
 
-  const butuhAi =
-    status.pengaturan.artikel ||
-    status.pengaturan.komunitas ||
-    status.pengaturan.direktori ||
-    status.pengaturan.produk;
-  if (butuhAi && !siapRiset()) return { dilewati: true, alasan: "tanpaKunci" };
+  /* Berita tidak membutuhkan AI: penarik RSS-nya berjalan tanpa kunci. Kunci
+     yang belum dipasang hanya menahan tahap yang benar-benar memanggil AI.
+     Dulu satu kunci yang hilang membuat SELURUH putaran dilewati - termasuk
+     berita - sehingga Berita Terkini membeku sampai kuncinya dipasang. */
+  const aiSiap = siapRiset();
 
   status.jalan = true;
   mulaiJalan("konten-otomatis");
@@ -435,88 +434,102 @@ export async function jalankanKontenOtomatis({ paksa = false }: { paksa?: boolea
       }
     }
 
-    /* 2. Artikel — penulis AI yang sudah ada. */
+    /* 2. Artikel — penulis AI yang sudah ada. Tanpa kunci, tahap ini
+       dilewati dengan keterangan yang bisa dibaca di panel; berita tetap
+       berjalan dan putaran tidak dianggap gagal seluruhnya. */
     if (status.pengaturan.artikel) {
-      try {
-        const hasil: any = await jalankanArtikel({ paksa });
-        status.terakhir.artikel = hasil?.ok ? 1 : 0;
-        rincian.push({
-          tahap: "artikel",
-          ok: !!hasil?.ok,
-          detail: String(hasil?.judul || hasil?.alasan || hasil?.errorKey || ""),
-          errorKey: String(hasil?.errorKey || ""),
-        });
-      } catch (e: any) {
-        status.terakhir.gagal++;
-        rincian.push({ tahap: "artikel", ok: false, detail: String(e?.message || e), errorKey: "" });
+      if (!aiSiap) {
+        rincian.push({ tahap: "artikel", ok: false, detail: "", errorKey: "err.ai.belumAdaKunci" });
+      } else {
+        try {
+          const hasil: any = await jalankanArtikel({ paksa });
+          status.terakhir.artikel = hasil?.ok ? 1 : 0;
+          rincian.push({
+            tahap: "artikel",
+            ok: !!hasil?.ok,
+            detail: String(hasil?.judul || hasil?.alasan || hasil?.errorKey || ""),
+            errorKey: String(hasil?.errorKey || ""),
+          });
+        } catch (e: any) {
+          status.terakhir.gagal++;
+          rincian.push({ tahap: "artikel", ok: false, detail: String(e?.message || e), errorKey: "" });
+        }
       }
     }
 
     /* 3. Komunitas, direktori & produk — usulan yang menunggu persetujuan. */
     if (status.pengaturan.komunitas || status.pengaturan.direktori || status.pengaturan.produk) {
-      const content = readContent();
-      const terpakai = kunciTerpakai(content);
-      for (const u of status.usulan) terpakai.add(kunciUsulan(u.col, u.wilayah, u.data));
-
-      for (const wilayah of WILAYAH) {
-        if (status.pengaturan.komunitas) {
-          const hasil = await panggilAi(apiKey, "komunitas", wilayah, content, hari);
-          status.terakhir.biayaRupiah += hasil.biayaRupiah;
-          const bersih = saringUsulan("komunitas", wilayah, hasil.items, terpakai);
-          for (const u of bersih) {
-            status.usulan.push({ id: idUsulan("komunitas", wilayah), ...u, dibuatPada: new Date().toISOString() });
-          }
-          if (hasil.errorKey) {
-            status.terakhir.gagal++;
-            rincian.push({ tahap: `komunitas.${wilayah}`, ok: false, detail: "", errorKey: hasil.errorKey });
-          } else {
-            rincian.push({ tahap: `komunitas.${wilayah}`, ok: true, detail: String(bersih.length), errorKey: "" });
+      if (!aiSiap) {
+        for (const tahap of ["komunitas", "direktori", "produk"] as const) {
+          if (status.pengaturan[tahap]) {
+            rincian.push({ tahap, ok: false, detail: "", errorKey: "err.ai.belumAdaKunci" });
           }
         }
+      } else {
+        const content = readContent();
+        const terpakai = kunciTerpakai(content);
+        for (const u of status.usulan) terpakai.add(kunciUsulan(u.col, u.wilayah, u.data));
 
-        if (status.pengaturan.direktori) {
-          const hasil = await panggilAi(apiKey, "direktori", wilayah, content, hari);
-          status.terakhir.biayaRupiah += hasil.biayaRupiah;
-
-          let diterima = 0;
-          for (const raw of hasil.items) {
-            const jenis = String(raw?.jenis || "").toLowerCase();
-            const col = jenis === "bengkel" ? "bengkel" : jenis === "spklu" ? "spklu" : "";
-            if (!col) continue;
-            const bersih = saringUsulan(col, wilayah, [raw], terpakai);
+        for (const wilayah of WILAYAH) {
+          if (status.pengaturan.komunitas) {
+            const hasil = await panggilAi(apiKey, "komunitas", wilayah, content, hari);
+            status.terakhir.biayaRupiah += hasil.biayaRupiah;
+            const bersih = saringUsulan("komunitas", wilayah, hasil.items, terpakai);
             for (const u of bersih) {
-              status.usulan.push({ id: idUsulan(col, wilayah), ...u, dibuatPada: new Date().toISOString() });
-              diterima++;
+              status.usulan.push({ id: idUsulan("komunitas", wilayah), ...u, dibuatPada: new Date().toISOString() });
+            }
+            if (hasil.errorKey) {
+              status.terakhir.gagal++;
+              rincian.push({ tahap: `komunitas.${wilayah}`, ok: false, detail: "", errorKey: hasil.errorKey });
+            } else {
+              rincian.push({ tahap: `komunitas.${wilayah}`, ok: true, detail: String(bersih.length), errorKey: "" });
             }
           }
-          if (hasil.errorKey) {
-            status.terakhir.gagal++;
-            rincian.push({ tahap: `direktori.${wilayah}`, ok: false, detail: "", errorKey: hasil.errorKey });
-          } else {
-            rincian.push({ tahap: `direktori.${wilayah}`, ok: true, detail: String(diterima), errorKey: "" });
-          }
-        }
 
-        if (status.pengaturan.produk) {
-          const hasil = await panggilAiProduk(apiKey, wilayah, content, hari);
-          status.terakhir.biayaRupiah += hasil.biayaRupiah;
+          if (status.pengaturan.direktori) {
+            const hasil = await panggilAi(apiKey, "direktori", wilayah, content, hari);
+            status.terakhir.biayaRupiah += hasil.biayaRupiah;
 
-          let diterima = 0;
-          for (const raw of hasil.items) {
-            const kind = String(raw?.kind || "").toLowerCase();
-            const col = kind === "motor" ? "motors" : kind === "mobil" ? "cars" : "";
-            if (!col) continue;
-            const bersih = saringUsulan(col, wilayah, [raw], terpakai);
-            for (const u of bersih) {
-              status.usulan.push({ id: idUsulan(col, wilayah), ...u, dibuatPada: new Date().toISOString() });
-              diterima++;
+            let diterima = 0;
+            for (const raw of hasil.items) {
+              const jenis = String(raw?.jenis || "").toLowerCase();
+              const col = jenis === "bengkel" ? "bengkel" : jenis === "spklu" ? "spklu" : "";
+              if (!col) continue;
+              const bersih = saringUsulan(col, wilayah, [raw], terpakai);
+              for (const u of bersih) {
+                status.usulan.push({ id: idUsulan(col, wilayah), ...u, dibuatPada: new Date().toISOString() });
+                diterima++;
+              }
+            }
+            if (hasil.errorKey) {
+              status.terakhir.gagal++;
+              rincian.push({ tahap: `direktori.${wilayah}`, ok: false, detail: "", errorKey: hasil.errorKey });
+            } else {
+              rincian.push({ tahap: `direktori.${wilayah}`, ok: true, detail: String(diterima), errorKey: "" });
             }
           }
-          if (hasil.errorKey) {
-            status.terakhir.gagal++;
-            rincian.push({ tahap: `produk.${wilayah}`, ok: false, detail: "", errorKey: hasil.errorKey });
-          } else {
-            rincian.push({ tahap: `produk.${wilayah}`, ok: true, detail: String(diterima), errorKey: "" });
+
+          if (status.pengaturan.produk) {
+            const hasil = await panggilAiProduk(apiKey, wilayah, content, hari);
+            status.terakhir.biayaRupiah += hasil.biayaRupiah;
+
+            let diterima = 0;
+            for (const raw of hasil.items) {
+              const kind = String(raw?.kind || "").toLowerCase();
+              const col = kind === "motor" ? "motors" : kind === "mobil" ? "cars" : "";
+              if (!col) continue;
+              const bersih = saringUsulan(col, wilayah, [raw], terpakai);
+              for (const u of bersih) {
+                status.usulan.push({ id: idUsulan(col, wilayah), ...u, dibuatPada: new Date().toISOString() });
+                diterima++;
+              }
+            }
+            if (hasil.errorKey) {
+              status.terakhir.gagal++;
+              rincian.push({ tahap: `produk.${wilayah}`, ok: false, detail: "", errorKey: hasil.errorKey });
+            } else {
+              rincian.push({ tahap: `produk.${wilayah}`, ok: true, detail: String(diterima), errorKey: "" });
+            }
           }
         }
       }

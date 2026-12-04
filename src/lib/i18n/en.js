@@ -1499,7 +1499,7 @@ export default {
   "kontenauto.lastSummary": "{tanggal} · {berita} news · {artikel} articles · {usulan} proposals waiting · {gagal} failed · ± Rp {biaya}",
   "kontenauto.running": "The automatic content run is in progress in the background.",
   "kontenauto.run": "Run now",
-  "kontenauto.tanpaKunci": "Install the AI key first to run automatic content.",
+  "kontenauto.tanpaKunciBerita": "The AI key is not installed. News still updates; articles and community/directory proposals wait for the key.",
   "kontenauto.saved": "Automatic content settings saved.",
   "kontenauto.queue.title": "Waiting for approval",
   "kontenauto.queue.desc": "The proposals below are not on the site yet. Approve to publish, or reject to discard.",

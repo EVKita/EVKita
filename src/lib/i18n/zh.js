@@ -1498,7 +1498,7 @@ export default {
   "kontenauto.lastSummary": "{tanggal} · {berita} 条新闻 · {artikel} 篇文章 · {usulan} 条提案待审 · {gagal} 项失败 · ± Rp {biaya}",
   "kontenauto.running": "自动内容正在后台运行。",
   "kontenauto.run": "立即运行",
-  "kontenauto.tanpaKunci": "请先配置 AI 密钥，再运行自动内容。",
+  "kontenauto.tanpaKunciBerita": "尚未配置 AI 密钥。新闻仍会更新；文章和社区/目录提案需要密钥后才能生成。",
   "kontenauto.saved": "自动内容设置已保存。",
   "kontenauto.queue.title": "等待审批",
   "kontenauto.queue.desc": "下方提案尚未显示在网站上。批准即可发布，拒绝则丢弃。",

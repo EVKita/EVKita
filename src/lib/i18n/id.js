@@ -1563,7 +1563,7 @@ export default {
   "kontenauto.lastSummary": "{tanggal} · {berita} berita · {artikel} artikel · {usulan} usulan menunggu · {gagal} gagal · ± Rp {biaya}",
   "kontenauto.running": "Putaran konten otomatis sedang berjalan di latar belakang.",
   "kontenauto.run": "Jalankan sekarang",
-  "kontenauto.tanpaKunci": "Pasang kunci AI dulu untuk menjalankan konten otomatis.",
+  "kontenauto.tanpaKunciBerita": "Kunci AI belum terpasang. Berita tetap diperbarui; artikel dan usulan komunitas/direktori menunggu kunci.",
   "kontenauto.saved": "Pengaturan konten otomatis tersimpan.",
   "kontenauto.queue.title": "Menunggu persetujuan",
   "kontenauto.queue.desc": "Usulan di bawah belum tampil di situs. Setujui untuk menerbitkannya, atau tolak untuk membuangnya.",
