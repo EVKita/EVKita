@@ -266,9 +266,23 @@ export const POLA_EV = [
   /\b(solid.?state battery|lfp|nmc|blade battery|cell.?to.?pack|800v|ultra.?fast charging|v3 supercharger|hpc|hgrs|gbt|ccs|chademo|ocpp)\b/i,
 ];
 
+/**
+ * Halaman profil pemasok di Gasgoo lolos penyaring merek karena judulnya
+ * memuat nama perusahaan baterai atau listrik. Isinya bukan berita: tidak ada
+ * peristiwa, tidak ada tanggal, dan tidak berguna bagi pembaca. Polanya
+ * ditolak lebih dulu, sebelum POLA_EV sempat menerimanya.
+ */
+export const POLA_SAMPAH = [
+  /\bsupplier profile\b/i,
+  /\bproduct catalogue\b/i,
+  /\benterprise graph\b/i,
+  /autodata\.gasgoo\.com/i,
+];
+
 /** Apakah judul/ringkasan ini membicarakan kendaraan listrik? */
 export function relevanBerita(teks) {
   const s = String(teks || "");
   if (!s.trim()) return false;
+  if (POLA_SAMPAH.some((r) => r.test(s))) return false;
   return POLA_EV.some((r) => r.test(s));
 }

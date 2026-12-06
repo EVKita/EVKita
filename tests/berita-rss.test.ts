@@ -67,6 +67,19 @@ describe("relevanBerita", () => {
     assert.equal(relevanBerita("Tips ganti oli mesin diesel"), false);
     assert.equal(relevanBerita(""), false);
   });
+
+  it("menolak halaman profil pemasok Gasgoo yang menyebut baterai", () => {
+    assert.equal(
+      relevanBerita(
+        "PT. Yuasa Battery Indonesia | Product Catalogue | Gasgoo Automotive Information Platform - autodata.gasgoo.com",
+      ),
+      false,
+    );
+    assert.equal(
+      relevanBerita("Hunan Haoquan Electric Power Technology Co., Ltd. | Supplier Profile | Gasgoo"),
+      false,
+    );
+  });
 });
 
 describe("sumber Kompas.com", () => {
