@@ -1,5 +1,5 @@
 {
-  "revision": "mxb5p6zx-4eb9028b",
+  "revision": "mxbapgep-16a471ac",
   "site": {
     "brandText": "EVKita",
     "brandSuffix": ".com",
@@ -7803,6 +7803,23 @@
       "updatedBy": "Redaksi EVKita"
     },
     {
+      "id": "wuling-binguo-s-jadi-chevrolet-joy-ev-mobil-listrik-ini-siap-mengaspal-di-brasil",
+      "title": "Wuling Binguo S Jadi Chevrolet Joy EV, Mobil Listrik Ini Siap Mengaspal di Brasil",
+      "source": "Liputan6",
+      "url": "https://www.liputan6.com/otomotif/read/8348878/wuling-binguo-s-jadi-chevrolet-joy-ev-mobil-listrik-ini-siap-mengaspal-di-brasil",
+      "date": "2026-12-06",
+      "image": "https://cdn1-production-images-kly.akamaized.net/Pu2-ZNAQJGdk5UFNZOfHjo32uEg=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9413168/original/019247700_1796449656-chevrolet_joy_ev.jpg",
+      "video": "",
+      "excerpt": "Wuling Binguo S dipasarkan di Amerika Selatan sebagai Chevrolet Joy EV dan akan diproduksi di Ceará, Brasil, mulai 2027.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "",
+      "updatedAt": "2026-12-06T03:41:01.995Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
       "id": "bmw-wins-in-32-bev-share-european-market-october-ev-sales-update",
       "title": "BMW Wins in 32% BEV Share European Market — October EV Sales Update",
       "source": "CleanTechnica",
@@ -7818,6 +7835,57 @@
       "publishAt": "",
       "updatedAt": "2026-12-06T01:07:27.261Z",
       "updatedBy": ""
+    },
+    {
+      "id": "top-selling-electric-vehicles-in-the-world-32-ev-share-in-november",
+      "title": "Top Selling Electric Vehicles in the World — 32% EV Share in November!",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/05/top-selling-electric-vehicles-in-the-world-32-ev-share-in-november/",
+      "date": "2026-12-06",
+      "image": "https://cleantechnica.com/wp-content/uploads/2026/12/2026-10-World-EV-Sales-Report.png",
+      "video": "",
+      "excerpt": "Registrasi kendaraan plug-in global Oktober 2026 mencapai 2,08 juta unit. BEV tumbuh 17 persen, PHEV turun 9 persen untuk bulan kesepuluh berturut-turut.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "",
+      "updatedAt": "2026-12-06T03:41:01.995Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "xinnengyuan-qiche-kuaichong-sheshi-jianguan",
+      "title": "新能源汽车快充设施大量上线 如何厘清权责盲区 实现闭环监管？",
+      "source": "新浪新闻",
+      "url": "https://k.sina.com.cn/article_2090512390_7c9ab00602003lol8.html",
+      "date": "2026-12-06",
+      "image": "https://n.sinaimg.cn/sinakd20261205s/107/w1024h683/20261205/47b4-4e18487e97f4b72dcf8c60f704bee88e.jpg",
+      "video": "",
+      "excerpt": "写字楼、商场地库大量上线新能源车快充，存在未备案、缺消防评估等问题。公安部数据显示，截至今年6月底全国新能源汽车保有量达4897万辆。",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "",
+      "updatedAt": "2026-12-06T01:21:50.718Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "tesla-robovan-cyberdiner-supercharger",
+      "title": "特斯拉Robovan造型移动餐车将入驻部分超级充电站，充电时可吃千兆汉堡",
+      "source": "搜狐网",
+      "url": "https://m.sohu.com/a/1110944091_114760",
+      "date": "2026-12-06",
+      "image": "https://q2.itc.cn/q_70/images03/20261206/53258a4754304e3dbc068dc5807c7a86.jpeg",
+      "video": "",
+      "excerpt": "特斯拉把 Robovan 造型的拖车改成移动餐车，计划进驻部分超级充电站。拖车本身大概率没有电池和电机，依靠 Cybertruck 供电。",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "",
+      "updatedAt": "2026-12-06T01:21:50.718Z",
+      "updatedBy": "Redaksi EVKita"
     },
     {
       "id": "berita-id-2026-12-05-pajak-mobil-listrik-2029",
@@ -7892,17 +7960,17 @@
       "title": "Geely EX2 Terbakar Saat Parkir di China",
       "source": "CNN Indonesia",
       "url": "https://www.cnnindonesia.com/otomotif/20261204163631-603-1435096/geely-ex2-terbakar-saat-parkir-di-china",
-      "date": "2026-12-05",
-      "image": "https://akcdn.detik.net.id/visual/2025/11/22/geely-ex2-1763800101725_169.jpeg?w=360&q=90",
+      "date": "2026-12-06",
+      "image": "https://akcdn.detik.net.id/visual/2025/11/22/geely-ex2-1763800101725_169.jpeg?w=1200",
       "video": "",
-      "excerpt": "Geely EX2 terbakar saat parkir di Hangzhou, China. Dugaan awal mengarah ke tindakan manusia, sementara temuan teknis baterai belum dirilis.",
+      "excerpt": "Geely EX2 terbakar saat parkir di Hangzhou. Dugaan awal mengarah ke tindakan manusia, dan temuan teknis baterai belum dirilis.",
       "featured": false,
       "autoFeatured": false,
       "status": "published",
       "wilayah": "id",
       "publishAt": "",
-      "updatedAt": "2026-12-05T14:07:21.854Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-06T03:41:01.995Z",
+      "updatedBy": "Redaksi EVKita"
     },
     {
       "id": "vingroup-tegaskan-masa-depan-mobilitas-listrik-tak-hanya-sekadar-mobil",
@@ -8160,6 +8228,23 @@
       "updatedBy": ""
     },
     {
+      "id": "berita-terkini-harian-baterai-terbaru-hari-ini-318",
+      "title": "Berita Terkini Harian Baterai Terbaru Hari Ini (318)",
+      "source": "Kompas.com",
+      "url": "https://www.kompas.com/tag/Baterai?page",
+      "date": "2026-12-05",
+      "image": "https://asset.kompas.com/crops/R3yiQI0UaqYCJ1VPhXEI3_chqwI=/0x0:780x520/750x500/data/photo/2025/05/27/68358883d37cc.jpg",
+      "video": "",
+      "excerpt": "Berita Terkini Harian Baterai Terbaru Hari Ini (318) &nbsp;&nbsp; Kompas.com",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "",
+      "updatedAt": "2026-12-06T03:35:54.728Z",
+      "updatedBy": ""
+    },
+    {
       "id": "berita-us-2026-12-05-top-10-ev-price-drops-tax-credit",
       "title": "Top 10 EV Price Drops Since The Tax Credit Ended: Hyundai IONIQ 5 Leads With $7,350 In Savings",
       "source": "Electrek",
@@ -8216,7 +8301,7 @@
       "source": "CleanTechnica",
       "url": "https://cleantechnica.com/2026/12/04/nio-sales-down-5/",
       "date": "2026-12-05",
-      "image": "",
+      "image": "https://cleantechnica.com/wp-content/uploads/2026/12/NIO-vehicle-sales-monthly-deliveries-November-2026-logo.png",
       "video": "",
       "excerpt": "In stark contrast to what we just saw from XPENG, NIO did not have a good month last month. Its deliveries were down 5% year over year. The good news, I guess, is that sales were up (by the slightest ",
       "featured": false,
@@ -8224,7 +8309,7 @@
       "status": "published",
       "wilayah": "us",
       "publishAt": "",
-      "updatedAt": "2026-12-06T01:21:50.718Z",
+      "updatedAt": "2026-12-06T03:42:18.952Z",
       "updatedBy": "Redaksi EVKita"
     },
     {
@@ -8233,7 +8318,7 @@
       "source": "CleanTechnica",
       "url": "https://cleantechnica.com/2026/12/04/xpeng-sales-soar-63-shattering-previous-monthly-best/",
       "date": "2026-12-05",
-      "image": "",
+      "image": "https://cleantechnica.com/wp-content/uploads/2026/12/XPENG-vehicle-sales-monthly-deliveries-November-2026-logo.png",
       "video": "",
       "excerpt": "XPENG has had a good year, with sales quite strong after a huge rise in 2025. However, November absolutely took that to another level. Sales rose 63% year over year and rose 20% month over month. Oh, ",
       "featured": false,
@@ -8241,7 +8326,7 @@
       "status": "published",
       "wilayah": "us",
       "publishAt": "",
-      "updatedAt": "2026-12-06T01:21:50.718Z",
+      "updatedAt": "2026-12-06T03:42:18.956Z",
       "updatedBy": "Redaksi EVKita"
     },
     {
@@ -8368,17 +8453,17 @@
       "title": "Exclusive Brazil-made BYD Mako pickup truck to launch in Q1 2027",
       "source": "CarNewsChina",
       "url": "https://carnewschina.com/2026/12/05/exclusive-brazil-made-byd-mako-pickup-truck-to-launch-in-q1-2027/",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "image": "https://carnewschina.com/wp-content/uploads/2026/12/byd_mako_brazil-1500x844.jpg",
       "video": "",
-      "excerpt": "The Brazil-made BYD Mako plug-in hybrid pickup truck will make its debut in Q1 2027 to fight for market share with Fiat Toro and other models. The post Exclusive Brazil-made BYD Mako pickup truck to l",
+      "excerpt": "BYD Mako, pikap plug-in hybrid berbasis Song Plus DM-i, hanya diproduksi di pabrik Camaçari, Brasil, dan meluncur pada kuartal pertama 2027.",
       "featured": false,
       "autoFeatured": false,
       "status": "published",
       "wilayah": "cn",
       "publishAt": "",
-      "updatedAt": "2026-12-05T14:07:22.682Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-06T03:41:01.995Z",
+      "updatedBy": "Redaksi EVKita"
     },
     {
       "id": "chery-unveils-arrizo-9-official-photos-showing-5-meter-audi-a7-inspired-fastback",
@@ -8738,40 +8823,6 @@
       "updatedBy": ""
     },
     {
-      "id": "tesla-batalkan-proyek-chip-ai4-5-karena-keterbatasan-bandwidth",
-      "title": "Tesla Batalkan Proyek Chip AI4.5 karena Keterbatasan Bandwidth",
-      "source": "Sindonews",
-      "url": "https://otomotif.sindonews.com/read/1779741/183/tesla-batalkan-proyek-chip-ai45-karena-keterbatasan-bandwidth-1796389945",
-      "date": "2026-12-04",
-      "image": "https://pict.sindonews.com/dyn/850/pena/news/2026/12/04/183/1779741/tesla-batalkan-proyek-chip-ai45-karena-keterbatasan-bandwidth-vtd.jpg",
-      "video": "",
-      "excerpt": "Produsen mobil listrik Tesla telah memutuskan untuk membatalkan rencananya mengembangkan chip AI4.5 untuk mobil setelah mengalami masalah bandwidth memori selama pengujian",
-      "featured": false,
-      "autoFeatured": false,
-      "status": "published",
-      "wilayah": "id",
-      "publishAt": "",
-      "updatedAt": "2026-12-04T15:02:02.572Z",
-      "updatedBy": ""
-    },
-    {
-      "id": "dari-uji-kendara-hingga-rasa-percaya-mengenal-lebih-dekat-mobil-listrik-vinfast",
-      "title": "Dari Uji Kendara hingga Rasa Percaya, Mengenal Lebih Dekat Mobil Listrik VinFast",
-      "source": "Sindonews",
-      "url": "https://otomotif.sindonews.com/read/1779533/120/dari-uji-kendara-hingga-rasa-percaya-mengenal-lebih-dekat-mobil-listrik-vinfast-1796361154",
-      "date": "2026-12-04",
-      "image": "https://pict.sindonews.com/dyn/850/pena/news/2026/12/04/120/1779533/dari-uji-kendara-hingga-rasa-percaya-mengenal-lebih-dekat-mobil-listrik-vinfast-mla.jpeg",
-      "video": "",
-      "excerpt": "Menjelang siang, antrean di area uji kendaraan VinFast di ICE BSD City tampak mengular hingga ke tepi lorong.",
-      "featured": false,
-      "autoFeatured": false,
-      "status": "published",
-      "wilayah": "id",
-      "publishAt": "",
-      "updatedAt": "2026-12-04T15:02:02.572Z",
-      "updatedBy": ""
-    },
-    {
       "id": "five-electric-sedans-went-head-to-head-on-range-the-bmw-i3-won-easily",
       "title": "Five Electric Sedans Went Head-To-Head On Range. The BMW i3 Won Easily",
       "source": "InsideEVs",
@@ -8786,6 +8837,125 @@
       "wilayah": "us",
       "publishAt": "",
       "updatedAt": "2026-12-04T15:02:02.617Z",
+      "updatedBy": ""
+    },
+    {
+      "id": "samsung-sdi-ships-its-first-us-made-lfp-batteries-from-its-stellantis-plant",
+      "title": "Samsung SDI ships its first US-made LFP batteries from its Stellantis plant",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/04/samsung-sdi-ships-its-first-us-made-lfp-batteries-from-its-stellantis-plant/",
+      "date": "2026-12-04",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Samsung-SDI-LFP-battery.jpg?quality=82&#038;strip=all&#038;w=1200",
+      "video": "",
+      "excerpt": "Samsung SDI has shipped its first battery energy storage systems (BESS) using lithium iron phosphate (LFP) cells made in Indiana. They’re coming out of the Kokomo factory that Samsung SDI and Stellant",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "",
+      "updatedAt": "2026-12-06T03:35:54.316Z",
+      "updatedBy": ""
+    },
+    {
+      "id": "catl-signs-10-gwh-energy-storage-deal-to-expand-in-fast-growing-european-market",
+      "title": "CATL signs 10-GWh energy storage deal to expand in fast-growing European market",
+      "source": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/04/catl-10-gwh-energy-storage-deal-dutch-return/",
+      "date": "2026-12-04",
+      "image": "https://cnevpost.com/wp-content/uploads/2026/12/2026120411554576.jpg",
+      "video": "",
+      "excerpt": "European lithium-ion energy storage battery shipments rose 74% year-on-year in the first half of this year, while CATL led the global market with a 27.1% share. For details, please visit CnEVPost (cne",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "",
+      "updatedAt": "2026-12-06T03:35:55.494Z",
+      "updatedBy": ""
+    },
+    {
+      "id": "byd-s-brazil-plant-surpasses-10-000-employees-with-cumulative-nev-production-reaching-160-000-units",
+      "title": "BYD's Brazil plant surpasses 10,000 employees, with cumulative NEV production reaching 160,000 units",
+      "source": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/04/byd-brazil-plant-10000-employees-cumulative-production-160000/",
+      "date": "2026-12-04",
+      "image": "https://cnevpost.com/wp-content/uploads/2026/12/2026120410533498.jpg",
+      "video": "",
+      "excerpt": "BYD is expanding its Brazil plant, with annual production capacity set to increase to 300,000 units in the second phase and potentially reach 600,000 units in the third phase. For details, please visi",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "",
+      "updatedAt": "2026-12-06T03:35:55.494Z",
+      "updatedBy": ""
+    },
+    {
+      "id": "tesla-updates-driver-assistance-options-on-china-website-signaling-imminent-fsd-roll-out",
+      "title": "Tesla updates driver assistance options on China website, signaling imminent FSD roll-out",
+      "source": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/04/tesla-updates-driver-assistance-options-china-imminent-fsd-roll-out/",
+      "date": "2026-12-04",
+      "image": "https://cnevpost.com/wp-content/uploads/2026/12/2026120410173961.jpg",
+      "video": "",
+      "excerpt": "Tesla has removed the EAP package purchase option from its China website and specified for the first time an estimated timeframe for FSD activation preparations. For details, please visit CnEVPost (cn",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "",
+      "updatedAt": "2026-12-06T03:35:55.494Z",
+      "updatedBy": ""
+    },
+    {
+      "id": "byd-s-sodium-ion-energy-storage-system-passes-fire-test-as-china-accelerates-adoption",
+      "title": "BYD's sodium-ion energy storage system passes fire test as China accelerates adoption",
+      "source": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/04/byd-sodium-ion-energy-storage-fire-test/",
+      "date": "2026-12-04",
+      "image": "https://cnevpost.com/wp-content/uploads/2026/12/2026120408314449.jpg",
+      "video": "",
+      "excerpt": "BYD said its sodium-ion battery energy storage system passed the UL 9540A-2026 large-scale fire test, making it the world's first. For details, please visit CnEVPost (cnev.co).",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "",
+      "updatedAt": "2026-12-06T03:35:55.494Z",
+      "updatedBy": ""
+    },
+    {
+      "id": "elon-musk-says-tesla-fsd-could-win-china-and-eu-wide-approval-this-month",
+      "title": "Elon Musk says Tesla FSD could win China and EU-wide approval this month",
+      "source": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/04/musk-tesla-fsd-could-win-china-eu-approval-dec/",
+      "date": "2026-12-04",
+      "image": "https://cnevpost.com/wp-content/uploads/2026/12/2026120402310418.jpg",
+      "video": "",
+      "excerpt": "Musk said at Tesla's 2026 annual shareholder meeting that he hopes to secure China and EU-wide approval for FSD this month, without giving further details. For details, please visit CnEVPost (cnev.co)",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "",
+      "updatedAt": "2026-12-06T03:35:55.494Z",
+      "updatedBy": ""
+    },
+    {
+      "id": "geely-galaxy-m8-will-launch-in-china-on-december-9-with-859-hp",
+      "title": "Geely Galaxy M8 will launch in China on December 9 with 859 hp",
+      "source": "CarNewsChina",
+      "url": "https://carnewschina.com/2026/12/04/geely-galaxy-m8-will-launch-in-china-on-december-9-with-859-hp/",
+      "date": "2026-12-04",
+      "image": "https://carnewschina.com/wp-content/uploads/2026/12/geely_galaxy_m8-1500x844.jpg",
+      "video": "",
+      "excerpt": "The Geely Galaxy M8 full-size 5.2-meter SUV with five seats and up to 859 hp will enter the Chinese domestic market on December 9. The post Geely Galaxy M8 will launch in China on December 9 with 859 ",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "",
+      "updatedAt": "2026-12-06T03:35:54.989Z",
       "updatedBy": ""
     },
     {
@@ -9178,57 +9348,6 @@
       "publishAt": "2026-11-27T00:00:00+07:00",
       "updatedAt": "2026-11-27T21:30:00+07:00",
       "updatedBy": "Redaksi"
-    },
-    {
-      "id": "port-of-oakland-charging-depot-300-tesla-semi",
-      "title": "Port of Oakland gets a new charging depot – and 300 Tesla Semis to go with it",
-      "source": "Electrek",
-      "url": "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/",
-      "date": "2026-12-06",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/watt_ev_MAIN.jpg?quality=82&strip=all&resize=1200,628",
-      "video": "",
-      "excerpt": "WattEV membuka depo pengisian truk listrik kedelapannya di Pelabuhan Oakland dengan kapasitas total 8,5 MW, sekaligus mengonfirmasi pesanan 300 Tesla Semi.",
-      "featured": false,
-      "autoFeatured": false,
-      "status": "published",
-      "wilayah": "us",
-      "publishAt": "",
-      "updatedAt": "2026-12-06T01:21:50.718Z",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
-      "id": "xinnengyuan-qiche-kuaichong-sheshi-jianguan",
-      "title": "新能源汽车快充设施大量上线 如何厘清权责盲区 实现闭环监管？",
-      "source": "新浪新闻",
-      "url": "https://k.sina.com.cn/article_2090512390_7c9ab00602003lol8.html",
-      "date": "2026-12-06",
-      "image": "https://n.sinaimg.cn/sinakd20261205s/107/w1024h683/20261205/47b4-4e18487e97f4b72dcf8c60f704bee88e.jpg",
-      "video": "",
-      "excerpt": "写字楼、商场地库大量上线新能源车快充，存在未备案、缺消防评估等问题。公安部数据显示，截至今年6月底全国新能源汽车保有量达4897万辆。",
-      "featured": false,
-      "autoFeatured": false,
-      "status": "published",
-      "wilayah": "cn",
-      "publishAt": "",
-      "updatedAt": "2026-12-06T01:21:50.718Z",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
-      "id": "tesla-robovan-cyberdiner-supercharger",
-      "title": "特斯拉Robovan造型移动餐车将入驻部分超级充电站，充电时可吃千兆汉堡",
-      "source": "搜狐网",
-      "url": "https://m.sohu.com/a/1110944091_114760",
-      "date": "2026-12-06",
-      "image": "https://q2.itc.cn/q_70/images03/20261206/53258a4754304e3dbc068dc5807c7a86.jpeg",
-      "video": "",
-      "excerpt": "特斯拉把 Robovan 造型的拖车改成移动餐车，计划进驻部分超级充电站。拖车本身大概率没有电池和电机，依靠 Cybertruck 供电。",
-      "featured": false,
-      "autoFeatured": false,
-      "status": "published",
-      "wilayah": "cn",
-      "publishAt": "",
-      "updatedAt": "2026-12-06T01:21:50.718Z",
-      "updatedBy": "Redaksi EVKita"
     }
   ],
   "komunitas": [
@@ -9906,6 +10025,58 @@
       "wilayah": "cn",
       "publishAt": "2026-12-06T08:00:00+07:00",
       "updatedAt": "2026-12-06T01:21:50.718Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-id-2026-12-06-koleksi",
+      "name": "KOLEKSI — Komunitas Mobil Elektrik Indonesia",
+      "source": "KOLEKSI",
+      "url": "https://koleksi.club/",
+      "note": "Komunitas mobil listrik Indonesia yang berdiri sejak 2021. Situsnya memuat berita, panduan pengisian daya, agenda touring, dan pendaftaran anggota.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-06T09:30:00+07:00",
+      "updatedAt": "2026-12-06T03:41:01.995Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-id-2026-12-06-darionerz",
+      "name": "Darionerz Indonesia",
+      "source": "Darionerz",
+      "url": "https://darionerz.id/",
+      "note": "Komunitas resmi pemilik Wuling Cortez Darion EV dan PHEV di seluruh Indonesia: kopdar, berbagi pengalaman pemakaian, dan informasi servis.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-06T09:40:00+07:00",
+      "updatedAt": "2026-12-06T03:41:01.995Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-us-2026-12-06-eva",
+      "name": "Electric Vehicle Association (EVA)",
+      "source": "Electric Vehicle Association",
+      "url": "https://www.myeva.org/",
+      "note": "Asosiasi pemilik kendaraan listrik di Amerika Serikat dengan chapter lokal, panduan insentif negara bagian, dan program advokasi kebijakan EV.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-06T09:50:00+07:00",
+      "updatedAt": "2026-12-06T03:41:01.995Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-cn-2026-12-06-autohome-club",
+      "name": "汽车之家论坛 (Autohome Club)",
+      "source": "汽车之家",
+      "url": "https://club.autohome.com.cn/",
+      "note": "Forum pemilik mobil terbesar di Tiongkok, dengan subforum merek dan model listrik. Tempat berbagi harga, pengalaman servis, dan masalah pemakaian harian.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-06T10:00:00+07:00",
+      "updatedAt": "2026-12-06T03:41:01.995Z",
       "updatedBy": "Redaksi EVKita"
     }
   ],
@@ -18620,6 +18791,254 @@
       "status": "published",
       "publishAt": "2026-12-06T08:20:00+07:00",
       "updatedAt": "2026-12-06T01:21:50.718Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-id-2026-12-06-pajak-mobil-listrik-2029",
+      "title": "Pajak Mobil Listrik Diusulkan Mulai 2029: Apa yang Sebaiknya Diputuskan Pembeli Sekarang",
+      "slug": "pajak-mobil-listrik-2029-dampak-pembeli",
+      "excerpt": "Usulan Pustral UGM: nol persen sampai 2028, lalu 25 persen dari tarif normal pada 2029 dan 50 persen pada 2030. Ini cara membaca dampaknya bagi pembeli.",
+      "body": "## Apa yang sebenarnya diusulkan\n\nPustral UGM mengusulkan agar pajak mobil listrik tetap nol persen sampai 2028, lalu naik menjadi 25 persen dari tarif normal pada 2029 dan 50 persen pada 2030. Untuk kendaraan roda dua, tarif nol persen diusulkan tetap berlaku.\n\nKalimat \"25 persen dari tarif normal\" sering dibaca keliru sebagai \"25 persen dari harga mobil\". Yang dimaksud adalah persentase dari tarif pajak yang berlaku untuk mobil biasa. Besarnya rupiah tetap bergantung pada dasar pengenaan pajak dan tarif yang ditetapkan daerah.\n\nSampai sekarang ini masih usulan, bukan aturan yang berlaku. Karena itu, keputusan pembelian sebaiknya tidak dibuat berdasarkan judul berita, melainkan berdasarkan peraturan yang sudah diteken.\n\n## Kenapa angka ini penting\n\nInsentif pajak adalah salah satu alasan harga mobil listrik di Indonesia bisa bersaing. Kalau insentif dicabut terlalu cepat, harga efektif naik, dan selisih biaya dengan mobil bensin melebar.\n\nSindonews mengutip perkiraan bahwa pencabutan insentif dapat menurunkan adopsi hingga 23 persen dan pada akhirnya membebani subsidi bahan bakar. Argumennya sederhana: setiap pembeli yang batal pindah ke listrik tetap membeli bensin, dan selisih subsidi itu harus ditanggung anggaran.\n\nSebaliknya, pemerintah daerah melihat pajak kendaraan sebagai sumber pendapatan. Di situlah ketegangannya: insentif jangka pendek versus penerimaan jangka panjang.\n\n## Yang belum dijelaskan\n\nTiga hal masih kabur dan menentukan besarnya dampak.\n\n**Dasar pengenaan.** Apakah pajak dihitung dari harga jual, nilai jual kendaraan, atau bobot? Untuk mobil listrik yang harganya turun cepat, dasar yang berbeda menghasilkan angka yang jauh berbeda.\n\n**Perlakuan kendaraan yang sudah terlanjur dibeli.** Pajak tahunan bisa berubah, tetapi pajak yang sudah dibayar tidak ditagih ulang. Pemilik lama tidak perlu panik, tetapi biaya kepemilikan tahunan bisa naik.\n\n**Keseragaman daerah.** Pajak kendaraan adalah kewenangan daerah. Tanpa pedoman nasional, pembeli di satu provinsi bisa membayar jauh lebih besar daripada pembeli di provinsi lain.\n\n## Skenario untuk pembeli\n\n**Kalau mobil dibutuhkan tahun ini.** Beli sekarang, tetapi jangan jadikan insentif sebagai alasan utama. Hitung biaya kepemilikan lima tahun: harga mobil, listrik atau bensin, servis, asuransi, dan nilai jual kembali. Kalau angkanya masuk akal tanpa insentif, keputusan itu tetap aman ketika aturan berubah.\n\n**Kalau bisa menunggu.** Menunggu sampai 2029 berarti menunggu tiga tahun. Dalam tiga tahun, model baru, harga baterai, dan jaringan pengisian akan berubah jauh lebih banyak daripada perubahan tarif pajak. Menunda pembelian untuk mengejar tarif yang belum pasti biasanya bukan keputusan yang menguntungkan.\n\n**Kalau membeli untuk dijual lagi.** Insentif memengaruhi harga bekas. Mobil yang dibeli dengan harga penuh tanpa insentif akan lebih sulit dijual ketika model baru bermunculan dengan harga lebih murah. Ini risiko yang jarang dihitung.\n\n## Yang perlu dipantau\n\nYang menentukan bukan pernyataan pejabat, melainkan tiga dokumen: peraturan daerah tentang pajak kendaraan, ketentuan insentif dari Kementerian Keuangan, dan aturan teknis tentang dasar pengenaan. Selama ketiganya belum terbit, angka 25 dan 50 persen tetap skenario.\n\nBagi pemilik kendaraan listrik saat ini, langkah paling berguna adalah menyimpan dokumen pembelian dan memahami cara pajak tahunannya dihitung. Kalau tarif berubah, yang berubah adalah angka, bukan kewajiban untuk membayar.\n\n## Kesimpulan\n\nUsulan pajak bertahap ini masuk akal sebagai sinyal bahwa insentif tidak akan berlangsung selamanya. Tetapi sinyal bukan aturan. Pembeli yang menghitung biaya kepemilikan dari angka nyata — bukan dari janji insentif — akan tetap tenang, apa pun keputusan pemerintah nanti.",
+      "author": "Redaksi EVKita",
+      "category": "Opini",
+      "tags": [
+        "pajak",
+        "insentif",
+        "Indonesia",
+        "kebijakan"
+      ],
+      "sources": [
+        {
+          "label": "CNN Indonesia — Pajak Mobil Listrik Diusulkan Berlaku Mulai 2029",
+          "url": "https://www.cnnindonesia.com/otomotif/20261204173740-603-1435118/pajak-mobil-listrik-diusulkan-berlaku-mulai-2029"
+        },
+        {
+          "label": "Sindonews — Pajak mobil listrik bisa tambah subsidi BBM",
+          "url": "https://otomotif.sindonews.com/read/1779921/120/gali-lubang-tutup-lubang-pajak-mobil-listrik-bisa-tambah-subsidi-bbm-1796447523"
+        },
+        {
+          "label": "Foto: Hyundai Ioniq 5 1X7A7085.jpg / Wikimedia Commons (CC BY-SA 4.0) — Alexander-93",
+          "url": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_5_1X7A7085.jpg"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/id-pajak-mobil-listrik-2029.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-06",
+      "status": "published",
+      "publishAt": "2026-12-06T09:35:00+07:00",
+      "updatedAt": "2026-12-06T03:41:01.995Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-id-2026-12-06-wuling-binguo-chevrolet-joy",
+      "title": "Wuling Binguo S Menjadi Chevrolet Joy EV di Brasil: Apa Artinya bagi Pembeli di Indonesia",
+      "slug": "wuling-binguo-s-chevrolet-joy-ev-brasil",
+      "excerpt": "Hatchback yang dikembangkan SGMW itu berganti logo menjadi Chevrolet Joy EV dan akan dirakit di Ceará mulai 2027. Ini yang perlu dipahami pembeli di Indonesia.",
+      "body": "## Apa yang terjadi\n\nWuling Binguo S akan dipasarkan di Amerika Selatan sebagai Chevrolet Joy EV. Mobil ini dikembangkan bersama SAIC-GM-Wuling (SGMW), dan Chevrolet tidak hanya menjualnya dengan logo baru — kendaraan ini direncanakan dirakit secara lokal di Ceará, Brasil, dengan jadwal peluncuran pada 2027.\n\nBinguo S adalah hatchback kompak berukuran panjang 4.256 mm, lebar 1.785 mm, dan tinggi 1.600 mm. Kabinnya dilengkapi panel instrumen digital 8,88 inci dan layar sentuh 12,8 inci. Bagasinya mencapai 1.450 liter saat kursi baris kedua dilipat.\n\nIni bukan pertama kalinya General Motors memakai model SGMW. Chevrolet Spark EUV sebelumnya juga berbasis Baojun Yep Plus.\n\n## Kenapa pabrikan mengganti logo\n\nRebadging bukan sekadar menempel logo. Pabrikan memakainya untuk tiga alasan yang saling terkait.\n\n**Biaya pengembangan.** Mengembangkan platform baru dari nol memakan miliaran dolar. Memakai platform yang sudah terbukti lebih murah dan lebih cepat.\n\n**Kedekatan pasar.** Chevrolet sudah punya jaringan penjualan dan servis di Amerika Selatan. Membawa model yang sudah ada ke jaringan itu jauh lebih efisien daripada memperkenalkan merek baru.\n\n**Produksi lokal.** Merakit di Brasil menghindari bea masuk kendaraan utuh dan membuka akses ke insentif industri lokal. Pabrik Camaçari milik BYD, misalnya, menunjukkan bagaimana produsen China membangun kapasitas di Amerika Selatan.\n\n## Apa artinya bagi pembeli di Indonesia\n\nPertama, **jangan menganggap mobil yang sama otomatis punya kualitas yang sama**. Setiap pasar punya standar homologasi, iklim, dan kualitas bahan bakar yang berbeda. Mobil yang lolos uji di Brasil belum tentu dirakit dengan spesifikasi yang sama untuk Indonesia.\n\nKedua, **kesamaan platform membantu suku cadang**. Kalau Binguo S, Binguo EV, dan Joy EV berbagi komponen, ketersediaan part di masa depan bisa lebih baik. Tetapi itu hanya berlaku kalau pabrikan memang mendukung pasokan part untuk masing-masing pasar.\n\nKetiga, **nilai jual kembali lebih ditentukan oleh jaringan servis daripada logo**. Pembeli bekas akan bertanya: di mana bengkelnya, berapa harga baterainya, dan apakah perangkat lunaknya masih diperbarui. Rebadging tidak menjawab satu pun dari pertanyaan itu.\n\n## Pelajaran tentang merek dan teknik\n\nDi industri otomotif, satu mobil bisa muncul dengan tiga nama di tiga benua. Itu normal dan bukan tanda kualitas rendah. Yang menentukan pengalaman pemilik adalah spesifikasi yang dipilih untuk pasar setempat: kapasitas baterai, daya pengisian, fitur keselamatan, dan dukungan purna jual.\n\nKarena itu, saat membaca berita seperti ini, pertanyaan yang berguna bukan \"merek apa yang menempel\", melainkan \"spesifikasi apa yang dibawa ke pasar saya, dan siapa yang bertanggung jawab atas servisnya\".\n\n## Kesimpulan\n\nChevrolet Joy EV menunjukkan bahwa platform mobil listrik yang dikembangkan di Tiongkok kini menjadi bahan baku global. Bagi pembeli Indonesia, berita ini lebih berguna sebagai pengingat: nilai sebuah mobil listrik tidak ditentukan oleh asal platformnya, melainkan oleh spesifikasi lokal, garansi, dan jaringan servis yang benar-benar tersedia.",
+      "author": "Redaksi EVKita",
+      "category": "Berita",
+      "tags": [
+        "Wuling",
+        "Chevrolet",
+        "Brasil",
+        "rebadging"
+      ],
+      "sources": [
+        {
+          "label": "Liputan6 — Wuling Binguo S Jadi Chevrolet Joy EV",
+          "url": "https://www.liputan6.com/otomotif/read/8348878/wuling-binguo-s-jadi-chevrolet-joy-ev-mobil-listrik-ini-siap-mengaspal-di-brasil"
+        },
+        {
+          "label": "CarNewsChina — Chevrolet Joy EV",
+          "url": "https://carnewschina.com/"
+        },
+        {
+          "label": "Foto: 2024 Wuling Binguo Front (Indonesia).jpg / Wikimedia Commons (CC0) — Mocarey15",
+          "url": "https://commons.wikimedia.org/wiki/File:2024_Wuling_Binguo_Front_(Indonesia).jpg"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/id-wuling-binguo-chevrolet-joy.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-06",
+      "status": "published",
+      "publishAt": "2026-12-06T09:50:00+07:00",
+      "updatedAt": "2026-12-06T03:41:01.995Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-us-2026-12-06-harga-ev-turun",
+      "title": "Harga Mobil Listrik di AS Turun Setelah Kredit Pajak Berakhir — IONIQ 5 Paling Dalam",
+      "slug": "harga-mobil-listrik-as-turun-2026",
+      "excerpt": "Kredit 7.500 dolar sudah hilang, tetapi sepuluh model listrik justru lebih murah daripada setahun lalu. IONIQ 5 memimpin dengan potongan 7.350 dolar.",
+      "body": "## Harga turun, bukan naik\n\nKetika kredit pajak federal Amerika Serikat sebesar 7.500 dolar berakhir pada 30 September 2025, perkiraan umum adalah harga mobil listrik akan terasa naik. Yang terjadi justru sebaliknya untuk sebagian model.\n\nLaporan Desember 2026 yang membandingkan harga MSRP September 2025 dengan November 2026 menemukan sepuluh model listrik yang harganya turun. Studi itu memeriksa 51 model yang masih dijual di kedua periode.\n\n## Sepuluh penurunan terbesar\n\n**Hyundai IONIQ 5** memimpin dengan penurunan 17,3 persen. Harga dasar IONIQ 5 SE RWD Standard Range turun dari 42.600 dolar menjadi 35.250 dolar — selisih 7.350 dolar, hampir menyamai kredit pajak yang hilang.\n\n**Honda Prologue** menyusul dengan 15,8 persen: dari 47.400 dolar menjadi 39.900 dolar, turun tepat 7.500 dolar. Model ini sudah dihentikan, tetapi stok dan dukungan purna jualnya masih berlanjut.\n\n**VinFast VF 8** turun 12,2 persen, dari 46.000 menjadi 40.400 dolar. Perlu dicatat, VF 8 sebenarnya tidak pernah memenuhi syarat kredit pajak federal, jadi penurunannya murni strategi harga.\n\n**Genesis GV60** turun 11,9 persen (52.525 menjadi 46.250 dolar), disusul **Kia EV6** dengan 11,7 persen (42.900 menjadi 37.900 dolar).\n\nLima sisanya: Genesis Electrified GV70 (-9,1 persen), Audi Q6 e-tron (-2 persen), Audi Q6 Sportback e-tron (-1,9 persen), Cadillac Optiq (-1,8 persen), dan Volvo EX40 (-0,3 persen).\n\n## Kenapa harga bisa turun\n\nAda tiga tekanan yang bekerja bersamaan.\n\n**Persediaan menumpuk.** Penjualan mobil listrik baru di Amerika turun tajam setelah kredit berakhir. Kuartal terbaru mencatat sekitar 263.000 unit, naik 6,1 persen dari kuartal sebelumnya, tetapi masih 39,5 persen di bawah rekor kuartal ketiga 2025. Dealer yang menumpuk stok memberi diskon.\n\n**Biaya baterai turun.** Harga sel LFP dan NMC terus menurun, sehingga pabrikan punya ruang untuk memotong harga tanpa merugi sebesar sebelumnya.\n\n**Persaingan model baru.** Setiap model baru yang masuk memaksa model lama menyesuaikan harga. IONIQ 5, misalnya, menghadapi tekanan dari model listrik murah dan dari versi facelift.\n\n## Yang tidak terlihat di angka MSRP\n\nPenurunan MSRP adalah berita baik, tetapi bukan seluruh cerita.\n\n**Harga transaksi bisa berbeda.** Diskon dealer, biaya pengiriman, pajak negara bagian, dan biaya administrasi membuat harga akhir berbeda dari MSRP. Di beberapa daerah, dealer justru menaikkan harga karena persediaan terbatas.\n\n**Sewa bisa lebih murah daripada beli.** Pabrikan sering menyalurkan insentif lewat sewa, bukan potongan harga langsung. Pembeli yang hanya melihat harga beli bisa melewatkan penawaran yang lebih baik.\n\n**Nilai sisa ikut turun.** Mobil yang harganya dipotong 7.000 dolar akan mengalami depresiasi lebih besar bagi pemilik pertama. Pembeli bekas diuntungkan, pemilik pertama tidak.\n\n## Pelajaran untuk pasar Indonesia\n\nDi Indonesia, insentif masih menjadi bagian dari harga. Pola Amerika menunjukkan bahwa ketika insentif berakhir, pabrikan tidak selalu menaikkan harga — mereka memilih menurunkan biaya produksi, mengurangi fitur, atau menyalurkan diskon lewat jalur lain.\n\nBagi pembeli, artinya sederhana: jangan menghitung harga mobil dari brosur saja. Tanyakan harga transaksi akhir, biaya pengiriman, dan nilai jual kembali setelah tiga tahun.\n\n## Kesimpulan\n\nBerakhirnya kredit pajak tidak membuat mobil listrik otomatis mahal. Ia memaksa pabrikan bersaing dengan harga yang sebenarnya. Bagi pembeli, itu kabar baik — asalkan mereka membandingkan harga akhir, bukan hanya angka pembuka di iklan.",
+      "author": "Redaksi EVKita",
+      "category": "Berita",
+      "tags": [
+        "Amerika Serikat",
+        "harga",
+        "IONIQ 5",
+        "pasar EV"
+      ],
+      "sources": [
+        {
+          "label": "Electrek — Top 10 EV price drops since the tax credit ended",
+          "url": "https://electrek.co/2026/12/04/top-10-ev-price-drops-since-tax-credit-ended-hyundai-ioniq-5-leads-7350-in-savings/"
+        },
+        {
+          "label": "Rerev — laporan harga EV Desember 2026",
+          "url": "https://www.rerev.com/"
+        },
+        {
+          "label": "Foto: 2024 Honda Prologue Elite AWD front view.png / Wikimedia Commons (CC BY 3.0) — Autosdeprimera",
+          "url": "https://commons.wikimedia.org/wiki/File:2024_Honda_Prologue_Elite_AWD_(United_States)_front_view.png"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/us-harga-ev-turun-2026.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-06",
+      "status": "published",
+      "publishAt": "2026-12-06T10:00:00+07:00",
+      "updatedAt": "2026-12-06T03:41:01.995Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-us-2026-12-06-pangsa-ev-global",
+      "title": "Pangsa EV Global 32 Persen: PHEV Mulai Ditinggalkan, Mobil Kecil Jadi Motor Pertumbuhan",
+      "slug": "pangsa-ev-global-32-persen-2026",
+      "excerpt": "Registrasi plug-in global Oktober 2026 mencapai 2,08 juta unit. BEV tumbuh 17 persen, PHEV turun 9 persen — dan mobil mungil mencetak rekor.",
+      "body": "## Angka utama\n\nLaporan awal Desember 2026 yang memakai data registrasi Oktober mencatat sekitar 2,08 juta kendaraan plug-in terjual di seluruh dunia. Jumlah itu naik 8 persen dibanding tahun sebelumnya dan hanya sedikit di bawah rekor Desember 2025 sebesar 2,17 juta unit.\n\nYang menarik bukan totalnya, melainkan komposisinya. Mobil listrik murni (BEV) tumbuh 17 persen menjadi 1,48 juta unit. Mobil plug-in hybrid (PHEV) turun 9 persen — bulan kesepuluh berturut-turut dalam zona negatif.\n\nHasilnya, pangsa BEV mencapai 23 persen dari pasar global, dan pangsa plug-in total 32 persen.\n\n## PHEV kehilangan alasan\n\nPHEV dulu dianggap jembatan: memberi rasa aman bagi pembeli yang takut kehabisan baterai, tanpa menuntut infrastruktur pengisian. Di banyak pasar, insentif membuat harganya kompetitif.\n\nDua hal mengubah itu. Pertama, jaringan pengisian cepat tumbuh cukup cepat di Tiongkok dan Eropa, sehingga kekhawatiran jarak berkurang. Kedua, biaya baterai turun, sehingga BEV murah tidak lagi harus mengorbankan jangkauan.\n\nPHEV juga punya kelemahan yang makin sulit disembunyikan: ia membawa dua sistem penggerak sekaligus. Beratnya lebih besar, perawatannya lebih rumit, dan pemilik yang malas mengisi daya akhirnya membakar bensin — persis yang ingin dihindari.\n\n## Mobil kecil mencetak rekor\n\nGeely Xingyuan mencatat 59.000 unit pada Oktober, naik ke posisi kedua global dan hanya 14.000 unit di belakang Tesla Model Y. Pasar ekspornya tumbuh: Brasil 1.500 unit, Thailand 1.400, Australia 1.400.\n\nBYD Song tetap di posisi ketiga dengan dorongan ekspor, termasuk 5.178 unit ke Brasil. BYD sebagai merek mencatat 440.000 unit, hasil terbaik sepanjang tahun. Geely mencatat rekor 153.000 unit.\n\nDi antara merek lain, Leapmotor terus mencetak rekor, Volkswagen mencapai 72.516 unit, dan Wuling 66.000 unit. Xiaomi, Xpeng, dan Chery juga mencatat hasil terbaik.\n\n## Kenapa mobil kecil menang\n\nTiga faktor menjelaskan gelombang mobil listrik mungil.\n\n**Harga masuk.** Di pasar berkembang, mobil listrik pertama harus terjangkau. Model kecil dengan baterai 30-40 kWh jauh lebih mudah dijual daripada SUV besar.\n\n**Pengisian di rumah.** Pengguna mobil kecil biasanya menempuh jarak pendek setiap hari dan mengisi daya di rumah. Mereka tidak terlalu bergantung pada jaringan cepat.\n\n**Kebijakan lokal.** Di Tiongkok, insentif dan aturan plat nomor mendorong kendaraan kecil. Di Eropa, aturan emisi dan parkir kota memberi tekanan yang sama.\n\n## Sinyal yang perlu dibaca hati-hati\n\nPangsa 32 persen adalah angka global, bukan angka setiap negara. Di Amerika Serikat, pangsa EV baru sekitar 8 persen setelah kredit pajak berakhir. Di Indonesia, angkanya jauh lebih kecil, tetapi pertumbuhannya stabil.\n\nAngka global juga menutupi perbedaan definisi. Sebagian negara menghitung plug-in hybrid sebagai EV; sebagian lain memisahkannya. Karena itu, angka 32 persen sebaiknya dibaca sebagai arah, bukan patokan yang bisa dibandingkan langsung dengan statistik lokal.\n\n## Apa artinya bagi pembeli\n\nDua hal. Pertama, pilihan mobil listrik murah akan terus bertambah, terutama dari merek Tiongkok. Kedua, PHEV akan semakin sering didiskon karena pabrikan mengurangi produksinya.\n\nBagi pembeli di Indonesia, gelombang mobil kecil ini relevan: model yang masuk ke pasar lokal biasanya berasal dari segmen yang sama. Yang perlu diperiksa tetap sama — kapasitas baterai nyata, kecepatan pengisian, jaringan servis, dan harga suku cadang.\n\n## Kesimpulan\n\nPasar EV global tidak lagi tumbuh karena satu segmen. BEV mengambil alih, PHEV mundur, dan mobil kecil menjadi mesin pertumbuhan. Bagi konsumen, itu berarti lebih banyak pilihan dengan harga yang lebih masuk akal — asalkan infrastruktur dan layanan purna jual ikut mengejar.",
+      "author": "Redaksi EVKita",
+      "category": "Berita",
+      "tags": [
+        "global",
+        "pangsa pasar",
+        "PHEV",
+        "Geely"
+      ],
+      "sources": [
+        {
+          "label": "CleanTechnica — Top Selling Electric Vehicles in the World",
+          "url": "https://cleantechnica.com/2026/12/05/top-selling-electric-vehicles-in-the-world-32-ev-share-in-november/"
+        },
+        {
+          "label": "Foto: Geely Xingyuan 001.jpg / Wikimedia Commons (CC0) — JustAnotherCarDesigner",
+          "url": "https://commons.wikimedia.org/wiki/File:Geely_Xingyuan_001.jpg"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/us-pangsa-ev-global-2026.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-06",
+      "status": "published",
+      "publishAt": "2026-12-06T10:10:00+07:00",
+      "updatedAt": "2026-12-06T03:41:01.995Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-cn-2026-12-06-audi-changchun",
+      "title": "Pabrik Listrik Audi di Changchun Berjalan di Bawah 10 Persen: Mahalnya Model PPE",
+      "slug": "audi-changchun-utilisasi-pabrik-listrik",
+      "excerpt": "Kapasitas 150.000 unit per tahun, produksi 2026 diperkirakan di bawah 10.000 unit. Pabrik Audi di Changchun menjadi cermin sulitnya merek mewah Eropa di pasar listrik Tiongkok.",
+      "body": "## Angka yang sulit disembunyikan\n\nPabrik Audi di Changchun dirancang untuk memproduksi 150.000 kendaraan listrik per tahun. Pada 2026, produksinya diperkirakan tidak sampai 10.000 unit. Artinya, tingkat utilisasi pabrik itu berada di bawah 10 persen.\n\nPabrik tersebut memproduksi model berbasis platform PPE (Premium Platform Electric), termasuk Q6L e-tron dan Q6L Sportback e-tron. Q6L e-tron diluncurkan pada Agustus 2025, dan harganya sempat disesuaikan untuk meningkatkan daya saing. Hasilnya tetap terbatas: penjualan grosir Januari–Oktober 2026 hanya 5.817 unit untuk Q6L e-tron dan 996 unit untuk versi Sportback.\n\n## Bukan hanya soal satu pabrik\n\nAngka produksi itu adalah gejala, bukan penyebab. Audi secara keseluruhan menghadapi tekanan di Tiongkok.\n\nKontribusi bisnis Tiongkok terhadap hasil keuangan Audi turun dari 279 juta euro pada paruh pertama 2025 menjadi 73 juta euro pada paruh pertama 2026 — turun 74 persen. Pengiriman di Tiongkok, termasuk Hong Kong, turun sekitar 19 persen menjadi 232.227 unit.\n\nPada Oktober dan November 2026, Audi melakukan penyesuaian tenaga kerja di beberapa departemen, termasuk riset dan pengembangan, penjualan, serta komunikasi. Menurut laporan industri, skema kompensasi yang ditawarkan adalah N+4.\n\n## Kenapa model PPE lambat diterima\n\nTiga hal menjelaskan kesenjangan antara investasi dan hasil.\n\n**Harga dan posisi merek.** Mobil listrik mewah Tiongkok menawarkan fitur yang jauh lebih lengkap pada harga yang lebih rendah. Audi harus mempertahankan margin merek mewah sekaligus bersaing dengan produk lokal yang bergerak lebih cepat.\n\n**Waktu ke pasar.** Platform PPE dikembangkan untuk beberapa merek dan pasar sekaligus. Keterlambatan di satu pasar memengaruhi jadwal di pasar lain.\n\n**Perangkat lunak dan pengalaman pengguna.** Pembeli mobil listrik Tiongkok menilai kualitas lewat layar, pembaruan OTA, dan bantuan mengemudi. Di sisi ini, merek Eropa masih mengejar.\n\n## Restrukturisasi saluran penjualan\n\nPada 26 Oktober 2026, Audi menandatangani perjanjian strategis dengan FAW dan SAIC. Struktur barunya: merek empat cincin (four rings) dikelola FAW Audi, sementara SAIC Audi fokus pada merek berhuruf AUDI untuk kendaraan energi baru.\n\nLangkah ini mengakui sesuatu yang sudah terlihat: dua mitra dengan dua strategi berbeda sulit dijalankan tanpa tumpang tindih. Dengan pemisahan itu, Audi berharap bisa mengalokasikan investasi dan perhatian lebih tepat.\n\nNamun restrukturisasi bukan obat instan. Pabrik tetap harus diisi, model tetap harus dijual, dan konsumen tetap harus diyakinkan bahwa merek itu layak dibeli.\n\n## Pelajaran bagi pasar lain\n\nKasus Audi di Tiongkok menunjukkan bahwa pabrik listrik yang modern tidak otomatis sukses. Utilisasi bergantung pada produk yang tepat, harga yang masuk akal, dan kecepatan pembaruan.\n\nBagi negara lain, termasuk Indonesia, pelajarannya berlapis. Investasi pabrik harus mengikuti permintaan, bukan mendahuluinya terlalu jauh. Kapasitas menganggur mahal: biaya tetap tetap berjalan sementara kendaraan tidak terjual.\n\nPelajaran kedua: kemitraan lokal bukan sekadar syarat regulasi. Mitra yang tepat menentukan kecepatan distribusi, pemahaman pasar, dan kualitas layanan purna jual.\n\n## Kesimpulan\n\nPabrik Changchun yang berjalan di bawah 10 persen adalah potret industri yang berubah lebih cepat daripada rencana korporat. Audi masih punya waktu dan sumber daya untuk membalikkan keadaan, tetapi ruang kesalahannya semakin sempit. Di pasar listrik, kapasitas pabrik bukan keunggulan — produk yang tepat yang menjadi keunggulan.",
+      "author": "Redaksi EVKita",
+      "category": "Berita",
+      "tags": [
+        "Audi",
+        "Tiongkok",
+        "pabrik",
+        "PPE"
+      ],
+      "sources": [
+        {
+          "label": "第一电动网 — 奥迪长春电车工厂产能利用率跌破10%",
+          "url": "https://www.d1ev.com/newsflash/318499"
+        },
+        {
+          "label": "heise online — Audi cuts annual targets: China business collapses",
+          "url": "https://www.heise.de/en/news/Audi-cuts-annual-targets-Sales-and-margin-decline-China-business-collapses-11378952.html"
+        },
+        {
+          "label": "Foto: Audi Q6 e-tron DSC 7043.jpg / Wikimedia Commons (CC BY-SA 4.0) — Alexander-93",
+          "url": "https://commons.wikimedia.org/wiki/File:Audi_Q6_e-tron_DSC_7043.jpg"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/cn-audi-changchun-utilisasi.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-06",
+      "status": "published",
+      "publishAt": "2026-12-06T10:20:00+07:00",
+      "updatedAt": "2026-12-06T03:41:01.995Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-cn-2026-12-06-byd-mako-brasil",
+      "title": "BYD Mako: Pikap PHEV Buatan Brasil yang Hanya Dijual di Amerika Selatan",
+      "slug": "byd-mako-pikap-brasil-2027",
+      "excerpt": "Berbasis Song Plus DM-i, Mako diproduksi hanya di Camaçari dan meluncur kuartal pertama 2027. Harganya diperkirakan menantang Fiat Toro.",
+      "body": "## Pikap yang lahir di Brasil\n\nBYD Mako adalah pikap plug-in hybrid yang akan diproduksi hanya di pabrik Camaçari, Bahia, Brasil. Peluncurannya dijadwalkan pada kuartal pertama 2027, dan menurut laporan CarNewsChina, model ini tidak akan dibuat di Tiongkok atau tempat lain.\n\nKeputusan itu menunjukkan sesuatu yang lebih besar daripada satu model: BYD sedang membangun rantai produksi regional, bukan sekadar mengekspor kendaraan jadi.\n\nPabrik Camaçari memiliki kapasitas 150.000 unit per tahun. Unit ke-160.000 baru saja keluar dari lini produksi, dan pabrik itu saat ini merakit empat model: Dolphin Mini, King DM-i, Song Pro, dan Atto 2. Mako akan menyusul, bersama produksi massal Dolphin GT.\n\n## Berbasis Song Plus DM-i\n\nMako memakai basis Song Plus DM-i, sebuah crossover urban. Dari situ ia mewarisi monokok, suspensi independen depan dan belakang, serta sebagian besar sistem penggerak.\n\nUkurannya melewati 4,8 meter dengan sumbu roda sekitar 2,9 meter. Bak belakang punya outlet 220 volt. Kabinnya dilengkapi panel instrumen LCD 12,3 inci, layar sentuh 12,8 inci, kursi dengan penyesuaian daya, dan kamera 360 derajat. Sistem bantuan mengemudi L2 diperkirakan ikut.\n\nSoal tenaga, BYD belum merinci. Perkiraan industri: mesin 1.5 liter turbo dengan motor listrik, total 166 kW atau 222 hp dan torsi 400 Nm, serta baterai LFP 26,6 kWh seperti pada Song Plus DM-i. Versi AWD yang lebih bertenaga juga disiapkan.\n\n## Harga dan lawan mainnya\n\nMako diperkirakan dibanderol 170.000–200.000 real Brasil, setara 29.815–35.075 dolar Amerika. Fiat Toro, pesaing utamanya, mulai dari 177.500 real.\n\nAngka itu menempatkan Mako di tengah pasar pikap menengah — segmen yang sangat sensitif terhadap harga dan biaya operasional. Di Brasil, pikap bukan kendaraan gaya hidup semata; ia dipakai untuk kerja, mengangkut barang, dan menempuh jalan yang tidak selalu mulus.\n\nKarena itu, kapasitas angkut 750 kilogram dan outlet 220 volt bukan detail kecil. Keduanya menjawab kebutuhan nyata pengguna pikap.\n\n## Kenapa hanya di Brasil\n\nTiga alasan masuk akal.\n\n**Pasar.** Brasil adalah pasar otomotif terbesar di Amerika Selatan, dan pikap menengah adalah salah satu segmen terbesar di sana.\n\n**Bea masuk.** Merakit di dalam negeri menghindari bea masuk kendaraan utuh dan memenuhi aturan kandungan lokal.\n\n**Kedekatan bahan baku.** Brasil punya industri logam dan plastik yang mendukung produksi kendaraan.\n\nYang belum jelas: apakah Mako akan diekspor ke pasar lain. Dengan kapasitas 150.000 unit per tahun dan empat model yang sudah dirakit, ruang untuk ekspor tetap ada. Australia disebut sebagai kandidat yang mungkin tertarik.\n\n## Apa artinya bagi pembeli di Asia\n\nBagi Indonesia, berita ini lebih relevan sebagai arah daripada sebagai produk. BYD sedang memindahkan sebagian produksi ke pasar tujuan, dan pola itu kemungkinan berulang di Asia Tenggara.\n\nKalau pola itu terjadi, dua hal bisa dinantikan: harga yang lebih kompetitif karena biaya logistik turun, dan ketersediaan suku cadang yang lebih baik karena produksi lebih dekat.\n\nTetapi ada juga risikonya. Model yang dirancang untuk satu pasar belum tentu cocok untuk pasar lain. Pikap besar dengan mesin turbo mungkin cocok untuk Brasil, tetapi belum tentu laku di Indonesia yang pajaknya berbeda dan jalanannya lebih sempit.\n\n## Kesimpulan\n\nBYD Mako menunjukkan bahwa produsen Tiongkok kini merancang kendaraan untuk pasar tertentu, bukan hanya menjual model global. Bagi konsumen, itu kabar baik: persaingan menjadi lebih tajam, dan pilihan menjadi lebih sesuai kebutuhan lokal. Bagi pabrikan lain, itu peringatan bahwa keunggulan biaya tidak lagi cukup — kedekatan dengan pasar menjadi senjata baru.",
+      "author": "Redaksi EVKita",
+      "category": "Berita",
+      "tags": [
+        "BYD",
+        "Brasil",
+        "pikap",
+        "PHEV"
+      ],
+      "sources": [
+        {
+          "label": "CarNewsChina — Brazil-made BYD Mako pickup to launch in Q1 2027",
+          "url": "https://carnewschina.com/2026/12/05/exclusive-brazil-made-byd-mako-pickup-truck-to-launch-in-q1-2027/"
+        },
+        {
+          "label": "BYD Brasil",
+          "url": "https://www.byd.com/br"
+        },
+        {
+          "label": "Foto: 2024 BYD Shark 6 DMO front view.png / Wikimedia Commons (CC BY 3.0) — iMoD Official",
+          "url": "https://commons.wikimedia.org/wiki/File:2024_BYD_Shark_6_DMO_front_view.png"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/cn-byd-mako-brasil.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-06",
+      "status": "published",
+      "publishAt": "2026-12-06T10:30:00+07:00",
+      "updatedAt": "2026-12-06T03:41:01.995Z",
       "updatedBy": "Redaksi EVKita"
     }
   ],
