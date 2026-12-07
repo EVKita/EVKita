@@ -1,5 +1,5 @@
 {
-  "revision": "mxcrtj4i-c78ad780",
+  "revision": "mxdwlg50-eb929da5",
   "site": {
     "brandText": "EVKita",
     "brandSuffix": ".com",
@@ -9382,6 +9382,108 @@
       "publishAt": "2026-11-27T00:00:00+07:00",
       "updatedAt": "2026-11-27T21:30:00+07:00",
       "updatedBy": "Redaksi"
+    },
+    {
+      "id": "curhat-pemilik-wuling-cloud-ev-irit-tapi-ada-catatan",
+      "title": "Curhat Pemilik Wuling Cloud EV: Irit Rp500 Ribu Sebulan, tetapi Ada Catatan",
+      "source": "Kompas.com",
+      "url": "https://otomotif.kompas.com/read/2026/12/07/080200315/curhat-pemilik-wuling-cloud-ev-irit-banget-tetapi-ada-catatannya",
+      "date": "2026-12-08",
+      "image": "/gambar/berita/berita-id-2026-12-08-wuling-cloud-ev.webp",
+      "video": "",
+      "excerpt": "Sulih Witanto menempuh sekitar 40 km per hari dengan Wuling Cloud EV. Tagihan token charging-nya hanya sekitar Rp500 ribu sebulan, jauh di bawah biaya bensin. Namun ia mencatat dua hal yang perlu diperbaiki pabrikan.",
+      "featured": true,
+      "autoFeatured": true,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-08T05:40:00+07:00",
+      "updatedAt": "2026-12-07T22:40:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "mobnas-serap-apbn-rp7-triliun-pangkas-subsidi-bbm",
+      "title": "Mobnas Serap APBN Rp7 Triliun, Pemerintah Klaim Pangkas Subsidi BBM Rp38 Triliun",
+      "source": "CNBC Indonesia",
+      "url": "https://www.cnbcindonesia.com/news/20261207165659-4-791762/produksi-mobnas-serap-apbn-rp7-t-tapi-akan-pangkas-subsidi-bbm-rp38-t",
+      "date": "2026-12-08",
+      "image": "/gambar/berita/berita-id-2026-12-08-mobnas-apbn.webp",
+      "video": "",
+      "excerpt": "Penyertaan modal negara untuk mobil nasional mencapai Rp7,3 triliun sampai 2027, ditambah dukungan Danantara Rp3,44 triliun. Pemerintah menghitung penghematan subsidi BBM Rp38,65 triliun hingga 2038, tetapi produksi massal baru dimulai di Subang pada 2028.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-08T05:45:00+07:00",
+      "updatedAt": "2026-12-07T22:45:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "bmw-i3-468-mil-epa-kalahkan-hampir-semua-ev",
+      "title": "BMW i3 Baru Tempuh 468 Mil EPA, Kalahkan Hampir Semua EV di AS",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/07/bmw-i3-beats-nearly-every-other-ev-with-468-miles-of-epa-range/",
+      "date": "2026-12-08",
+      "image": "/gambar/berita/berita-us-2026-12-08-bmw-i3-468-miles.webp",
+      "video": "",
+      "excerpt": "BMW i3 50 xDrive 2027 mencatat jarak tempuh EPA 468 mil dari baterai 108,7 kWh, dengan efisiensi 27 kWh per 100 mil. Angka itu hanya kalah dari Lucid Air Grand Touring dan Chevrolet Silverado EV di daftar EV terlaris AS.",
+      "featured": true,
+      "autoFeatured": true,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-08T05:50:00+07:00",
+      "updatedAt": "2026-12-07T22:50:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "studi-jerman-ev-kehilangan-separuh-nilai-tiga-tahun",
+      "title": "Studi Jerman: EV Kehilangan Separuh Nilai dalam Tiga Tahun, Pemilik Pertama Menanggung Paling Banyak",
+      "source": "InsideEVs",
+      "url": "https://insideevs.com/news/817993/ev-resale-data-study-germany/",
+      "date": "2026-12-08",
+      "image": "/gambar/berita/berita-us-2026-12-08-ev-depresiasi.webp",
+      "video": "",
+      "excerpt": "Data pasar Jerman menunjukkan EV seharga 50.000 euro tinggal bernilai sekitar 24.400 euro setelah tiga tahun dan 15.400 euro setelah enam tahun. Pemilik pertama menanggung depresiasi sekitar 710 euro per bulan, sementara pemilik kedua hanya sekitar 250 euro.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-08T05:52:00+07:00",
+      "updatedAt": "2026-12-07T22:52:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "tesla-giga-shanghai-5-juta-kendaraan",
+      "title": "Tesla Giga Shanghai Cetak 5 Juta Kendaraan, 1 Juta dalam 12 Bulan Terakhir",
+      "source": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/07/tesla-giga-shanghai-rolls-off-5-millionth-vehicle/",
+      "date": "2026-12-08",
+      "image": "/gambar/berita/berita-cn-2026-12-08-tesla-shanghai-5-juta.webp",
+      "video": "",
+      "excerpt": "Pabrik Tesla di Shanghai mencatat kendaraan ke-5 juta. Satu juta unit terakhir hanya butuh 12 bulan, dengan penjualan grosir Januari–November 896.618 unit dan ekspor yang naik 101,28 persen.",
+      "featured": true,
+      "autoFeatured": true,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-08T05:54:00+07:00",
+      "updatedAt": "2026-12-07T22:54:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "guangzhou-auto-show-2026-tutup-856-ribu-pengunjung",
+      "title": "Guangzhou Auto Show 2026 Tutup dengan 856 Ribu Pengunjung, 63,9 Persen Kendaraan Listrik",
+      "source": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/07/2026-guangzhou-auto-show-wraps-up-next-nov-19-28-2027/",
+      "date": "2026-12-08",
+      "image": "/gambar/berita/berita-cn-2026-12-08-guangzhou-show.webp",
+      "video": "",
+      "excerpt": "Pameran mobil Guangzhou 2026 menerima 856 ribu kunjungan dan memajang 1.106 kendaraan, 707 di antaranya NEV. Pangsa NEV nasional mencapai 54,8 persen sepanjang Januari–Oktober dan 64,3 persen pada Oktober.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-08T05:56:00+07:00",
+      "updatedAt": "2026-12-07T22:56:00.000Z",
+      "updatedBy": "Redaksi EVKita"
     }
   ],
   "komunitas": [
@@ -10137,6 +10239,84 @@
       "wilayah": "us",
       "publishAt": "2026-12-06T09:50:00+07:00",
       "updatedAt": "2026-12-06T03:41:01.995Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-id-2026-12-08-periklindo",
+      "name": "Periklindo — Perkumpulan Industri Kendaraan Listrik Indonesia",
+      "source": "Periklindo",
+      "url": "https://periklindo.com/",
+      "note": "Asosiasi industri kendaraan listrik Indonesia. Situsnya memuat kabar industri, informasi pameran PEVS, panduan keselamatan, dan jalur keanggotaan bagi pelaku usaha maupun pemerhati EV.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-08T05:58:00+07:00",
+      "updatedAt": "2026-12-07T22:58:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-id-2026-12-08-aismoli",
+      "name": "AISMOLI — Asosiasi Industri Sepeda Motor Listrik Indonesia",
+      "source": "AISMOLI",
+      "url": "https://aismoli.or.id/",
+      "note": "Wadah produsen sepeda motor listrik Indonesia. Berguna untuk memantau data industri, arah regulasi, dan standar produk sebelum membeli motor listrik atau membuka usaha terkait.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-08T06:00:00+07:00",
+      "updatedAt": "2026-12-07T23:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-us-2026-12-08-vwidtalk",
+      "name": "VWIDTalk — Volkswagen ID.4 Forum",
+      "source": "VWIDTalk",
+      "url": "https://www.vwidtalk.com/",
+      "note": "Forum pemilik dan calon pembeli Volkswagen ID.4. Isinya pengalaman pengisian, masalah perangkat lunak, aksesori, dan diskusi biaya kepemilikan yang jarang dibahas di brosur.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-08T06:02:00+07:00",
+      "updatedAt": "2026-12-07T23:02:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-us-2026-12-08-ex30forum",
+      "name": "EX30 Forum — Volvo EX30 Owners",
+      "source": "EX30 Forum",
+      "url": "https://www.ex30forum.com/",
+      "note": "Komunitas pemilik Volvo EX30 di Amerika Utara dan Eropa. Banyak utas tentang pengisian di rumah, perilaku baterai saat dingin, serta pengalaman klaim garansi.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-08T06:04:00+07:00",
+      "updatedAt": "2026-12-07T23:04:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-cn-2026-12-08-gac-aion",
+      "name": "广汽埃安 AION 官方社区",
+      "source": "GAC AION",
+      "url": "https://www.gac-aion.com/en",
+      "note": "Kanal resmi GAC AION untuk pemilik dan calon pembeli. Menyediakan kabar produk, panduan pengisian, lokasi layanan, dan informasi garansi dalam bahasa Inggris maupun Mandarin.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-08T06:06:00+07:00",
+      "updatedAt": "2026-12-07T23:06:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-cn-2026-12-08-voyah",
+      "name": "岚图 VOYAH 官方社区",
+      "source": "VOYAH",
+      "url": "https://www.voyah.com.cn/",
+      "note": "Situs resmi dan komunitas pemilik VOYAH. Memuat berita model, pusat layanan, panduan pengisian, serta informasi program tukar tambah yang relevan bagi pemilik mobil listrik premium.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-08T06:08:00+07:00",
+      "updatedAt": "2026-12-07T23:08:00.000Z",
       "updatedBy": "Redaksi EVKita"
     }
   ],
@@ -18923,6 +19103,271 @@
       "status": "published",
       "publishAt": "2026-12-06T10:30:00+07:00",
       "updatedAt": "2026-12-06T03:41:01.995Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-id-2026-12-08-servis-motor-listrik-1000-km",
+      "title": "Servis Pertama Motor Listrik di 1.000 Km: Apa yang Diperiksa dan Berapa Biayanya",
+      "slug": "servis-pertama-motor-listrik-1000-km",
+      "excerpt": "Servis pertama motor listrik bukan sekadar ganti oli—karena tidak ada oli. Ini daftar pemeriksaan yang benar, kisaran biayanya, dan tanda bengkel yang paham kendaraan listrik.",
+      "body": "## Ringkasan\n\nMotor listrik tidak punya oli mesin, filter udara, atau busi yang harus diganti. Karena itu banyak pemilik baru mengira servis pertama tidak perlu. Padahal 1.000 km pertama adalah momen paling penting untuk memastikan seluruh komponen mekanis dan kelistrikan duduk di tempatnya setelah dipakai harian.\n\nServis pertama umumnya berfokus pada pemeriksaan, bukan penggantian. Jasa servisnya sering gratis di bengkel resmi, dan biaya yang keluar biasanya hanya untuk part yang memang aus atau rusak.\n\n## Kenapa 1.000 km jadi patokan\n\nSelama 1.000 km pertama, baut dan pengikat mengalami getaran berulang, ban menjalani masa pemakaian awal, dan rem mulai menyesuaikan diri dengan cakram. Beberapa merek meminta pemeriksaan lebih awal, sekitar 500 km, terutama untuk motor yang sering dipakai di jalan bergelombang.\n\nPatokan ini juga membantu pemilik mendeteksi masalah sejak kecil. Keluhan seperti bunyi halus dari roda belakang atau setang yang terasa bergetar jauh lebih murah diperbaiki sebelum menjadi kerusakan besar.\n\n## Apa saja yang diperiksa\n\n### 1. Baut dan pengikat\n\nTeknisi memeriksa torsi baut roda, lengan ayun, setang, dan dudukan motor listrik. Getaran kendaraan listrik berbeda dari motor bensin karena tidak ada getaran mesin, tetapi torsi instan dari motor justru membebani pengikat.\n\n### 2. Rem\n\nKampas rem diperiksa ketebalannya, tuas dan kabel dibersihkan, serta cairan rem dicek bila memakai sistem hidraulis. Rem regeneratif membuat kampas bertahan lebih lama, tetapi rem mekanis tetap harus bekerja saat baterai penuh atau saat pengereman mendadak.\n\n### 3. Ban dan tekanan angin\n\nTekanan angin disesuaikan dengan rekomendasi pabrikan. Ban motor listrik sering lebih cepat aus di bagian tengah karena bobot baterai dan torsi awal yang besar. Teknisi juga memeriksa keausan tidak rata dan kemungkinan benjolan pada dinding ban.\n\n### 4. Belt, rantai, dan bearing\n\nMotor listrik dengan penggerak belt perlu dicek ketegangannya. Yang memakai rantai perlu dibersihkan dan dilumasi. Bearing roda diperiksa dari suara dan permainan saat roda diputar.\n\n### 5. Konektor, kabel, dan charger\n\nIni bagian yang paling sering terlewat. Teknisi memeriksa konektor pengisian dari kotoran, karat, atau tanda panas berlebih. Kabel charger dan adaptor juga diperiksa; kabel yang tertekuk atau konektor yang longgar bisa membuat pengisian tidak stabil.\n\n### 6. Baterai dan BMS\n\nBaterai tidak dibongkar, tetapi sistem manajemen baterai dibaca lewat diagnostik. Teknisi melihat tegangan tiap sel, suhu, dan riwayat kesalahan. Pada motor dengan aplikasi, laporan ini bisa diminta sebagai bukti kondisi baterai.\n\n### 7. Perangkat lunak dan pembaruan\n\nBeberapa merek merilis pembaruan firmware yang memperbaiki pembacaan sisa daya atau perilaku pengisian. Servis pertama adalah kesempatan memasangnya di bengkel resmi.\n\n## Berapa biayanya\n\nUntuk motor yang masih bergaransi, biaya jasa servis pertama biasanya Rp0. Pemilik hanya membayar part jika ada yang diganti, misalnya kampas rem atau ban yang rusak karena pemakaian.\n\nDi bengkel umum, pemeriksaan menyeluruh umumnya dipatok pada kisaran Rp50 ribu sampai Rp150 ribu, di luar part. Harga ini berbeda antarkota dan antarbengkel, jadi mintalah rincian sebelum pekerjaan dimulai.\n\nYang perlu diwaspadai adalah bengkel yang menawarkan penggantian part tanpa menjelaskan hasil pemeriksaannya. Servis pertama seharusnya lebih banyak mengukur dan mencatat daripada mengganti.\n\n## Tanda bengkel yang paham motor listrik\n\n- Memiliki alat diagnostik untuk membaca BMS, bukan hanya multimeter.\n- Menanyakan riwayat pengisian dan kebiasaan pemakaian sebelum menyimpulkan.\n- Tidak menyarankan penggantian pak baterai hanya karena jarak tempuh menurun sedikit.\n- Menjelaskan tingkat tegangan dan suhu sel dengan angka, bukan perkiraan.\n- Menyimpan catatan servis yang bisa ditunjukkan saat klaim garansi.\n\n## Checklist sebelum datang\n\n1. Catat keluhan spesifik: bunyi, getaran, atau perubahan jarak tempuh.\n2. Bawa buku servis atau bukti pembelian.\n3. Isi daya sekitar 50–80 persen, jangan penuh, agar pengujian pengisian lebih aman.\n4. Foto kondisi motor sebelum diserahkan.\n5. Tanyakan estimasi biaya dan waktu pengerjaan.\n\n## Yang tidak perlu\n\nServis pertama tidak memerlukan penggantian oli, penyemprotan cairan pembersih ke dalam pak baterai, atau penambahan aditif apa pun. Baterai lithium tidak dirawat dengan cara seperti itu. Tawaran semacam ini sebaiknya ditolak.\n\n## Kesimpulan\n\nServis pertama motor listrik adalah pemeriksaan menyeluruh yang murah, bahkan sering gratis. Manfaatkan momen 1.000 km untuk memastikan baut, rem, ban, konektor, dan BMS dalam kondisi baik. Catatan servis yang rapi akan memudahkan klaim garansi dan menjaga nilai jual motor di kemudian hari.",
+      "author": "Redaksi EVKita",
+      "category": "Perawatan",
+      "tags": [
+        "servis motor listrik",
+        "motor listrik",
+        "perawatan",
+        "1000 km"
+      ],
+      "sources": [
+        {
+          "label": "AISMOLI — Asosiasi Industri Sepeda Motor Listrik Indonesia",
+          "url": "https://aismoli.or.id/"
+        },
+        {
+          "label": "Gesits Motor Nusantara",
+          "url": "https://www.gesitsmotors.com/"
+        },
+        {
+          "label": "Polytron — Kendaraan Listrik",
+          "url": "https://polytron.co.id/"
+        },
+        {
+          "label": "Foto: Mechanic working on a motorcycle / Wikimedia Commons (CC BY-SA 4.0) — PattayaPatrol",
+          "url": "https://commons.wikimedia.org/wiki/File:DFC_4703_A_mechanic_works_on_a_motorcycle_engine_on_the_workshop_floor_focused_on_repairing_the_bike_amid_tools_and_parts.jpg"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/id-servis-motor-listrik-1000-km.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-08",
+      "status": "published",
+      "publishAt": "2026-12-08T06:10:00+07:00",
+      "updatedAt": "2026-12-07T23:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-id-2026-12-08-pajak-stnk-motor-listrik",
+      "title": "Pajak dan STNK Motor Listrik 2026: Apa yang Ditagih, Kapan, dan Cara Mengurusnya",
+      "slug": "pajak-stnk-motor-listrik-2026",
+      "excerpt": "Motor listrik bebas PPnBM dan banyak daerah membebaskan PKB, tetapi bukan berarti nol biaya. Ini rincian yang tetap ditagih, jadwal perpanjangan, dan cara mengurusnya tanpa calo.",
+      "body": "## Ringkasan\n\nMotor listrik di Indonesia mendapat sederet insentif pajak: PPnBM nol persen, dan banyak daerah menetapkan tarif pajak kendaraan bermotor (PKB) nol persen untuk kendaraan listrik berbasis baterai. Namun pemilik tetap menerima tagihan tahunan. Yang ditagih bukan pajak kendaraannya, melainkan biaya administrasi STNK, sumbangan wajib dana kecelakaan lalu lintas (SWDKLLJ), dan kadang retribusi daerah.\n\nMemahami rinciannya membantu pemilik menghindari dua kesalahan umum: mengira tidak perlu memperpanjang STNK sama sekali, atau membayar jauh lebih mahal karena menggunakan jasa perantara yang tidak perlu.\n\n## Apa yang dimaksud dengan pajak motor listrik\n\nAda beberapa pungutan berbeda yang sering disebut orang sebagai \"pajak motor\":\n\n- **PPnBM** dibayar sekali saat pembelian, sudah termasuk dalam harga kendaraan. Untuk kendaraan listrik berbasis baterai, tarifnya nol persen.\n- **BBNKB** adalah bea balik nama kendaraan bermotor saat kepemilikan berpindah. Banyak daerah membebaskan BBNKB untuk kendaraan listrik.\n- **PKB** adalah pajak tahunan yang dipungut pemerintah daerah. Tarifnya ditetapkan per daerah; untuk kendaraan listrik, sejumlah daerah menerapkan nol persen.\n- **SWDKLLJ** bukan pajak, melainkan sumbangan wajib untuk asuransi kecelakaan lalu lintas. Besarannya ditetapkan pemerintah dan tetap berlaku meskipun PKB nol.\n- **Biaya administrasi STNK** adalah biaya pengurusan dokumen, termasuk blanko dan pengesahan.\n\nKarena kewenangan PKB dan BBNKB ada di pemerintah daerah, aturan bisa berbeda antara satu provinsi dan provinsi lain. Angka di artikel ini adalah gambaran umum; pastikan ke Samsat setempat.\n\n## Yang tetap dibayar\n\nMeskipun PKB nol, pemilik motor listrik biasanya tetap membayar:\n\n1. Biaya administrasi perpanjangan STNK tahunan.\n2. SWDKLLJ untuk motor.\n3. Biaya pengesahan atau retribusi tambahan bila daerah memungutnya.\n\nUntuk motor, biaya administrasi STNK umumnya berada di kisaran puluhan ribu rupiah dan SWDKLLJ sekitar Rp35 ribu. Total tagihan tahunan sering masih di bawah Rp100 ribu, jauh lebih ringan daripada motor bensin dengan PKB normal.\n\n## Jadwal yang perlu dicatat\n\n- **Pajak tahunan**: dibayar setiap tahun, bersamaan dengan pengesahan STNK.\n- **Perpanjangan STNK lima tahunan**: bersamaan dengan penggantian plat nomor dan cek fisik kendaraan.\n- **BBNKB**: hanya saat balik nama, misalnya ketika motor dijual ke pemilik baru.\n\nTanggal jatuh tempo tercantum di STNK. Keterlambatan menimbulkan denda, dan keterlambatan lebih dari satu tahun dapat berujung pada penghapusan data kendaraan.\n\n## Cara mengurus tanpa calo\n\nPerpanjangan pajak tahunan kini bisa dilakukan melalui:\n\n- **Samsat induk, Samsat pembantu, atau gerai Samsat** di pusat perbelanjaan.\n- **SIGNAL**, aplikasi resmi Samsat Digital Nasional, untuk pembayaran dan pengesahan elektronik di daerah yang sudah terhubung.\n- **Bank mitra** yang bekerja sama dengan Samsat setempat.\n\nDokumen yang dibawa: STNK asli, KTP pemilik sesuai STNK, dan BPKB bila diperlukan. Untuk perpanjangan tahunan, motor tidak selalu harus dibawa; untuk lima tahunan, cek fisik biasanya wajib.\n\n## Kesalahan yang sering terjadi\n\n**Mengira motor listrik tidak perlu STNK.** Semua kendaraan bermotor yang beroperasi di jalan wajib memiliki STNK, termasuk motor listrik.\n\n**Membiarkan STNK mati karena \"pajaknya nol\".** Biaya administrasi dan SWDKLLJ tetap harus dibayar, dan data kendaraan bisa dihapus bila lama tidak diperpanjang.\n\n**Membayar lewat perantara tanpa rincian.** Minta kuitansi resmi dan pastikan nominalnya sesuai tagihan Samsat.\n\n**Tidak memperbarui alamat.** STNK yang alamatnya sudah tidak sesuai menyulitkan pengurusan dan klaim asuransi.\n\n## Kalau motor dipakai untuk usaha\n\nMotor listrik yang dipakai untuk kurir atau usaha jasa tetap dikenakan aturan yang sama sebagai kendaraan pribadi, kecuali didaftarkan sebagai kendaraan badan usaha. Untuk keperluan usaha, konsultasikan pencatatan aset dan kewajiban pajaknya dengan konsultan, karena perlakuan akuntansinya berbeda.\n\n## Kesimpulan\n\nMotor listrik memang lebih murah di sisi pajak, tetapi bukan berarti bebas administrasi. Perpanjang STNK setiap tahun, bayar SWDKLLJ, dan simpan kuitansi resminya. Dengan tagihan tahunan yang sering di bawah Rp100 ribu, mengurus sendiri jauh lebih hemat daripada memakai perantara.",
+      "author": "Redaksi EVKita",
+      "category": "Regulasi",
+      "tags": [
+        "pajak motor listrik",
+        "STNK",
+        "Samsat",
+        "regulasi",
+        "motor listrik"
+      ],
+      "sources": [
+        {
+          "label": "Samsat Digital Nasional (SIGNAL)",
+          "url": "https://signal.korlantas.polri.go.id/"
+        },
+        {
+          "label": "Korlantas Polri",
+          "url": "https://korlantas.polri.go.id/"
+        },
+        {
+          "label": "AISMOLI — Asosiasi Industri Sepeda Motor Listrik Indonesia",
+          "url": "https://aismoli.or.id/"
+        },
+        {
+          "label": "Foto: Indonesian License Plate for Electric Motorcycle / Wikimedia Commons (CC0)",
+          "url": "https://commons.wikimedia.org/wiki/File:Indonesian_License_Plate_for_Electric_Motorcycle_(2020_series).jpg"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/id-pajak-stnk-motor-listrik.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-08",
+      "status": "published",
+      "publishAt": "2026-12-08T06:12:00+07:00",
+      "updatedAt": "2026-12-07T23:12:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-us-2026-12-08-epa-range-leaderboard-2027",
+      "title": "468, 512, and 493 Miles: How to Read the 2027 EPA Range Leaderboard",
+      "slug": "epa-range-leaderboard-2027-bmw-lucid-chevy",
+      "excerpt": "The new BMW i3 posts 468 miles of EPA range, but it is not the longest-range EV on sale. Here is what the 2027 leaderboard actually says, and why efficiency matters more than the headline number.",
+      "body": "## Summary\n\nThe 2027 BMW i3 50 xDrive has been rated at 468 miles of EPA range from a 108.7 kWh battery, putting it ahead of nearly every mainstream EV sold in the United States. Only the Lucid Air Grand Touring (512 miles) and the Chevrolet Silverado EV (493 miles) go farther in the current top tier, while the Tesla Model 3 is rated at 363 miles in the comparison set published this week.\n\nThe numbers are impressive, but they are also easy to misread. EPA range is a laboratory estimate, not a promise for a January highway drive. What matters for owners is the combination of range, efficiency, and charging speed.\n\n## What EPA range actually measures\n\nThe EPA test combines city and highway cycles in a controlled environment. It is useful for comparing vehicles on the same yardstick, but it does not model sustained 75 mph speeds, headwinds, elevation, or cold batteries. A car rated at 468 miles may deliver closer to 350 miles in winter at highway speed, and that is normal rather than a defect.\n\nThe test also assumes a full charge from 100 percent to zero. Most owners do not drive that way. Daily charging usually runs between 20 and 80 percent, so the usable window is smaller than the sticker suggests.\n\n## The 2027 leaderboard\n\n- **Lucid Air Grand Touring: 512 miles.** Still the efficiency champion among luxury sedans, with a large battery and a slippery shape.\n- **Chevrolet Silverado EV: 493 miles.** A full-size pickup with a very large pack; range comes from battery capacity as much as aerodynamics.\n- **BMW i3 50 xDrive: 468 miles.** The new sedan uses a 108.7 kWh pack and is rated at 27 kWh per 100 miles, which is strong for its size.\n- **Tesla Model 3: 363 miles.** Less range on paper, but a much lower price and a mature charging network.\n\nThe ranking changes quickly because automakers keep adding capacity and improving efficiency. A car that is mid-pack this year can lead next year without any mechanical change, simply because a rival's new trim is rated differently.\n\n## Why efficiency matters more than range\n\nRange tells you how far you can go on a full battery. Efficiency tells you how much that distance costs.\n\nAt 27 kWh per 100 miles, the BMW i3 needs about 27 kWh to travel 100 miles. A less efficient electric pickup might need 40 kWh or more for the same distance. At a home electricity rate of 16 cents per kWh, that is roughly $4.32 versus $6.40 per 100 miles. Over 12,000 miles a year, the difference adds up to about $250.\n\nEfficiency also affects charging stops. A car that consumes less energy per mile can add the same driving range with fewer kilowatt-hours, which means shorter sessions at public chargers and less time waiting.\n\n## What it means for charging stops\n\nOn a 500-mile road trip, a 468-mile car can often do the trip with one well-placed stop, while a 300-mile car needs two. But the advantage disappears if the car charges slowly. A long-range EV with a modest peak charging rate can take longer overall than a shorter-range EV that holds a high rate across a wide state-of-charge window.\n\nLook at the charging curve, not just the peak kilowatt number. A car that sustains 150 kW from 10 to 80 percent is often more useful than one that hits 350 kW for two minutes and then drops sharply.\n\n## Caveats before you buy\n\n- **Trim matters.** Range figures often apply to one specific wheel and tire combination. Larger wheels usually reduce range.\n- **Temperature matters.** Cold weather can cut usable range by 20 to 30 percent, more on short trips where the cabin heater dominates.\n- **Speed matters.** Range drops quickly above 70 mph; a 468-mile rating can become a 330-mile highway reality.\n- **Battery warranty matters.** A long-range pack is only an advantage if it is covered and serviceable where you live.\n\n## Bottom line\n\nThe 2027 leaderboard shows that 450-plus miles is becoming normal for premium EVs. That is good news for road-trippers, but the headline number should not be the only reason to choose a car. Compare efficiency, charging curve, warranty, and real-world winter reports before deciding. A 363-mile car with fast charging and a reliable network can be a better ownership proposition than a 468-mile car that is expensive to insure and slow to charge.",
+      "author": "Redaksi EVKita",
+      "category": "Explainer",
+      "tags": [
+        "EPA range",
+        "BMW i3",
+        "Lucid Air",
+        "Silverado EV",
+        "EV efficiency"
+      ],
+      "sources": [
+        {
+          "label": "Electrek — BMW i3 beats nearly every other EV with 468 miles of EPA range",
+          "url": "https://electrek.co/2026/12/07/bmw-i3-beats-nearly-every-other-ev-with-468-miles-of-epa-range/"
+        },
+        {
+          "label": "U.S. Department of Energy — Fuel Economy",
+          "url": "https://www.fueleconomy.gov/"
+        },
+        {
+          "label": "Foto: BMW i3 (NA8) China / Wikimedia Commons (CC BY-SA 4.0) — Dinkun Chen",
+          "url": "https://commons.wikimedia.org/wiki/File:BMW_i3_(NA8)_China.jpg"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/us-epa-range-leaders-2027.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-08",
+      "status": "published",
+      "publishAt": "2026-12-08T06:14:00+07:00",
+      "updatedAt": "2026-12-07T23:14:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-us-2026-12-08-ev-depreciation-german-study",
+      "title": "EV Depreciation: What a New German Resale Study Means for US Buyers",
+      "slug": "ev-depreciation-german-resale-study-us-buyers",
+      "excerpt": "A German resale study found EVs lose about half their value in three years, with the first owner absorbing most of it. The lesson for US buyers is not to avoid EVs—it is to change how you buy and how",
+      "body": "## Summary\n\nA new study of the German used-car market found that electric vehicles lose roughly half their value in the first three years. A 50,000-euro EV is worth about 24,400 euros after three years and around 15,400 euros after six. The first owner absorbs about 710 euros per month in depreciation, while the second owner absorbs about 250 euros.\n\nThe study also found that EVs depreciated faster than gasoline cars: 52.3 percent versus 41.2 percent over the same period. About 65 percent of new EVs in Germany are leased, which helps explain why so many low-mileage used EVs reach the market at once.\n\n## What the study actually measured\n\nThe figures come from resale data, not from a single auction or dealer. They compare the original transaction price with the price a car fetches after a set holding period. That matters because the result depends on incentives, trim, mileage, and condition.\n\nGermany is a useful test case because it has a mature EV market, strong lease penetration, and a large supply of off-lease cars. The pattern is not identical in the United States, but the forces are similar: tax incentives, price cuts, rapid technology turnover, and a steady stream of lease returns.\n\n## Why EVs depreciate faster\n\n**Incentives distort the starting price.** When a buyer receives a large subsidy, the effective price is lower than the sticker. The used market prices the car against its real cost, so the drop looks steeper than it would without the incentive.\n\n**Technology moves quickly.** A three-year-old EV may have a smaller battery, slower charging, and older driver-assistance hardware than a new model at a similar price. Buyers discount for that gap.\n\n**Battery uncertainty.** Even with a warranty, used buyers worry about degradation and replacement cost. That uncertainty shows up as a lower offer.\n\n**Lease supply.** When most new EVs are leased, a large number of identical cars return to the market at the same time. Supply pushes prices down.\n\n## What it means for US buyers\n\n**Buying used is the bigger win.** The first owner takes the steepest part of the curve. A three-year-old EV with low mileage and a transferable battery warranty can be the best value in the market, provided you check battery health and service history.\n\n**Leasing can make sense if you change cars often.** If you plan to keep a car only two or three years, a lease transfers the residual risk to the lessor. If you keep cars for a decade, buying and maintaining is usually cheaper.\n\n**Do not buy new for a short hold.** The combination of a fast depreciation curve and dealer fees makes a two-year ownership cycle expensive. If you must sell early, expect the first offer to reflect the market, not the sticker.\n\n**Check insurance and registration costs.** Depreciation is only one part of ownership. Insurance premiums for EVs can be higher because of repair costs, and some states charge additional registration fees.\n\n## How to protect resale value\n\n- Choose a popular trim and color rather than an unusual configuration.\n- Keep service records and software updates current.\n- Avoid excessive fast charging if the manual recommends otherwise.\n- Maintain the battery in a moderate state of charge for daily use.\n- Fix cosmetic damage early; small issues compound at trade-in.\n- Confirm the battery warranty transfers to the next owner.\n\n## Caveats\n\nThe German numbers should not be applied directly to the US market. Incentive structures, lease penetration, and state-level fees differ. A car that loses half its value in Germany may hold up better in a state with high gasoline prices and strong EV demand.\n\nThe study also looks at averages. Some models depreciate far less because of limited supply or strong brand loyalty. Others depreciate more because of recalls or steep price cuts.\n\n## Bottom line\n\nFast EV depreciation is real, but it is not a reason to avoid electric cars. It is a reason to let someone else absorb the first three years. Buy used with a battery inspection, keep the car long enough to spread the depreciation, and treat a lease as a tool for short holding periods rather than a default choice.",
+      "author": "Redaksi EVKita",
+      "category": "Buying Guide",
+      "tags": [
+        "EV depreciation",
+        "used EV",
+        "resale value",
+        "leasing",
+        "battery warranty"
+      ],
+      "sources": [
+        {
+          "label": "InsideEVs — EV Depreciation In Germany: How Bad Is It?",
+          "url": "https://insideevs.com/news/817993/ev-resale-data-study-germany/"
+        },
+        {
+          "label": "U.S. Department of Energy — Electric Vehicle Benefits",
+          "url": "https://www.energy.gov/eere/electricvehicles"
+        },
+        {
+          "label": "Foto: Car showroom, Lee Way, Newport / Wikimedia Commons (CC BY-SA 2.0) — M J Roscoe",
+          "url": "https://commons.wikimedia.org/wiki/File:Car_showroom,_Lee_Way,_Newport_-_geograph.org.uk_-_6206559.jpg"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/us-depresiasi-ev-studi-jerman.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-08",
+      "status": "published",
+      "publishAt": "2026-12-08T06:16:00+07:00",
+      "updatedAt": "2026-12-07T23:16:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-cn-2026-12-08-ershou-dianchi-jiankang",
+      "title": "二手电动车电池健康度怎么查：官方检测、OBD 与试驾三步法",
+      "slug": "ershou-diandongche-dianchi-jiankang-jiancha",
+      "excerpt": "买二手电动车，表显续航只能作参考。真正决定车值不值的是电池健康度、单体压差和快充表现。这篇给出官方检测、OBD 读取和试驾实测三步法，以及合同里该写什么。",
+      "body": "## 摘要\n\n二手电动车的价格，很大程度上由电池状态决定。表显续航会随驾驶习惯和气温变化，不能当作电池健康度的证据。比较可靠的做法是三步：先查官方检测报告，再用 OBD 读取单体数据，最后通过试驾和充电实测验证。\n\n这三步不需要专业设备也能完成大部分，关键是知道看哪些数字，以及哪些承诺必须写进合同。\n\n## 为什么必须查电池健康度\n\n动力电池是电动车最贵的单一部件。一次完整的电池包更换，费用可能达到车价的四成甚至更多。电池健康度（SOH）下降后，续航缩短只是表面现象，更麻烦的是快充变慢、冬季掉电加快，以及个别单体老化带来的安全隐患。\n\n二手车商通常只会说“电池很好”“续航没怎么掉”。这些说法没有数据支撑。买家需要自己拿到可核对的信息。\n\n## 第一步：官方检测与维保记录\n\n优先选择仍在原厂质保期内的车。多数品牌对动力电池提供 8 年或 12 万公里以上的质保，但质保通常只覆盖“非人为损坏”和“健康度低于一定阈值”的情况，具体条款各品牌不同。\n\n到品牌 4S 店或授权服务中心做一次电池检测，索取书面报告。报告里应包含：\n\n- 电池健康度（SOH）百分比\n- 各单体电压和压差\n- 电池包是否有过维修、碰撞或进水记录\n- 软件版本和是否有未处理的故障码\n\n同时查维保记录和出险记录。底盘托底、泡水、重大碰撞都可能伤及电池包，即使外观修复得很好。\n\n## 第二步：用 OBD 读取真实数据\n\n大部分新能源车支持通过 OBD 接口读取电池数据。可以使用品牌官方 App、第三方诊断仪，或请独立维修店代读。重点看四个指标：\n\n**SOH（健康度）。** 新车通常在 100% 左右，三年车龄在 90% 上下属于正常。低于 80% 要谨慎，低于 70% 基本意味着续航明显缩水。\n\n**单体压差。** 满电或接近满电时，最高和最低单体的电压差越小越好。压差过大说明个别单体老化，后续可能触发限功率或续航跳变。\n\n**内阻。** 内阻升高会带来发热和快充降速。普通买家不容易直接读到，但可以让维修店代测。\n\n**故障码历史。** 已清除的故障码也可能留在历史记录里。反复出现的电池、绝缘或热管理故障要特别警惕。\n\n## 第三步：试驾与充电实测\n\n试驾不要只在平路上慢慢开。安排一段包含城市拥堵、快速路和上坡的路线，观察：\n\n- 表显续航下降是否线性，还是突然跳变\n- 急加速时是否出现功率限制提示\n- 空调开启后掉电是否异常\n- 能量回收是否平顺\n\n然后做一次快充实测。把电量放到 20% 左右，插上直流快充，记录从 20% 到 80% 的时间和功率曲线。健康电池通常能在中途维持较高功率；如果很快掉到很低的功率，可能意味着热管理或单体有问题。\n\n冬季看车更有参考价值。低温下掉电快是正常的，但如果同一路段、同一温度下比同款车掉得多，就值得进一步检查。\n\n## 常见陷阱\n\n**只看表显续航。** 表显续航会根据最近驾驶习惯重新计算，车商可以通过温柔驾驶“刷”出好看的数字。\n\n**只看车龄和里程。** 长期快充、经常满充满放、频繁高温暴晒，都会让低里程车的电池状态变差。\n\n**忽略质保是否可转移。** 有些品牌的电池质保只对首任车主有效。买之前确认质保能否随车转移，以及转移需要什么手续。\n\n**没有把承诺写进合同。** 口头承诺“电池没问题”没有意义。合同里应写明 SOH 下限、检测报告作为附件、以及发现问题时的退车或补偿条款。\n\n## 合同里该写什么\n\n1. 车辆识别码、表显里程和电池健康度检测值。\n2. 卖方保证电池包无碰撞、无泡水、无未经授权的维修。\n3. 附上官方或第三方检测报告，并注明报告日期。\n4. 若交付后一定期限内检测出 SOH 低于约定值，买方可退车或要求补偿。\n5. 质保转移的办理时限和责任方。\n\n## 结论\n\n查二手电动车电池，不能靠听，要靠数据。官方检测给出基线，OBD 读出单体和故障码，试驾与快充验证真实表现。把关键指标和承诺写进合同，才能把“看起来不错”变成“可以放心买”。",
+      "author": "Redaksi EVKita",
+      "category": "指南",
+      "tags": [
+        "二手电动车",
+        "电池健康度",
+        "SOH",
+        "OBD",
+        "购车"
+      ],
+      "sources": [
+        {
+          "label": "CnEVPost — Tesla Giga Shanghai rolls off 5 millionth vehicle",
+          "url": "https://cnevpost.com/2026/12/07/tesla-giga-shanghai-rolls-off-5-millionth-vehicle/"
+        },
+        {
+          "label": "中国汽车流通协会",
+          "url": "https://www.cada.cn/"
+        },
+        {
+          "label": "Foto: EV battery pack / Wikimedia Commons (CC BY 4.0) — Wolfmann",
+          "url": "https://commons.wikimedia.org/wiki/File:BLAAFARVEV%C3%86RKET_(Cobalt_Works_Blue_pigment_factory_koboltmalm_1773-1893)_museum_Modum_NORWAY_2025-08-13_NEDRE_FARVEM%C3%98LLE_Glasshuset_Utstilt_ELBIL-BATTERI_Li-ion-pakke_16_kWh_mindre_eldre_type_inneholder_kobolt_electric_car_EV_battery.jpg"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/cn-ershou-dianchi-jiankang-jiancha.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-08",
+      "status": "published",
+      "publishAt": "2026-12-08T06:18:00+07:00",
+      "updatedAt": "2026-12-07T23:18:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-cn-2026-12-08-guangzhou-chezhan-fenxi",
+      "title": "2026广州车展落幕：707辆新能源车背后，市场在告诉我们什么",
+      "slug": "guangzhou-chezhan-2026-luomu-fenxi",
+      "excerpt": "856万人次观展、1106辆车、707辆新能源，广州车展的数字不只是热闹。它暴露了三个信号：新能源已成绝对主角、自主品牌在上攻、车展本身正在从“发布场”变成“体验场”。",
+      "body": "## 摘要\n\n2026 广州车展落幕，官方数字是 85.6 万人次观展、1106 辆展车，其中 707 辆是新能源车，占比 63.9%。全场有 115 款新车首发，约 1.4 万名记者到场。下一届定在 2027 年 11 月 19 日至 28 日。\n\n这些数字本身不新鲜，真正值得读的是它们背后的结构变化。\n\n## 数字先摆出来\n\n- 观展人次：85.6 万\n- 展车总数：1106 辆\n- 新能源车：707 辆，占 63.9%\n- 新车首发：115 款\n- 到场记者：约 1.4 万人\n- 全国新能源渗透率：1—10 月 54.8%，10 月单月 64.3%\n- 下一届：2027 年 11 月 19—28 日\n\n把车展的 63.9% 和 10 月单月的 64.3% 放在一起看，会发现展厅里的比例已经和真实市场非常接近。车展不再是“新能源专区”的展示，而是整个市场的主舞台。\n\n## 信号一：新能源不再是配角\n\n过去车展的典型布局是：燃油车占据主展台，新能源车放在角落或单独展区。今年的比例说明，这种安排已经反过来。707 辆新能源车意味着大多数品牌把最新的产品、最大的展台和最贵的灯光都给了电动车型。\n\n对消费者来说，直接的好处是选择变多。紧凑型轿车、SUV、MPV、越野车都有新能源版本，价格带也从十万元级覆盖到百万元级。缺点是同质化严重，很多车在参数表上几乎一样，差别藏在软件、服务和补能体验里。\n\n## 信号二：自主品牌继续上攻\n\n车展上首发的新车中，自主品牌占据多数。它们不再只靠低价，而是用更大的电池、更快的充电、更完整的智能座舱去争夺中高端市场。与此同时，合资品牌在电动化上的节奏仍然偏慢，部分展台仍以燃油车和混动车为主。\n\n这种分化会带来两个后果。第一，价格战可能从入门级蔓延到中高端，二手车的保值率会继续承压。第二，品牌之间的差距会更多体现在软件更新和售后网络上，而不是单纯的硬件参数。\n\n## 信号三：车展正在变成体验场\n\n1.4 万名记者和 115 款首发新车说明，车展仍然是发布的重要场合。但 85.6 万人次的观展规模说明，它更像一个大型体验场：消费者来这里坐进车里、试语音助手、比较后排空间，然后回到线上比价。\n\n这意味着厂商的参展目标在变化。过去是“让媒体拍到大新闻”，现在是“让家庭用户愿意留下联系方式”。展台设计、试乘路线和销售话术，比新车发布本身更能决定转化。\n\n## 对消费者意味着什么\n\n**选择更多，但决策更难。** 同价位车型的续航和配置越来越接近，建议把试驾和补能体验放在参数之前。\n\n**价格可能继续下探。** 车展后的冲量、年底清库存和明年新车型的上市，都会给终端价格带来压力。不急着用车的人可以等到明年一季度再比较。\n\n**二手车保值率要提前想。** 新能源车技术迭代快，今天的热门配置可能两年后就成了基础项。如果计划短期换车，租赁或选择保值率较高的品牌更稳妥。\n\n**补能网络比车展参数更重要。** 展台上不会告诉你小区能不能装桩、公司附近有没有快充。这些问题要在下单前自己确认。\n\n## 2027 年看什么\n\n下一届广州车展定在 2027 年 11 月 19—28 日。届时值得关注的不是又多了几款车，而是三件事：新能源渗透率能否稳定在 60% 以上、快充和换电能否真正缓解补能焦虑、以及二手新能源车的检测和定价体系是否成熟。\n\n如果这三件事有进展，车展的数字才有长期意义。否则，707 辆新能源车只是一次热闹的陈列。\n\n## 结论\n\n广州车展的数字说明，新能源已经从“趋势”变成“主流”。对厂商，竞争焦点正在从续航转向软件、补能和售后；对消费者，选择更多也意味着更需要亲自体验和核算总成本。车展会落幕，但这些变化不会。",
+      "author": "Redaksi EVKita",
+      "category": "行业",
+      "tags": [
+        "广州车展",
+        "新能源",
+        "渗透率",
+        "自主品牌",
+        "市场分析"
+      ],
+      "sources": [
+        {
+          "label": "CnEVPost — 2026 Guangzhou Auto Show wraps up",
+          "url": "https://cnevpost.com/2026/12/07/2026-guangzhou-auto-show-wraps-up-next-nov-19-28-2027/"
+        },
+        {
+          "label": "中国汽车工业协会",
+          "url": "https://www.caam.org.cn/"
+        },
+        {
+          "label": "Foto: Li Auto Mega at Guangzhou / Wikimedia Commons (CC0) — Gaganrawat6374",
+          "url": "https://commons.wikimedia.org/wiki/File:Li_Auto_Mega_front_quarter,_Guangzhou,_202311171312.jpg"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/cn-guangzhou-chezhan-2026-analisis.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-08",
+      "status": "published",
+      "publishAt": "2026-12-08T06:20:00+07:00",
+      "updatedAt": "2026-12-07T23:20:00.000Z",
       "updatedBy": "Redaksi EVKita"
     }
   ],
