@@ -1,5 +1,5 @@
 {
-  "revision": "mxbapgep-16a471ac",
+  "revision": "mxcrtj4i-c78ad780",
   "site": {
     "brandText": "EVKita",
     "brandSuffix": ".com",
@@ -7752,6 +7752,108 @@
   ],
   "berita": [
     {
+      "id": "byd-subang-mulai-ekspor-2027",
+      "title": "BYD Siap Ekspor Mobil Buatan Subang Mulai 2027",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/otomotif/20261204150854-579-1435043/byd-siap-ekspor-mobil-buatan-subang-mulai-2027",
+      "date": "2026-12-07",
+      "image": "https://akcdn.detik.net.id/visual/2026/09/03/byd-resmikan-pabrik-di-subang-1788410749718_169.jpeg?w=1200",
+      "video": "",
+      "excerpt": "BYD menargetkan mulai mengekspor mobil dari fasilitas manufaktur Subang pada 2027. Perusahaan juga membidik kenaikan TKDN dari 40 persen menjadi 60 persen.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-07T10:15:00+07:00",
+      "updatedAt": "2026-12-07T03:15:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "review-byd-titan-7-dm-phev-tujuh-kursi",
+      "title": "Review BYD Titan 7 DM: PHEV Tujuh Kursi Penantang Fortuner",
+      "source": "detikOto",
+      "url": "https://oto.detik.com/ototest-mobil/d-8786352/review-byd-titan-7-dm-senjata-baru-byd-untuk-sikat-fortuner-pajero-sport",
+      "date": "2026-12-07",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/11/24/byd-titan-7-dm-1795493011697_169.jpeg?w=360&q=90",
+      "video": "",
+      "excerpt": "BYD Titan 7 DM adalah SUV ladder frame plug-in hybrid tujuh penumpang. Kami menjajalnya sebelum peluncuran resmi di Indonesia untuk melihat kenyamanan dan tenaganya.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-07T10:15:00+07:00",
+      "updatedAt": "2026-12-07T03:15:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "used-ev-range-loss-seven-year-owner-survey",
+      "title": "How Much Range Does a 7-Year-Old EV Lose? Owners Report Single-Digit Drop",
+      "source": "InsideEVs",
+      "url": "https://insideevs.com/news/817700/used-ev-owners-range-loss/",
+      "date": "2026-12-07",
+      "image": "https://cdn.motor1.com/images/mgl/xqn7vz/s1/2024-mini-cooper-se.jpg",
+      "video": "",
+      "excerpt": "A survey of more than 4,000 owners found EVs first registered in 2019 and 2020 still held about 93% of their original range. Individual battery tests still matter for used buyers.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-07T10:15:00+07:00",
+      "updatedAt": "2026-12-07T03:15:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "gm-patent-brake-heat-cabin-winter-range",
+      "title": "New GM Patent Would Use Brake Heat to Warm an EV Cabin in Winter",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/06/new-gm-patent-extends-winter-range-by-using-brakes-to-heat-the-cabin/",
+      "date": "2026-12-07",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/gm-patent_brakes.jpg?quality=82&strip=all&resize=1200,628",
+      "video": "",
+      "excerpt": "A newly awarded GM patent describes capturing heat from friction brakes and routing it into the cabin HVAC. The goal is to cut the energy EVs spend on winter heating and protect cold-weather range.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-07T10:15:00+07:00",
+      "updatedAt": "2026-12-07T03:15:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "byd-mohe-shanshan-chongdianzhan-2026",
+      "title": "比亚迪漠河闪充站启用：-30°C 下 20% 充到 97% 约 12 分钟",
+      "source": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/06/byd-opens-china-northernmost-flash-charging-station-mohe/",
+      "date": "2026-12-07",
+      "image": "https://cnevpost.com/wp-content/uploads/2026/12/2026120613425630.jpg",
+      "video": "",
+      "excerpt": "比亚迪在中国最北端的漠河闪充站投入运营。搭载第二代刀片电池的四款车型在近 -30°C 的实测中，20% 充至 97% 约需 12 分钟，仅比常温多约 3 分钟。",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-07T10:15:00+07:00",
+      "updatedAt": "2026-12-07T03:15:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "catl-byd-haiwai-dianchi-fene-2026",
+      "title": "CATL 与比亚迪领跑海外电池市场，中国供应商份额升至 57.1%",
+      "source": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/06/ev-battery-market-share-ex-china-jan-oct-2026/",
+      "date": "2026-12-07",
+      "image": "https://cnevpost.com/wp-content/uploads/2026/12/2026120603454418.jpg",
+      "video": "",
+      "excerpt": "SNE Research 数据显示，2026 年 1—10 月中国境外电动车电池用量达 488.3 GWh，同比增长 28.4%。六家中国供应商合计份额从 44.3% 升至 57.1%。",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-07T10:15:00+07:00",
+      "updatedAt": "2026-12-07T03:15:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
       "id": "ini-kata-konsumen-indonesia-usai-pakai-motor-omoway-omo-x",
       "title": "Ini Kata Konsumen Indonesia Usai Pakai Motor OMOWAY OMO-X",
       "source": "detikOto",
@@ -8126,23 +8228,6 @@
       "updatedBy": ""
     },
     {
-      "id": "berita-terkini-harian-listrik-di-indonesia-terbaru-hari-ini-26",
-      "title": "Berita Terkini Harian Listrik Di Indonesia Terbaru Hari Ini (26)",
-      "source": "Kompas.com",
-      "url": "https://www.kompas.com/tag/listrik-di-indonesia?page",
-      "date": "2026-12-05",
-      "image": "https://asset.kompas.com/crops/Iw_1pt1gRf1uooJte_7bYhNhWB4=/0x0:6000x4000/750x500/data/photo/2025/06/20/68554b5702f4b.jpg",
-      "video": "",
-      "excerpt": "Berita Terkini Harian Listrik Di Indonesia Terbaru Hari Ini (26) &nbsp;&nbsp; Kompas.com",
-      "featured": false,
-      "autoFeatured": false,
-      "status": "published",
-      "wilayah": "id",
-      "publishAt": "",
-      "updatedAt": "2026-12-06T01:07:27.633Z",
-      "updatedBy": ""
-    },
-    {
       "id": "mobil-listrik-ini-bisa-isi-daya-gratis-pakai-matahari-mab-solarky-sun-v",
       "title": "Mobil Listrik Ini Bisa Isi Daya Gratis Pakai Matahari | MAB Solarky Sun V",
       "source": "Kompas.com",
@@ -8225,23 +8310,6 @@
       "wilayah": "id",
       "publishAt": "",
       "updatedAt": "2026-12-06T01:07:27.854Z",
-      "updatedBy": ""
-    },
-    {
-      "id": "berita-terkini-harian-baterai-terbaru-hari-ini-318",
-      "title": "Berita Terkini Harian Baterai Terbaru Hari Ini (318)",
-      "source": "Kompas.com",
-      "url": "https://www.kompas.com/tag/Baterai?page",
-      "date": "2026-12-05",
-      "image": "https://asset.kompas.com/crops/R3yiQI0UaqYCJ1VPhXEI3_chqwI=/0x0:780x520/750x500/data/photo/2025/05/27/68358883d37cc.jpg",
-      "video": "",
-      "excerpt": "Berita Terkini Harian Baterai Terbaru Hari Ini (318) &nbsp;&nbsp; Kompas.com",
-      "featured": false,
-      "autoFeatured": false,
-      "status": "published",
-      "wilayah": "id",
-      "publishAt": "",
-      "updatedAt": "2026-12-06T03:35:54.728Z",
       "updatedBy": ""
     },
     {
@@ -9163,40 +9231,6 @@
       "updatedBy": "Redaksi EVKita"
     },
     {
-      "id": "berita-us-2026-11-29-rivian-charging-partners",
-      "title": "Rivian Announces New Charging Partnerships",
-      "source": "Rivian Official",
-      "url": "https://rivian.com",
-      "date": "2026-11-29",
-      "image": "https://images.ctfassets.net/2md5qhoeajym/7exvHTtH5GeMd57ze80Pwz/a0073c122f2bb161c566d2a96961843b/rivian-r1s-2025.png",
-      "video": "",
-      "excerpt": "Rivian partners with major charging networks to expand access for R1 owners.",
-      "featured": false,
-      "autoFeatured": false,
-      "status": "published",
-      "wilayah": "us",
-      "publishAt": "2026-11-29T00:00:00+07:00",
-      "updatedAt": "2026-11-29T19:18:00+07:00",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
-      "id": "berita-cn-2026-11-29-nio-swap-stations",
-      "title": "NIO Opens 100 New Battery Swap Stations",
-      "source": "NIO Official",
-      "url": "https://www.nio.com",
-      "date": "2026-11-29",
-      "image": "https://cdn-udp-public.eu.nio.com/www-nio/cdn-static/mynio/nextjs/images/header/nio-life-bg.jpg",
-      "video": "",
-      "excerpt": "NIO expands its battery swap network with 100 new stations across China.",
-      "featured": false,
-      "autoFeatured": false,
-      "status": "published",
-      "wilayah": "cn",
-      "publishAt": "2026-11-29T00:00:00+07:00",
-      "updatedAt": "2026-11-29T19:18:00+07:00",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
       "id": "berita-id-2026-11-28-icar-v23-v27",
       "title": "iCAR Hadirkan V23 dan V27 dengan Konsep Unik di GAW 2026",
       "source": "detikOto",
@@ -9351,6 +9385,84 @@
     }
   ],
   "komunitas": [
+    {
+      "id": "komunitas-id-2026-12-07-motor-listrik-indonesia",
+      "name": "Motor Listrik Indonesia — Tanya Jawab & Solusi",
+      "source": "Facebook Group",
+      "url": "https://www.facebook.com/groups/motorlistrikindonesia/",
+      "note": "Grup tanya jawab pemilik motor listrik Indonesia: keluhan charger, jarak tempuh yang turun, sampai rekomendasi bengkel. Berguna bagi calon pembeli yang ingin mendengar pengalaman nyata sebelum membeli.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-07T10:15:00+07:00",
+      "updatedAt": "2026-12-07T03:15:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-id-2026-12-07-jaecoo-omoda-lepas",
+      "name": "Jaecoo Omoda LEPAS Owners Indonesia",
+      "source": "Facebook Group",
+      "url": "https://www.facebook.com/groups/jaecooindonesia/",
+      "note": "Komunitas pemilik Jaecoo, Omoda, dan LEPAS di Indonesia. Isinya pengalaman servis, pembaruan software, pemakaian baterai sehari-hari, dan rencana kopdar antar-kota.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-07T10:15:00+07:00",
+      "updatedAt": "2026-12-07T03:15:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-us-2026-12-07-bmw-i4-forum",
+      "name": "BMW i4 Forum",
+      "source": "i4talk.com",
+      "url": "https://www.i4talk.com/",
+      "note": "Owner-run forum for BMW i4 drivers: real-world charging, software updates, tire and brake wear, and long-term ownership reports from people who live with the car.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-07T10:15:00+07:00",
+      "updatedAt": "2026-12-07T03:15:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-us-2026-12-07-silverado-ev-forum",
+      "name": "Silverado EV Forum",
+      "source": "SilveradoEVForum.com",
+      "url": "https://www.silveradoevforum.com/",
+      "note": "Community for Chevrolet Silverado EV owners and reservation holders: towing range, bed accessories, dealer ordering tips, and honest reports on living with a large electric truck.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-07T10:15:00+07:00",
+      "updatedAt": "2026-12-07T03:15:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-cn-2026-12-07-shenlan",
+      "name": "深蓝汽车车主社区",
+      "source": "深蓝汽车",
+      "url": "https://www.deepal.com.cn/",
+      "note": "深蓝（Deepal）官方车主社区入口：用车问答、OTA 更新说明、充电与保养经验，以及线下车友活动报名。适合准备入手增程或纯电车型的用户先看看真实反馈。",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-07T10:15:00+07:00",
+      "updatedAt": "2026-12-07T03:15:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-cn-2026-12-07-zhiji",
+      "name": "智己汽车用户社区",
+      "source": "智己汽车",
+      "url": "https://www.immotors.com/",
+      "note": "智己（IM Motors）车主交流入口：智能驾驶使用心得、充电权益、城市门店活动与售后预约。想了解高阶辅助驾驶日常表现的人，可以在这里找到车主的一手体验。",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-07T10:15:00+07:00",
+      "updatedAt": "2026-12-07T03:15:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
     {
       "id": "komunitas-id-2026-12-01-mgevc",
       "name": "MGEVC — MG Electric Vehicle Community Indonesia",
@@ -10002,45 +10114,6 @@
       "updatedBy": "Redaksi EVKita"
     },
     {
-      "id": "komunitas-cn-2026-12-06-xiaopeng-shequ",
-      "name": "小鹏汽车在线社区 (XPeng Online Community)",
-      "source": "小鹏汽车",
-      "url": "https://bbs.xiaopeng.com/",
-      "note": "Forum resmi pemilik XPeng di Tiongkok: diskusi model G6/G9/X9, pengalaman pengisian cepat, pembaruan OTA, dan jadwal kegiatan komunitas daerah.",
-      "featured": false,
-      "status": "published",
-      "wilayah": "cn",
-      "publishAt": "2026-12-06T07:50:00+07:00",
-      "updatedAt": "2026-12-06T01:21:50.718Z",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
-      "id": "komunitas-cn-2026-12-06-pcauto-cheyouhui",
-      "name": "太平洋车友会 (PCauto Car Club)",
-      "source": "太平洋汽车",
-      "url": "https://bbs.pcauto.com.cn/",
-      "note": "Salah satu komunitas pemilik mobil terbesar di Tiongkok, dengan subforum merek dan model listrik. Tempat pemilik berbagi biaya perawatan, pengalaman servis, dan jual-beli kendaraan bekas.",
-      "featured": false,
-      "status": "published",
-      "wilayah": "cn",
-      "publishAt": "2026-12-06T08:00:00+07:00",
-      "updatedAt": "2026-12-06T01:21:50.718Z",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
-      "id": "komunitas-id-2026-12-06-koleksi",
-      "name": "KOLEKSI — Komunitas Mobil Elektrik Indonesia",
-      "source": "KOLEKSI",
-      "url": "https://koleksi.club/",
-      "note": "Komunitas mobil listrik Indonesia yang berdiri sejak 2021. Situsnya memuat berita, panduan pengisian daya, agenda touring, dan pendaftaran anggota.",
-      "featured": false,
-      "status": "published",
-      "wilayah": "id",
-      "publishAt": "2026-12-06T09:30:00+07:00",
-      "updatedAt": "2026-12-06T03:41:01.995Z",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
       "id": "komunitas-id-2026-12-06-darionerz",
       "name": "Darionerz Indonesia",
       "source": "Darionerz",
@@ -10063,19 +10136,6 @@
       "status": "published",
       "wilayah": "us",
       "publishAt": "2026-12-06T09:50:00+07:00",
-      "updatedAt": "2026-12-06T03:41:01.995Z",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
-      "id": "komunitas-cn-2026-12-06-autohome-club",
-      "name": "汽车之家论坛 (Autohome Club)",
-      "source": "汽车之家",
-      "url": "https://club.autohome.com.cn/",
-      "note": "Forum pemilik mobil terbesar di Tiongkok, dengan subforum merek dan model listrik. Tempat berbagi harga, pengalaman servis, dan masalah pemakaian harian.",
-      "featured": false,
-      "status": "published",
-      "wilayah": "cn",
-      "publishAt": "2026-12-06T10:00:00+07:00",
       "updatedAt": "2026-12-06T03:41:01.995Z",
       "updatedBy": "Redaksi EVKita"
     }
@@ -10691,6 +10751,294 @@
     }
   ],
   "artikel": [
+    {
+      "id": "artikel-id-2026-12-07-bms-motor-listrik",
+      "title": "BMS pada Motor Listrik: Fungsi, Tanda Masalah, dan Cara Merawat Baterainya",
+      "slug": "bms-motor-listrik-fungsi-tanda-masalah",
+      "excerpt": "BMS adalah otak yang menjaga baterai motor listrik tetap aman dan awet. Ini yang dikerjakannya, tanda-tanda ia bermasalah, dan kebiasaan yang membuat baterai bertahan lama.",
+      "body": "## Ringkasan\n\nDi dalam pak baterai motor listrik ada satu komponen yang jarang terlihat tetapi menentukan hampir semua hal: **Battery Management System (BMS)**. Ia memantau tegangan setiap sel, suhu, dan arus; lalu memutus aliran listrik ketika ada yang tidak beres. Baterai lithium tidak boleh dicharge atau dikosongkan melewati batasnya, dan BMS-lah yang menjaga batas itu.\n\nBagi pemilik, artinya sederhana: sebagian besar keluhan \"baterai cepat habis\" atau \"charger berhenti sendiri\" adalah pesan dari BMS. Memahami cara kerjanya membuat Anda bisa membedakan masalah kebiasaan pemakaian, charger, dan kerusakan yang harus dibawa ke bengkel.\n\n## Apa saja yang dikerjakan BMS\n\n- **Memantau tegangan per sel.** Sel yang tegangannya menyimpang dari kelompoknya adalah tanda awal masalah.\n- **Mengukur arus masuk dan keluar.** BMS menutup aliran bila arus melebihi batas aman, misalnya saat tanjakan panjang atau charger yang terlalu besar.\n- **Membaca suhu.** Pengisian diperlambat atau dihentikan ketika pak terlalu panas atau terlalu dingin.\n- **Menyeimbangkan sel (cell balancing).** Sel yang lebih penuh dibuang sedikit energinya agar seluruh pak menua bersama.\n- **Melindungi dari overcharge, overdischarge, dan korsleting.**\n- **Menaksir sisa daya (SoC) dan kesehatan baterai (SoH).** Angka persentase di layar dan indikator jarak berasal dari perhitungan ini, bukan dari pengukuran langsung isi baterai.\n- **Berbicara dengan charger dan controller.** Pada motor listrik modern, charger dan motor mengetahui batas pengisian lewat BMS.\n\n## Kenapa motor listrik sangat bergantung pada BMS\n\nPak baterai motor tersusun dari banyak sel kecil yang dirangkai seri dan paralel. Satu sel yang lemah dapat menahan seluruh rangkaian, dan satu sel yang terlalu panas dapat merusak pak. Baterai lithium juga tidak memiliki \"memori\" seperti baterai lama, tetapi sangat tidak suka berada di dua ujung ekstrem: hampir kosong atau terus-menerus penuh.\n\nItu sebabnya motor listrik yang dipakai harian di iklim panas dan lembap, dengan jalan yang sering berlubang dan tanjakan, membutuhkan BMS yang bekerja lebih keras daripada motor yang dipakai sesekali. Getaran dan panas adalah dua hal yang paling sering mempercepat penuaan sambungan listrik di dalam pak.\n\n## Tanda BMS atau baterai perlu diperiksa\n\nBeberapa gejala berikut layak dianggap peringatan:\n\n1. **Jarak tempuh turun mendadak**, bukan perlahan. Penurunan wajar terjadi bertahun-tahun; penurunan tajam dalam beberapa hari biasanya bukan penuaan normal.\n2. **Pengisian berhenti di angka yang tidak wajar**, misalnya selalu berhenti di 80 persen meski indikator belum penuh.\n3. **Muncul kode galat atau lampu indikator baterai** di layar.\n4. **Pak terasa hangat saat motor tidak dipakai.** Baterai yang sehat tidak menghasilkan panas berarti ketika diam.\n5. **Motor mati saat tanjakan atau saat gas dibuka.** Bisa jadi BMS memutus arus karena tegangan salah satu sel drop terlalu dalam.\n6. **Kapasitas terlihat tidak seimbang**: satu baterai penuh lebih cepat daripada baterai lainnya pada motor dengan dua pak.\n\nTegangan sel yang tidak seimbang tidak bisa disimpulkan dari layar. Itu harus diukur dengan alat diagnostik di bengkel resmi.\n\n## Yang tidak boleh dilakukan\n\n- **Jangan membuka pak baterai sendiri.** Di dalamnya ada tegangan tinggi dan sel lithium yang bisa terbakar bila tergores atau tertekuk. Pekerjaan ini bukan pekerjaan rumahan.\n- **Jangan memakai charger sembarangan.** Charger dengan tegangan atau arus yang tidak sesuai memaksa BMS bekerja di batasnya terus-menerus.\n- **Jangan \"bypass\" BMS** untuk mengejar kecepatan atau jarak. Cara itu mematikan satu-satunya perlindungan yang ada.\n- **Jangan mengisi saat pak baru saja dipakai menanjak dan masih panas.** Beri waktu suhu turun.\n- **Jangan menyimpan motor dengan baterai kosong** dalam waktu lama, apalagi di tempat panas.\n\n## Kebiasaan yang membuat baterai dan BMS bertahan\n\n- **Isi di rentang 20–80 persen untuk pemakaian harian.** Isi penuh hanya sebelum perjalanan jauh.\n- **Hindari mengosongkan sampai 0 persen.** Isi ulang ketika indikator mendekati 20 persen.\n- **Gunakan charger bawaan atau charger resmi** dengan spesifikasi yang sama.\n- **Cas di tempat berventilasi dan tidak terkena matahari langsung.**\n- **Simpan di sekitar 40–60 persen** bila motor tidak dipakai lebih dari dua minggu.\n- **Periksa kabel, konektor, dan port charger** dari kotoran dan karat. Konektor kotor membuat arus tidak stabil dan BMS bekerja lebih keras.\n- **Ikuti jadwal servis resmi.** Pemeriksaan baterai mencakup pembersihan konektor, pembaruan firmware, dan pengukuran kesehatan pak.\n- **Perhatikan pembaruan software.** Beberapa merek memperbaiki logika pengisian dan pembacaan SoC lewat pembaruan firmware.\n\n## Kapan harus ke bengkel\n\nBawa ke bengkel resmi bila muncul kode galat yang tidak hilang setelah motor dimatikan, bila jarak tempuh turun lebih dari seperempat dalam hitungan minggu, bila pak menggembung atau mengeluarkan bau tidak biasa, atau bila pengisian berhenti sebelum penuh secara konsisten. Bengkel yang benar akan mengukur tegangan sel dan kesehatan pak, bukan langsung menawarkan penggantian.\n\nBaterai motor listrik yang dirawat dengan benar umumnya masih melayani beberapa tahun. BMS tidak bisa memperbaiki sel yang sudah rusak, tetapi ia mencegah kerusakan kecil menjadi kebakaran atau penggantian pak yang mahal.\n\n## Kesimpulan\n\nBMS adalah alasan mengapa baterai motor listrik bisa aman dipakai sehari-hari. Ia tidak perlu dipahami sampai tingkat elektronika, tetapi gejalanya perlu dikenali. Isi daya di rentang wajar, pakai charger yang benar, jangan membuka pak sendiri, dan segera periksa bila ada perubahan drastis. Kebiasaan kecil itu jauh lebih murah daripada satu pak baterai baru.",
+      "author": "Redaksi EVKita",
+      "category": "Perawatan",
+      "tags": [
+        "BMS",
+        "baterai motor listrik",
+        "perawatan",
+        "motor listrik"
+      ],
+      "sources": [
+        {
+          "label": "Polytron — Kendaraan Listrik",
+          "url": "https://polytron.co.id/"
+        },
+        {
+          "label": "Gesits Motor Nusantara",
+          "url": "https://www.gesitsmotors.com/"
+        },
+        {
+          "label": "ALVA — Kendaraan Listrik",
+          "url": "https://alvaauto.com/"
+        },
+        {
+          "label": "Badan Standardisasi Nasional (BSN)",
+          "url": "https://bsn.go.id/"
+        },
+        {
+          "label": "Foto: Lithium-Ion Battery for BMW i3 / Wikimedia Commons (CC BY-SA 3.0) — RudolfSimon",
+          "url": "https://commons.wikimedia.org/wiki/File:Lithium-Ion_Battery_for_BMW_i3_-_Battery_Pack.JPG"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/id-bms-motor-listrik.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-07",
+      "status": "published",
+      "publishAt": "2026-12-07T10:15:00+07:00",
+      "updatedAt": "2026-12-07T10:15:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-id-2026-12-07-ban-motor-listrik",
+      "title": "Ban Motor Listrik: Kapan Harus Ganti, Tekanan Angin, dan Biaya yang Wajar",
+      "slug": "ban-motor-listrik-kapan-ganti-tekanan-biaya",
+      "excerpt": "Torsi instan dan bobot baterai membuat ban motor listrik aus lebih cepat. Ini tanda ban harus diganti, cara menjaga tekanan angin, dan hal yang perlu ditanyakan sebelum membayar.",
+      "body": "## Ringkasan\n\nBan adalah satu-satunya bagian motor listrik yang menyentuh jalan, tetapi sering terlupakan karena perhatian pemilik lebih banyak ke baterai. Pada motor listrik, ban bekerja lebih berat: bobot baterai menambah beban, dan torsi penuh tersedia sejak gas dibuka. Akibatnya ban belakang bisa aus lebih cepat daripada motor bensin dengan ukuran serupa.\n\nTidak perlu mengganti ban setiap bulan. Yang perlu adalah memeriksa tekanan angin secara rutin, mengenali tanda aus, dan tidak asal memilih ukuran pengganti.\n\n## Kenapa ban motor listrik lebih cepat aus\n\n- **Torsi instan.** Motor listrik memberikan tenaga penuh sejak putaran rendah. Gaya dorong ke ban belakang saat start jauh lebih besar daripada motor bensin kecil.\n- **Bobot baterai.** Pak baterai menambah berat kendaraan, terutama pada model dengan baterai tetap.\n- **Jalan yang tidak rata.** Lubang, polisi tidur, dan permukaan kasar mempercepat keausan dan dapat merusak benang ban.\n- **Tekanan angin yang kurang.** Ban kurang angin melengkung berlebihan, panas, dan aus di pinggir.\n- **Beban boncengan dan barang.** Beban tambahan menuntut tekanan angin yang sesuai, bukan dibiarkan seperti saat berkendara sendiri.\n\n## Tanda ban harus diganti\n\n1. **Indikator aus (TWI) sudah rata dengan permukaan ban.** Tidak perlu menunggu sampai gundul.\n2. **Ada retak halus di dinding samping**, terutama pada ban yang sering terpapar matahari.\n3. **Ban menggembung atau berbenjol.** Ini tanda kerusakan struktur dan tidak bisa diperbaiki.\n4. **Tambalan sudah lebih dari satu** di titik yang berdekatan, atau tambalan berada di dinding samping.\n5. **Motor terasa goyang** di kecepatan rendah meski tekanan angin benar. Bisa jadi ban sudah tidak bulat atau bearing ikut bermasalah.\n6. **Jarak pengereman bertambah** di jalan basah, tanda kembangan ban sudah tidak membuang air dengan baik.\n\nBan yang masih tebal tetapi berumur lebih dari lima tahun tetap perlu diperiksa. Karet bisa mengeras meski alurnya masih dalam.\n\n## Tekanan angin: cek seminggu sekali\n\nTekanan angin yang benar tertulis di buku manual, stiker di lengan ayun, atau halaman resmi merek. Jangan menyalin angka dari motor lain, karena bobot dan ukuran ban berbeda.\n\n- Periksa saat ban dingin, sebelum perjalanan, bukan setelah menempuh puluhan kilometer.\n- Tambahkan tekanan sesuai anjuran pabrikan bila sering boncengan atau membawa barang.\n- Jangan mengisi berlebihan untuk \"biar tidak kempes\". Ban terlalu keras membuat cengkeraman berkurang dan mempercepat aus bagian tengah.\n- Periksa juga pentil dan tutupnya. Pentil bocor kecil membuat ban kehilangan tekanan perlahan tanpa terlihat.\n\nTekanan yang kurang adalah penyebab paling umum ban motor listrik rusak sebelum waktunya, dan paling mudah dicegah.\n\n## Memilih ban pengganti\n\n- **Ikuti ukuran bawaan.** Mengubah lebar atau profil ban bisa membuat ban menyentuh bodi, mengubah pembacaan speedometer, dan memengaruhi garansi.\n- **Perhatikan tipe ban.** Ban tubeless membutuhkan pelek yang sesuai; jangan memaksakan ban dalam pada pelek tubeless tanpa pengetahuan bengkel.\n- **Pilih beban dan kecepatan yang sesuai.** Ban punya kode beban dan kecepatan; ban murah dengan kode lebih rendah tidak layak untuk motor yang lebih berat.\n- **Utamakan ban dengan garansi resmi.** Simpan struk dan catat tanggal pemasangan.\n\n## Kapan menambal dan kapan mengganti\n\nPaku kecil di tengah kembangan biasanya masih bisa ditambal dengan benar, selama benang tidak rusak. Yang tidak boleh ditambal adalah kerusakan di dinding samping, benjolan, sobekan, dan lubang besar. Tambalan yang dipasang asal-asalan bisa lepas saat ban panas di jalan tol.\n\nBila ragu, ganti. Ban bukan komponen yang layak diuji coba dengan kecepatan tinggi.\n\n## Soal biaya\n\nHarga ban motor listrik berbeda menurut ukuran, merek, tipe, dan kota. Yang penting bukan mencari yang paling murah, melainkan memastikan:\n\n- ban sesuai ukuran dan kode beban,\n- pemasangan termasuk penyeimbangan bila diperlukan,\n- ada garansi dan struk,\n- bengkel memeriksa tekanan angin serta kondisi pelek setelah pemasangan.\n\nMinta rincian harga ban dan jasa pasang secara terpisah. Bila ada tawaran ban yang jauh lebih murah tanpa merek jelas, tanyakan kode beban dan asal barangnya.\n\n## Perawatan kecil yang memperpanjang umur ban\n\n- Hindari mengerem mendadak berulang kali; manfaatkan pengereman regeneratif bila ada.\n- Jangan menaiki trotoar atau jalan berlubang dengan kecepatan tinggi.\n- Bersihkan kerikil yang terselip di kembangan.\n- Parkir di tempat teduh agar karet tidak cepat retak.\n- Periksa bearing roda saat mengganti ban; bearing aus membuat ban baru aus tidak rata.\n\n## Kesimpulan\n\nBan motor listrik aus lebih cepat karena torsi dan bobot, bukan karena kualitas ban yang buruk. Cek tekanan angin seminggu sekali, ganti saat indikator aus rata atau struktur rusak, dan jangan mengubah ukuran tanpa alasan yang jelas. Biaya ban jauh lebih kecil daripada risiko tergelincir di jalan basah.",
+      "author": "Redaksi EVKita",
+      "category": "Perawatan",
+      "tags": [
+        "ban motor listrik",
+        "tekanan angin",
+        "perawatan",
+        "keselamatan"
+      ],
+      "sources": [
+        {
+          "label": "Gesits Motor Nusantara",
+          "url": "https://www.gesitsmotors.com/"
+        },
+        {
+          "label": "Polytron — Kendaraan Listrik",
+          "url": "https://polytron.co.id/"
+        },
+        {
+          "label": "Badan Standardisasi Nasional (BSN)",
+          "url": "https://bsn.go.id/"
+        },
+        {
+          "label": "Foto: GIIAS 2024 Volta / Wikimedia Commons (CC0) — Daddynnoob",
+          "url": "https://commons.wikimedia.org/wiki/File:GIIAS_2024_Volta.jpg"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/id-ban-motor-listrik.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-07",
+      "status": "published",
+      "publishAt": "2026-12-07T10:15:00+07:00",
+      "updatedAt": "2026-12-07T10:15:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-us-2026-12-07-ev-insurance",
+      "title": "EV Insurance in 2026: Why Quotes Vary and Seven Ways to Lower Yours",
+      "slug": "ev-insurance-2026-why-quotes-vary-lower-premiums",
+      "excerpt": "Two owners with the same EV can pay very different premiums. Here is what drives EV insurance quotes in the US, which coverage actually matters, and seven legitimate ways to lower the bill.",
+      "body": "## Summary\n\nEV insurance is still auto insurance. Liability, collision, comprehensive, and uninsured motorist coverage work the same way as they do for a gasoline car. What changes is the cost of the vehicle being repaired or replaced — and that is why two owners of the same model can receive quotes that differ by hundreds of dollars a year.\n\nThe useful question is not \"which insurer is cheapest for EVs\" but \"what makes my quote what it is, and which parts can I change?\"\n\n## Why EV premiums differ\n\n- **Repair cost.** Battery packs, sensors, and aluminum body panels can be expensive to replace. Some insurers total a vehicle when a gasoline car with similar damage would be repaired.\n- **Where you live.** Labor rates, theft rates, weather risk, and local regulations all affect premiums.\n- **Driver profile.** Experience, claims history, annual mileage, and who else drives the car matter more than the powertrain.\n- **Coverage choices.** A $500 deductible and a $2,000 deductible produce very different prices.\n- **Vehicle trim and options.** A performance trim with larger wheels and expensive paint costs more to insure than the base model.\n- **Repair network.** Not every body shop is equipped to work on high-voltage systems. Insurers that rely on a limited network may price that risk in.\n\n## Coverage that matters for an EV\n\n- **Liability** pays for damage you cause to other people and their property. State minimums are rarely enough.\n- **Collision** pays for damage to your own car, including a battery pack damaged in a crash.\n- **Comprehensive** covers theft, fire, flood, hail, and animal strikes. For an EV, flood coverage deserves a careful look.\n- **Uninsured/underinsured motorist** protects you when the other driver has no coverage.\n- **Loan/lease gap** matters if you financed or leased and the car is totaled while you owe more than it is worth.\n- **Roadside assistance** is worth checking. A flat tire or a depleted battery on an EV may need a flatbed rather than a jump start.\n\n## Seven ways to lower your premium\n\n1. **Get quotes from several insurers.** Prices for the same address and vehicle can vary widely. Re-shop every 12 to 24 months, not only at renewal.\n2. **Raise the deductible if you can absorb it.** Moving from a low deductible to a higher one often lowers the premium, but keep enough cash for the deductible.\n3. **Bundle auto with home or renters insurance.** Discounts vary, but the combined price is often lower than two separate policies.\n4. **Ask about EV or safety discounts.** Some insurers discount for automatic emergency braking, blind-spot monitoring, anti-theft devices, or garage parking. Ask specifically; do not assume.\n5. **Consider usage-based insurance.** If you drive fewer miles than average, a telematics policy may help. Read how it collects data first.\n6. **Improve your credit profile where allowed.** In most states, credit-based insurance scores affect pricing. Paying down balances and correcting report errors can help over time.\n7. **Review coverage instead of only price.** Dropping collision on an older EV may save money, but only if you could replace the car yourself.\n\n## What not to do\n\n- **Do not pick state-minimum liability just to save money.** One serious injury claim can exceed the policy limit.\n- **Do not misstate annual mileage or where the car is parked.** A claim can be denied, and the savings disappear.\n- **Do not assume the cheapest quote covers battery damage.** Read the exclusions, especially for flood and aftermarket modifications.\n- **Do not skip OEM parts coverage** if you lease. The lease contract may require specific repairs.\n\n## If your EV is totaled\n\nAsk how the insurer determined the value, whether it used comparable EV listings, and how it assessed the battery. A battery that charges but has reduced capacity still has value, and some insurers account for it differently than others. If the offer seems low, ask for the valuation report and compare it with local listings for the same trim and mileage.\n\n## Bottom line\n\nEV insurance is priced around repair and replacement risk, not around the fact that the car is electric. Compare quotes with the same coverage limits, choose a deductible you can actually pay, and re-shop periodically. The cheapest policy is not a bargain if it leaves you without collision coverage on a car that costs more to repair than a comparable gasoline model.",
+      "author": "Redaksi EVKita",
+      "category": "Guide",
+      "tags": [
+        "insurance",
+        "EV ownership",
+        "costs",
+        "United States"
+      ],
+      "sources": [
+        {
+          "label": "IIHS — Auto insurance",
+          "url": "https://www.iihs.org/topics/auto-insurance"
+        },
+        {
+          "label": "Insurance Information Institute (Triple-I)",
+          "url": "https://www.iii.org/"
+        },
+        {
+          "label": "NHTSA — Electric and Hybrid Vehicles: Battery, Charging & Safety",
+          "url": "https://www.nhtsa.gov/equipment/electric-and-hybrid-vehicles"
+        },
+        {
+          "label": "Photo: Chevy Volt charging in Arlington / Wikimedia Commons (CC BY-SA 4.0) — Mariordo",
+          "url": "https://commons.wikimedia.org/wiki/File:Chevy_Volt_2nd_gen_charging_Arlington_08_2017_5215.jpg"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/us-ev-insurance-2026.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-07",
+      "status": "published",
+      "publishAt": "2026-12-07T10:15:00+07:00",
+      "updatedAt": "2026-12-07T10:15:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-us-2026-12-07-ev-lease-buyout",
+      "title": "End-of-Lease EV Buyout in 2026: Residuals, Fees, and the Battery Warranty",
+      "slug": "ev-lease-buyout-2026-residual-fees-battery-warranty",
+      "excerpt": "A lease buyout is not just the residual value on your contract. Here is how the payoff is calculated, which EV-specific checks matter, and when walking away is the better deal.",
+      "body": "## Summary\n\nWhen an EV lease ends, you usually have three choices: return the car, lease another one, or buy the one you have been driving. The buyout price is set by the residual value written into the contract, plus fees and taxes. It is not negotiable in the way a used-car price is, but it is also not the whole story.\n\nThe decision comes down to one comparison: **the buyout price versus what the car is actually worth to you and to the market** — adjusted for battery health, warranty coverage, and the cost of financing.\n\n## How the buyout price is built\n\nA lease payment is based on the difference between the car's capitalized cost and its predicted value at the end of the term. That predicted value is the **residual**. At the end of the lease, the buyout is generally:\n\n- the residual value,\n- plus a purchase-option fee if the contract includes one,\n- plus applicable sales tax and registration fees,\n- minus any payments already made or deposits held.\n\nAsk the lessor for a written payoff quote. The number on the contract is not always the final number, especially if you paid late fees or changed the mileage.\n\n## Check the market before you sign\n\nCompare the buyout quote with listings for the same model, trim, year, and mileage in your area. Two things can happen:\n\n- **Buyout below market:** buying may be a good deal, especially if you like the car and it has been reliable.\n- **Buyout above market:** returning the car is usually the financially better choice, unless you specifically need that vehicle and cannot find an equivalent.\n\nDo not forget that a dealer may offer to buy the car at lease end. In some cases, the equity can be used toward another vehicle. Ask for the offer in writing.\n\n## EV-specific checks\n\n1. **Battery warranty transfer.** Federal rules require an 8-year/100,000-mile warranty on the traction battery for EVs. Confirm that the coverage transfers to you as the buyer and that no exclusion applies.\n2. **Battery health report.** Ask for a state-of-health reading from a dealer or a qualified EV shop. A capacity test is more useful than a dashboard percentage.\n3. **Software and recalls.** Check that all open recalls have been completed and that the car has the latest software.\n4. **Charging equipment.** If the lease included a home charger or portable cable, confirm whether it stays with the car.\n5. **Tires and brakes.** EVs wear tires faster because of weight and torque. Worn tires at turn-in can become a charge if you return the car instead.\n6. **State incentives.** Some state programs attach to the original purchase or lease. Do not assume a rebate or tax benefit transfers with a buyout.\n\n## Fees that surprise people\n\n- Disposition fee, which is usually waived if you buy the car but not always.\n- Purchase-option fee.\n- Sales tax, which may apply to the buyout even if you already paid tax on lease payments.\n- Registration and title fees.\n- Late-payment or excess-mileage charges that are added to the payoff.\n\nRead the lease contract and ask for an itemized quote. If a fee is unclear, ask which clause of the contract creates it.\n\n## Financing the buyout\n\nYou do not have to finance through the lessor. Compare offers from banks and credit unions before you decide. A shorter term with a higher payment usually costs less in total interest, but only if the payment fits your budget.\n\nThe Consumer Financial Protection Bureau recommends comparing the annual percentage rate, not just the monthly payment, and reading the loan terms for prepayment penalties and add-ons.\n\n## When buying out makes sense\n\n- The buyout is at or below market value.\n- The car has been reliable and you know its history.\n- You plan to keep it long enough to avoid another round of taxes and fees.\n- The battery warranty still has meaningful time or mileage left.\n\n## When returning makes more sense\n\n- The buyout is well above local market value.\n- The battery has degraded more than expected and a replacement is likely soon.\n- You need newer safety or charging technology.\n- You want to avoid the risk of an out-of-warranty repair on a complex vehicle.\n\n## A practical checklist\n\n1. Request the written payoff quote 60–90 days before lease end.\n2. Compare it with at least three local listings for the same trim and mileage.\n3. Get a battery health reading and confirm warranty transfer.\n4. Ask for an itemized list of fees and taxes.\n5. Compare financing from at least two lenders.\n6. Decide before the return date; turning the car in usually ends the buyout option.\n\n## Bottom line\n\nAn EV lease buyout is a used-car purchase with a fixed starting price. The residual is only the beginning: fees, taxes, battery health, and warranty transfer determine whether the deal is good. Run the numbers before the lease-end paperwork arrives, not after.",
+      "author": "Redaksi EVKita",
+      "category": "Buying Guide",
+      "tags": [
+        "lease",
+        "buyout",
+        "battery warranty",
+        "United States"
+      ],
+      "sources": [
+        {
+          "label": "CFPB — Auto loans",
+          "url": "https://www.consumerfinance.gov/consumer-tools/auto-loans/"
+        },
+        {
+          "label": "Chevrolet — 2027 Bolt EV",
+          "url": "https://www.chevrolet.com/electric/bolt-ev"
+        },
+        {
+          "label": "FuelEconomy.gov — All-electric vehicles",
+          "url": "https://www.fueleconomy.gov/feg/evtech.shtml"
+        },
+        {
+          "label": "Photo: 2019 Chevrolet Bolt EV / Wikimedia Commons (CC BY-SA 4.0) — Gregory Varnum",
+          "url": "https://commons.wikimedia.org/wiki/File:2019_Chevrolet_Bolt_EV_-_April_2019_(2777).jpg"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/us-ev-lease-buyout-2026.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-07",
+      "status": "published",
+      "publishAt": "2026-12-07T10:15:00+07:00",
+      "updatedAt": "2026-12-07T10:15:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-cn-2026-12-07-dongji-shanshan",
+      "title": "冬季闪充实测：-30°C 下 12 分钟充满，靠的是什么",
+      "slug": "dongji-shanshan-shice-30c-12-fenzhong",
+      "excerpt": "漠河实测显示，搭载第二代刀片电池的车型在近 -30°C 下，20% 充到 97% 约需 12 分钟。低温充电为什么平时会变慢，车主又能做对哪几件事？",
+      "body": "## 摘要\n\n2026 年 12 月，比亚迪在中国最北端的漠河启用闪充站，并公开了一组冬季实测：四款搭载第二代刀片电池的车型在近 -30°C 环境下，电量从 20% 充到 97% 大约需要 12 分钟，只比常温多约 3 分钟。\n\n这个数字值得关注，但不是因为“冬天充电不再变慢”，而是因为它说明了低温充电的真正瓶颈：不是充电桩不够快，而是电池在低温下能不能安全地接受大功率。\n\n## 实测数据\n\n测试车辆先在室外被喷水结冰并充分冷冻，然后在漠河闪充站充电。官方公布的单车成绩为：\n\n- 腾势 N9 闪充版：10 分 33 秒\n- 方程豹 钛 7 EV 闪充版：11 分 38 秒\n- 海豹 06 EV：11 分 52 秒\n- 汉 EV（大 Han EV）：12 分 02 秒\n\n四款车均从 20% 充至 97%。作为对照，比亚迪此前公布的第二代刀片电池常温数据是 10% 充到 70% 约 5 分钟、充到 97% 约 9 分钟。\n\n## 低温为什么会限制充电功率\n\n锂电池在低温下，电解液变得更黏，锂离子移动变慢，负极嵌入锂离子的速度下降。如果此时强行用大电流充电，锂离子可能在负极表面析出成金属锂（析锂），容量会下降，严重时还会带来安全风险。\n\n因此，车辆的电池管理系统（BMS）在低温时会主动限制电流。这不是“车坏了”，而是保护电池。很多车主冬天觉得“快充变慢”，原因往往在这里，而不是充电桩功率不足。\n\n## 车端做了什么\n\n要让 -30°C 下的充电接近常温，至少需要三件事同时成立：\n\n1. **电池预热。** 在到达充电站前或插枪后，把电芯温度提升到适合大功率充电的区间。\n2. **热管理能力。** 电池包需要能均匀升温，而不是局部过热、局部仍然冰冷。\n3. **电芯与充电协议支持。** 第二代刀片电池和闪充技术允许更高的持续充电功率，充电桩则要能提供对应的功率。\n\n漠河站是比亚迪“闪充中国”计划的一部分。官方目标是到 2026 年底建成 20,000 座闪充站，其中 2,000 座位于高速公路沿线。\n\n## 普通车主能做的五件事\n\n不是每个人都能在 -30°C 下充电，也不需要。以下做法在普通寒潮天气里同样有用：\n\n- **出发前插枪预热。** 如果车辆支持预约预热，尽量在充电枪连接的状态下进行，用外部电源而不是电池电量来升温。\n- **行驶后趁电池还热时充电。** 刚跑完高速或长距离后，电池温度较高，此时充电通常比冷车放置一夜后更快。\n- **不要把电量用到极低。** 低温下电量低会进一步限制功率，也给行程带来风险。保持 20% 以上更从容。\n- **优先停在室内或避风处。** 地下车库、带顶棚的车位能显著减缓电池降温。\n- **看真实能耗，不要只看标称续航。** 冬季暖风、座椅加热和轮胎阻力都会增加电耗。按平时续航的六到七折规划补能更稳妥。\n\n## 需要注意的地方\n\n- 上述成绩是厂商在特定条件下的实测，温度、风速、车辆状态、充电桩功率都会影响结果。\n- 不同车型的充电曲线不同。即便桩端功率很高，车辆也会在电量超过一定比例后自动降功率。\n- 冬季充电快不等于冬季续航不降。充电速度和可用续航是两个问题。\n- 频繁使用大功率直流快充对电池的影响，取决于热管理和充电策略。日常仍建议以慢充为主。\n\n## 结论\n\n漠河实测的意义，是把“低温快充”从展台上的模拟环境搬到了真实寒地。它证明在电池预热、热管理和充电协议都到位时，-30°C 下的充电时间可以接近常温。但对普通车主来说，最实用的结论仍然朴素：冬天充电前让电池暖起来，别把电量耗到太低，规划行程时给续航留出余量。",
+      "author": "Redaksi EVKita",
+      "category": "指南",
+      "tags": [
+        "冬季充电",
+        "闪充",
+        "刀片电池",
+        "漠河"
+      ],
+      "sources": [
+        {
+          "label": "CnEVPost — BYD opens China northernmost flash charging station",
+          "url": "https://cnevpost.com/2026/12/06/byd-opens-china-northernmost-flash-charging-station-mohe/"
+        },
+        {
+          "label": "比亚迪官方网站",
+          "url": "https://www.byd.com/"
+        },
+        {
+          "label": "蔚来官方网站",
+          "url": "https://www.nio.com/"
+        },
+        {
+          "label": "工业和信息化部",
+          "url": "https://www.miit.gov.cn/"
+        },
+        {
+          "label": "图片：Chuncheon charging stations in the snow / Wikimedia Commons (CC BY 2.0) — Sharon Hahn Darlin",
+          "url": "https://commons.wikimedia.org/wiki/File:Chuncheon,_Gangwon_Province,_South_Korea_-_charging_stations_in_the_snow,_28_November_2024_-_1.jpg"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/cn-winter-fast-charging.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-07",
+      "status": "published",
+      "publishAt": "2026-12-07T10:15:00+07:00",
+      "updatedAt": "2026-12-07T10:15:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-cn-2026-12-07-huandian-kuaichong",
+      "title": "换电还是快充：2026 年中国车主怎么选",
+      "slug": "huandian-haishi-kuaichong-2026-zenme-xuan",
+      "excerpt": "换电几分钟完成，快充功率越来越高，两种补能方式正在同时扩张。选哪一种，取决于你有没有固定车位、跑不跑长途，以及愿不愿意为电池租用付费。",
+      "body": "## 摘要\n\n在中国买电动车，补能方式已经不只是“家里充还是外面充”。换电站和超大功率快充正在同时扩张：一边是几分钟完成电池更换，一边是 -30°C 下 12 分钟从 20% 充到 97% 的闪充实测。\n\n两种方式不是谁取代谁，而是服务不同的人。选错的代价，是每天多花时间，或者为用不上的能力持续付费。\n\n## 两种补能方式的本质\n\n**换电**是把整块电池换下来，由运营方统一充电、检测和管理。车主不拥有那块电池，或者只拥有电池的使用权。换电时间通常接近加油，但前提是车辆支持换电，且附近有对应品牌的换电站。\n\n**快充**是把电能直接充进车里的电池。速度取决于车辆的最大充电功率、电池温度、当前电量和充电桩能力。它的优势是网络更通用，劣势是每次都要等，且高峰时段可能排队。\n\n## 换电适合谁\n\n- **没有固定车位、无法安装家充的人。** 换电把补能变成几分钟的事，不需要每天找桩。\n- **高频长途或营运车辆。** 出租车、网约车对停驶时间敏感，换电的时间优势更明显。\n- **不想承担电池衰减风险的人。** 电池由运营方管理，健康度不理想的电池会被退出网络。\n- **接受电池租用模式的人。** 车电分离可以降低购车门槛，但每月要付租金或服务费。\n\n换电的局限也很清楚：只能去支持该品牌的站，跨品牌不通用；站点覆盖决定体验；长期租金需要算进总成本。\n\n## 快充适合谁\n\n- **有家充或单位充电条件的人。** 日常慢充，长途才用快充，是最省钱的组合。\n- **偶尔跑长途的人。** 一年几次高速出行，为换电网络支付溢价不一定划算。\n- **车辆支持高功率快充的人。** 800V 平台或高倍率电芯才能把桩端功率真正用起来。\n- **不想被单一品牌网络绑定的人。** 公共快充桩覆盖面更广，跨品牌可用。\n\n快充的局限是排队和功率不确定性。桩标称 480 kW，不代表你的车能接受 480 kW；电量超过 80% 后，功率通常会明显下降。\n\n## 成本怎么比\n\n不要只比单次费用。把下面几项放在一起算：\n\n- 家充电价与公共快充服务费；\n- 换电的月租或按次服务费；\n- 保险、保养和轮胎等共同开支；\n- 三年或五年后的残值。\n\n如果每年只跑一两次长途，为换电网络多付的租金可能高于快充的额外电费。反过来，如果每天依赖公共补能，时间成本往往比电费更值得计算。\n\n## 电池健康怎么看\n\n换电模式下，电池由运营方检测和维护，车主不需要自己判断某块电池的衰减。快充模式下，电池健康取决于使用习惯：避免长期满充、避免频繁深度放电、冬季充电前预热、以慢充为主。\n\n两种模式都不是“随便用都不坏”。换电只是把电池管理的责任转移给了运营方，费用已经包含在租金或服务费里。\n\n## 2026 年的新变量\n\n- **闪充功率继续上升。** 比亚迪漠河站展示了 -30°C 下接近常温的充电速度，说明热管理和电芯技术正在缩小冬季差距。\n- **换电网络仍在扩张。** 蔚来等品牌继续建设换电站，但跨品牌标准尚未统一。\n- **超充站密度提高。** 高速服务区的大功率桩越来越多，节假日排队仍是现实问题。\n- **电价与服务费分开计价。** 不同运营商、不同时段的费用差异很大，出行前查 App 比看标牌更准确。\n\n## 决策清单\n\n1. 你能安装家充吗？能，优先“家充 + 偶尔快充”。\n2. 你每天跑多少公里？高频长途，换电的时间优势更大。\n3. 附近有支持你车型的换电站吗？没有，换电模式的意义有限。\n4. 你愿意每月为电池租用付费吗？不愿意，直接买断电池更简单。\n5. 你的车最大快充功率是多少？低于 100 kW，超充站的优势发挥不出来。\n6. 你打算开几年？短期持有，残值和租金的影响更明显。\n\n## 结论\n\n换电买的是时间与电池管理，快充买的是通用性与更低的日常成本。没有固定车位、每天跑得多、附近有站，换电值得考虑；有家充、长途不多、车型支持高功率快充，快充组合更划算。先算自己的时间和钱花在哪里，再决定站在哪一边。",
+      "author": "Redaksi EVKita",
+      "category": "指南",
+      "tags": [
+        "换电",
+        "快充",
+        "补能",
+        "购车建议"
+      ],
+      "sources": [
+        {
+          "label": "蔚来官方网站",
+          "url": "https://www.nio.com/"
+        },
+        {
+          "label": "比亚迪官方网站",
+          "url": "https://www.byd.com/"
+        },
+        {
+          "label": "CnEVPost — BYD opens China northernmost flash charging station",
+          "url": "https://cnevpost.com/2026/12/06/byd-opens-china-northernmost-flash-charging-station-mohe/"
+        },
+        {
+          "label": "工业和信息化部",
+          "url": "https://www.miit.gov.cn/"
+        },
+        {
+          "label": "图片：NIO Power Battery Swap / Wikimedia Commons (CC BY 2.0) — bfishadow",
+          "url": "https://commons.wikimedia.org/wiki/File:NIO_Power_Battery_Swap.jpg"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/cn-battery-swap-vs-fast-charging.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-07",
+      "status": "published",
+      "publishAt": "2026-12-07T10:15:00+07:00",
+      "updatedAt": "2026-12-07T10:15:00+07:00",
+      "updatedBy": "Redaksi EVKita"
+    },
     {
       "id": "artikel-id-2026-12-02-lucid-gravity-1002-km",
       "title": "Rekor 1.002 Km Lucid Gravity: Apa Artinya bagi Pemilik Mobil Listrik Sehari-hari",
@@ -11479,403 +11827,6 @@
       "publishAt": "2026-11-30T09:00:00+07:00",
       "updatedAt": "2026-11-30T20:00:00+07:00",
       "updatedBy": "Redaksi EVKita"
-    },
-    {
-      "id": "panduan-memilih-mobil-listrik-keluarga-indonesia-2026-11-29",
-      "title": "Panduan Memilih Mobil Listrik untuk Keluarga Indonesia 2026",
-      "slug": "panduan-memilih-mobil-listrik-keluarga-indonesia-2026-11-29",
-      "excerpt": "Hal-hal penting saat memilih mobil listrik untuk keluarga di Indonesia: jarak tempuh, charging, biaya, dan servis.",
-      "body": "## Ringkasan\n\nMemilih mobil listrik untuk keluarga membutuhkan pertimbangan jarak harian, akses charging, dan biaya perawatan.\n\n## Poin Utama\n\n- Pastikan jarak tempuh harian < 80% dari klaim WLTP.\n- Cek ketersediaan SPKLU di rute utama.\n- Pertimbangkan biaya servis dan garansi baterai.\n\n## Kesimpulan\n\nSesuaikan pilihan dengan kebutuhan keluarga dan infrastruktur di kota Anda.",
-      "author": "Redaksi EVKita",
-      "category": "Panduan",
-      "tags": [
-        "EV",
-        "Keluarga",
-        "Indonesia"
-      ],
-      "sources": [
-        {
-          "label": "PLN",
-          "url": "https://www.pln.co.id/"
-        }
-      ],
-      "wilayah": "id",
-      "image": "",
-      "seoTitle": "",
-      "keywords": "",
-      "noindex": false,
-      "featured": false,
-      "aiAssisted": false,
-      "auto": true,
-      "date": "2026-11-29",
-      "status": "published",
-      "publishAt": "2026-11-29T00:00:00+07:00",
-      "updatedAt": "2026-11-29T19:18:00+07:00",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
-      "id": "biaya-servis-perawatan-ev-indonesia-2026-11-29",
-      "title": "Biaya Servis dan Perawatan EV di Indonesia",
-      "slug": "biaya-servis-perawatan-ev-indonesia-2026-11-29",
-      "excerpt": "Perkiraan biaya servis rutin, penggantian komponen, dan tips merawat EV di Indonesia.",
-      "body": "## Ringkasan\n\nBiaya servis EV umumnya lebih rendah dari mobil konvensional, namun perlu perhatian pada baterai dan software.\n\n## Biaya Rutin\n\n- Servis berkala: oli transmisi (jika ada), rem, filter kabin.\n- Rotasi ban dan pengecekan tekanan.\n\n## Tips\n\n- Gunakan bengkel resmi untuk kalibrasi baterai.\n- Pantau SOH baterai secara berkala.",
-      "author": "Redaksi EVKita",
-      "category": "Perawatan",
-      "tags": [
-        "EV",
-        "Servis",
-        "Indonesia"
-      ],
-      "sources": [
-        {
-          "label": "BYD Indonesia",
-          "url": "https://www.byd.com/id"
-        }
-      ],
-      "wilayah": "id",
-      "image": "",
-      "seoTitle": "",
-      "keywords": "",
-      "noindex": false,
-      "featured": false,
-      "aiAssisted": false,
-      "auto": true,
-      "date": "2026-11-29",
-      "status": "published",
-      "publishAt": "2026-11-29T00:00:00+07:00",
-      "updatedAt": "2026-11-29T19:18:00+07:00",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
-      "id": "ev-winter-range-tips-usa-2026-11-29",
-      "title": "EV Winter Range Tips for US Drivers",
-      "slug": "ev-winter-range-tips-usa-2026-11-29",
-      "excerpt": "Practical ways to reduce winter range loss for EV drivers in the United States.",
-      "body": "## Summary\n\nCold weather reduces EV range. Preconditioning and efficient heating help.\n\n## Tips\n\n- Precondition the cabin and battery while plugged in.\n- Use seat heaters instead of cabin heat when possible.\n- Plan charging stops with extra margin.\n\n## Conclusion\n\nSmall habits can recover 10-20% of winter range.",
-      "author": "Redaksi EVKita",
-      "category": "Tips",
-      "tags": [
-        "EV",
-        "Winter",
-        "USA"
-      ],
-      "sources": [
-        {
-          "label": "Tesla",
-          "url": "https://www.tesla.com"
-        }
-      ],
-      "wilayah": "us",
-      "image": "",
-      "seoTitle": "",
-      "keywords": "",
-      "noindex": false,
-      "featured": false,
-      "aiAssisted": false,
-      "auto": true,
-      "date": "2026-11-29",
-      "status": "published",
-      "publishAt": "2026-11-29T00:00:00+07:00",
-      "updatedAt": "2026-11-29T19:18:00+07:00",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
-      "id": "home-ev-charger-installation-cost-usa-2026-11-29",
-      "title": "Home EV Charger Installation Cost Guide USA",
-      "slug": "home-ev-charger-installation-cost-usa-2026-11-29",
-      "excerpt": "What to expect when installing a Level 2 home charger in the US.",
-      "body": "## Summary\n\nLevel 2 home charging is the most convenient option for most EV owners.\n\n## Costs\n\n- Charger unit: $400-$800\n- Installation: $500-$2,000 depending on panel capacity.\n\n## Tips\n\n- Check utility rebates.\n- Use a licensed electrician.",
-      "author": "Redaksi EVKita",
-      "category": "Guide",
-      "tags": [
-        "EV",
-        "Charging",
-        "USA"
-      ],
-      "sources": [
-        {
-          "label": "ChargePoint",
-          "url": "https://www.chargepoint.com"
-        }
-      ],
-      "wilayah": "us",
-      "image": "",
-      "seoTitle": "",
-      "keywords": "",
-      "noindex": false,
-      "featured": false,
-      "aiAssisted": false,
-      "auto": true,
-      "date": "2026-11-29",
-      "status": "published",
-      "publishAt": "2026-11-29T00:00:00+07:00",
-      "updatedAt": "2026-11-29T19:18:00+07:00",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
-      "id": "dongji-chongdian-zhinan-cn-2026-11-29",
-      "title": "冬季电动车充电指南",
-      "slug": "dongji-chongdian-zhinan-cn-2026-11-29",
-      "excerpt": "冬季低温下电动车充电与续航保持的实用建议。",
-      "body": "## 摘要\n\n低温会降低电池效率，合理充电可减少续航损失。\n\n## 建议\n\n- 出发前预热电池。\n- 优先直流快充并避免电量过低。\n- 保持胎压与能耗监控。\n\n## 结论\n\n做好冬季充电规划，出行更安心。",
-      "author": "Redaksi EVKita",
-      "category": "指南",
-      "tags": [
-        "EV",
-        "冬季",
-        "充电"
-      ],
-      "sources": [
-        {
-          "label": "NIO",
-          "url": "https://www.nio.com"
-        }
-      ],
-      "wilayah": "cn",
-      "image": "",
-      "seoTitle": "",
-      "keywords": "",
-      "noindex": false,
-      "featured": false,
-      "aiAssisted": false,
-      "auto": true,
-      "date": "2026-11-29",
-      "status": "published",
-      "publishAt": "2026-11-29T00:00:00+07:00",
-      "updatedAt": "2026-11-29T19:18:00+07:00",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
-      "id": "jiayong-chongdianzhuang-baoyang-cn-2026-11-29",
-      "title": "家用充电桩保养与安全指南",
-      "slug": "jiayong-chongdianzhuang-baoyang-cn-2026-11-29",
-      "excerpt": "家庭充电桩的安装、保养与安全使用要点。",
-      "body": "## 摘要\n\n家用充电桩需要定期检查与安全使用。\n\n## 要点\n\n- 使用合格电缆与断路器。\n- 定期检查接口与防水。\n- 避免长时间满负荷运行。\n\n## 结论\n\n规范使用可延长设备寿命并保障安全。",
-      "author": "Redaksi EVKita",
-      "category": "指南",
-      "tags": [
-        "EV",
-        "充电",
-        "安全"
-      ],
-      "sources": [
-        {
-          "label": "BYD",
-          "url": "https://www.byd.com"
-        }
-      ],
-      "wilayah": "cn",
-      "image": "",
-      "seoTitle": "",
-      "keywords": "",
-      "noindex": false,
-      "featured": false,
-      "aiAssisted": false,
-      "auto": true,
-      "date": "2026-11-29",
-      "status": "published",
-      "publishAt": "2026-11-29T00:00:00+07:00",
-      "updatedAt": "2026-11-29T19:18:00+07:00",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
-      "id": "tips-charging-ev-musim-hujan-2026-11-29",
-      "title": "Tips Charging EV Saat Musim Hujan 2026",
-      "slug": "tips-charging-ev-musim-hujan-2026-11-29",
-      "excerpt": "Panduan aman mengisi daya kendaraan listrik saat musim hujan.",
-      "body": "## Ringkasan\n\nMengisi daya EV saat hujan aman jika mengikuti prosedur. Pastikan konektor kering, hindari genangan, dan gunakan SPKLU dengan kanopi.\n\n## Langkah aman\n\n1. Periksa area charging bebas genangan.\n2. Keringkan tangan dan konektor.\n3. Pastikan kabel tidak terendam.\n4. Hentikan charging jika ada percikan atau bau hangus.\n\n## Kesimpulan\n\nDengan persiapan sederhana, charging saat hujan tetap aman dan nyaman.",
-      "author": "Redaksi EVKita",
-      "category": "Tips",
-      "tags": [
-        "charging",
-        "hujan",
-        "keamanan",
-        "EV"
-      ],
-      "sources": [
-        {
-          "label": "PLN",
-          "url": "https://web.pln.co.id"
-        }
-      ],
-      "wilayah": "id",
-      "image": "",
-      "seoTitle": "Tips Charging EV Saat Musim Hujan 2026",
-      "keywords": "charging, hujan, EV, keamanan",
-      "noindex": false,
-      "featured": false,
-      "aiAssisted": false,
-      "auto": false,
-      "date": "2026-11-29",
-      "status": "published",
-      "publishAt": "2026-11-29T00:00:00+07:00",
-      "updatedAt": "2026-11-29T21:30:00+07:00",
-      "updatedBy": "Redaksi"
-    },
-    {
-      "id": "cara-memilih-wall-charger-rumah-2026-11-29",
-      "title": "Cara Memilih Wall Charger Rumah yang Tepat",
-      "slug": "cara-memilih-wall-charger-rumah-2026-11-29",
-      "excerpt": "Panduan memilih wall charger rumah sesuai kebutuhan dan kapasitas listrik.",
-      "body": "## Ringkasan\n\nPilih wall charger berdasarkan kapasitas daya rumah, tipe konektor, dan fitur keamanan. Konsultasikan dengan teknisi berlisensi.\n\n## Faktor utama\n\n- Daya listrik rumah (3-7 kW).\n- Tipe konektor (Type 2/CCS2).\n- Proteksi (MCB, RCD).\n- Garansi dan layanan purna jual.\n\n## Kesimpulan\n\nWall charger yang tepat membuat charging di rumah lebih cepat, aman, dan efisien.",
-      "author": "Redaksi EVKita",
-      "category": "Panduan",
-      "tags": [
-        "wall charger",
-        "home charging",
-        "EV"
-      ],
-      "sources": [
-        {
-          "label": "PLN",
-          "url": "https://web.pln.co.id"
-        }
-      ],
-      "wilayah": "id",
-      "image": "",
-      "seoTitle": "Cara Memilih Wall Charger Rumah yang Tepat",
-      "keywords": "wall charger, home charging, EV",
-      "noindex": false,
-      "featured": false,
-      "aiAssisted": false,
-      "auto": false,
-      "date": "2026-11-29",
-      "status": "published",
-      "publishAt": "2026-11-29T00:00:00+07:00",
-      "updatedAt": "2026-11-29T21:30:00+07:00",
-      "updatedBy": "Redaksi"
-    },
-    {
-      "id": "how-to-maximize-ev-range-in-winter-2026-11-29",
-      "title": "How to Maximize EV Range in Winter",
-      "slug": "how-to-maximize-ev-range-in-winter-2026-11-29",
-      "excerpt": "Practical tips to reduce range loss in cold weather.",
-      "body": "## Summary\n\nCold weather reduces EV range. Precondition the battery, use seat heaters, and plan charging stops.\n\n## Tips\n\n- Preheat while plugged in.\n- Use eco mode and moderate speed.\n- Keep tires properly inflated.\n- Plan routes with charging stops.\n\n## Conclusion\n\nWith simple habits, winter range loss can be minimized.",
-      "author": "Redaksi EVKita",
-      "category": "Guide",
-      "tags": [
-        "winter",
-        "range",
-        "EV"
-      ],
-      "sources": [
-        {
-          "label": "Tesla",
-          "url": "https://www.tesla.com"
-        }
-      ],
-      "wilayah": "us",
-      "image": "",
-      "seoTitle": "How to Maximize EV Range in Winter",
-      "keywords": "EV, winter, range, charging",
-      "noindex": false,
-      "featured": false,
-      "aiAssisted": false,
-      "auto": false,
-      "date": "2026-11-29",
-      "status": "published",
-      "publishAt": "2026-11-29T00:00:00+07:00",
-      "updatedAt": "2026-11-29T21:30:00+07:00",
-      "updatedBy": "Redaksi"
-    },
-    {
-      "id": "home-ev-charger-installation-cost-guide-2026-11-29",
-      "title": "Home EV Charger Installation Cost Guide 2026",
-      "slug": "home-ev-charger-installation-cost-guide-2026-11-29",
-      "excerpt": "Breakdown of costs for installing a home EV charger in 2026.",
-      "body": "## Summary\n\nHome charger installation costs vary by electrical capacity, distance, and permits. Budget for hardware, labor, and upgrades.\n\n## Cost factors\n\n- Charger unit (Level 2).\n- Electrical panel upgrade.\n- Wiring and conduit.\n- Permits and inspection.\n\n## Conclusion\n\nGet quotes from licensed electricians and check utility rebates.",
-      "author": "Redaksi EVKita",
-      "category": "Guide",
-      "tags": [
-        "home charging",
-        "installation",
-        "cost"
-      ],
-      "sources": [
-        {
-          "label": "Energy.gov",
-          "url": "https://www.energy.gov"
-        }
-      ],
-      "wilayah": "us",
-      "image": "",
-      "seoTitle": "Home EV Charger Installation Cost Guide 2026",
-      "keywords": "home charger, installation, cost, EV",
-      "noindex": false,
-      "featured": false,
-      "aiAssisted": false,
-      "auto": false,
-      "date": "2026-11-29",
-      "status": "published",
-      "publishAt": "2026-11-29T00:00:00+07:00",
-      "updatedAt": "2026-11-29T21:30:00+07:00",
-      "updatedBy": "Redaksi"
-    },
-    {
-      "id": "dongji-baohu-dianchi-xuhang-2026-11-29",
-      "title": "冬季如何保持电动车续航",
-      "slug": "dongji-baohu-dianchi-xuhang-2026-11-29",
-      "excerpt": "冬季低温下提升电动车续航的实用方法。",
-      "body": "## 概述\n\n低温会降低电池活性与续航。通过预热、合理使用空调和规划充电，可以减少续航损失。\n\n## 建议\n\n- 出发前预热电池。\n- 使用座椅加热替代空调。\n- 保持胎压正常。\n- 规划充电站点。\n\n## 总结\n\n良好的使用习惯可显著改善冬季续航。",
-      "author": "Redaksi EVKita",
-      "category": "指南",
-      "tags": [
-        "冬季",
-        "续航",
-        "电动车"
-      ],
-      "sources": [
-        {
-          "label": "NIO",
-          "url": "https://www.nio.com"
-        }
-      ],
-      "wilayah": "cn",
-      "image": "",
-      "seoTitle": "冬季如何保持电动车续航",
-      "keywords": "冬季, 续航, 电动车",
-      "noindex": false,
-      "featured": false,
-      "aiAssisted": false,
-      "auto": false,
-      "date": "2026-11-29",
-      "status": "published",
-      "publishAt": "2026-11-29T00:00:00+07:00",
-      "updatedAt": "2026-11-29T21:30:00+07:00",
-      "updatedBy": "Redaksi"
-    },
-    {
-      "id": "jiayong-chongdianzhuang-anzhuang-2026-11-29",
-      "title": "家用充电桩安装全流程指南 2026",
-      "slug": "jiayong-chongdianzhuang-anzhuang-2026-11-29",
-      "excerpt": "从申请到验收的家用充电桩安装步骤。",
-      "body": "## 概述\n\n家用充电桩安装包括申请报装、电路改造、设备安装与验收。选择持证电工并确保接地可靠。\n\n## 步骤\n\n1. 确认电容与回路。\n2. 提交安装申请。\n3. 布线与安装。\n4. 验收与试充。\n\n## 总结\n\n规范安装可保障安全与充电效率。",
-      "author": "Redaksi EVKita",
-      "category": "指南",
-      "tags": [
-        "充电桩",
-        "安装",
-        "家庭"
-      ],
-      "sources": [
-        {
-          "label": "国家电网",
-          "url": "https://www.sgcc.com.cn"
-        }
-      ],
-      "wilayah": "cn",
-      "image": "",
-      "seoTitle": "家用充电桩安装全流程指南 2026",
-      "keywords": "充电桩, 安装, 家庭充电",
-      "noindex": false,
-      "featured": false,
-      "aiAssisted": false,
-      "auto": false,
-      "date": "2026-11-29",
-      "status": "published",
-      "publishAt": "2026-11-29T00:00:00+07:00",
-      "updatedAt": "2026-11-29T21:30:00+07:00",
-      "updatedBy": "Redaksi"
     },
     {
       "id": "menyimpan-mobil-listrik-tidak-dipakai-lama-id-2026-11-28",
@@ -14196,39 +14147,6 @@
       "image": "",
       "seoTitle": "公共充电桩选点指南",
       "keywords": "公共充电桩, 选点, 使用",
-      "noindex": false,
-      "featured": false,
-      "aiAssisted": false,
-      "auto": false,
-      "date": "2026-11-21",
-      "status": "published",
-      "publishAt": "",
-      "updatedAt": "2026-11-21T08:20:49.659Z",
-      "updatedBy": ""
-    },
-    {
-      "id": "home-ev-charger-installation-cost-guide",
-      "title": "Home EV Charger Installation: Cost, Permits, and What to Expect",
-      "slug": "home-ev-charger-installation-cost-guide",
-      "excerpt": "Installing a home EV charger is simpler than you think. This guide covers costs, permits, electrician tips, and what to expect on installation day.",
-      "body": "## Summary\n\nA home charger transforms EV ownership.\n\n## Cost breakdown\n\n- Level 2 charger unit: $300-$800\n- Installation: $200-$1,500\n- Permits: $50-$200\n- Total: $550-$2,500\n\n## Permits and codes\n\nMost municipalities require an electrical permit.\n\n## Choosing an electrician\n\nPick one with EV charger experience.\n\n## Installation day\n\nExpect 2-4 hours.\n\n## Smart features worth paying for\n\nWiFi connectivity, scheduling, energy monitoring.\n\n## Rebates and incentives\n\nFederal tax credit (30% up to $1,000).\n\n## Conclusion\n\nHome charging is the single best upgrade for EV owners.",
-      "author": "Redaksi EVKita",
-      "category": "Panduan",
-      "tags": [
-        "home charger",
-        "installation",
-        "cost"
-      ],
-      "sources": [
-        {
-          "label": "U.S. Department of Energy — Home Charging",
-          "url": "https://www.energy.gov/eere/electricvehicles"
-        }
-      ],
-      "wilayah": "us",
-      "image": "",
-      "seoTitle": "Home EV Charger Installation Guide",
-      "keywords": "home EV charger install cost",
       "noindex": false,
       "featured": false,
       "aiAssisted": false,
@@ -17185,40 +17103,6 @@
         {
           "label": "PLN — Layanan dan Program SPKLU",
           "url": "https://layanan.pln.co.id/partnership-spklu"
-        }
-      ],
-      "wilayah": "id",
-      "image": "",
-      "seoTitle": "",
-      "keywords": "",
-      "noindex": false,
-      "featured": false,
-      "aiAssisted": false,
-      "auto": false,
-      "date": "2026-11-01",
-      "status": "published",
-      "publishAt": "",
-      "updatedAt": "",
-      "updatedBy": ""
-    },
-    {
-      "id": "panduan-servis-bengkel-ev-indonesia-2026",
-      "title": "Panduan Servis dan Bengkel Resmi Kendaraan Listrik di Indonesia 2026",
-      "slug": "panduan-servis-bengkel-ev-indonesia-2026",
-      "excerpt": "Apa yang berbeda dari servis EV, kapan harus ke bengkel resmi, dan bagaimana menemukan bengkel yang kompeten di kota Anda.",
-      "body": "## Ringkasan\n\nServis kendaraan listrik berbeda dari mobil bensin: lebih sedikit komponen bergerak, tetapi membutuhkan teknisi tersertifikasi untuk sistem tegangan tinggi. Artikel ini membantu Anda merencanakan perawatan dengan tepat.\n\n## 1. Apa yang Perlu Diservis\n\nEV tidak membutuhkan ganti oli mesin, busi, atau filter udara. Yang perlu diperhatikan: cairan pendingin baterai, rem (karena regeneratif mengurangi aus), ban (lebih cepat aus akibat torsi instan), dan filter kabin.\n\n## 2. Kapan ke Bengkel Resmi\n\nUntuk pekerjaan yang menyentuh baterai atau sistem tegangan tinggi, selalu gunakan bengkel resmi atau bengkel independen bersertifikasi EV. Jangan mencoba membuka sendiri komponen bertegangan tinggi.\n\n## 3. Menemukan Bengkel di Kota Anda\n\nCek direktori bengkel resmi di situs merek atau aplikasi bawaan. Untuk kota kecil, pertimbangkan bengkel independen yang sudah tersertifikasi, atau bengkel jaringan nasional.\n\n## 4. Biaya Servis\n\nBiaya servis berkala EV umumnya lebih rendah dari mobil bensin karena tidak ada ganti oli. Namun, biaya penggantian baterai di luar garansi bisa mahal—pastikan garansi baterai Anda masih berlaku.\n\n## 5. Tips Perawatan Harian\n\n- Jangan biarkan baterai kosong terlalu lama.\n- Gunakan mode regeneratif untuk mengurangi aus rem.\n- Periksa tekanan ban secara berkala.\n- Lakukan update software jika tersedia.\n\n## Kesimpulan\n\nDengan perawatan yang tepat, EV bisa sangat andal dan murah dioperasikan. Kuncinya adalah memilih bengkel yang tepat dan mengikuti jadwal servis pabrikan.",
-      "author": "EVKita",
-      "category": "Panduan",
-      "tags": [
-        "servis",
-        "bengkel",
-        "EV",
-        "Indonesia"
-      ],
-      "sources": [
-        {
-          "label": "Kemenperin — Roadmap Kendaraan Bermotor Listrik Berbasis Baterai",
-          "url": "https://kemenperin.go.id"
         }
       ],
       "wilayah": "id",
