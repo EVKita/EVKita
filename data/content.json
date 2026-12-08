@@ -1,5 +1,5 @@
 {
-  "revision": "mxdwlg50-eb929da5",
+  "revision": "mxfbvynr-ef045347",
   "site": {
     "brandText": "EVKita",
     "brandSuffix": ".com",
@@ -4299,6 +4299,180 @@
       "sumberUrl": "",
       "updatedAt": "2026-12-02T05:30:00+07:00",
       "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "geely-ex2",
+      "kind": "mobil",
+      "brand": "Geely",
+      "name": "EX2",
+      "bodyType": "Hatchback",
+      "tagline": "Hatchback listrik kompak dengan baterai LFP dan harga mulai Rp239,9 juta.",
+      "description": "Geely EX2 adalah hatchback listrik kompak yang diproduksi lokal (CKD) dan diluncurkan di Indonesia pada Januari 2026. Baterai LFP 40,16 kWh pada varian Pro diklaim menempuh 410 km CLTC, dengan motor 85 kW/150 Nm penggerak roda belakang dan pengisian DC 30–80 persen sekitar 25 menit. Tersedia dua varian, Pro dan Max.",
+      "highlights": [
+        "Harga mulai Rp239,9 juta (OTR Jakarta)",
+        "Baterai LFP 40,16 kWh, 410 km CLTC",
+        "DC 30%–80% sekitar 25 menit"
+      ],
+      "rangeKm": 410,
+      "rangeStandard": "CLTC",
+      "batteryKwh": 40.16,
+      "powerHp": 114,
+      "torqueNm": 150,
+      "topSpeedKph": 130,
+      "accelSec": 11.5,
+      "seats": 5,
+      "year": 2026,
+      "driveType": "RWD",
+      "chargeDcKw": 70,
+      "chargeAcKw": null,
+      "chargeTime": "DC 30%–80% sekitar 25 menit",
+      "warranty": "",
+      "variants": 2,
+      "variantNames": [
+        "Pro",
+        "Max"
+      ],
+      "price": 239900000,
+      "priceText": "Rp 239,9 jt",
+      "penjualan2026": null,
+      "penjualanBulan": "",
+      "stale": false,
+      "perluCek": false,
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-09T05:48:00+07:00",
+      "tags": [
+        "Geely",
+        "EX2",
+        "LFP",
+        "mobil listrik murah"
+      ],
+      "specs": [],
+      "colors": [],
+      "image": "/gambar/mobil/geely-ex2.webp",
+      "gallery": [],
+      "video": "",
+      "sumberUrl": "https://www.oto.com/mobil-baru/geely/ex2",
+      "updatedAt": "2026-12-08T22:48:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "lucid-cosmos",
+      "kind": "mobil",
+      "brand": "Lucid",
+      "name": "Cosmos",
+      "bodyType": "SUV",
+      "tagline": "SUV midsize di bawah $50.000 dengan arsitektur 800 volt dan motor Atlas.",
+      "description": "Lucid Cosmos adalah SUV midsize pertama yang memakai platform baru Lucid dan drive unit Atlas. Arsitekturnya 800 volt, mendukung pengisian dua arah, dan ditargetkan menempuh sekitar 300 mil dari baterai 69 kWh. Lucid menyebut harga mulai di bawah $50.000, dengan produksi dimulai akhir 2026 dan peluncuran pasar Amerika pada 2027.",
+      "highlights": [
+        "Harga mulai di bawah $50.000",
+        "Arsitektur 800 volt dan motor Atlas",
+        "Target efisiensi hingga 4,5 mi/kWh"
+      ],
+      "rangeKm": null,
+      "rangeStandard": "",
+      "batteryKwh": 69,
+      "powerHp": null,
+      "torqueNm": null,
+      "topSpeedKph": null,
+      "accelSec": 3.5,
+      "seats": 5,
+      "year": 2027,
+      "driveType": "",
+      "chargeDcKw": null,
+      "chargeAcKw": null,
+      "chargeTime": "800 V; waktu pengisian belum diumumkan",
+      "warranty": "",
+      "variants": null,
+      "variantNames": [],
+      "price": 49900,
+      "priceText": "US$49.900 (mulai)",
+      "penjualan2026": null,
+      "penjualanBulan": "",
+      "stale": false,
+      "perluCek": true,
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-09T05:50:00+07:00",
+      "tags": [
+        "Lucid",
+        "Cosmos",
+        "SUV listrik",
+        "800 volt"
+      ],
+      "specs": [],
+      "colors": [],
+      "image": "/gambar/mobil/lucid-cosmos.webp",
+      "gallery": [],
+      "video": "",
+      "sumberUrl": "https://lucidmotors.com/stories/lucid-investor-day-midsize-platform-atlas-drivetrain-unveiled",
+      "updatedAt": "2026-12-08T22:50:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "xiaomi-yu7",
+      "kind": "mobil",
+      "brand": "Xiaomi",
+      "name": "YU7",
+      "bodyType": "SUV",
+      "tagline": "SUV listrik 800 volt dengan CLTC hingga 835 km dan harga mulai ¥233.500.",
+      "description": "Xiaomi YU7 adalah SUV listrik yang diposisikan sebagai pesaing Tesla Model Y. Varian dasar memakai baterai LFP 73 kWh dengan CLTC 643 km, sementara varian Long Range mencapai 835 km. Platform 800 volt mendukung pengisian cepat, dan varian GT memakai baterai 101,7 kWh dengan output 1.003 PS.",
+      "highlights": [
+        "Harga mulai ¥233.500",
+        "CLTC hingga 835 km (Long Range)",
+        "Platform 800 volt, pengisian 10%–80% sekitar 12 menit pada varian GT"
+      ],
+      "rangeKm": 835,
+      "rangeStandard": "CLTC",
+      "batteryKwh": 96.3,
+      "powerHp": 315,
+      "torqueNm": null,
+      "topSpeedKph": 240,
+      "accelSec": 5.88,
+      "seats": 5,
+      "year": 2026,
+      "driveType": "RWD",
+      "chargeDcKw": null,
+      "chargeAcKw": null,
+      "chargeTime": "10%–80% sekitar 12 menit (GT, 897 V)",
+      "warranty": "",
+      "variants": 5,
+      "variantNames": [
+        "Standard",
+        "Long Range",
+        "Pro",
+        "Max",
+        "GT"
+      ],
+      "price": null,
+      "priceText": "¥233.500",
+      "penjualan2026": null,
+      "penjualanBulan": "",
+      "stale": false,
+      "perluCek": false,
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-09T05:52:00+07:00",
+      "tags": [
+        "Xiaomi",
+        "YU7",
+        "SUV listrik",
+        "800 volt"
+      ],
+      "specs": [],
+      "colors": [],
+      "image": "/gambar/mobil/xiaomi-yu7.webp",
+      "gallery": [],
+      "video": "",
+      "sumberUrl": "https://data.carnewschina.com/database/xiaomi-auto/xiaomi-yu7",
+      "updatedAt": "2026-12-08T22:52:00.000Z",
+      "updatedBy": "Redaksi EVKita"
     }
   ],
   "motors": [
@@ -6976,6 +7150,81 @@
       "publishAt": "",
       "updatedAt": "2026-10-12T00:00:00.000Z",
       "updatedBy": ""
+    },
+    {
+      "id": "spklu-pln-ufc-kroya-cilacap",
+      "name": "SPKLU PLN Ultra Fast Charging 120 kW — ULP Kroya",
+      "operator": "PT PLN (Persero)",
+      "jenis": "Mobil",
+      "area": "Cilacap, Jawa Tengah",
+      "address": "Jl. Jenderal Sudirman No. 204A, Banjar, Kroya, Kabupaten Cilacap",
+      "power": "120 kW",
+      "connector": "CCS2",
+      "arus": "DC",
+      "baruSampai": "2027-01-09",
+      "count": 2,
+      "hours": "Sesuai jam layanan PLN ULP Kroya",
+      "price": "Via PLN Mobile",
+      "website": "https://web.pln.co.id/",
+      "mapUrl": "https://maps.google.com/?q=PLN+ULP+Kroya+Cilacap",
+      "note": "Dua nozzle 120 kW sehingga bisa melayani dua mobil sekaligus. Transaksi lewat menu Electric Vehicle di PLN Mobile; ada ruang tunggu di area kantor PLN ULP Kroya.",
+      "image": "",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-09T05:36:00+07:00",
+      "updatedAt": "2026-12-08T22:36:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "us-ionna-rechargery-westminster-ca",
+      "name": "IONNA Rechargery — Westminster, CA",
+      "operator": "IONNA",
+      "jenis": "Mobil",
+      "area": "California (Orange County)",
+      "address": "6260 Westminster Blvd, Westminster, CA 92683, United States",
+      "power": "400 kW",
+      "connector": "NACS, CCS",
+      "arus": "DC",
+      "baruSampai": "2027-01-09",
+      "count": 22,
+      "hours": "Lihat locator IONNA",
+      "price": "US$0,39/kWh (tarif standar)",
+      "website": "https://www.ionna.com/rechargeries",
+      "mapUrl": "https://maps.google.com/?q=6260+Westminster+Blvd+Westminster+CA",
+      "note": "Situs IONNA terbesar saat dibuka: 22 bay pengisian cepat 400 kW di tepi Interstate 405. Mendukung Plug & Charge dan kedua jenis konektor, NACS maupun CCS.",
+      "image": "",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-09T05:38:00+07:00",
+      "updatedAt": "2026-12-08T22:38:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "cn-byd-flash-charging",
+      "name": "BYD 兆瓦闪充站 (Megawatt Flash Charging)",
+      "operator": "BYD",
+      "jenis": "Mobil",
+      "area": "中国（高速服务区网络）",
+      "address": "",
+      "power": "1.500 kW",
+      "connector": "GB/T",
+      "arus": "DC",
+      "baruSampai": "2027-01-09",
+      "count": null,
+      "hours": "24 jam（高速服务区）",
+      "price": "BYD App",
+      "website": "https://www.byd.com/cn",
+      "mapUrl": "https://www.byd.com/cn",
+      "note": "比亚迪第二代兆瓦闪充网络：单枪最高 1.500 kW，官方称 10%–70% 约 5 分钟。截至 2026 年 9 月 24 日已部署 11.586 座，其中高速服务区站点超过 2.000 座。",
+      "image": "",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-09T05:40:00+07:00",
+      "updatedAt": "2026-12-08T22:40:00.000Z",
+      "updatedBy": "Redaksi EVKita"
     }
   ],
   "bengkel": [
@@ -7748,6 +7997,72 @@
       "publishAt": "",
       "updatedAt": "2026-11-28T21:30:00+07:00",
       "updatedBy": "Redaksi"
+    },
+    {
+      "id": "domo-hybrid-ev-kelapa-gading",
+      "name": "DOMO Hybrid EV — Bengkel Spesialis Mobil Listrik & Hybrid",
+      "type": "Mobil",
+      "brand": "Multi-merek",
+      "area": "Kelapa Gading, Jakarta Utara",
+      "address": "Jl. Pegangsaan Dua No. 68, Kelapa Gading, Jakarta Utara",
+      "phone": "0822-2337-7429",
+      "hours": "Senin–Sabtu 09.00–17.00; Minggu 10.00–17.00",
+      "services": "Battery health check, servis baterai hybrid/EV, oli khusus hybrid, general check-up, detailing",
+      "website": "https://www.spesialishybridev.com/",
+      "mapUrl": "https://maps.google.com/?q=DOMO+Hybrid+EV+Kelapa+Gading",
+      "note": "Bengkel spesialis kendaraan listrik dan hybrid di bawah Dokter Mobil Indonesia. Cocok untuk mobil yang garansi resminya sudah habis dan butuh pemeriksaan baterai.",
+      "image": "",
+      "video": "",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-09T05:42:00+07:00",
+      "updatedAt": "2026-12-08T22:42:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "gruber-motor-company-phoenix",
+      "name": "Gruber Motor Company — Independent Tesla Specialist",
+      "type": "Mobil",
+      "brand": "Tesla",
+      "area": "Phoenix, Arizona",
+      "address": "203 W Lone Cactus Dr, Phoenix, AZ 85027, United States",
+      "phone": "(623) 433-8500",
+      "hours": "Hubungi bengkel untuk jadwal",
+      "services": "Restorasi Tesla Roadster, perbaikan baterai dan PEM, diagnostik, servis Tesla di luar garansi",
+      "website": "https://grubermotorcompany.com/",
+      "mapUrl": "https://maps.google.com/?q=Gruber+Motor+Company+Phoenix",
+      "note": "Pusat servis Tesla independen yang dikenal karena menangani baterai Roadster dan Model S awal di luar jaringan resmi. Berguna ketika kendaraan sudah keluar garansi.",
+      "image": "",
+      "video": "",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-09T05:44:00+07:00",
+      "updatedAt": "2026-12-08T22:44:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "zeekr-service-center-ningbo",
+      "name": "极氪服务中心（宁波）",
+      "type": "Mobil",
+      "brand": "ZEEKR",
+      "area": "宁波, 浙江",
+      "address": "宁波市（极氪官方服务与交付中心）",
+      "phone": "",
+      "hours": "以官方预约为准",
+      "services": "保养、电池诊断、软件升级、交付与售后",
+      "website": "https://www.zeekrlife.com/",
+      "mapUrl": "",
+      "note": "极氪在宁波的官方服务与交付中心，靠近品牌生产基地。适合浙江地区车主做例行保养、电池检测和 OTA 相关问题排查。",
+      "image": "",
+      "video": "",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-09T05:46:00+07:00",
+      "updatedAt": "2026-12-08T22:46:00.000Z",
+      "updatedBy": "Redaksi EVKita"
     }
   ],
   "berita": [
@@ -9484,6 +9799,108 @@
       "publishAt": "2026-12-08T05:56:00+07:00",
       "updatedAt": "2026-12-07T22:56:00.000Z",
       "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "becak-listrik-batang-200-unit-desember-2026",
+      "title": "Pemkab Batang Serahkan 200 Becak Listrik, Siapkan Opsi Pengisian Gratis",
+      "source": "Berita Batang",
+      "url": "https://berita.batangkab.go.id/detail/16474/presiden-prabowo-salurkan-200-becak-listrik-di-batang-ringankan-beban-tukang-becak-lansia",
+      "date": "2026-12-09",
+      "image": "/gambar/berita/berita-id-2026-12-09-becak-listrik-batang.webp",
+      "video": "",
+      "excerpt": "Sebanyak 200 tukang becak di Kabupaten Batang menerima becak listrik bantuan Presiden Prabowo pada Selasa (8/12/2026). Pemkab Batang menyiapkan opsi pengisian daya gratis dan mendorong becak listrik dipakai di kawasan wisata.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-09T05:00:00+07:00",
+      "updatedAt": "2026-12-08T22:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "insentif-pajak-ev-dicabut-biaya-naik-14-persen",
+      "title": "Kajian UGM: Insentif Pajak EV Dicabut, Biaya Kepemilikan Tahun Pertama Naik 14 Persen",
+      "source": "Kompas.com",
+      "url": "https://otomotif.kompas.com/read/2026/12/08/092200315/jika-insentif-pajak-ev-dicabut-biaya-kepemilikan-naik-14-persen",
+      "date": "2026-12-09",
+      "image": "/gambar/berita/berita-id-2026-12-09-pajak-ev-14-persen.webp",
+      "video": "",
+      "excerpt": "Pustral UGM memperkirakan biaya kepemilikan tahun pertama kendaraan listrik naik sekitar 14 persen bila seluruh provinsi memungut pajak penuh. Skenario tanpa insentif hingga 2030 berpotensi menurunkan kepemilikan EV nasional 22,6–23 persen.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-09T05:02:00+07:00",
+      "updatedAt": "2026-12-08T22:02:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "lucid-cosmos-earth-di-bawah-50-ribu-dolar",
+      "title": "Lucid Cosmos dan Earth Dijual Mulai di Bawah $50.000, Pakai Platform Midsize dan Motor Atlas",
+      "source": "Jalopnik",
+      "url": "https://jalopnik.com/2121632/mid-size-lucid-earth-cosmos-crossovers-0-60-3-5-seconds",
+      "date": "2026-12-09",
+      "image": "/gambar/berita/berita-us-2026-12-09-lucid-cosmos-earth.webp",
+      "video": "",
+      "excerpt": "Dua SUV midsize pertama Lucid, Cosmos dan Earth, akan mulai di bawah $50.000 dengan arsitektur 800 volt dan drive unit Atlas. Cosmos meluncur lebih dulu, Earth menyusul sekitar setahun kemudian, dengan produksi dimulai akhir 2026.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-09T05:04:00+07:00",
+      "updatedAt": "2026-12-08T22:04:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "ionna-diskon-10-persen-plug-and-charge-stellantis",
+      "title": "IONNA Beri Diskon 10 Persen dan Plug & Charge untuk Pemilik EV Stellantis",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/08/ionna-brings-discounted-charging-plug-charge-stellantis-evs",
+      "date": "2026-12-09",
+      "image": "/gambar/berita/berita-us-2026-12-09-ionna-stellantis.webp",
+      "video": "",
+      "excerpt": "Mulai Desember 2026, pemilik Jeep, Dodge, Ram, dan Fiat EV mendapat diskon 10 persen di semua IONNA Rechargery, atau 25 persen bila berlangganan Connect PLUS. Diskon hanya berlaku lewat Plug & Charge atau aplikasi Free2move Charge.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-09T05:06:00+07:00",
+      "updatedAt": "2026-12-08T22:06:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "china-nev-penetrasi-retail-70-persen-november-2026",
+      "title": "中国新能源车11月零售渗透率首破70%，达到72.6%",
+      "source": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/08/china-nev-retail-penetration-tops-70-first-time",
+      "date": "2026-12-09",
+      "image": "/gambar/berita/berita-cn-2026-12-09-nev-70-persen.webp",
+      "video": "",
+      "excerpt": "乘联会数据显示，11月新能源乘用车零售渗透率达到72.6%，首次突破70%。当月新能源零售118.9万辆，同比下降10%，渗透率上升主要来自燃油车市场加速收缩，而非整体需求扩张。",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-09T05:08:00+07:00",
+      "updatedAt": "2026-12-08T22:08:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "zeekr-kumulatif-pengiriman-1-juta-unit",
+      "title": "极氪全球累计交付突破100万辆，前11个月同比增长82%",
+      "source": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/08/zeekr-surpasses-1-million-global-deliveries",
+      "date": "2026-12-09",
+      "image": "/gambar/berita/berita-cn-2026-12-09-zeekr-1-juta.webp",
+      "video": "",
+      "excerpt": "从2021年10月首款车交付算起，极氪用五年多时间跨过100万辆。今年1—11月累计交付353,766辆，同比增长82.48%，混动车型9X与8X成为新的增长来源。",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-09T05:10:00+07:00",
+      "updatedAt": "2026-12-08T22:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
     }
   ],
   "komunitas": [
@@ -10317,6 +10734,84 @@
       "wilayah": "cn",
       "publishAt": "2026-12-08T06:08:00+07:00",
       "updatedAt": "2026-12-07T23:08:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-id-2026-12-09-aeml",
+      "name": "AEML — Asosiasi Ekosistem Mobilitas Listrik",
+      "source": "AEML",
+      "url": "https://aeml.or.id/id",
+      "note": "Asosiasi yang mempertemukan PLN, Pertamina, produsen, dan penyedia infrastruktur EV. Berguna untuk memantau arah kebijakan pengisian daya, standar konektor, dan perkembangan pasar sekunder kendaraan listrik di Indonesia.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-09T05:12:00+07:00",
+      "updatedAt": "2026-12-08T22:12:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-id-2026-12-09-ex5is",
+      "name": "Geely EX5 Indonesia Society (EX5IS)",
+      "source": "EX5IS",
+      "url": "https://ex5is.id/",
+      "note": "Komunitas resmi pemilik Geely EX5 dengan lebih dari 450 anggota. Isinya pengalaman harian soal konsumsi daya, perilaku baterai, layanan purna jual, dan kegiatan kopdar yang membantu calon pembeli menimbang EX5.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-09T05:14:00+07:00",
+      "updatedAt": "2026-12-08T22:14:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-us-2026-12-09-mynissanleaf",
+      "name": "My Nissan Leaf Forum",
+      "source": "My Nissan Leaf Forum",
+      "url": "https://mynissanleaf.com/",
+      "note": "Forum tertua untuk pemilik Nissan Leaf dan sangat berharga bagi pembeli Leaf bekas. Utasnya membahas degradasi baterai per tahun, biaya penggantian sel, dan cara membaca laporan LeafSpy sebelum membeli.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-09T05:16:00+07:00",
+      "updatedAt": "2026-12-08T22:16:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-us-2026-12-09-kiaevforum",
+      "name": "Kia EV Forum — EV6 & EV9 Owners",
+      "source": "Kia EV Forum",
+      "url": "https://www.kiaevforums.com/",
+      "note": "Forum dengan sekitar 27 ribu anggota yang mencakup EV6, EV9, dan model Kia EV mendatang. Berguna untuk masalah pengisian 800 volt, pembaruan perangkat lunak, dan pengalaman klaim garansi baterai di Amerika Utara.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-09T05:18:00+07:00",
+      "updatedAt": "2026-12-08T22:18:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-cn-2026-12-09-avatr",
+      "name": "阿维塔 AVATR 官方社区",
+      "source": "AVATR",
+      "url": "https://www.avatr.com/",
+      "note": "阿维塔车主与准车主的官方社区，提供车型资讯、OTA 更新说明、充电与售后服务入口。对关注华为乾崑智驾和长安高端电动车的用户较有价值。",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-09T05:20:00+07:00",
+      "updatedAt": "2026-12-08T22:20:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-cn-2026-12-09-fangchengbao",
+      "name": "方程豹 官方社区",
+      "source": "方程豹",
+      "url": "https://www.fangchengbao.com/",
+      "note": "比亚迪旗下方程豹品牌的官方社区，聚焦豹5、豹8等越野向新能源车型。可查看越野场景用电、外放电和电池防护的官方说明，适合关注硬派新能源 SUV 的买家。",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-09T05:22:00+07:00",
+      "updatedAt": "2026-12-08T22:22:00.000Z",
       "updatedBy": "Redaksi EVKita"
     }
   ],
@@ -19368,6 +19863,292 @@
       "status": "published",
       "publishAt": "2026-12-08T06:20:00+07:00",
       "updatedAt": "2026-12-07T23:20:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-id-2026-12-09-pajak-ev-daerah",
+      "title": "Pajak EV Diserahkan ke Daerah: Cara Menghitung Dampaknya ke Biaya Kepemilikan",
+      "slug": "pajak-ev-daerah-hitung-biaya-kepemilikan",
+      "excerpt": "Insentif pajak EV diserahkan ke pemerintah daerah. Lewat contoh perhitungan, artikel ini menunjukkan bagian mana yang berubah, berapa kenaikan tahun pertama, dan cara memeriksa tarif provinsi Anda.",
+      "body": "## Ringkasan\n\nKewenangan menetapkan tarif pajak kendaraan listrik kini bergeser ke pemerintah daerah melalui Permendagri Nomor 11 Tahun 2026. Konsekuensinya sederhana tetapi penting: tarif nol persen yang dinikmati banyak pemilik EV bukan lagi jaminan nasional, melainkan keputusan masing-masing provinsi.\n\nKajian Pusat Studi Transportasi dan Logistik (Pustral) Universitas Gadjah Mada memperkirakan biaya kepemilikan tahun pertama bisa naik sekitar 14 persen bila seluruh provinsi memungut pajak secara penuh. Dalam skenario terburuk hingga 2030, kepemilikan kendaraan listrik nasional berpotensi menyusut 22,6 sampai 23 persen dibandingkan skenario pajak nol persen.\n\nAngka itu bukan ramalan, melainkan pemodelan. Yang perlu dilakukan calon pembeli bukan panik, melainkan tahu komponen apa saja yang berubah dan memeriksa tarif di daerahnya sendiri.\n\n## Apa yang sebenarnya berubah\n\nAda empat pungutan yang sering tercampur dalam percakapan sehari-hari:\n\n- **PPnBM** dibayar sekali saat pembelian dan sudah termasuk harga kendaraan. Untuk kendaraan listrik berbasis baterai, tarifnya nol persen.\n- **BBNKB** dikenakan saat kepemilikan berpindah, misalnya pada pembelian baru atau balik nama. Banyak daerah membebaskannya untuk EV.\n- **PKB** adalah pajak tahunan yang dipungut pemerintah daerah. Inilah yang tarifnya kini diserahkan ke provinsi.\n- **SWDKLLJ** bukan pajak, melainkan sumbangan wajib asuransi kecelakaan lalu lintas. Besarannya ditetapkan pemerintah pusat dan tetap berlaku meskipun PKB nol.\n\nPerubahan utama ada pada PKB dan sebagian BBNKB. Selama ini puluhan provinsi menetapkan tarif nol persen untuk kendaraan listrik. Setelah kewenangan berpindah, daerah bisa mempertahankan nol persen, menetapkan tarif rendah, atau memungut penuh.\n\nHingga awal Desember 2026, 34 provinsi masih menerapkan tarif nol persen. Artinya, dampak langsung belum merata. Yang berubah adalah ketidakpastian jangka menengah: tarif bisa berbeda antardaerah dan bisa berubah tanpa menunggu kebijakan nasional.\n\n## Kenapa kenaikannya bisa 14 persen\n\nBiaya kepemilikan tahun pertama terdiri dari harga kendaraan, BBNKB, PKB tahun pertama, SWDKLLJ, biaya administrasi STNK, dan asuransi. Untuk EV, harga kendaraan dan asuransi mendominasi. Pajak memang bukan komponen terbesar, tetapi pada mobil listrik yang harganya relatif tinggi, persentase kecil pun menghasilkan nominal besar.\n\nAmbil contoh mobil listrik seharga Rp400 juta. Misalkan BBNKB di daerah itu 10 persen dan PKB 2 persen dari nilai jual kendaraan. Tanpa insentif:\n\n- BBNKB: 10 persen x Rp400 juta = Rp40 juta\n- PKB tahun pertama: 2 persen x Rp400 juta = Rp8 juta\n- SWDKLLJ dan administrasi: sekitar Rp1 juta\n\nTotal pungutan di luar harga mobil sekitar Rp49 juta. Bila kedua pajak itu dibebaskan, angka tersebut turun menjadi sekitar Rp1 juta. Selisihnya sekitar Rp48 juta, atau 12 persen dari harga mobil. Itulah asal-usul angka \"sekitar 14 persen\" dalam skenario penuh: komponen pajak yang tadinya nol kembali masuk ke biaya awal.\n\nPerlu dicatat, persentase pastinya bergantung pada harga kendaraan, nilai jual yang dipakai sebagai dasar pengenaan, dan tarif masing-masing daerah. Mobil seharga Rp200 juta akan merasakan persentase yang berbeda dari mobil Rp1 miliar.\n\n## Yang paling terpukul: pembeli mobil kedua\n\nKajian Pustral menyoroti satu ciri pasar Indonesia: mayoritas pembeli EV saat ini membeli sebagai kendaraan kedua atau ketiga, bukan kendaraan utama keluarga. Kelompok ini lebih sensitif terhadap biaya awal karena pembeliannya bersifat pilihan, bukan kebutuhan mendesak.\n\nJika pajak naik, mereka punya tiga respons: menunda pembelian, beralih ke kendaraan bensin, atau tetap membeli tetapi menurunkan anggaran. Ketiganya memperlambat adopsi. Itu sebabnya dampak 14 persen dianggap krusial meski angkanya terlihat kecil.\n\n## Cara memeriksa tarif di provinsi Anda\n\n1. **Cek situs Samsat provinsi.** Halaman resmi Samsat biasanya memuat tarif PKB dan BBNKB terbaru, termasuk ketentuan khusus kendaraan listrik.\n2. **Gunakan aplikasi SIGNAL.** Untuk daerah yang sudah terhubung, aplikasi Samsat Digital Nasional menampilkan taksiran pajak berdasarkan nomor polisi atau data kendaraan.\n3. **Tanyakan ke diler saat memesan.** Diler biasanya sudah menghitung BBNKB dan PKB dalam simulasi kredit. Minta rinciannya tertulis, bukan hanya total.\n4. **Baca Perda dan Pergub setempat.** Tarif resmi dituangkan dalam produk hukum daerah. Jika situs Samsat tidak lengkap, dokumen inilah rujukannya.\n5. **Periksa tanggal berlaku.** Tarif bisa berubah di tengah tahun anggaran. Pastikan angka yang Anda pakai masih berlaku saat kendaraan diserahkan.\n\n## Yang bisa dilakukan calon pembeli\n\n**Minta simulasi dua skenario.** Saat memesan, minta diler menghitung biaya kepemilikan dengan tarif nol persen dan dengan tarif penuh. Selisihnya adalah risiko yang Anda tanggung bila kebijakan berubah sebelum penyerahan.\n\n**Pertimbangkan waktu pembelian.** Jika daerah Anda masih menerapkan tarif nol persen dan Anda sudah yakin dengan modelnya, membeli lebih awal mengunci perlakuan pajak saat itu. Sebaliknya, menunggu kepastian bisa menghindarkan Anda dari kenaikan, tetapi juga menunda manfaat.\n\n**Jangan mengabaikan asuransi.** Premi EV bisa lebih tinggi karena biaya perbaikan baterai dan bodi. Kenaikan pajak sering datang bersamaan dengan kenaikan premi, sehingga total biaya tahun pertama bisa naik lebih dari perkiraan pajak saja.\n\n**Hitung biaya lima tahun, bukan hanya tahun pertama.** PKB berulang setiap tahun. Selisih 2 persen per tahun pada mobil Rp400 juta berarti Rp8 juta per tahun, atau Rp40 juta dalam lima tahun. Angka itu cukup untuk menutup selisih harga dengan model lain.\n\n## Kesimpulan\n\nPemindahan kewenangan pajak EV ke daerah tidak otomatis menaikkan biaya, tetapi menghapus jaminan tarif nol persen secara nasional. Dampaknya paling terasa pada biaya tahun pertama, terutama BBNKB, dan paling sensitif bagi pembeli mobil kedua.\n\nLangkah paling berguna bukan menebak arah kebijakan, melainkan memeriksa tarif daerah sendiri, meminta simulasi tertulis dari diler, dan menghitung biaya lima tahun. Dengan begitu, keputusan membeli EV berdiri di atas angka yang bisa diperiksa, bukan asumsi bahwa insentif akan selalu ada.",
+      "author": "Redaksi EVKita",
+      "category": "Regulasi",
+      "tags": [
+        "pajak EV",
+        "PKB",
+        "BBNKB",
+        "biaya kepemilikan",
+        "Permendagri"
+      ],
+      "sources": [
+        {
+          "label": "Kompas.com — Jika Insentif Pajak EV Dicabut, Biaya Kepemilikan Naik 14 Persen",
+          "url": "https://otomotif.kompas.com/read/2026/12/08/092200315/jika-insentif-pajak-ev-dicabut-biaya-kepemilikan-naik-14-persen"
+        },
+        {
+          "label": "Kementerian Dalam Negeri Republik Indonesia",
+          "url": "https://www.kemendagri.go.id/"
+        },
+        {
+          "label": "Pustral UGM — Pusat Studi Transportasi dan Logistik",
+          "url": "https://pustral.ugm.ac.id/"
+        },
+        {
+          "label": "AEML — Asosiasi Ekosistem Mobilitas Listrik",
+          "url": "https://aeml.or.id/id"
+        },
+        {
+          "label": "SIGNAL — Samsat Digital Nasional",
+          "url": "https://signal.korlantas.polri.go.id/"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/id-pajak-ev-daerah.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-09",
+      "status": "published",
+      "publishAt": "2026-12-09T05:24:00+07:00",
+      "updatedAt": "2026-12-08T22:24:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-id-2026-12-09-spklu-nataru",
+      "title": "Mudik Nataru dengan Mobil Listrik: Biaya, Etika Antre, dan Strategi Pengisian",
+      "slug": "mudik-nataru-mobil-listrik-biaya-etika-spklu",
+      "excerpt": "PLN menyiapkan 5.231 SPKLU di 3.306 lokasi untuk Nataru 2026/2027. Ini perkiraan biaya per 100 km, aturan tak tertulis saat antre, dan strategi mengisi daya agar tidak kehabisan di jalur tol.",
+      "body": "## Ringkasan\n\nMenjelang libur Natal 2026 dan Tahun Baru 2027, PLN bersama mitranya menyiapkan 5.231 unit Stasiun Pengisian Kendaraan Listrik Umum (SPKLU) di 3.306 lokasi. Penekanan ada di jalur tol, kawasan wisata, dan titik dengan mobilitas tinggi.\n\nBagi pemilik mobil listrik, angka itu melegakan tetapi tidak menghapus masalah klasik: antrean di rest area favorit, pengisian yang lebih lama dari perkiraan, dan mobil yang tetap terparkir setelah daya penuh. Artikel ini membahas biaya, etika, dan strategi yang masuk akal untuk perjalanan jauh.\n\n## Berapa biaya sebenarnya\n\nTarif SPKLU tidak seragam. Tergantung operator, jenis pengisian (AC atau DC), dan lokasi, tarif umumnya berada di kisaran Rp2.000 sampai Rp3.500 per kWh. Tarif di rest area tol dan mal cenderung lebih tinggi daripada di kantor atau apartemen.\n\nUntuk mobil yang mengonsumsi sekitar 15 kWh per 100 km, biaya per 100 km kira-kira:\n\n- Tarif Rp2.000/kWh: 15 x Rp2.000 = Rp30.000\n- Tarif Rp2.500/kWh: 15 x Rp2.500 = Rp37.500\n- Tarif Rp3.500/kWh: 15 x Rp3.500 = Rp52.500\n\nSebagai perbandingan, mobil bensin yang mengonsumsi 8 liter per 100 km dengan harga Rp12.000 per liter membutuhkan sekitar Rp96.000 untuk jarak yang sama. Penghematan EV tetap nyata, tetapi berkurang bila Anda mengisi daya di SPKLU mahal sepanjang perjalanan.\n\nKesimpulannya: isi daya di rumah atau di tempat kerja sebelum berangkat bila memungkinkan, dan gunakan SPKLU cepat hanya untuk menambah daya di tengah perjalanan.\n\n## Strategi pengisian untuk perjalanan jauh\n\n**Berangkat dengan baterai penuh.** Untuk perjalanan keluar kota, mengisi hingga 100 persen di rumah masuk akal karena Anda akan langsung memakainya. Ini berbeda dari pemakaian harian, yang lebih baik berhenti di 80 persen.\n\n**Rencanakan dua titik cadangan.** Jangan hanya mengandalkan satu SPKLU di rest area. Tentukan satu titik utama dan satu alternatif beberapa kilometer sebelumnya. Aplikasi seperti PLN Mobile dan PlugShare membantu melihat lokasi, konektor, dan ulasan pengguna.\n\n**Isi daya di 10–80 persen.** Pengisian DC paling cepat di rentang awal. Menunggu dari 80 ke 100 persen bisa memakan waktu hampir sama lama dengan 10 ke 80, padahal hanya menambah sedikit jarak. Untuk perjalanan, berhenti di 80 persen lalu lanjut.\n\n**Perhatikan suhu baterai.** Setelah perjalanan jauh, baterai sudah hangat dan menerima daya lebih cepat. Sebaliknya, baterai yang sangat dingin bisa membatasi laju pengisian. Beberapa mobil punya fitur pemanasan baterai sebelum tiba di charger; aktifkan bila tersedia.\n\n**Jangan mengandalkan sisa daya 5 persen.** Sisakan margin 15–20 persen untuk menghadapi antrean, charger rusak, atau pengalihan rute. Perjalanan Nataru penuh ketidakpastian, dan margin adalah asuransi termurah.\n\n## Etika antre yang sering dilupakan\n\nAntrean SPKLU saat libur panjang bukan hanya soal siapa datang lebih dulu. Ada aturan tak tertulis yang membuat antrean berjalan adil:\n\n1. **Pindahkan mobil segera setelah selesai.** Mengisi daya bukan parkir. Setelah daya cukup, pindahkan kendaraan ke slot biasa agar pengguna berikutnya bisa mengisi.\n2. **Jangan mencabut konektor orang lain** kecuali dalam keadaan darurat dan setelah berbicara dengan pemiliknya.\n3. **Hormati batas waktu.** Bila ada antrean panjang, isi secukupnya untuk mencapai titik berikutnya, bukan sampai penuh.\n4. **Jangan memarkir mobil non-EV di slot SPKLU.** Ini pelanggaran etika paling sering terjadi di mal dan rest area.\n5. **Bersihkan konektor dan kembalikan ke tempatnya.** Kabel yang dibiarkan di lantai bisa rusak dan membahayakan pengguna berikutnya.\n6. **Bagi informasi bila charger rusak.** Laporkan lewat aplikasi operator atau grup komunitas agar pengendara lain tidak datang sia-sia.\n\n## Apa yang disiapkan PLN\n\nSelain menambah jumlah SPKLU, PLN menyiagakan layanan pengisian bergerak untuk kondisi darurat dan mengandalkan aplikasi PLN Mobile sebagai kanal informasi dan pembayaran. Fitur trip planner di aplikasi membantu memperkirakan rute dan lokasi pengisian.\n\nYang perlu diingat: tidak semua SPKLU di aplikasi selalu aktif. Ulasan pengguna dan status \"tersedia\" bisa tertinggal beberapa jam. Karena itu, tetap siapkan rencana cadangan.\n\n## Tips kecil yang menghemat daya\n\n- Periksa tekanan angin ban sebelum berangkat. Ban kurang angin menambah konsumsi daya, terutama saat membawa penumpang dan barang.\n- Gunakan mode berkendara paling efisien di jalan tol dan aktifkan cruise control bila tersedia.\n- Kurangi penggunaan pemanas atau pendingin kabin yang berlebihan; gunakan pemanas kursi bila ada karena lebih hemat daripada memanaskan seluruh kabin.\n- Bawa barang di dalam kabin atau bagasi, bukan di atap, untuk mengurangi hambatan udara.\n\n## Kesimpulan\n\nNataru dengan mobil listrik sudah jauh lebih siap dibanding beberapa tahun lalu, tetapi perjalanan tetap menuntut perencanaan. Hitung biaya dengan tarif nyata, berangkat dengan baterai penuh, isi daya di rentang 10–80 persen, dan sisakan margin.\n\nYang paling menentukan bukan jumlah SPKLU, melainkan perilaku penggunanya. Antrean akan berjalan lancar bila setiap orang memindahkan mobil setelah selesai dan tidak menjadikan charger sebagai tempat parkir. Dengan begitu, libur panjang tetap menyenangkan, baik bagi pemilik EV maupun pengendara berikutnya.",
+      "author": "Redaksi EVKita",
+      "category": "Panduan",
+      "tags": [
+        "SPKLU",
+        "Nataru",
+        "mudik",
+        "biaya pengisian",
+        "mobil listrik"
+      ],
+      "sources": [
+        {
+          "label": "CNN Indonesia — PLN Siapkan 5.231 SPKLU di 3.306 Lokasi untuk Libur Nataru",
+          "url": "https://www.cnnindonesia.com/otomotif/20261202092049-603-1433979/pln-siapkan-5231-spklu-di-3306-lokasi-untuk-libur-nataru"
+        },
+        {
+          "label": "PT PLN (Persero)",
+          "url": "https://web.pln.co.id/"
+        },
+        {
+          "label": "PLN Mobile",
+          "url": "https://web.pln.co.id/pelanggan/layanan-online/pln-mobile"
+        },
+        {
+          "label": "PlugShare — Peta Pengisian EV",
+          "url": "https://www.plugshare.com/"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/id-spklu-nataru.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-09",
+      "status": "published",
+      "publishAt": "2026-12-09T05:26:00+07:00",
+      "updatedAt": "2026-12-08T22:26:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-us-2026-12-09-lucid-midsize",
+      "title": "Lucid's Sub-$50,000 Cosmos and Earth: What the 2027 Buyer Should Actually Compare",
+      "slug": "lucid-cosmos-earth-sub-50000-2027-buyer-guide",
+      "excerpt": "Lucid's first midsize SUVs start under $50,000 with an 800-volt pack and a new Atlas motor. Here is what is confirmed, what is still a promise, and how it stacks up against the Model Y and Rivian R2.",
+      "body": "## Summary\n\nLucid has confirmed that its first two midsize SUVs, the Cosmos and the Earth, will start below $50,000. Both ride on a new 800-volt platform built around the Atlas drive unit, a smaller and cheaper motor than the Zeus units in the Gravity. The Cosmos is positioned around efficiency and space; the Earth is tuned for a more adventurous buyer. The Cosmos is expected first, with the Earth roughly a year behind.\n\nThat is the promise. The buying decision is more complicated, because several numbers buyers care about most have not been finalized.\n\n## What is actually confirmed\n\n- **Price ceiling.** Lucid says both vehicles start under $50,000. It has not published trim-by-trim pricing.\n- **800-volt architecture.** The platform supports faster DC charging and bidirectional power.\n- **Atlas drive unit.** Lucid says Atlas has about 30 percent fewer parts than the Zeus unit, weighs roughly 23 percent less, and costs about 37 percent less to build.\n- **Efficiency target.** Lucid claims up to 4.5 miles per kWh for the platform. A 69 kWh pack is cited for roughly 300 miles of range.\n- **Performance target.** A performance version is quoted at around 3.5 seconds from 0 to 60 mph.\n- **Launch order.** Cosmos first, Earth about a year later, with production starting in late 2026 and a North American launch targeted for 2027.\n\nEverything else — final range by trim, charging curve, warranty terms, towing, cargo volume, and insurance grouping — is still unconfirmed or preliminary.\n\n## Why the Atlas motor matters to buyers\n\nThe Atlas unit is the reason a sub-$50,000 Lucid is plausible at all. A cheaper, lighter motor reduces both bill-of-materials cost and vehicle weight. Lower weight improves efficiency, which in turn lets Lucid use a smaller battery to hit a target range. Since the battery is the single most expensive part of an EV, a smaller pack is the difference between a profitable car and a loss-making one.\n\nFor buyers, the practical effect should be a car that is lighter and more efficient than its size suggests. It also means the platform can be reused across three models, which helps service and parts availability over time.\n\nThe risk is that early production cars often carry teething problems. A new motor, a new platform, and a new assembly process all arriving at once is exactly the situation where first-year buyers should expect software updates and dealer visits.\n\n## How it compares with the Model Y and Rivian R2\n\n| | Lucid Cosmos | Tesla Model Y | Rivian R2 |\n|---|---|---|---|\n| Starting price | Under $50,000 (claimed) | Mid-$40,000s (current lineup) | Around $45,000 (targeted) |\n| Architecture | 800 V | 400 V | 400 V |\n| Efficiency claim | Up to 4.5 mi/kWh | Strong, but lower | Not finalized |\n| Charging network | NACS expected, third-party | Tesla Supercharger | Rivian Adventure Network + third-party |\n| Availability | 2027 | On sale now | 2027 (targeted) |\n| Service network | Still growing | Extensive | Growing |\n\nOn paper, the Cosmos leads on architecture and efficiency. The Model Y leads on maturity: a proven service network, a mature charging experience, and a long track record on resale. The R2 leads on off-road capability and brand identity.\n\nA buyer who values the newest technology may prefer the Cosmos. A buyer who values low risk may prefer the Model Y. A buyer who needs trail capability may wait for the R2. None of those choices is wrong; they simply weight different things.\n\n## The subscription question\n\nLucid has discussed recurring software and services revenue, including a subscription planned for early 2027 in the $69 to $199 per month range. The company has not said exactly what each tier includes.\n\nBefore ordering, ask three questions:\n\n1. Which features are standard, and which require a subscription?\n2. Does the subscription affect safety or driver-assistance features?\n3. What happens to the subscription if the car is sold?\n\nA low purchase price can be offset by a subscription that costs more than $1,000 a year. That does not make the car a bad deal, but it belongs in the total cost of ownership.\n\n## What to check when orders open\n\n- **Final range by wheel and trim.** Larger wheels usually reduce range.\n- **The charging curve, not just the peak.** A car that holds 150 kW from 10 to 80 percent is often more useful than one that peaks at 350 kW briefly.\n- **Battery warranty terms.** Confirm the degradation threshold and whether it transfers to a second owner.\n- **Service locations.** Ask which centers will be certified for the midsize platform before delivery.\n- **Insurance quotes.** Get a quote before ordering; EV premiums vary widely by state and model.\n- **Incentive eligibility.** Federal and state incentives can change between order and delivery.\n\n## Bottom line\n\nThe Lucid Cosmos and Earth are the most important vehicles in Lucid's history. A sub-$50,000 price, an 800-volt platform, and a genuinely efficient motor would make them credible alternatives to the Model Y and R2.\n\nBut the case is not closed. Final pricing, range, charging speed, and subscription details are still pending. The right move for a 2027 buyer is to reserve judgment until those numbers are published, then compare total cost of ownership rather than the headline price. A car that is cheap to buy but expensive to insure, subscribe to, and service is not actually cheap.",
+      "author": "Redaksi EVKita",
+      "category": "Buying Guide",
+      "tags": [
+        "Lucid Cosmos",
+        "Lucid Earth",
+        "sub-$50,000 EV",
+        "Atlas drive unit",
+        "2027 EV"
+      ],
+      "sources": [
+        {
+          "label": "Jalopnik — New Mid-Size Lucid Earth And Cosmos Crossovers",
+          "url": "https://jalopnik.com/2121632/mid-size-lucid-earth-cosmos-crossovers-0-60-3-5-seconds"
+        },
+        {
+          "label": "Electrek — Lucid reveals Cosmos and Earth midsize EVs",
+          "url": "https://electrek.co/2026/03/12/lucid-lcid-reveals-two-new-midsize-evs-starting-under-50000"
+        },
+        {
+          "label": "Lucid Motors — Investor Day: Midsize Platform and Atlas Drivetrain",
+          "url": "https://lucidmotors.com/stories/lucid-investor-day-midsize-platform-atlas-drivetrain-unveiled"
+        },
+        {
+          "label": "U.S. Department of Energy — Fuel Economy",
+          "url": "https://www.fueleconomy.gov/"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/us-lucid-midsize-2027.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-09",
+      "status": "published",
+      "publishAt": "2026-12-09T05:28:00+07:00",
+      "updatedAt": "2026-12-08T22:28:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-us-2026-12-09-ionna-plug-and-charge",
+      "title": "IONNA Plug & Charge and the Stellantis Discount: A Practical Charging Guide",
+      "slug": "ionna-plug-and-charge-stellantis-discount-guide",
+      "excerpt": "Jeep, Dodge, Ram, and Fiat EV owners now get 10% off at IONNA, or 25% with Connect PLUS, but only via Plug & Charge or the Free2move app. Here is how to enroll and when it does not apply.",
+      "body": "## Summary\n\nStarting in December 2026, drivers of eligible Jeep, Dodge, Ram, and Fiat electric vehicles get a 10 percent discount at every IONNA Rechargery. Owners with an eligible Connect PLUS or Connect WiFi PLUS subscription get another 15 percent, for 25 percent total. IONNA also switched on Plug & Charge for those vehicles, so the discount can apply without opening an app at the charger.\n\nThe catch is in the fine print: the discount only applies to sessions started through Plug & Charge or the Free2move Charge app. Paying with a credit card at the dispenser, or starting through a third-party app, forfeits it.\n\n## What IONNA is\n\nIONNA is a charging joint venture founded by eight automakers: BMW, General Motors, Honda, Hyundai, Kia, Mercedes-Benz, Stellantis, and Toyota. Its sites, called Rechargeries, offer both NACS and CCS connectors and charging speeds up to 400 kW. The network ranked highest among DC fast-charging networks in the J.D. Power 2026 U.S. Electric Vehicle Experience Public Charging Study.\n\nIONNA does not require a paid membership. Its standard rate is capped at $0.39 per kWh, though promotional events sometimes lower that. The value of the Stellantis program is that it stacks a brand discount on top of an already simple pricing model.\n\n## Which vehicles qualify\n\nEligible Stellantis BEVs named by the companies include:\n\n- Dodge Charger Daytona\n- Jeep Recon\n- Jeep Wagoneer S\n- Ram ProMaster EV\n- Fiat 500e\n\nMaserati vehicles are not eligible for the Stellantis discount or Plug & Charge yet; the companies say support will come later.\n\n## How to enroll\n\n1. Download the Free2move Charge app and create an account.\n2. Add a payment method.\n3. Open the \"My vehicles\" tab and add your vehicle.\n4. Tap \"View Details,\" select the IONNA network, and tap \"Enroll\" to turn on Plug & Charge.\n5. At an IONNA Rechargery, plug in. Authentication and payment happen automatically, and the discount applies.\n\nIf you have GO Package credits, read the next section carefully, because the order in which credits and discounts apply changes the math.\n\n## When the discount does not apply\n\n- **Card reader at the dispenser.** No discount.\n- **Third-party apps.** No discount; the session must start through Free2move or Plug & Charge.\n- **GO Package credits.** Sessions paid with any amount of GO Package credits are not eligible for the discount.\n- **Maserati.** Not eligible yet.\n\nFiat drivers have an extra wrinkle: Plug & Charge enrollment opens only after their GO Package credits are used up. Until then, charging uses the credits and does not earn the discount.\n\nTo see whether a session was discounted, press the Cost Detail button on the charger after unplugging.\n\n## Is 25 percent actually a good deal?\n\nAt the $0.39 per kWh standard rate, a 10 percent discount brings the effective rate to about $0.351 per kWh. A 25 percent discount brings it to about $0.293 per kWh.\n\nFor a 50 kWh session, that is roughly $19.50 at full price, $17.55 with the 10 percent discount, and $14.63 with 25 percent. Over a year of mostly public charging, the difference between 10 and 25 percent can reach several hundred dollars.\n\nThe Connect PLUS subscription is provided and managed by Stellantis, not IONNA. Whether it is worth it depends on the subscription price and how much you fast-charge. If you mostly charge at home, the extra 15 percent will not repay a monthly fee.\n\n## Practical tips for IONNA sessions\n\n- **Precondition the battery.** Many EVs can warm the pack before a DC stop. A warm battery accepts more power, especially in winter.\n- **Target 10 to 80 percent.** The fastest part of the curve is in the middle. Charging past 80 percent is usually slower and more expensive per mile added.\n- **Check the connector before parking.** IONNA sites offer NACS and CCS; make sure the stall you choose matches your car.\n- **Use the locator for amenities.** The Rechargery locator shows live availability, connector types, and nearby facilities, which matters on a road trip.\n- **Keep the receipt.** The Cost Detail screen is your proof if a discount fails to apply and you need to request a adjustment.\n\n## The bigger picture\n\nPlug & Charge is becoming the default way to pay for public charging, and automaker discounts are increasingly tied to it. That is convenient when it works, but it also means drivers need to understand which app owns the session. Starting a charge through the wrong app can silently cost 10 to 25 percent more.\n\nThe Stellantis program is a useful case study: the hardware is not the differentiator, the software enrollment is. A driver who takes five minutes to enroll once will save on every session afterward.\n\n## Bottom line\n\nEligible Stellantis owners should enroll in Plug & Charge through Free2move Charge before their next road trip. The 10 percent discount is automatic once enrolled, and the 25 percent tier is worth evaluating if you fast-charge often. Just remember that the card reader and third-party apps do not qualify, and that GO Package credits override the discount.",
+      "author": "Redaksi EVKita",
+      "category": "Charging",
+      "tags": [
+        "IONNA",
+        "Plug & Charge",
+        "Stellantis",
+        "EV charging",
+        "Free2move"
+      ],
+      "sources": [
+        {
+          "label": "Electrek — IONNA brings discounted charging and Plug & Charge to Stellantis EVs",
+          "url": "https://electrek.co/2026/12/08/ionna-brings-discounted-charging-plug-charge-stellantis-evs"
+        },
+        {
+          "label": "IONNA — Stellantis EV drivers save 10%",
+          "url": "https://www.ionna.com/partner-brand/stellantis"
+        },
+        {
+          "label": "IONNA — Plug & Charge FAQ",
+          "url": "https://www.ionna.com/faq/will-plug-charge-work-at-ionna-rechargeries"
+        },
+        {
+          "label": "IONNA — Rechargery locator",
+          "url": "https://www.ionna.com/rechargeries"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/us-ionna-plug-and-charge.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-09",
+      "status": "published",
+      "publishAt": "2026-12-09T05:30:00+07:00",
+      "updatedAt": "2026-12-08T22:30:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-cn-2026-12-09-toushilv-70",
+      "title": "渗透率破70%之后：2027年买电动车该看什么",
+      "slug": "shentoulv-70-hou-goumaiche-kan-shenme",
+      "excerpt": "11月新能源零售渗透率首次突破70%，但零售量仍在下降。渗透率上升不等于需求变旺，本文拆解三个信号，并给出2027年买车时比续航更值得比较的四项指标。",
+      "body": "## 摘要\n\n乘联会数据显示，2026年11月中国新能源乘用车零售渗透率达到72.6%，首次突破70%。同期新能源零售量为118.9万辆，同比下降10%，这是连续第11个月同比下滑。\n\n两个数字放在一起，说明了一件容易被误读的事：渗透率上升，并不等于新能源车卖得更多。它上升的主要原因，是燃油车市场收缩得更快。\n\n对准备在2027年买车的消费者来说，这个区别很重要。它决定了价格、保值率和补能体验会往哪个方向走。\n\n## 三个信号\n\n### 信号一：增长来自“此消彼长”，不是需求扩张\n\n11月整体乘用车零售约163万辆，环比下降1.1%。新能源零售118.9万辆，同比下降10%；燃油车下滑幅度更大，于是新能源的占比被动抬升。\n\n这意味着市场并没有突然多出一大批买家。买车的人还是那些人，只是其中更多选择了新能源。对消费者来说，选择变多、议价空间变大，但也要警惕厂商为了冲量而压缩配置或延长交付。\n\n### 信号二：价格战可能继续，但形式在变\n\n过去两年的价格战集中在直接降价。随着渗透率越过70%，增量空间收窄，厂商更可能用三种方式竞争：\n\n- **金融方案**：低首付、长周期、贴息。\n- **配置下放**：把800V、热泵、高阶辅助驾驶下放到更低价格带。\n- **软件与服务**：把部分功能变成订阅或选装。\n\n直接降价对老车主伤害最大，也最容易引发维权。金融和配置竞争对新车买家更友好，但需要仔细计算总成本。\n\n### 信号三：补能和保值率成为分水岭\n\n当大多数新车都是新能源时，产品本身的差距会缩小，差距转移到使用环节：小区能不能装桩、公司附近有没有快充、售后网点密不密、三年后二手车商收不收。\n\n这也是为什么同样价位、同样续航的两款车，实际体验可能差很多。参数表上看不出来的部分，才是2027年买车的关键。\n\n## 比续航更值得比较的四项指标\n\n### 1. 充电曲线，而不是峰值功率\n\n很多车宣传“充电10分钟续航400公里”，但那是理想条件下的峰值。真正影响长途体验的，是从10%充到80%需要多久，以及功率能在多大区间维持。\n\n看两个数字：峰值功率，以及30%—80%的平均功率。后者更接近日常使用。冬季还要看有没有电池预热功能。\n\n### 2. 电池类型与热管理\n\n磷酸铁锂（LFP）成本低、循环寿命长、更耐满充，但低温和能量密度不如三元锂（NMC）。三元锂在寒冷地区续航更稳，但更贵，也更需要避免长期满电存放。\n\n如果你在北方，优先看热泵、电池预热和低温续航实测；如果在南方，LFP的性价比通常更高。不要只看CLTC标称续航，那是在温和条件下的测试值。\n\n### 3. 总拥有成本，而不是裸车价\n\n把以下项目加在一起：\n\n- 裸车价与选装\n- 保险（新能源车险通常高于同价燃油车）\n- 家充桩安装费用\n- 公共快充的年支出\n- 保养与轮胎\n- 三年后的预计残值\n\n一款便宜3万元但保值率低10个百分点的车，三年后可能反而更贵。\n\n### 4. 售后网络与软件更新记录\n\n新能源车的软件问题往往比机械问题更常见。查三件事：品牌过去两年推送OTA的频率、是否解决过大规模车机卡顿或辅助驾驶问题、以及本地有没有授权服务中心。\n\n如果品牌在你所在城市没有服务中心，一次电池或电控故障可能要跨城维修，时间成本很高。\n\n## 2027年买车的实用清单\n\n1. **先确认补能条件。** 有固定车位能否装桩？不能装桩，单位或家附近3公里内有没有可靠快充？\n2. **试驾两次。** 一次白天城市路况，一次夜间或雨天，重点体验车机、辅助驾驶和座椅舒适度。\n3. **查冬季实测。** 在车友群或论坛搜索同款车的冬季续航和充电功率，不要只看官方数据。\n4. **问清电池质保。** 质保年限、里程上限、健康度阈值，以及是否随车转移给第二任车主。\n5. **算三年总成本。** 把保险、充电、保养和残值都算进去。\n6. **确认交付时间与配置。** 年底冲量期间，部分车型可能减配或延迟交付，合同里要写清楚。\n\n## 结论\n\n渗透率破70%是一个里程碑，但它描述的是结构变化，不是市场繁荣。对消费者而言，这意味着选择更多、竞争更激烈，也意味着更需要自己做功课。\n\n2027年买车，续航仍然重要，但不再是唯一标准。充电曲线、电池类型与热管理、总拥有成本、售后网络，这四项更能决定一辆车在三年后是否让你满意。渗透率是行业的数字，总成本才是你自己的数字。",
+      "author": "Redaksi EVKita",
+      "category": "购车指南",
+      "tags": [
+        "新能源渗透率",
+        "购车",
+        "2027",
+        "电池",
+        "补能"
+      ],
+      "sources": [
+        {
+          "label": "CnEVPost — China NEV retail penetration tops 70% for first time",
+          "url": "https://cnevpost.com/2026/12/08/china-nev-retail-penetration-tops-70-first-time"
+        },
+        {
+          "label": "CnEVPost — China November NEV retail sales fall 10%",
+          "url": "https://cnevpost.com/2026/12/03/china-nov-2026-nev-retail-preliminary-cpca"
+        },
+        {
+          "label": "中国汽车流通协会乘用车市场信息联席分会（乘联会）",
+          "url": "http://www.cpcaauto.com/"
+        },
+        {
+          "label": "中国汽车工业协会",
+          "url": "https://www.caam.org.cn/"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/cn-toushilv-70-goumaiche.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-09",
+      "status": "published",
+      "publishAt": "2026-12-09T05:32:00+07:00",
+      "updatedAt": "2026-12-08T22:32:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-cn-2026-12-09-dongji-chongdian",
+      "title": "冬天怎么充电、怎么开：低温下的电池保养实用指南",
+      "slug": "dongtian-chongdian-dianchi-baoyang-zhinan",
+      "excerpt": "低温会让锂电池可用容量和充电功率同时下降。本文说明为什么会掉续航、出发前要不要预热、20%—80%怎么用，以及哪些“电池修复”说法不可信。",
+      "body": "## 摘要\n\n进入冬季后，很多车主会发现两件事同时发生：续航变短，充电变慢。这不是车坏了，而是锂电池在低温下的正常表现。\n\n理解原因，才能做出正确的应对。本文从化学原理讲到日常操作，给出可以直接执行的冬季用车清单，并拆穿几种常见的“电池修复”说法。\n\n## 为什么冬天续航会掉\n\n锂电池靠锂离子在正负极之间移动来储放电。温度降低时，电解液变黏，锂离子移动变慢，电池内阻上升，可用容量随之下降。与此同时，空调暖风、座椅加热、方向盘加热都要耗电，而燃油车可以用发动机余热取暖，电动车没有这份“免费热量”。\n\n两个因素叠加，冬季续航比标称值低20%—30%很常见。极端低温、频繁短途、长时间开暖风时，下降幅度可能更大。\n\n需要强调的是：这种下降大部分是暂时的。气温回升后，容量会恢复。真正不可逆的衰减来自长期满充、深度放电、高温暴晒和频繁大功率快充。\n\n## 出发前要不要预热\n\n要，但方式很重要。\n\n**插着充电枪预热。** 如果车支持预约出发或远程预热，尽量在车辆仍连接充电桩时开启。这样预热用的电来自电网，而不是电池本身，既不额外消耗续航，也能让电池达到更合适的工作温度。\n\n**不要原地长时间怠速热车。** 电动车没有发动机，原地“热车”只会消耗电量。正确的做法是低速行驶几分钟，让电池和电机逐渐升温。\n\n**善用热泵。** 配备热泵的车型在0℃到零下10℃区间比电阻加热更省电。如果你的车有热泵，优先使用自动空调模式，让系统自己决定制热策略。\n\n## 日常充电怎么充\n\n**日常用20%—80%。** 三元锂电池长期满电存放会加速老化，长期低于10%也会增加风险。把日常充电上限设在80%或90%，需要长途时再临时充到100%。\n\n**磷酸铁锂可以定期充满。** LFP电池电压平台平缓，BMS需要满充来校准电量估算。多数厂商建议LFP车型每周或每两周充满一次，具体以说明书为准。\n\n**慢充优先。** 家用交流慢充对电池更友好，也更便宜。直流快充适合长途补能，不建议作为日常唯一手段。\n\n**停车就插枪。** 如果条件允许，回家后立即插上充电枪。这样电池保温、预约预热和夜间低谷电价都能用上。长时间不开车时，把电量保持在50%左右，并尽量避免长期亏电停放。\n\n## 快充的正确姿势\n\n**先让电池热起来。** 低温下直接插快充，功率会被限制。很多新车支持导航到充电站时自动预热电池，出发前在车机里设好目的地即可。\n\n**从20%左右开始充。** 电量太低时功率上不去，太高时又会迅速下降。20%—80%是大多数车充电效率最高的区间。\n\n**不要执着于充到100%。** 长途路上，充到80%就走的综合耗时通常更短。把时间花在两次高效的中间充电，比死等一次充满更划算。\n\n**留意充电桩的功率。** 400V平台的车在800V桩上不一定能跑满功率，反之亦然。选桩时看清电压平台和最大电流，避免“看起来很快、实际很慢”。\n\n## 冬季驾驶的省电习惯\n\n- **提前用App开空调。** 上车前预热或预冷，用外接电源完成，减少行驶中电池负担。\n- **多用座椅和方向盘加热。** 局部加热比加热整个车厢省电得多。\n- **保持胎压。** 气温每下降10℃，胎压大约下降0.1 bar。胎压不足会明显增加滚阻。\n- **平稳驾驶。** 急加速和高速巡航最耗电。高速上适当降低车速，比任何“省电模式”都有效。\n- **清理车顶行李。** 车顶箱和自行车架会显著增加风阻，冬季尤其不划算。\n- **规划路线时留余量。** 冬季实际续航打折，规划时按标称的70%估算，并准备一个备用充电站。\n\n## 哪些说法不可信\n\n**“加电池修复液能恢复容量。”** 动力电池是密封的，用户无法也不应该自行添加任何液体。所谓修复液对锂离子电池没有作用，擅自拆解还有安全风险。\n\n**“经常满充能激活电池。”** 镍钴锰三元锂电池不需要“激活”，长期满电反而加速老化。只有LFP需要定期满充来校准BMS。\n\n**“快充一次就伤电池。”** 偶尔快充不会显著损伤电池。真正影响寿命的是长期高频快充、高温下快充，以及在极低电量时反复大功率充电。\n\n**“冬天掉续航说明电池坏了。”** 低温掉续航是物理现象。判断电池是否异常，要看同年份、同车型在相似温度下的表现，以及官方检测的SOH数据。\n\n## 长途出行清单\n\n1. 出发前一晚充到100%，并开启预约预热。\n2. 用导航规划路线，标出两个以上备用充电站。\n3. 检查胎压、玻璃水和雨刮。\n4. 带上便携充电枪，以备应急。\n5. 车上备一件保暖衣物，减少对暖风的依赖。\n6. 到达后尽快插枪，避免电池在低温下长时间亏电。\n\n## 结论\n\n冬季续航下降和充电变慢，多数是正常现象，不必过度焦虑。真正有效的做法是：插枪预热、日常20%—80%、快充前让电池升温、平稳驾驶、保持胎压。\n\n电池保养没有捷径，也没有神奇的修复液。避免长期满充、深度放电和高温暴晒，比任何“偏方”都管用。把上面这份清单执行一个冬天，你会更清楚自己的车在低温下到底能跑多远。",
+      "author": "Redaksi EVKita",
+      "category": "用车指南",
+      "tags": [
+        "冬季用车",
+        "电池保养",
+        "充电",
+        "续航",
+        "低温"
+      ],
+      "sources": [
+        {
+          "label": "CnEVPost — China EV industry coverage",
+          "url": "https://cnevpost.com/industry"
+        },
+        {
+          "label": "宁德时代 CATL — 电池技术",
+          "url": "https://www.catl.com/"
+        },
+        {
+          "label": "比亚迪 — 新能源车型与技术",
+          "url": "https://www.byd.com/cn"
+        },
+        {
+          "label": "Foto: Fast Charging Station in Snow / Wikimedia Commons (CC0) — WindBorneListener",
+          "url": "https://commons.wikimedia.org/wiki/File:Fast_Charging_Station_in_Snow.jpg"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/cn-dongji-chongdian-baoyang.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-09",
+      "status": "published",
+      "publishAt": "2026-12-09T05:34:00+07:00",
+      "updatedAt": "2026-12-08T22:34:00.000Z",
       "updatedBy": "Redaksi EVKita"
     }
   ],
