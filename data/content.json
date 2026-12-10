@@ -1,5 +1,5 @@
 {
-  "revision": "mxgqwpbe-3830b61e",
+  "revision": "mxhod179-35a3301d",
   "site": {
     "brandText": "EVKita",
     "brandSuffix": ".com",
@@ -9935,6 +9935,108 @@
       "publishAt": "2026-11-27T00:00:00+07:00",
       "updatedAt": "2026-11-27T21:30:00+07:00",
       "updatedBy": "Redaksi"
+    },
+    {
+      "id": "spklu-center-evcity-summarecon-240-kw",
+      "title": "SPKLU Center EVCity di Summarecon Crown Gading Resmi Beroperasi, 18 Konektor 240 kW",
+      "source": "Warta Ekonomi",
+      "url": "https://wartaekonomi.co.id/read653910/summarecon-crown-gading-gandeng-pln-dan-lad-bangun-spklu-ultra-fast-charging",
+      "date": "2026-12-10",
+      "image": "/gambar/berita/berita-id-2026-12-10-spklu-evcity.webp",
+      "video": "",
+      "excerpt": "Summarecon Crown Gading bersama PLN UID Jakarta Raya dan LAD meresmikan SPKLU Center EVCity berkapasitas 1,38 MVA. Sembilan mesin DC ultra fast charging 240 kW dengan total 18 konektor melayani 24 jam dan diklaim mengisi 20–80 persen dalam sekitar 20 menit.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-10T20:30:00+07:00",
+      "updatedAt": "2026-12-10T13:30:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "penjualan-mobil-china-november-2026-170-683",
+      "title": "Penjualan Mobil China di Indonesia Tembus 170.683 Unit, Naik 76,43 Persen",
+      "source": "Warta Ekonomi",
+      "url": "https://wartaekonomi.co.id/read653938/klasemen-pabrikan-mobil-china-terlaris-di-indonesia-datanya-melonjak-7643-persen-hingga-november-2026",
+      "date": "2026-12-10",
+      "image": "/gambar/berita/berita-id-2026-12-10-mobil-china-november.webp",
+      "video": "",
+      "excerpt": "Sepanjang Januari–November 2026, penjualan wholesale merek China mencapai 170.683 unit atau 76,43 persen lebih tinggi dari periode sama tahun lalu. BYD memimpin dengan 56.106 unit, diikuti Jaecoo, Geely, Wuling, dan Chery.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-10T20:58:00+07:00",
+      "updatedAt": "2026-12-10T13:58:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "rivian-point-to-point-rollout-2026",
+      "title": "Rivian Mulai Gulirkan Point-to-Point, Setir Lepas di Jalan Kota Mulai Pekan Depan",
+      "source": "Automotive World",
+      "url": "https://www.automotiveworld.com/news/rivian-point-to-point-rollout-starts-as-d2-robotaxi-debuts/",
+      "date": "2026-12-10",
+      "image": "/gambar/berita/berita-us-2026-12-10-rivian-p2p.webp",
+      "video": "",
+      "excerpt": "Rivian mulai mengirim Point-to-Point ke pemilik terpilih pekan depan. Sistem bantuan mengemudi tersupervisi ini menangani lampu lalu lintas dan persimpangan, dijual US$2.500 sekali bayar atau US$49,99 per bulan dalam paket Autonomy+.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-10T21:00:00+07:00",
+      "updatedAt": "2026-12-10T14:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "lucid-platform-midsize-cosmos-earth",
+      "title": "Lucid Buka Platform Midsize: Cosmos dan Earth Dibanderol di Bawah US$50.000",
+      "source": "EVXL",
+      "url": "https://evxl.co/2026/12/09/lucid-midsize-cosmos-earth-atlas-battery-pif-750-million",
+      "date": "2026-12-10",
+      "image": "/gambar/berita/berita-us-2026-12-10-lucid-midsize.webp",
+      "video": "",
+      "excerpt": "Lucid memperkenalkan arsitektur Midsize dan unit penggerak Atlas untuk Cosmos serta Earth. Keduanya berbagi sekitar 95 persen komponen, memakai paket baterai 800 volt yang diklaim 60 persen lebih murah, dan masuk produksi pada 2027.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-10T21:05:00+07:00",
+      "updatedAt": "2026-12-10T14:05:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "nio-10000-stasiun-daya-china",
+      "title": "蔚来中国充换电站突破10000座，换电站达4346座",
+      "source": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/10/nio-reaches-10000-power-stations-china-4346-swap-sites",
+      "date": "2026-12-10",
+      "image": "/gambar/berita/berita-cn-2026-12-10-nio-10000.webp",
+      "video": "",
+      "excerpt": "12月10日，蔚来在武汉启用第10000座充换电站。截至当日，蔚来在中国拥有4346座换电站和5654座充电站，充电桩总数达33053根，累计提供超过2.38亿次充换电服务。",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-10T21:10:00+07:00",
+      "updatedAt": "2026-12-10T14:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "tiongkok-draf-standar-baterai-60-menit",
+      "title": "中国拟将碰撞后电池安全升级为强制国标：60分钟内不起火不爆炸",
+      "source": "CarNewsChina",
+      "url": "https://carnewschina.com/2026/12/09/chinas-2028-ev-crash-rules-require-60-minute-fire-free-batteries-and-target-high-voltage-arcs",
+      "date": "2026-12-10",
+      "image": "/gambar/berita/berita-cn-2026-12-10-standar-baterai.webp",
+      "video": "",
+      "excerpt": "工信部12月8日发布草案，拟把GB/T 31498-2021升级为强制性国家标准，将碰撞后电池不起火、不爆炸的观察期从30分钟延长至60分钟，并新增高压电弧与漏液要求，计划2028年1月1日实施。",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-10T21:15:00+07:00",
+      "updatedAt": "2026-12-10T14:15:00.000Z",
+      "updatedBy": "Redaksi EVKita"
     }
   ],
   "komunitas": [
@@ -10924,6 +11026,84 @@
       "wilayah": "cn",
       "publishAt": "2026-12-10T05:23:00+07:00",
       "updatedAt": "2026-12-09T22:23:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-id-2026-12-10-jfiver",
+      "name": "JFIVER — Jaecoo J5 EV Owners & Community Indonesia",
+      "source": "JFIVER",
+      "url": "https://jfiver.id",
+      "note": "Komunitas pemilik Jaecoo J5 EV yang tumbuh dari grup Facebook menjadi jaringan 118 kota pada November 2026. Isinya pengalaman home charging, aksesori, pembaruan software, sampai kopdar antar-kota. Berguna bagi calon pembeli yang ingin tahu biaya nyata J5 EV setelah tahun pertama.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-10T21:18:00+07:00",
+      "updatedAt": "2026-12-10T14:18:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-id-2026-12-10-xpeng",
+      "name": "XPENG Indonesia Owners & Community",
+      "source": "XPENG Indonesia",
+      "url": "https://www.facebook.com/xpeng.id/",
+      "note": "Kanal resmi XPENG Indonesia yang menghubungkan pemilik G6, G9, X9, dan L03. Pengumuman servis, pembaruan OTA, lokasi dealer, sampai cerita pemilik yang menempuh rute jauh. Makin relevan setelah L03 dibuka pre-order di Bali pada Desember 2026.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-10T21:20:00+07:00",
+      "updatedAt": "2026-12-10T14:20:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-us-2026-12-10-wagoneer-s",
+      "name": "Jeep Wagoneer S Forum",
+      "source": "Jeep Wagoneer Forum",
+      "url": "https://jeepwagoneer.forum/forums/general-jeep-wagoneer-s-forum.10/",
+      "note": "Forum khusus pemilik Jeep Wagoneer S, SUV listrik pertama Jeep. Thread populer membahas kegagalan motor depan, pembaruan software, klaim garansi, dan harga sewa yang turun tajam. Tempat paling jujur untuk tahu masalah nyata sebelum membeli.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-10T21:22:00+07:00",
+      "updatedAt": "2026-12-10T14:22:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-us-2026-12-10-electriccars",
+      "name": "r/electriccars — Diskusi Mobil Listrik",
+      "source": "Reddit",
+      "url": "https://www.reddit.com/r/electriccars/",
+      "note": "Subreddit yang lebih luas dari r/electricvehicles: perbandingan model, pengalaman sewa, biaya asuransi, dan diskusi kebijakan. Bagus untuk melihat perdebatan pembeli Amerika yang tidak selalu muncul di forum merek.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-10T21:24:00+07:00",
+      "updatedAt": "2026-12-10T14:24:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-cn-2026-12-10-lynkco",
+      "name": "领克 Co客社区",
+      "source": "领克 App",
+      "url": "https://www.lynkco.com.cn/cars/coclub",
+      "note": "领克官方 App 内的 Co客社区，覆盖 EM-P 插混与纯电车型。用户在这里分享能耗、长途补能、OTA 更新和线下活动；想了解领克 08 EM-P、Z20 等车型的真实用车成本，这里比经销商话术更有参考价值。",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-10T21:26:00+07:00",
+      "updatedAt": "2026-12-10T14:26:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-cn-2026-12-10-icar-club",
+      "name": "iCAR CLUB 官方用户社区",
+      "source": "iCAR",
+      "url": "https://my.i-car.com/",
+      "note": "奇瑞旗下 iCAR 品牌的官方用户社区，2025 年底发布 iCAR CLUB 后把车主活动、改装分享和 OTA 讨论集中到这里。V23、03 等方盒子车型的用户活跃，适合关注轻越野纯电车的买家观察真实续航与改装生态。",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-10T21:28:00+07:00",
+      "updatedAt": "2026-12-10T14:28:00.000Z",
       "updatedBy": "Redaksi EVKita"
     }
   ],
@@ -20558,6 +20738,284 @@
       "status": "published",
       "publishAt": "2026-12-10T05:35:00+07:00",
       "updatedAt": "2026-12-09T22:35:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-id-2026-12-10-spklu-240-kw",
+      "title": "SPKLU 240 kW di Mal: Kenapa Angka di Mesin Tidak Sama dengan Kecepatan di Mobil",
+      "slug": "spklu-240-kw-kenapa-tidak-selalu-cepat",
+      "excerpt": "SPKLU 240 kW dengan 18 konektor kini beroperasi di Summarecon Crown Gading. Angka 240 kW hanya batas mesin; kecepatan pengisian ditentukan baterai, suhu, dan mobil itu sendiri. Ini yang perlu dipahami sebelum menghitung waktu tunggu.",
+      "body": "## Ringkasan\n\nPada 9 Desember 2026, Summarecon Crown Gading bersama PT Listrik Anugerah Divina (LAD) dan PLN UID Jakarta Raya meresmikan SPKLU Center EVCity di kawasan Emerald Commercial, Gading Serpong. Fasilitas itu punya sembilan mesin DC ultra fast charging berkapasitas 240 kW dengan total 18 konektor, daya terpasang 1,38 MVA, dan beroperasi 24 jam.\n\nAngka yang paling sering dikutip dari berita semacam ini adalah \"240 kW\" dan \"20 menit dari 20 ke 80 persen\". Dua angka itu benar sebagai klaim, tetapi bukan janji untuk setiap mobil. Memahami mengapa begitu akan membuat Anda lebih tenang saat antre, dan lebih tepat memilih lokasi pengisian.\n\n## Apa yang sebenarnya dibangun\n\nBeberapa detail yang perlu dicatat:\n\n- Lokasi: Emerald Commercial, Summarecon Crown Gading, Gading Serpong.\n- Mesin: sembilan unit DC ultra fast charging, masing-masing berkapasitas 240 kW.\n- Konektor: total 18, artinya satu mesin melayani dua konektor.\n- Daya terpasang: 1,38 MVA untuk seluruh fasilitas.\n- Jam operasi: 24 jam, dapat melayani hingga 18 kendaraan bersamaan.\n- Fasilitas pendukung: musala, toilet, dan ruang tunggu; lokasinya berhadapan dengan The Food Village.\n\nJumlah konektor yang lebih banyak dari jumlah mesin adalah hal biasa. Yang perlu dipahami, daya 240 kW itu biasanya dibagi ketika dua mobil mengecas di mesin yang sama. Kalau dua mobil datang bersamaan, masing-masing tidak otomatis mendapat 240 kW.\n\n## 240 kW adalah batas atas, bukan angka tetap\n\nSetiap mobil listrik punya kurva pengisian sendiri. Daya pengisian naik mendekati puncak ketika baterai masih kosong dan suhu ideal, lalu turun perlahan setelah melewati sekitar 50–60 persen. Pada banyak mobil, daya tertinggi hanya bertahan beberapa menit.\n\nAda tiga batas yang bekerja sekaligus:\n\n1. **Batas mesin charger.** 240 kW adalah kemampuan maksimum satu mesin.\n2. **Batas mobil.** Inverter dan BMS mobil menentukan berapa daya yang boleh masuk. Banyak mobil 400 volt di Indonesia puncaknya di kisaran 80–150 kW, meski dicolok ke charger 240 kW.\n3. **Batas kondisi.** Baterai yang dingin, panas, atau sudah di atas 80 persen akan menerima daya jauh lebih kecil.\n\nKarena itu, klaim \"20–80 persen dalam 20 menit\" hanya masuk akal untuk mobil yang memang sanggup menerima daya rata-rata sekitar 100–150 kW sepanjang rentang itu. Mobil dengan arsitektur 800 volt seperti Hyundai Ioniq 5/6, Kia EV6/EV9, atau Porsche Taycan punya peluang lebih besar mendekati angka tersebut. Mobil 400 volt tetap menikmati charger cepat, tetapi puncaknya lebih rendah.\n\n## Kenapa 800 volt berbeda\n\nDaya adalah tegangan dikali arus. Untuk mengirim 240 kW ke mobil 400 volt, dibutuhkan arus sekitar 600 ampere. Kabel dan konektor yang mampu mengalirkan arus sebesar itu akan berat, panas, dan mahal. Pada arsitektur 800 volt, arus yang dibutuhkan hanya sekitar 300 ampere untuk daya yang sama.\n\nItu sebabnya mobil 800 volt lebih mudah memanfaatkan charger berdaya besar. Namun bukan berarti mobil 400 volt tidak layak mengecas di sini. Pada kondisi baterai yang tepat, mobil 400 volt modern tetap bisa mengisi 20–80 persen lebih cepat daripada di charger 50 kW.\n\n## Faktor yang sering dilupakan\n\n- **Suhu baterai.** Perjalanan jauh sebelum mengecas justru membantu karena baterai sudah hangat. Sebaliknya, mengecas pagi-pagi setelah mobil semalaman dingin bisa lebih lambat.\n- **Preconditioning.** Beberapa mobil bisa memanaskan baterai menjelang charger cepat. Aktifkan fitur ini bila tersedia.\n- **Berbagi daya.** Dua mobil di satu mesin akan berbagi daya. Pilih mesin yang belum terpakai bila memungkinkan.\n- **Kabel dan konektor.** Kabel berpendingin cair memungkinkan arus besar. Kabel yang panas akan menurunkan daya secara otomatis.\n- **Sisa daya saat tiba.** Datang dengan 10–20 persen memberi rentang pengisian tercepat. Mengecas dari 60 ke 100 persen selalu lambat, di charger mana pun.\n\n## Etika dan waktu tunggu\n\nSPKLU di pusat perbelanjaan punya pola pemakaian yang berbeda dari SPKLU di jalan tol. Pada akhir pekan, pengguna bisa datang bersamaan dan menunggu lama. Beberapa kebiasaan yang membantu:\n\n- Jangan meninggalkan mobil setelah terisi penuh. Banyak operator menerapkan biaya parkir atau denda idle.\n- Isi sampai 80 persen bila memang sedang ramai, lalu pindahkan mobil.\n- Gunakan aplikasi operator untuk melihat status konektor sebelum datang.\n- Jangan menempati konektor cepat untuk pengisian semalam jika ada charger AC di lokasi yang sama.\n- Hormati antrean; tidak semua lokasi punya sistem nomor.\n\n## Soal biaya\n\nTarif SPKLU umum biasanya terdiri dari tarif listrik dan biaya layanan. Angkanya berbeda menurut operator dan lokasi. Yang penting dibandingkan bukan hanya harga per kWh, tetapi juga:\n\n- biaya parkir bila ada,\n- biaya layanan per sesi,\n- denda idle,\n- dan waktu yang dihabiskan.\n\nUntuk pemakaian harian, mengisi di rumah dengan charger AC tetap paling murah. Charger cepat cocok untuk perjalanan jauh, keadaan darurat, atau ketika Anda memang sedang berbelanja di lokasi tersebut.\n\n## Apakah sering mengecas cepat merusak baterai?\n\nTidak otomatis. Baterai lithium menua karena usia, siklus, dan panas. Pengisian cepat menambah panas, jadi pemakaiannya sebaiknya tidak dijadikan kebiasaan harian bila charger AC tersedia. Sebagian besar mobil modern membatasi daya sendiri dan mendinginkan baterai saat mengecas cepat.\n\nYang lebih merusak adalah membiarkan baterai terus-menerus di 100 persen, sering mengosongkan sampai 0 persen, atau mengecas saat baterai sangat panas. Kebiasaan itu lebih menentukan umur baterai daripada sesekali mampir ke charger 240 kW.\n\n## Kesimpulan\n\nSPKLU Center EVCity menambah pilihan pengisian cepat di kawasan Gading Serpong, dan itu kabar baik. Tetapi angka 240 kW jangan dibaca sebagai jaminan waktu. Yang menentukan adalah mobil, suhu baterai, sisa daya saat tiba, dan apakah konektor sedang dipakai bersama.\n\nCara paling praktis: datang dengan baterai 10–20 persen, berhenti di 80 persen, pindahkan mobil setelah selesai, dan jangan menghitung menit berdasarkan brosur. Charger cepat adalah alat untuk menghemat waktu, bukan pengganti kebiasaan mengecas di rumah.",
+      "author": "Redaksi EVKita",
+      "category": "Panduan",
+      "tags": [
+        "SPKLU",
+        "pengisian cepat",
+        "Summarecon",
+        "EV Indonesia",
+        "240 kW"
+      ],
+      "sources": [
+        {
+          "label": "Warta Ekonomi — Summarecon Crown Gading Gandeng PLN dan LAD, Bangun SPKLU Ultra Fast Charging",
+          "url": "https://wartaekonomi.co.id/read653910/summarecon-crown-gading-gandeng-pln-dan-lad-bangun-spklu-ultra-fast-charging"
+        },
+        {
+          "label": "ANTARA — PLN UID Yogyakarta resmikan SPKLU Ultra Fast Charging di Palagan",
+          "url": "https://antaranews.com/berita/5913063/pln-uid-yogyakarta-resmikan-spklu-ultra-fast-charging-di-palagan"
+        },
+        {
+          "label": "PT PLN (Persero)",
+          "url": "https://www.pln.co.id/"
+        },
+        {
+          "label": "Kementerian ESDM — Infrastruktur Kendaraan Listrik",
+          "url": "https://www.esdm.go.id/"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/id-spklu-240-kw.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-10",
+      "status": "published",
+      "publishAt": "2026-12-10T21:30:00+07:00",
+      "updatedAt": "2026-12-10T14:30:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-id-2026-12-10-atto-2-vs-jaecoo-j5",
+      "title": "BYD Atto 2 Lokal 2027 vs Jaecoo J5 EV: Apa yang Berubah bagi Pembeli SUV Listrik Kompak",
+      "slug": "byd-atto-2-lokal-vs-jaecoo-j5",
+      "excerpt": "BYD memastikan Atto 2 dirakit di Subang mulai 2027 dengan Blade Battery 2.0 dan Flash Charging. Jaecoo J5 EV sudah dijual Rp279,9–324,9 juta. Ini perbedaan yang benar-benar terasa bagi pembeli, dan hal yang belum diketahui.",
+      "body": "## Ringkasan\n\nSegmen SUV listrik kompak di Indonesia akan semakin ramai pada 2027. BYD memastikan Atto 2 akan dirakit di pabrik Subang, Jawa Barat, dengan Blade Battery generasi kedua dan kemampuan Flash Charging. Sementara itu, Jaecoo J5 EV sudah lebih dulu dijual dengan harga Rp279,9 juta untuk varian Standard dan Rp324,9 juta untuk Premium, on the road Jakarta.\n\nBagi pembeli, pertanyaannya bukan sekadar \"mana yang lebih bagus\". Yang lebih penting adalah mana yang cocok dengan waktu, anggaran, dan kesiapan infrastruktur Anda. Artikel ini memisahkan fakta yang sudah diketahui dari hal yang masih perlu ditunggu.\n\n## Apa yang sudah pasti\n\n**Jaecoo J5 EV** sudah punya harga dan spesifikasi resmi:\n\n- Motor listrik 155 kW atau sekitar 210 PS, torsi 288 Nm, penggerak roda depan.\n- Baterai LFP 60,9 kWh.\n- Jarak tempuh klaim pabrikan 461 km dengan standar NEDC.\n- Varian Premium menambahkan layar hiburan 13,2 inci, panoramic roof, pintu bagasi elektrik, dan ADAS.\n\n**BYD Atto 2** sudah diperkenalkan di Gaikindo Auto Week 2026 pada November, tetapi belum punya harga, kapasitas baterai, jarak tempuh, atau tanggal pengiriman untuk Indonesia. Yang sudah dikatakan BYD:\n\n- Produksi lokal di Subang mulai 2027.\n- Blade Battery 2.0.\n- Dukungan Flash Charging pada seluruh unit yang dipasarkan.\n- Harga dan spesifikasi lengkap belum diumumkan.\n\n## Kenapa produksi lokal penting\n\nProduksi lokal bukan sekadar simbol. Ia memengaruhi empat hal yang langsung terasa oleh pembeli.\n\n**Pertama, harga.** Ongkos impor utuh, bea masuk, dan biaya logistik berkurang ketika mobil dirakit di dalam negeri. Belum tentu harga langsung turun, tetapi produsen punya ruang lebih besar untuk bersaing.\n\n**Kedua, TKDN dan insentif.** Pemerintah menaikkan ambang kandungan lokal secara bertahap. Mobil yang dirakit lokal lebih mudah memenuhi syarat, sehingga berpeluang mendapat perlakuan pajak yang lebih ringan. Karena tarif PKB dan BBNKB kini berbeda antardaerah, dampaknya ke harga OTR bisa berbeda pula.\n\n**Ketiga, suku cadang dan waktu perbaikan.** Model yang dirakit lokal biasanya punya stok komponen lebih baik. Untuk mobil listrik, komponen yang paling sering ditunggu bukan mesin, melainkan bodi, lampu, dan modul elektronik.\n\n**Keempat, antrean pengiriman.** Produksi lokal mengurangi ketergantungan pada jadwal kapal dan kuota impor. Ini penting bagi pembeli yang butuh mobil dalam hitungan bulan, bukan tahun.\n\n## Apa yang belum diketahui dari Atto 2\n\nSampai harga diumumkan, beberapa hal berikut belum bisa dibandingkan secara adil:\n\n- Harga OTR dan biaya administrasi.\n- Kapasitas baterai dan jarak tempuh resmi.\n- Daya pengisian maksimum dan waktu 20–80 persen.\n- Kelengkapan ADAS dan fitur kenyamanan per varian.\n- Lama garansi baterai dan syarat klaimnya.\n- Ketersediaan unit test drive.\n\nMembandingkan Atto 2 dengan J5 EV sekarang berarti membandingkan satu mobil yang sudah bisa dibeli dengan satu mobil yang masih berupa janji produksi. Itu bukan perbandingan yang seimbang.\n\n## J5 EV: pilihan yang bisa dibeli sekarang\n\nKelebihan J5 EV saat ini sederhana: Anda bisa melihat, mencoba, dan membawanya pulang. Harganya sudah jelas, variannya sudah jelas, dan komunitas pemiliknya sudah terbentuk di banyak kota.\n\nDari sisi angka, 461 km NEDC perlu dibaca hati-hati. Standar NEDC lebih optimistis daripada WLTP atau pengujian dunia nyata. Untuk pemakaian campuran di Jabodetabek, angka aktual bisa lebih rendah, tergantung gaya mengemudi, pendingin udara, dan beban.\n\nKekuatan lain J5 EV adalah paket fitur Premium yang lengkap untuk kelasnya. Tetapi pembeli perlu memeriksa apakah fitur yang dipromosikan tersedia di semua unit, atau hanya pada batch tertentu.\n\n## Atto 2: tunggu harga, bukan tunggu rumor\n\nBlade Battery 2.0 dan Flash Charging adalah nama teknologi, bukan jaminan kecepatan di setiap charger. Kecepatan pengisian tetap bergantung pada daya charger, suhu baterai, dan kurva pengisian. Karena itu, hal pertama yang perlu dilihat saat Atto 2 diluncurkan bukan angka \"flash\", melainkan kurva 10–80 persen pada charger yang tersedia di Indonesia.\n\nHal kedua adalah harga. Jika Atto 2 masuk di bawah Rp300 juta dengan baterai yang layak dan garansi panjang, ia akan menekan J5 EV dan SUV listrik kompak lain. Jika harganya mendekati Rp350 juta, cerita persaingannya berbeda.\n\n## Cara memilih tanpa menyesal\n\nBeberapa pertanyaan yang sebaiknya dijawab sebelum memesan:\n\n1. **Kapan Anda butuh mobil?** Jika dalam tiga bulan, J5 EV lebih realistis. Jika bisa menunggu sampai 2027, Atto 2 layak ditunggu.\n2. **Di mana Anda mengecas?** Punya charger rumah mengubah segalanya. Tanpa charger rumah, ketersediaan SPKLU di sekitar rumah dan kantor lebih penting daripada merek.\n3. **Berapa jarak harian?** Untuk 40–60 km per hari, kedua mobil ini lebih dari cukup. Untuk perjalanan luar kota rutin, perhatikan jaringan charger di rute Anda.\n4. **Bagaimana jaringan servisnya?** Periksa jarak dealer resmi dari rumah. Mobil listrik jarang butuh servis rutin, tetapi ketika butuh, jarak tetap terasa.\n5. **Berapa lama Anda menyimpan mobil?** Jika lebih dari lima tahun, garansi baterai dan ketersediaan suku cadang lebih penting daripada fitur layar.\n6. **Apakah Anda siap dengan nilai jual kembali?** Pasar mobil listrik bekas masih tipis. Model dengan volume penjualan besar biasanya lebih mudah dijual.\n\n## Konteks pasar yang perlu diketahui\n\nSepanjang Januari–November 2026, penjualan merek China di Indonesia mencapai 170.683 unit, naik 76,43 persen. BYD memimpin dengan 56.106 unit, disusul Jaecoo 33.809 unit. Artinya, kedua merek ini bukan pemain kecil; jaringan dan layanan purnajualnya sudah punya skala.\n\nBagi pembeli, persaingan ini menguntungkan. Produsen yang bersaing ketat cenderung menambah fitur, memperpanjang garansi, atau memotong harga. Tetapi ia juga berarti model baru bisa muncul lebih cepat, dan model lama kehilangan nilai lebih cepat.\n\n## Kesimpulan\n\nJaecoo J5 EV adalah pilihan rasional jika Anda ingin mobil listrik kompak sekarang, dengan harga dan spesifikasi yang sudah pasti. BYD Atto 2 adalah pilihan untuk pembeli yang bisa menunggu, dengan harapan harga lebih kompetitif dan teknologi baterai lebih baru.\n\nJangan memutuskan hanya dari nama teknologi. Tunggu harga OTR, jarak tempuh resmi, kurva pengisian, dan syarat garansi. Setelah itu, bandingkan biaya kepemilikan lima tahun, bukan hanya harga di brosur.",
+      "author": "Redaksi EVKita",
+      "category": "Perbandingan",
+      "tags": [
+        "BYD Atto 2",
+        "Jaecoo J5 EV",
+        "SUV listrik",
+        "harga EV",
+        "TKDN"
+      ],
+      "sources": [
+        {
+          "label": "VIVA Otomotif — Jaecoo J5 EV Bakal Punya Lawan Seimbang, Sama-sama dari China",
+          "url": "https://www.viva.co.id/otomotif/1949798-jaecoo-j5-ev-bakal-punya-lawan-seimbang-sama-sama-dari-china"
+        },
+        {
+          "label": "BYD Indonesia",
+          "url": "https://www.byd.com/id"
+        },
+        {
+          "label": "Jaecoo Indonesia",
+          "url": "https://www.jaecoo.co.id/"
+        },
+        {
+          "label": "Gaikindo — Data Penjualan",
+          "url": "https://www.gaikindo.or.id/"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/id-atto2-vs-j5.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-10",
+      "status": "published",
+      "publishAt": "2026-12-10T21:32:00+07:00",
+      "updatedAt": "2026-12-10T14:32:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-us-2026-12-10-rivian-point-to-point",
+      "title": "Rivian Point-to-Point: Setir Lepas di Kota, dan Harga yang Harus Dibayar",
+      "slug": "rivian-point-to-point-setir-lepas-kota",
+      "excerpt": "Rivian mulai mengirim Point-to-Point ke pemilik terpilih. Sistem ini menangani lampu lalu lintas dan persimpangan, tetapi tetap Level 2 yang harus diawasi. Ini arti paket Autonomy+, harga langganannya, dan bedanya dengan Tesla FSD.",
+      "body": "## Ringkasan\n\nRivian mengumumkan bahwa Point-to-Point, sistem bantuan mengemudi tersupervisi yang mampu menangani lampu lalu lintas dan persimpangan, mulai dikirim ke sekelompok pemilik terpilih pada pekan berikutnya. Pengumuman itu disampaikan pada 10 Desember 2026, sehari setelah Autonomy & AI Day di California.\n\nIni langkah penting, tetapi bukan mobil tanpa pengemudi. Point-to-Point masih berada di Level 2: pengemudi wajib memantau jalan dan siap mengambil alih kapan saja. Yang berubah adalah beban mengemudi di jalan kota, bukan tanggung jawab hukumnya.\n\n## Apa yang diluncurkan\n\nBeberapa fakta yang sudah dikonfirmasi Rivian:\n\n- Point-to-Point mulai digulirkan ke pemilik terpilih pada pekan berikutnya.\n- Sistem menangani lampu lalu lintas, persimpangan, pesepeda, dan rambu dalam perjalanan ke tujuan.\n- Peluncuran lebih luas ke R2 dan R1 generasi kedua menyusul lewat pembaruan over-the-air pada pertengahan 2027.\n- Perangkatnya memakai kamera dan radar; LiDAR menyusul pada kendaraan pelanggan mulai 2027.\n- Sistem dijual dalam paket Autonomy+ seharga US$2.500 sekali bayar atau US$49,99 per bulan.\n- Autonomy+ menjadi standar pada edisi peluncuran R2 Performance yang dibanderol sekitar US$58.000.\n\nCEO Rivian RJ Scaringe menggambarkannya sebagai sistem yang bisa mengemudi sendiri dari awal sampai tujuan di bawah pengawasan. Klaim itu perlu dibaca dalam konteks: pengawasan tetap wajib, dan fitur ini belum berlaku di semua jalan.\n\n## Level 2: kata yang paling penting\n\nIstilah \"hands-free\" dan \"point-to-point\" mudah disalahartikan sebagai otonomi penuh. Dalam klasifikasi SAE, Level 2 berarti sistem mengendalikan setir dan gas-rem secara bersamaan, tetapi pengemudi tetap bertanggung jawab penuh.\n\nYang perlu diperhatikan:\n\n- Mata tetap harus melihat jalan. Banyak sistem memakai kamera kabin untuk memastikan pengemudi tidak tertidur atau menatap ponsel.\n- Tangan boleh lepas dalam kondisi tertentu, tetapi harus siap mengambil alih.\n- Sistem bisa menyerah kapan saja, misalnya saat hujan lebat, marka jalan pudar, atau jalan yang belum dipetakan.\n- Kecelakaan tetap menjadi tanggung jawab pengemudi, bukan pabrikan.\n\nRivian menyebut sistem ini bisa menangani \"apa pun yang muncul\". Itu bahasa pemasaran yang wajar, tetapi bukan jaminan. Setiap pengemudi tetap perlu tahu batas kemampuan mobilnya.\n\n## Harga: beli putus atau langganan\n\nAutonomy+ dijual dengan dua model:\n\n1. **Sekali bayar US$2.500.** Cocok bagi pemilik yang menyimpan mobil lama dan ingin fitur itu ikut berpindah bersama kendaraan.\n2. **Langganan US$49,99 per bulan.** Cocok bagi pemilik yang ingin mencoba, atau yang menyewa mobil dalam jangka pendek.\n\nSecara matematis, langganan setara dengan 50 bulan atau sekitar empat tahun dua bulan sebelum totalnya melewati harga beli putus. Jika Anda berencana menyimpan mobil lebih lama, membeli putus lebih murah. Jika Anda sering berganti mobil, langganan lebih fleksibel.\n\nYang perlu ditanyakan sebelum memilih:\n\n- Apakah lisensi bisa dipindahkan ke pemilik berikutnya saat mobil dijual?\n- Apakah langganan bisa dihentikan dan diaktifkan kembali tanpa biaya?\n- Apakah fitur tetap berfungsi jika koneksi data terputus?\n- Apakah harga bisa naik setelah pembelian putus?\n- Apakah ada biaya tambahan untuk pembaruan perangkat keras LiDAR?\n\n## Bagaimana dibandingkan dengan pesaing\n\nTesla FSD (Supervised) adalah satu-satunya sistem yang benar-benar sebanding di pasar Amerika saat ini. Tesla sudah lebih dulu menghadirkan navigasi kota, tetapi kritik terhadap konsistensi dan penamaannya tetap ada.\n\nGM Super Cruise dan Ford BlueCruise saat ini lebih fokus pada jalan bebas hambatan. Keduanya belum menangani lampu lalu lintas dan persimpangan secara umum. GM menyiapkan Super Cruise \"eyes-off\" dan Ford menyiapkan BlueCruise Level 3, tetapi keduanya dijadwalkan baru sekitar 2028.\n\nArtinya, Rivian untuk sementara berada di depan GM dan Ford dalam hal mengemudi kota tersupervisi. Itu nilai jual yang nyata, terutama bagi pembeli R2 yang ingin fitur ini sejak awal.\n\n## Fitur lain dari acara yang sama\n\nAutonomy & AI Day juga menghadirkan beberapa hal yang tidak boleh dilewatkan:\n\n- **Integrasi Claude.** Rivian bekerja sama dengan Anthropic untuk memasukkan asisten Claude ke mobil pada 2027.\n- **Pemesanan Starbucks lewat suara.** Rivian menjalin kerja sama dengan Starbucks untuk memesan minuman dari kabin.\n- **Chip buatan sendiri.** Rivian mengonfirmasi produksi massal chip in-house untuk kendaraan dan rak pusat data.\n- **Robotaksi D2.** Rivian memperkenalkan D2 untuk Uber, dengan produksi dijadwalkan 2028. Pencapaian itu membuka tambahan US$250 juta dari investasi Uber yang totalnya mencapai US$1,25 miliar.\n\nIntegrasi asisten suara dan pemesanan dari kabin memang menarik, tetapi juga memunculkan pertanyaan tentang distraksi. Mengirim pesan kerja atau memesan kopi lewat suara saat mengawasi Level 2 bisa mengalihkan perhatian. Regulator di beberapa negara mulai memperhatikan hal ini.\n\n## Apa artinya bagi pembeli\n\nJika Anda mempertimbangkan R2 atau R1, beberapa hal berikut lebih penting daripada daftar fitur:\n\n1. **Ketersediaan jalan.** Tanyakan di kota mana Point-to-Point bisa dipakai. Fitur yang hanya aktif di beberapa jalan tidak sepadan dengan harga langganan.\n2. **Kebijakan transfer.** Jika Anda sering berganti mobil, lisensi yang tidak bisa dipindahkan membuat harga beli putus kurang menarik.\n3. **Asuransi.** Sebagian perusahaan asuransi memberi diskon untuk kendaraan dengan ADAS, tetapi tidak semua. Periksa sebelum membeli.\n4. **Pembaruan perangkat keras.** LiDAR baru tersedia pada 2027. Pembeli awal perlu tahu apakah perangkat kerasnya bisa ditingkatkan.\n5. **Kebiasaan Anda.** Jika sebagian besar perjalanan Anda di jalan bebas hambatan, BlueCruise atau Super Cruise mungkin sudah cukup. Point-to-Point baru terasa manfaatnya di lalu lintas kota.\n\n## Kesimpulan\n\nPoint-to-Point adalah langkah nyata Rivian menuju mengemudi otonom, dan peluncurannya lebih cepat dari dua pesaing besarnya. Tetapi ia tetap Level 2: fitur yang mengurangi kelelahan, bukan yang menggantikan pengemudi.\n\nBagi pembeli, keputusan yang paling masuk akal adalah menunggu hingga fitur ini benar-benar tersedia di kota Anda, lalu menilai apakah harga Autonomy+ sepadan dengan penghematan waktu yang Anda rasakan. Jangan membeli mobil hanya karena janji pembaruan perangkat lunak yang belum tiba.",
+      "author": "Redaksi EVKita",
+      "category": "Panduan",
+      "tags": [
+        "Rivian",
+        "Point-to-Point",
+        "Autonomy+",
+        "mengemudi otonom",
+        "Tesla FSD"
+      ],
+      "sources": [
+        {
+          "label": "Automotive World — Rivian begins Point to Point hands-free driving rollout",
+          "url": "https://www.automotiveworld.com/news/rivian-point-to-point-rollout-starts-as-d2-robotaxi-debuts/"
+        },
+        {
+          "label": "CNBC — Rivian releasing Tesla-like hands-free driving capabilities",
+          "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html"
+        },
+        {
+          "label": "Rivian — Autonomy & AI Day",
+          "url": "https://rivian.com/"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/us-rivian-point-to-point.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-10",
+      "status": "published",
+      "publishAt": "2026-12-10T21:34:00+07:00",
+      "updatedAt": "2026-12-10T14:34:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-us-2026-12-10-lucid-midsize",
+      "title": "Lucid Cosmos dan Earth: Platform Murah yang Harus Membuktikan Diri di Bawah US$50.000",
+      "slug": "lucid-cosmos-earth-platform-murah",
+      "excerpt": "Lucid membuka arsitektur Midsize dan unit penggerak Atlas untuk Cosmos serta Earth. Biaya baterai diklaim 60 persen lebih rendah dan 95 persen komponen dibagi, tetapi jadwal produksi dan riwayat keterlambatan Lucid tetap jadi pertanyaan.",
+      "body": "## Ringkasan\n\nPada 8 Desember 2026, Lucid memperkenalkan arsitektur Midsize dan unit penggerak Atlas yang akan menjadi dasar keluarga mobil listrik barunya. Dua model pertama adalah Cosmos dan Earth, keduanya ditargetkan mulai di bawah US$50.000.\n\nIni pergeseran besar bagi Lucid. Selama ini perusahaan dikenal lewat Air dan Gravity, mobil mewah dengan harga jauh di atas rata-rata. Midsize adalah taruhan bahwa Lucid bisa membawa efisiensi dan teknologi 800 volt ke segmen yang jauh lebih besar.\n\n## Empat model, dua nama\n\nLucid menunjukkan empat kendaraan di atas platform Midsize:\n\n1. **Lucid Cosmos** — SUV yang akan diperkenalkan pada paruh pertama 2027.\n2. **Lucid Earth** — SUV kedua yang menyusul sekitar setahun kemudian.\n3. **SUV kotak tanpa nama** — model yang belum diumumkan namanya.\n4. **Robotaksi tanpa nama** — debut publiknya dijadwalkan di CES Januari 2027.\n\nCosmos dan Earth diklaim berbagi sekitar 95 persen komponen. Bagi Lucid, itu berarti biaya pengembangan dan produksi bisa ditekan tanpa membuat kedua mobil terlihat identik. Bagi pembeli, artinya suku cadang dan prosedur servis kemungkinan lebih mudah dan lebih murah.\n\nSemua model Midsize akan diproduksi di Arab Saudi, di pabrik AMP-2 yang dijadwalkan dibuka awal 2027. Cosmos dijadwalkan masuk produksi pada paruh kedua 2027.\n\n## Atlas: unit penggerak yang lebih ringan dan murah\n\nAtlas adalah nama unit penggerak Lucid yang menggabungkan motor, inverter, gearbox, dan diferensial dalam satu rumah. Angka yang diklaim Lucid:\n\n- Berat sekitar 150 pon atau 68 kilogram.\n- Massa 23 persen lebih ringan dari unit Zeus yang dipakai Air dan Gravity.\n- Lebih dari 30 persen lebih sedikit komponen.\n- Biaya bahan baku 37 persen lebih rendah.\n- Berjalan pada 800 volt.\n- Versi dasar memakai satu motor permanen magnet di belakang.\n- Versi all-wheel drive menambahkan motor induksi di depan, tanpa kopling pemutus.\n\nLucid mengklaim versi dual-motor bisa mencapai 0–60 mph dalam 3,5 detik. Angka itu masih proyeksi dari desain praproduksi dan bisa berubah.\n\nYang menarik bukan hanya angkanya, tetapi pendekatannya. Motor induksi di depan tidak perlu kopling untuk dilepas saat tidak digunakan. Itu menyederhanakan mekanisme dan mengurangi biaya, dengan trade-off efisiensi yang harus dibuktikan di jalan.\n\n## Baterai: 80 persen lebih sedikit komponen\n\nLucid mengklaim paket baterai Midsize punya 80 persen lebih sedikit komponen, di luar sel, dan biaya 60 persen lebih rendah daripada paket Gravity Touring. Paket itu memakai arsitektur 800 volt terbelah yang bisa mengecas pada 400 atau 800 volt.\n\nBeberapa proyeksi dari investor day Maret 2026:\n\n- Jarak tempuh sekitar 300 mil dari paket 69 kWh.\n- Tambahan lebih dari 200 mil dalam 14 menit pengisian.\n- Efisiensi lebih tinggi daripada pesaing di kelas harga yang sama.\n\nAngka-angka itu belum diuji dalam siklus EPA dan belum tentu bertahan pada produksi. Lucid sendiri menyebut sebagian angka berasal dari desain praproduksi.\n\n## Kenapa biaya baterai penting\n\nBaterai adalah komponen termahal mobil listrik. Jika klaim penurunan biaya 60 persen benar, itu bisa mengubah struktur harga seluruh mobil. Tetapi ada beberapa catatan.\n\n**Pertama, biaya sel tetap ditentukan pasar global.** Lucid bisa mengurangi biaya paket, kabel, dan perakitan, tetapi harga lithium, nikel, dan katoda tetap mengikuti pasar. Penurunan biaya paket tidak otomatis menurunkan harga sel.\n\n**Kedua, volume menentukan.** Pabrik baru mencapai biaya rendah setelah produksi stabil dan volume tinggi. Pada tahun pertama, biaya per unit biasanya masih tinggi.\n\n**Ketiga, klaim efisiensi harus dibuktikan di jalan.** Angka 300 mil dari 69 kWh akan menjadi salah satu yang paling ditunggu, karena itu menentukan apakah Cosmos benar-benar bersaing dengan Tesla Model Y dan Rivian R2.\n\n## Pesaing sudah punya angka nyata\n\nRivian R2 sudah punya rating EPA 335 mil dan dijual mulai US$57.990. Tesla Model Y sudah lama menjadi acuan di segmen ini. Lucid Cosmos harus menawarkan sesuatu yang lebih dari sekadar harga di bawah US$50.000.\n\nYang bisa menjadi keunggulan Lucid adalah efisiensi, kecepatan pengisian, dan ruang kabin. Yang menjadi tantangan adalah jaringan servis, reputasi keandalan, dan waktu pengiriman.\n\n## Tekanan keuangan\n\nPada 4 Desember 2026, Lucid menarik US$750 juta dari pinjaman dengan Ayar Third Investment Company, afiliasi Public Investment Fund (PIF) Arab Saudi. Pokok pinjaman itu kini sekitar US$2,88 miliar, dengan sisa kapasitas sekitar US$1,4 miliar.\n\nPada hasil kuartal ketiga, Lucid melaporkan likuiditas US$2,0 miliar, atau US$3,75 miliar termasuk penambahan pinjaman. Perusahaan menyebut dana itu cukup sampai kuartal keempat 2027, melintasi masa awal produksi Midsize.\n\nAngka itu memberi ruang, tetapi juga menunjukkan betapa besar ketergantungan Lucid pada PIF. Jika produksi Cosmos mundur lagi, kebutuhan dana bisa bertambah. Cosmos sendiri sudah pernah bergeser jadwal setahun.\n\n## Apa yang perlu ditunggu pembeli\n\nSebelum memutuskan, tunggu lima hal:\n\n1. **Harga akhir.** \"Di bawah US$50.000\" bisa berarti US$49.999 atau US$39.999. Selisihnya besar.\n2. **Rating EPA.** Ini angka independen yang bisa dibandingkan dengan R2 dan Model Y.\n3. **Kurva pengisian.** Tambahan 200 mil dalam 14 menit hanya berarti jika kurvanya lebar, bukan hanya puncak sesaat.\n4. **Ketersediaan dan pajak.** Produksi di Arab Saudi bisa memengaruhi harga akhir di Amerika karena tarif impor. Periksa juga insentif yang berlaku saat itu.\n5. **Jaringan servis.** Mobil listrik jarang butuh servis, tetapi ketika butuh, jarak ke pusat layanan tetap penting.\n\n## Kesimpulan\n\nPlatform Midsize dan Atlas adalah bukti teknis bahwa Lucid serius masuk segmen harga menengah. Angka-atomnya masuk akal: unit penggerak lebih ringan, paket baterai lebih sederhana, dan dua model berbagi hampir semua komponen.\n\nTetapi sejarah Lucid mengajarkan satu hal: teknologi yang mengesankan tidak selalu datang tepat waktu. Pembeli sebaiknya menunggu harga final, rating EPA, dan bukti produksi sebelum memesan. Jika Cosmos benar-benar hadir di bawah US$50.000 dengan jarak tempuh dan pengisian sebaik klaimnya, ia bisa menjadi pesaing serius. Sebelum itu, ia masih janji yang perlu dibuktikan.",
+      "author": "Redaksi EVKita",
+      "category": "Industri",
+      "tags": [
+        "Lucid",
+        "Cosmos",
+        "Earth",
+        "platform",
+        "EV murah"
+      ],
+      "sources": [
+        {
+          "label": "EVXL — Lucid Shows Cheaper Cosmos Pack as It Draws Another $750M From PIF",
+          "url": "https://evxl.co/2026/12/09/lucid-midsize-cosmos-earth-atlas-battery-pif-750-million"
+        },
+        {
+          "label": "Lucid Group — Pengumuman platform Midsize dan Atlas",
+          "url": "https://www.prnewswire.com/news-releases/lucid-reveals-next-generation-midsize-vehicle-architecture-and-atlas-drive-unit-the-basis-for-lucids-next-generation-family-of-affordable-evs-302960100.html"
+        },
+        {
+          "label": "Car and Driver — 2028 Lucid Cosmos and Earth Confirmed",
+          "url": "https://www.caranddriver.com/news/a74632781/2028-lucid-cosmos-and-earth-confirmed/"
+        },
+        {
+          "label": "SEC — Form 8-K Lucid Group, 4 Desember 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/1811210/000162828026077925/lcid-20261204.htm"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/us-lucid-atlas.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-10",
+      "status": "published",
+      "publishAt": "2026-12-10T21:36:00+07:00",
+      "updatedAt": "2026-12-10T14:36:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-cn-2026-12-10-nio-huandian-chaochong",
+      "title": "蔚来第10000座站之后：换电和超充，长途出行到底怎么选",
+      "slug": "nio-10000-zhan-huandian-chaochong",
+      "excerpt": "蔚来第10000座充换电站落地武汉，换电站已达4346座。数字背后，换电与超充并不是互相替代的关系；对普通车主来说，选择取决于路线、车型和是否愿意为时间付费。",
+      "body": "## 摘要\n\n2026年12月10日，蔚来在武汉启用第10000座充换电站。截至当天，蔚来在中国拥有4346座换电站和5654座充电站，充电桩总数达到33053根，并接入了超过180万根第三方充电桩。\n\n这个数字容易被读成“蔚来赢了补能战”。但对普通车主来说，真正有用的问题不是谁的网络更大，而是：长途出行时，换电和超充到底该怎么选。\n\n## 10000座意味着什么\n\n先看几个关键数据：\n\n- 换电站4346座，充电站5654座，充电桩33053根。\n- 累计提供超过2.38亿次充换电服务，其中换电超过1.33亿次，充电超过1.05亿次。\n- 蔚来称，相比同级燃油车，其补能体系累计为用户节省345.8亿元，平均每位用户约3.5万元。\n- 蔚来充电网络向所有品牌开放，86.9%的电量服务于非蔚来品牌用户。\n- 覆盖超过1600个县级行政区，江苏、浙江、广东、海南、安徽等10个省级行政区实现县级换电全覆盖。\n- 高速换电网络覆盖9条南北向和11条东西向高速，连接550多座城市，高速换电站超过1090座。\n\n这些数字说明，换电已经不是“尝鲜”，而是一张真实存在的网络。但它仍然有边界：网络越密，体验越好；离开网络，优势就会迅速消失。\n\n## 换电的真正优势\n\n换电最直接的价值是时间。一次换电通常只要几分钟，和加油接近。对于经常跑高速、没有家充桩、或者不愿意在服务区等半小时的人来说，这个优势很难被超充完全替代。\n\n第二个优势是电池健康。换电模式下，电池由运营商统一管理，用户不需要长期承担电池衰减的焦虑。对于打算开五六年以上的车主，这一点比“每次省十分钟”更重要。\n\n第三个优势是灵活升级。需要长途时临时租用大电池，平时用标准电池，这种模式在换电体系里更自然。超充做不到这一点。\n\n但换电也有代价：站点覆盖不均、高峰期排队、部分老站兼容性有限，以及换电费用并不总是比充电便宜。\n\n## 超充的真正优势\n\n超充的优势是普适。只要接口和协议匹配，任何品牌的车都能用。对于非蔚来车主，超充几乎是唯一选择；对于蔚来车主，超充也是离开换电网络后的兜底。\n\n第二个优势是成本。随着800V平台和5C电池普及，超充速度越来越快，单位电量的服务费也往往低于换电。对于时间不那么敏感、又能在低谷时段充电的用户，超充更划算。\n\n第三个优势是布点灵活。超充站可以建在商场、写字楼、酒店，不需要像换电站那样占用较大面积和电力容量。未来几年，超充的数量很可能继续快于换电站增长。\n\n## 长途出行怎么选\n\n一个简单的判断顺序：\n\n1. **先看路线。** 打开蔚来 App 或地图，确认沿途换电站是否在计划停靠点附近。如果换电站离高速出口很远，专门绕路并不划算。\n2. **再看时间。** 如果换电站排队少于10分钟，换电通常比超充快。如果排队超过20分钟，超充可能更省时间。\n3. **看电池状态。** 电量低于20%时，换电和超充都处于较快的区间；电量高于70%时，超充速度会明显下降，换电反而更合适。\n4. **看费用。** 换电按次数或电量计费，超充按电量加服务费。跑长途前比较一下两者在当天的价格，差距可能比想象中大。\n5. **看目的地。** 如果目的地有目的地充电或酒店慢充，长途途中只需要补一次电，选择就更灵活。\n\n## 非蔚来车主也能用\n\n蔚来充电网络向所有品牌开放，86.9%的电量服务于非蔚来品牌用户。这一点值得肯定：它让高速服务区的补能选择更多，也减少了“品牌专属桩闲置、其他车主排长队”的浪费。\n\n不过，非蔚来车主使用换电站仍然受限。换电只适用于支持换电的车型，其他品牌只能使用蔚来的充电桩。因此，“蔚来网络大”对非蔚来车主的实际意义，主要是充电桩更多，而不是换电更方便。\n\n## 换电和超充不是二选一\n\n更准确的理解是：换电适合“时间敏感、路线固定、没有家充”的场景；超充适合“目的地分散、品牌多样、成本敏感”的场景。\n\n对蔚来车主来说，最合理的策略是两者都用：日常在家或公司慢充，长途优先换电，离开网络时用超充兜底。对非蔚来车主来说，超充是主线，换电网络的存在主要提升了高速沿线的充电供给。\n\n## 结论\n\n第10000座站是蔚来补能体系的里程碑，但它不是终点。换电的优势在时间和电池管理，超充的优势在普适和成本。长途出行时，先看路线和排队，再算时间和费用，比单纯比较“换电快还是超充快”更有意义。\n\n对准备买车的人来说，补能网络应该成为选车的一部分，但不是唯一部分。先确认自己的用车场景，再判断哪种补能方式真正适合自己。",
+      "author": "Redaksi EVKita",
+      "category": "用车指南",
+      "tags": [
+        "蔚来",
+        "换电",
+        "超充",
+        "长途出行",
+        "补能"
+      ],
+      "sources": [
+        {
+          "label": "CnEVPost — Nio reaches 10,000 power stations in China, including 4,346 swap sites",
+          "url": "https://cnevpost.com/2026/12/10/nio-reaches-10000-power-stations-china-4346-swap-sites"
+        },
+        {
+          "label": "CnEVPost — Nio launches first batch of fifth-generation battery swap stations",
+          "url": "https://cnevpost.com/2026/08/07/nio-launches-1st-5th-gen-swap-stations-opening-to-firefly/"
+        },
+        {
+          "label": "蔚来 — 充换电网络",
+          "url": "https://www.nio.cn/"
+        },
+        {
+          "label": "新华社 — 中国新能源汽车销量占比继续提升",
+          "url": "https://english.news.cn/20261210/90848dcc4ca84a6cb5422bc27f9fc14d/c.html"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/cn-nio-swap-5th.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-10",
+      "status": "published",
+      "publishAt": "2026-12-10T21:38:00+07:00",
+      "updatedAt": "2026-12-10T14:38:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-cn-2026-12-10-baterai-60-menit",
+      "title": "碰撞后60分钟不起火：中国电动车新国标草案，对买车人意味着什么",
+      "slug": "pengzhuang-60-fenzhong-qihuo-xinguobiao",
+      "excerpt": "工信部拟把碰撞后电池安全从推荐标准升级为强制国标，观察期从30分钟延长到60分钟，并新增高压电弧与电解液泄漏要求。它不会让旧车立刻变安全，但会改变2028年之后新车的设计重点。",
+      "body": "## 摘要\n\n2026年12月8日，工业和信息化部（MIIT）发布草案，拟将《电动汽车碰撞后安全要求》从推荐性标准 GB/T 31498-2021 升级为强制性国家标准。最受关注的变化是：碰撞后电池不起火、不爆炸的观察期，从30分钟延长到60分钟。\n\n草案公开征求意见截至2027年1月7日，拟于2028年1月1日实施。对准备买车的人来说，这不是一个“明天就生效”的规定，但它会直接影响2028年之后新车的安全设计。\n\n## 草案改了什么\n\n核心变化可以概括为五项：\n\n1. **法律地位。** 从推荐性 GB/T 升级为强制性 GB。车企不能再把它当作“建议”。\n2. **观察期翻倍。** 碰撞后60分钟内，动力电池系统不得起火或爆炸，原来是30分钟。\n3. **电解液泄漏。** 水溶性电解液允许泄漏最多为总液量的7%或5升，取较低者，且不得进入乘员舱；非水溶性电解液在车内外都不得泄漏。\n4. **高压电弧。** 新增电弧故障测试。碰撞中发生电弧，并留下可见烧灼或熔融痕迹，即判定失败。\n5. **电压下降与监测。** 高压电路需在10秒内降到30伏交流或60伏直流以下；如果有物理防护防止直接接触，可放宽到60秒。电压需连续监测至少120秒。\n\n测试覆盖正面、侧面和后面碰撞，碰撞速度为50公里/小时。适用范围包括 M1 类乘用车、N1 类轻型商用车和多用途货车，涵盖纯电、插混和增程车型，氢燃料电池车不在范围内。\n\n## 60分钟不是“绝对安全”\n\n60分钟很容易被理解成“碰撞后一小时内绝对安全”。这个理解不准确。\n\n标准规定的是“不起火、不爆炸”的观察期，不等于车辆在60分钟后一定安全，也不等于车内人员有60分钟逃生时间。现实中，碰撞后的风险还包括高压电、结构变形、燃油系统（插混车型）和二次事故。\n\n更重要的是，标准测试是标准化碰撞，速度、角度和障碍物都有规定。真实事故的速度、角度和撞击位置千差万别。通过标准说明车辆在受控条件下表现合格，不说明它在所有事故中都安全。\n\n## 为什么新增高压电弧测试\n\n电动车碰撞后最危险的不是“电池马上爆炸”，而是高压系统受损后的电弧、短路和残余能量。800伏平台普及后，这个问题更突出。\n\n此前的标准对电弧没有专门测试。新草案要求：碰撞中如果发生电弧，并且事后能看到烧灼或熔融痕迹，就判定失败。高速摄像机会记录碰撞过程，随后再检查物理证据。两个条件同时满足才算失败，这也给测试留下了一定的判定空间。\n\n对车企来说，这意味着高压线束的布置、绝缘、熔断和断电策略需要重新审视。对消费者来说，这是一个比“电池包IP67”更值得关注的指标。\n\n## 和现有标准是什么关系\n\n中国在2026年7月1日已经实施了强制性电池安全标准 GB 38031-2025，重点是把“电池起火爆炸”纳入强制要求。2026年7月还更新了整车电气安全标准 GB 18384-2025。\n\n新草案针对的是“碰撞后”的场景，和上述标准互补。它参考了联合国全球技术法规 GTR 20 的部分要求，也接近美国 FMVSS 305a 的思路：美国要求碰撞后一小时内不起火、不爆炸，电解液泄漏限值为30分钟内5升。\n\n中国草案的不同点在于增加了电弧测试和120秒连续电压监测。这些要求更细，也更贴近800伏高压平台的实际风险。\n\n## 对买车人的实际影响\n\n**第一，2028年后的新车会更重视碰撞后断电和高压防护。** 消费者可能看不到明显变化，但线束布置、熔断器、电池包结构都会调整。\n\n**第二，已获批车型有过渡期。** 新申请型式批准的车型从2028年1月1日起执行；已获批车型从实施之日起第13个月开始执行。也就是说，2029年初之前，路上仍会有按旧标准设计的车。\n\n**第三，可能加速固态电池。** 分析师认为，更严格的碰撞后安全要求会推动车企加快固态电池和更安全电解液的研发。但固态电池大规模量产仍需时间，短期内主流仍是改进后的液态锂电池。\n\n**第四，二手车不会因此立刻降价。** 旧车仍符合其上市时的标准。新规影响的是新车设计和未来的产品竞争，不会让现有车辆突然不合格。\n\n## 现在买车要不要等\n\n如果你现在需要车，不必为了这个草案等待两年。现售车型都符合现行强制标准，日常使用的安全水平并没有因为草案发布而下降。\n\n但如果你计划在2028年之后换车，可以关注以下几点：\n\n1. **看电池包结构。** 是否有横梁、护板和多层防护，电池包是否位于乘员舱下方并受到车身结构保护。\n2. **看高压断电策略。** 碰撞后高压是否自动切断，是否有手动维修开关。\n3. **看车企的测试公开度。** 愿意公布碰撞后电压、温度和电解液数据的车企，通常更值得信任。\n4. **不要只看IP等级。** IP67或IP68是防尘防水等级，不是碰撞安全等级。\n5. **关注召回和事故记录。** 一款车的真实安全表现，不只来自实验室。\n\n## 结论\n\n把碰撞后观察期从30分钟延长到60分钟，是进步，但不是万能药。真正有价值的变化，是草案把高压电弧、电压下降和电解液泄漏纳入了强制测试。这些细节决定了碰撞后车辆会不会二次起火，也决定了救援人员和乘员是否有足够的时间撤离。\n\n对买车人来说，最理性的态度是：不必恐慌，也不必等待。了解标准，关注车企的测试透明度，选择结构设计和断电策略可靠的产品，比追逐一个“60分钟”的数字更有意义。",
+      "author": "Redaksi EVKita",
+      "category": "Kebijakan",
+      "tags": [
+        "电池安全",
+        "国标",
+        "碰撞安全",
+        "工信部",
+        "电动车"
+      ],
+      "sources": [
+        {
+          "label": "CarNewsChina — China's 2028 EV crash rules require 60-minute fire-free batteries and target high-voltage arcs",
+          "url": "https://carnewschina.com/2026/12/09/chinas-2028-ev-crash-rules-require-60-minute-fire-free-batteries-and-target-high-voltage-arcs"
+        },
+        {
+          "label": "Yicai Global — China Proposes Mandatory EV Crash Safety Standard to Mitigate Fire, Explosion Hazards",
+          "url": "https://yicaiglobal.com/news/china-proposes-mandatory-ev-crash-safety-standard-to-mitigate-fire-explosion-hazards"
+        },
+        {
+          "label": "工业和信息化部（MIIT）",
+          "url": "https://www.miit.gov.cn/"
+        },
+        {
+          "label": "South China Morning Post — China's new EV battery safety rules could accelerate shift to solid-state tech",
+          "url": "https://www.scmp.com/business/china-evs/article/3377436/chinas-new-ev-battery-safety-rules-could-accelerate-shift-solid-state-tech-analysts"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/cn-baterai-60-menit.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-10",
+      "status": "published",
+      "publishAt": "2026-12-10T21:40:00+07:00",
+      "updatedAt": "2026-12-10T14:40:00.000Z",
       "updatedBy": "Redaksi EVKita"
     }
   ],
