@@ -4473,6 +4473,99 @@
       "sumberUrl": "https://data.carnewschina.com/database/xiaomi-auto/xiaomi-yu7",
       "updatedAt": "2026-12-08T22:52:00.000Z",
       "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "cn-lynk-co-900l",
+      "kind": "mobil",
+      "brand": "Lynk & Co",
+      "name": "900L",
+      "bodyType": "SUV",
+      "tagline": "领克旗舰大七座插混SUV，2+2+3布局，纯电续航最高430公里。",
+      "description": "领克900L是领克900系列新增的七座插电混动旗舰SUV，2026年12月12日正式上市。车身尺寸5,280×1,999×1,810毫米，轴距3,170毫米，采用2+2+3座椅布局。基于900V高压架构，搭载2.0T发动机与双电机四驱系统，发动机最大功率160千瓦，最高时速225公里/小时。提供55千瓦时与70千瓦时三元锂电池，CLTC纯电续航分别为320公里与430公里。",
+      "highlights": [
+        "2+2+3 大七座布局，轴距 3,170 mm",
+        "900V 高压架构，2.0T 插混四驱",
+        "CLTC 纯电续航最高 430 km"
+      ],
+      "rangeKm": 430,
+      "rangeStandard": "CLTC",
+      "batteryKwh": 70,
+      "powerHp": null,
+      "torqueNm": null,
+      "topSpeedKph": 225,
+      "accelSec": null,
+      "seats": 7,
+      "year": 2026,
+      "driveType": "AWD",
+      "chargeDcKw": null,
+      "chargeAcKw": null,
+      "chargeTime": "",
+      "warranty": "",
+      "variants": 4,
+      "variantNames": [],
+      "price": null,
+      "priceText": "¥309,800–369,800（抢先价）",
+      "penjualan2026": null,
+      "penjualanBulan": "",
+      "stale": false,
+      "perluCek": true,
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-12T08:55:00+07:00",
+      "tags": [
+        "领克",
+        "900L",
+        "七座SUV",
+        "插电混动",
+        "900V"
+      ],
+      "specs": [
+        {
+          "label": "车身尺寸",
+          "value": "5,280 × 1,999 × 1,810 mm"
+        },
+        {
+          "label": "轴距",
+          "value": "3,170 mm"
+        },
+        {
+          "label": "座椅布局",
+          "value": "2+2+3（七座）"
+        },
+        {
+          "label": "电池容量",
+          "value": "55 kWh / 70 kWh（三元锂）"
+        },
+        {
+          "label": "CLTC 纯电续航",
+          "value": "320 km / 430 km"
+        },
+        {
+          "label": "动力系统",
+          "value": "2.0T 发动机 160 kW + 双电机四驱"
+        },
+        {
+          "label": "最高时速",
+          "value": "225 km/h"
+        },
+        {
+          "label": "预售价格",
+          "value": "¥329,800–389,800（抢先价 ¥309,800–369,800）"
+        }
+      ],
+      "colors": [
+        "曜石黑",
+        "极光银",
+        "暮云金"
+      ],
+      "image": "/gambar/mobil/cn-lynk-co-900l.webp",
+      "gallery": [],
+      "video": "",
+      "sumberUrl": "https://cnevpost.com/2026/12/04/lynk-co-launch-900l-dec-12/",
+      "updatedAt": "2026-12-12T01:55:00.000Z",
+      "updatedBy": "Redaksi EVKita"
     }
   ],
   "motors": [
@@ -7275,6 +7368,31 @@
       "publishAt": "2026-12-12T08:48:00+07:00",
       "updatedAt": "2026-12-12T01:48:00.000Z",
       "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "spklu-ionna-westminster-rechargery",
+      "name": "IONNA Rechargery Westminster — Flagship 22-Bay Hub",
+      "operator": "IONNA",
+      "jenis": "Mobil",
+      "area": "Westminster, California",
+      "address": "6260 Westminster Blvd, Westminster, CA 92683, United States",
+      "power": "22 × 400 kW (11 Alpitronic HYC400, ~4.4 MW)",
+      "connector": "12 × CCS1 + 10 × NACS",
+      "arus": "DC",
+      "baruSampai": "2027-01-11",
+      "count": 22,
+      "hours": "24/7",
+      "price": "$0.39/kWh + tax, card at dispenser (no app or membership)",
+      "website": "https://www.ionna.com/rechargeries/",
+      "mapUrl": "https://maps.google.com/?q=6260+Westminster+Blvd+Westminster+CA+92683",
+      "note": "IONNA's 230th Rechargery, opened Nov. 18, 2026. Eleven Alpitronic HYC400 cabinets feed 22 stalls at up to 400 kW, with 12 CCS1 and 10 NACS connectors and about 4.4 MW of connected load. Lounge and restrooms on site.",
+      "image": "/gambar/spklu/us-ionna-westminster-rechargery.webp",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-12T08:35:00+07:00",
+      "updatedAt": "2026-12-12T01:35:00.000Z",
+      "updatedBy": "Redaksi EVKita"
     }
   ],
   "bengkel": [
@@ -8112,6 +8230,72 @@
       "wilayah": "cn",
       "publishAt": "2026-12-09T05:46:00+07:00",
       "updatedAt": "2026-12-08T22:46:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "bengkel-id-omoda-jaecoo-asco-mastrip",
+      "name": "ASCO Mastrip — Dealer 3S Omoda & Jaecoo Surabaya",
+      "type": "Mobil",
+      "brand": "Omoda & Jaecoo",
+      "area": "Surabaya, Jawa Timur",
+      "address": "Jl. Raya Mastrip No. 180, Surabaya, Jawa Timur",
+      "phone": "",
+      "hours": "Jam operasional mengikuti dealer",
+      "services": "Penjualan, servis, dan suku cadang (3S); 8 bay servis dengan kapasitas sekitar 16 mobil per hari, termasuk servis kendaraan listrik Jaecoo",
+      "website": "https://omoda-jaecoo.co.id/",
+      "mapUrl": "https://maps.google.com/?q=ASCO+Mastrip+Omoda+Jaecoo+Surabaya",
+      "note": "Diresmikan 2 Desember 2026 bersama SUN Gubeng (6 bay) dan ASCO Jember (6 bay). Ketiganya menambah jaringan 3S Omoda & Jaecoo di Jawa Timur; Jaecoo J5 EV telah melampaui 30.000 unit.",
+      "image": "/gambar/bengkel/id-omoda-jaecoo-asco-mastrip.webp",
+      "video": "",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-12T08:40:00+07:00",
+      "updatedAt": "2026-12-12T01:40:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "bengkel-us-alset-services-venice",
+      "name": "Alset Services — Independent EV Service, Venice FL",
+      "type": "Mobil",
+      "brand": "Multi-merek",
+      "area": "Venice, Florida",
+      "address": "335 Commercial Court, Venice, FL 34292, United States",
+      "phone": "(941) 374-3704",
+      "hours": "Monday–Friday 7:30 AM – 6:00 PM, Saturday 8:00 AM – 1:00 PM",
+      "services": "Battery and BMS repair, diagnostics and 12V service, A/C and heat pump, camera calibration and glass, pre-purchase inspection, tires, suspension, alignments, PPF and tint, plus Rivian EDV collision repair",
+      "website": "https://alsetservices.com",
+      "mapUrl": "https://maps.google.com/?q=335+Commercial+Court+Venice+FL+34292",
+      "note": "Opens for service Dec. 14, 2026, with a grand opening on Jan. 4, 2027. Alignment service is listed at $249. The shop handles Tesla, Rivian, Lucid, Chevrolet, Ford, Hyundai, Kia and other EV brands.",
+      "image": "/gambar/bengkel/us-alset-services-venice.webp",
+      "video": "",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-12T08:45:00+07:00",
+      "updatedAt": "2026-12-12T01:45:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "bengkel-cn-ning-service",
+      "name": "宁家服务直营体验中心（宁德时代后市场）",
+      "type": "Mobil",
+      "brand": "宁德时代（CATL）",
+      "area": "全国 12 城 / 宁德直营旗舰",
+      "address": "福建省宁德市蕉城区（宁家服务首家五星直营体验中心）",
+      "phone": "",
+      "hours": "各门店营业时间不同，建议提前预约",
+      "services": "动力电池检测与深度维修（以修代换）、电池保养、原厂备件与延保、退役电池回收与梯次利用、商用车/工程机械/储能电池运维、技术培训、移动应急救援",
+      "website": "https://www.ningservice.com/",
+      "mapUrl": "https://maps.google.com/?q=%E5%AE%81%E5%AE%B6%E6%9C%8D%E5%8A%A1+%E5%AE%81%E5%BE%B7",
+      "note": "2026年11月25日在保定、无锡、西安、淄博、郑州等12座城市同步开出直营体验中心，直营店总数达39家，全球服务网点1,441个，覆盖84个国家和地区。门店主打电芯级维修，目标72小时内完成电池维修。",
+      "image": "/gambar/bengkel/cn-catl-ning-service.webp",
+      "video": "",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-12T08:50:00+07:00",
+      "updatedAt": "2026-12-12T01:50:00.000Z",
       "updatedBy": "Redaksi EVKita"
     }
   ],
@@ -10308,6 +10492,57 @@
       "publishAt": "2026-11-27T00:00:00+07:00",
       "updatedAt": "2026-11-27T21:30:00+07:00",
       "updatedBy": "Redaksi"
+    },
+    {
+      "id": "omoda-jaecoo-jatim-tiga-dealer",
+      "title": "Omoda & Jaecoo Resmikan Tiga Dealer 3S di Jawa Timur dalam Tiga Hari",
+      "source": "OtoHub.co",
+      "url": "https://www.otohub.co/read/omoda-jaecoo-perluas-jaringan-di-jawa-timur-3-hari-resmikan-tiga-dealer-3s-",
+      "date": "2026-12-12",
+      "image": "/gambar/berita/berita-id-2026-12-12-omoda-jaecoo-jatim.webp",
+      "video": "",
+      "excerpt": "Omoda & Jaecoo meresmikan tiga dealer 3S di Jawa Timur pada 2 Desember 2026: ASCO Mastrip Surabaya, SUN Gubeng, dan ASCO Jember. Ketiganya melayani penjualan, servis, dan suku cadang.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-12T08:05:00+07:00",
+      "updatedAt": "2026-12-12T01:05:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "ionna-belvedere-square",
+      "title": "BGE and IONNA Open Fast-Charging Hub at Belvedere Square, Baltimore",
+      "source": "WBAL-TV 11",
+      "url": "https://www.wbaltv.com/article/belvedere-square-baltimore-ev-charging-station/74657631",
+      "date": "2026-12-12",
+      "image": "/gambar/berita/berita-us-2026-12-12-ionna-belvedere.webp",
+      "video": "",
+      "excerpt": "BGE and IONNA opened a public fast-charging hub at 550 E. Belvedere Ave. in Baltimore on Dec. 9, bringing Maryland's IONNA network to 18 sites and 150 bays, 22 of them in BGE territory.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-12T08:10:00+07:00",
+      "updatedAt": "2026-12-12T01:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "caam-november-205-juta",
+      "title": "中国11月新能源汽车销量首破205万辆 纯电增长27.6%",
+      "source": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/10/china-nov-2026-nev-sales-caam/",
+      "date": "2026-12-12",
+      "image": "/gambar/berita/berita-cn-2026-12-12-caam-november.webp",
+      "video": "",
+      "excerpt": "中汽协数据显示，11月新能源汽车销量205万辆，同比增长12.5%，首次突破200万辆；纯电149.3万辆增长27.6%，插混55.7万辆下降14.5%，新能源渗透率66.4%。",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-12T08:15:00+07:00",
+      "updatedAt": "2026-12-12T01:15:00.000Z",
+      "updatedBy": "Redaksi EVKita"
     }
   ],
   "komunitas": [
@@ -22242,6 +22477,127 @@
       "status": "published",
       "publishAt": "2026-12-12T08:44:00+07:00",
       "updatedAt": "2026-12-12T01:44:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-id-2026-12-12-bengkel-ev-standar",
+      "title": "Bengkel Umum Mulai Servis Mobil Listrik: Sudah Sesuai Standar Keselamatan?",
+      "slug": "bengkel-ev-standar-keselamatan",
+      "excerpt": "Makin banyak bengkel umum menerima servis mobil listrik. Namun pekerjaan pada sistem tegangan tinggi menuntut pelatihan, alat ukur, dan prosedur yang berbeda dari mobil bensin.",
+      "body": "## Ringkasan\n\nBengkel umum yang menerima mobil listrik kini bermunculan di Indonesia. Itu kabar baik: selama ini servis EV terkonsentrasi di dealer resmi, dan pemilik mobil di luar kota sering harus menempuh perjalanan jauh. Tetapi servis kendaraan listrik bukan versi lain dari servis mobil bensin.\n\nSistem tegangan tinggi pada mobil listrik bekerja di 400 volt sampai 800 volt. Arusnya searah, kapasitornya menyimpan muatan setelah kontak dimatikan, dan suaranya nyaris tidak ada. Tiga hal itu mengubah cara bengkel harus bekerja — bukan sekadar menambah satu bay dan satu teknisi.\n\n## Kenapa mobil listrik tidak bisa diperlakukan seperti mobil bensin\n\nPada mobil bensin, risiko utama datang dari bahan bakar, panas, dan bagian yang bergerak. Pada mobil listrik, risiko utama datang dari listrik itu sendiri.\n\n- **Tegangan tinggi.** Paket baterai 400 V atau 800 V dapat mengalirkan arus yang cukup untuk melukai serius dalam hitungan detik.\n- **Energi yang tersisa.** Kapasitor dan kontaktor tidak selalu langsung kosong ketika kunci kontak dilepas. Prosedur pelepasan muatan harus diikuti, bukan ditebak.\n- **Tanpa suara.** Motor listrik tidak berisik. Teknisi harus memastikan kendaraan benar-benar mati dan tidak akan bergerak sebelum bekerja.\n- **Baterai sebagai beban berat.** Paket baterai bisa berbobot ratusan kilogram. Melepasnya membutuhkan dongkrak, meja angkat, dan pengikat yang sesuai.\n\n## Tiga hal yang paling sering diremehkan\n\n**Pertama, alat ukur.** Multimeter biasa tidak cukup untuk sistem tegangan tinggi. Bengkel perlu alat ukur dengan kategori pengukuran yang sesuai, tester isolasi, dan probe yang dirancang untuk tegangan tersebut.\n\n**Kedua, alat pelindung diri.** Sarung tangan isolasi bukan sarung tangan karet biasa. Ia punya kelas tegangan, masa pakai, dan cara uji sendiri. Helm, kacamata, dan sepatu isolasi melengkapi perlindungan dasar.\n\n**Ketiga, prosedur kerja.** Kendaraan harus diisolasi, diberi penanda, dan dikunci dari kemungkinan dinyalakan. Satu teknisi bekerja, satu teknisi lain mengawasi. Prosedur ini harus tertulis dan dilatih, bukan dihafal dari video.\n\n## Pelatihan dan sertifikasi\n\nDi Indonesia, pelatihan teknisi EV masih berjalan di beberapa jalur: program pabrikan, lembaga pelatihan, dan sertifikasi internasional. Trainer dan praktisi seperti Ghany Heryana dari TÜV Rheinland menekankan bahwa kompetensi tegangan tinggi harus dibuktikan lewat ujian, bukan hanya pengalaman.\n\nPelatihan semacam itu biasanya mencakup:\n\n- dasar kelistrikan dan keselamatan tegangan tinggi;\n- identifikasi arsitektur baterai dan komponen bertegangan;\n- prosedur isolasi dan pelepasan muatan;\n- penanganan baterai yang rusak, terbakar, atau terendam;\n- dokumentasi pekerjaan dan serah terima kendaraan.\n\nSertifikat tidak membuat bengkel otomatis aman. Yang membuatnya aman adalah alat yang sesuai, prosedur yang dijalankan, dan budaya berhenti ketika ada keraguan.\n\n## Apa yang harus ada di bengkel\n\nSebelum menerima mobil listrik, sebuah bengkel setidaknya perlu:\n\n1. **Area kerja terpisah** dengan akses terbatas dan tanda peringatan.\n2. **Alat ukur dan tester isolasi** yang sesuai kategori.\n3. **APD tegangan tinggi** yang diperiksa berkala.\n4. **Meja angkat dan penopang** yang sanggup menahan bobot baterai.\n5. **Tempat penyimpanan baterai** yang berventilasi dan jauh dari bahan mudah terbakar.\n6. **Rencana tanggap darurat** untuk kebakaran baterai, termasuk alat pemadam yang tepat.\n7. **Asuransi** yang mencakup pekerjaan tegangan tinggi.\n8. **SOP tertulis** untuk penerimaan, pengerjaan, dan serah terima.\n\nPoin terakhir sering terlewat. Tanpa SOP, kualitas pekerjaan bergantung pada siapa yang kebetulan bertugas hari itu.\n\n## Untuk pemilik mobil\n\nTidak semua pekerjaan membutuhkan bengkel spesialis. Ganti ban, kampas rem, atau wiper bisa dilakukan di bengkel umum. Namun untuk pekerjaan yang menyentuh baterai, motor listrik, inverter, atau sistem pengisian, ajukan beberapa pertanyaan sederhana:\n\n- Apakah teknisi yang menangani punya pelatihan tegangan tinggi?\n- Alat ukur apa yang dipakai untuk memeriksa isolasi?\n- Bagaimana prosedur mematikan sistem tegangan tinggi?\n- Apakah bengkel punya asuransi untuk pekerjaan ini?\n\nJawaban yang ragu-ragu adalah jawaban yang jujur. Yang berbahaya justru bengkel yang mengaku bisa mengerjakan semuanya tanpa bisa menjelaskan caranya.\n\n## Kesimpulan\n\nMunculnya bengkel umum EV adalah tanda pasar bergerak ke arah yang benar. Namun keselamatan tidak ikut tumbuh hanya karena jumlah bengkel bertambah. Pelatihan, alat, prosedur, dan asuransi harus tumbuh bersamanya.\n\nBagi pemilik mobil, servis EV di bengkel umum masuk akal untuk pekerjaan di luar sistem tegangan tinggi. Untuk pekerjaan yang menyentuh baterai dan motor listrik, pilih bengkel yang bisa menjelaskan prosedurnya — bukan hanya yang berani menerimanya.",
+      "author": "Redaksi EVKita",
+      "category": "Keselamatan",
+      "tags": [
+        "bengkel EV",
+        "keselamatan",
+        "tegangan tinggi",
+        "TÜV Rheinland",
+        "purna jual"
+      ],
+      "sources": [
+        {
+          "label": "OtoHub.co — Mulai Bermunculan Bengkel Umum EV, Tapi Sudahkah Sesuai Standar Keamanannya?",
+          "url": "https://www.otohub.co/read/mulai-bermunculan-bengkel-umum-ev-tapi-sudahkah-sesuai-standar-keamanannya"
+        },
+        {
+          "label": "TÜV Rheinland Indonesia",
+          "url": "https://www.tuv.com/indonesia/id/"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/id-bengkel-ev-standar-keselamatan.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-12",
+      "status": "published",
+      "publishAt": "2026-12-12T08:20:00+07:00",
+      "updatedAt": "2026-12-12T01:20:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-us-2026-12-12-ionna-westminster",
+      "title": "IONNA's Westminster Rechargery: What a 22-Bay Flagship Says About US Fast Charging",
+      "slug": "ionna-westminster-rechargery",
+      "excerpt": "IONNA's 230th Rechargery opened in Westminster, California, with 22 stalls, 400 kW dispensers and both CCS1 and NACS plugs. The details show where US fast charging is heading.",
+      "body": "## The short version\n\nIONNA opened its 230th Rechargery in Westminster, California, on November 18, 2026. The site has 22 stalls, eleven Alpitronic HYC400 dispensers rated at up to 400 kW, and both CCS1 and NACS connectors. Pricing is $0.39 per kWh plus tax, with no app or membership required.\n\nThose numbers matter less as a record and more as a signal. A 22-stall site with mixed connectors and roughly 4.4 MW of connected load is what a mature fast-charging network looks like. It is also a reminder of how much of the United States still does not have anything close to it.\n\n## What is actually on the site\n\nThe Westminster Rechargery sits at 6260 Westminster Blvd. The layout is a canopy over 22 stalls, with a lounge and restrooms nearby.\n\n- **Power:** eleven Alpitronic HYC400 cabinets, each feeding two stalls, for a combined capacity of about 4.4 MW.\n- **Connectors:** 12 CCS1 and 10 NACS.\n- **Pricing:** $0.39/kWh plus tax, the same posted rate for members and non-members.\n- **Access:** 24/7, no app, no membership, card payment at the dispenser.\n- **Count:** the 230th IONNA Rechargery to open.\n\nIONNA is a joint venture backed by eight automakers: BMW, General Motors, Honda, Hyundai, Kia, Mercedes-Benz, Stellantis, and Toyota. That ownership explains the connector mix. The network has to serve both CCS1 vehicles from its founders and the growing number of NACS-equipped cars.\n\n## Why 22 stalls is a different kind of project\n\nA four-stall site can be built on a spare corner of a parking lot. A 22-stall site cannot. It needs a dedicated transformer, switchgear, cable runs sized for continuous load, and a layout that keeps cars moving even when every stall is occupied.\n\nAt roughly 4.4 MW, Westminster draws about as much power as a small industrial facility. That is the part of fast charging the public rarely sees: the chargers are the visible end of a construction project that starts at the utility substation.\n\nIt also changes the economics. A site that costs several million dollars to build needs high utilization to pay back. That is why networks cluster around highways and retail centers with steady traffic, and why rural corridors remain underserved.\n\n## The NACS shift is now visible in hardware\n\nTwo years ago, a new station with CCS1 plugs was the default. Today, a flagship site opening with 10 NACS stalls out of 22 shows how quickly the connector standard has moved.\n\nFor drivers, this is mostly good news. A Tesla owner can charge without an adapter, and a CCS1 driver is not locked out. For networks, it means carrying two cable types and, in some designs, two payment paths. For automakers, it means the adapter era is ending faster than many expected.\n\nThe remaining friction is not the plug. It is reliability, pricing transparency, and the number of stalls available at peak times.\n\n## What $0.39 per kWh tells us\n\nThe posted rate is simple: $0.39 per kWh plus tax, no membership discount. That is competitive with Tesla Superchargers in California, which often range from roughly $0.32 to $0.44 per kWh depending on time and location.\n\nSimple pricing is a feature. Network apps, subscription tiers, and session fees make it hard for drivers to compare. A flat posted rate with card payment at the dispenser is easier to trust, even if it is not always the cheapest.\n\nThe catch is demand charges. Utilities bill large customers for peak power, not just energy. A site that runs flat out at 5 p.m. and sits idle at 2 a.m. pays for capacity it barely uses. That cost is baked into the per-kWh price, and it is one reason cheap home charging remains the benchmark.\n\n## The lounge is not decoration\n\nIONNA sites are built around a lounge model: restrooms, seating, vending, and lighting. Westminster follows that pattern.\n\nThis is not hospitality for its own sake. A 20-to-30-minute charging stop is long enough that drivers want somewhere to sit, work, or use a restroom. Sites without those amenities see lower repeat use. The lounge is part of the product.\n\nIt also raises the bar for site selection. A lounge needs space, plumbing, and maintenance. That pushes networks toward retail partners and away from bare parking lots.\n\n## Where the network still falls short\n\nTwenty-two stalls in Westminster does not fix the national picture. The United States still has long stretches where fast charging is sparse, unreliable, or both.\n\nThree problems remain:\n\n- **Reliability.** A station that is offline half the time is worse than a slower station that works. Uptime data is still hard for drivers to find before arriving.\n- **Coverage.** Corridors through the Mountain West and rural South have far fewer options than coastal California.\n- **Payment and access.** Not every network supports card payment, and not every site is open to all brands.\n\nIONNA's no-app, card-at-the-pump approach addresses the third problem directly. The first two depend on construction pace and maintenance discipline.\n\n## Bottom line\n\nThe Westminster Rechargery is a well-executed flagship: 22 stalls, 400 kW hardware, both connector types, and pricing you can understand without downloading anything. It shows what a mature site looks like.\n\nThe harder question is whether the same standard can reach places where traffic is thinner and payback is slower. A flagship in California is necessary. It is not sufficient.",
+      "author": "Redaksi EVKita",
+      "category": "Charging",
+      "tags": [
+        "IONNA",
+        "fast charging",
+        "Westminster",
+        "NACS",
+        "infrastructure"
+      ],
+      "sources": [
+        {
+          "label": "EV Charging Stations — Ionna's Flagship Rechargery Beacon Is Now Open",
+          "url": "https://evchargingstations.com/chargingnews/ionnas-rechargery-beacon-open/"
+        },
+        {
+          "label": "IONNA — Rechargeries",
+          "url": "https://www.ionna.com/rechargeries/"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/us-ionna-westminster.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-12",
+      "status": "published",
+      "publishAt": "2026-12-12T08:25:00+07:00",
+      "updatedAt": "2026-12-12T01:25:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-cn-2026-12-12-perbaikan-baterai",
+      "title": "动力电池维修：以修代换能否真正降低用车成本",
+      "slug": "dianchi-weixiu-yixiu-daidi",
+      "excerpt": "宁德时代宁家服务已在全国开出39家直营体验中心。电池“以修代换”听起来能省钱，但电芯级维修的能力、定价与质保，才是决定车主是否受益的关键。",
+      "body": "## 摘要\n\n2026年11月25日，宁德时代旗下后市场品牌“宁家服务”在保定、无锡、西安、淄博、郑州等12座城市同步开出直营体验中心。开业后，直营体验中心总数达到39家，全球服务网点合计1,441个，覆盖84个国家和地区。\n\n比门店数量更值得注意的是它主打的业务：电芯级维修，也就是“以修代换”。过去电池出问题，常见做法是更换整个电池包；如果维修能把范围缩小到模组或电芯，车主的账单可能会小很多。\n\n但“能修”不等于“修得值”。能力、定价和质保，才是这条路线能否真正降低用车成本的关键。\n\n## 为什么过去只能换整包\n\n动力电池包由电芯、模组、BMS、冷却系统和结构件组成。理论上，坏哪一部分就修哪一部分。现实中，整包更换更常见，原因有三：\n\n- **检测能力不足。** 不是每家店都能判断问题出在单个电芯、模组，还是BMS。\n- **维修工艺复杂。** 电芯一致性、焊接、绝缘、密封，任何一步出错都可能留下安全隐患。\n- **责任边界不清。** 修过的电池由谁质保、保多久，过去没有统一答案。\n\n对4S店来说，换整包流程简单、责任清晰。对车主来说，账单却最大。\n\n## 以修代换能省什么\n\n“以修代换”的核心，是把维修范围从整包缩小到故障点。少换电芯、少换模组，材料成本自然下降。\n\n但省下的不只是零件钱。整包更换通常涉及拆装、运输、标定和回收，工时也不低。如果维修能在门店完成，运输和等待时间都会缩短。\n\n需要提醒的是，电芯级维修并不总是更便宜。拆包、检测、重新密封、BMS标定都需要设备和工时。如果故障范围大，或者电池包结构不支持局部维修，换整包反而更划算。\n\n## 三道门槛\n\n**第一道是检测。** 没有准确的故障定位，维修就是盲修。宁家服务提到使用自研检测系统，并让维修流程可追溯。对车主来说，能拿到书面检测报告，比听到“电池坏了”更重要。\n\n**第二道是工艺。** 高压安全、绝缘、密封、焊接，每一项都需要资质和流程。修完之后的绝缘测试、气密测试、充放电测试，应该形成记录。\n\n**第三道是质保。** 维修后的模组保多久？整包质保是否受影响？如果是事故或进水导致的损坏，保险是否认可维修方案？这些问题在开工前就该问清楚。\n\n## 对二手车和保险的影响\n\n电池维修记录会跟随车辆。完整的维修记录，能让二手车买家更放心；反过来，来源不明、没有记录的“电池修复”，往往会压低残值。\n\n保险方面，维修方案需要与保险公司协商。能修不换，对保险公司和车主都可能是好事，但前提是维修质量可验证，责任可追溯。\n\n## 车主该怎么判断\n\n遇到电池故障，可以先问四个问题：\n\n1. **故障定位是什么？** 是单个电芯、模组、BMS，还是整包结构问题？\n2. **维修方案和更换方案各多少钱？** 要求分项报价，而不是一个总价。\n3. **维修后提供什么质保？** 模组、整包、工时分别保多久？\n4. **有没有检测和维修记录？** 绝缘、气密、充放电测试是否留档？\n\n如果门店能清楚回答，说明它有流程。如果只会说“修一下就好”，那不如换一家。\n\n## 结论\n\n“以修代换”是动力电池后市场一次有意义的尝试。它把维修从整包更换的粗放模式，推向更精细的故障定位，理论上能降低车主的用车成本。\n\n但这项业务能不能站稳，不取决于开了多少家店，而取决于三件事：检测是否准确、维修是否可验证、质保是否跟得上。对车主来说，便宜不是唯一标准，修完之后敢不敢继续开、卖车时能不能说清楚，才是。",
+      "author": "Redaksi EVKita",
+      "category": "保养",
+      "tags": [
+        "动力电池",
+        "维修",
+        "宁家服务",
+        "质保",
+        "用车成本"
+      ],
+      "sources": [
+        {
+          "label": "Motomobi News — CATL Ning Service, Reparasi Baterai EV di 100 Kota Dunia",
+          "url": "https://motomobinews.id/motomobi-features/catl-ning-service-jaringan-reparasi-baterai-ev-100-kota-dunia/"
+        },
+        {
+          "label": "CATL — 十城同开、百城签约，宁家服务迈入“海陆空智储”",
+          "url": "https://www.catl.com/news/10121.html"
+        },
+        {
+          "label": "越野车之家 — 宁德时代宁家服务直营体验中心在12座城市开业",
+          "url": "https://yueyeche.com.cn/czix/202611/1582899.html"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/cn-perbaikan-baterai.webp",
+      "seoTitle": "",
+      "keywords": "",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-12",
+      "status": "published",
+      "publishAt": "2026-12-12T08:30:00+07:00",
+      "updatedAt": "2026-12-12T01:30:00.000Z",
       "updatedBy": "Redaksi EVKita"
     }
   ],
