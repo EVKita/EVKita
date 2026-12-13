@@ -126,12 +126,18 @@ const efLocale = lang === "en" ? "en-US" : lang === "zh" ? "zh-CN" : "id-ID";
          Tanpa ini saringan anggaran akan membuang seluruh mobil regional. */
       function hargaNum(c) {
         if (typeof c.price === "number" && c.price > 0) return c.price;
-        const n = Number(String(c.priceText || "").replace(/[^\d]/g, ""));
+        /* Ambil kelompok angka PERTAMA saja: "¥309,800–369,800" berarti harga
+           awalnya, bukan 309.800.369.800. Pemisah ribuan dibuang setelahnya. */
+        const m = String(c.priceText || "").match(/\d[\d.,]*/);
+        const n = m ? Number(m[0].replace(/[.,]/g, "")) : 0;
         return Number.isFinite(n) && n > 0 ? n : 0;
       }
       function hargaTeks(c) {
         if (c.priceText) return c.priceText;
-        if (typeof c.price === "number") return c.price.toLocaleString(LOCALE);
+        if (typeof c.price === "number") {
+          const lambang = c.wilayah === "us" ? "US$" : c.wilayah === "cn" ? "¥" : "Rp ";
+          return lambang + c.price.toLocaleString(LOCALE);
+        }
         return "";
       }
 

@@ -73,6 +73,20 @@ function trimNum(x: number) {
 }
 
 function fmtPrice(v: any) {
+  /* Singkatan rupiah (jt/M/万/亿) HANYA berlaku untuk edisi Indonesia.
+     `price` edisi Amerika berisi dolar dan edisi China berisi yuan, jadi
+     memakai kunci `pub.price.*` di sana menghasilkan "Rp 40 million" dan
+     "Rp 22万" — dua kesalahan yang pernah tampil di kartu unggulan. Untuk
+     kedua edisi itu teks harganya dipakai apa adanya (sudah berisi US$/¥),
+     dan angka mentah hanya cadangan. */
+  if (String(region || "id") !== "id") {
+    if (v.priceText) return v.priceText;
+    if (v.price != null) {
+      const lambang = String(region) === "us" ? "US$" : "¥";
+      return lambang + Number(v.price).toLocaleString("en-US");
+    }
+    return t("pub.card.priceNa");
+  }
   /* Angka didahulukan supaya satuannya ikut bahasa (jt/M/万/亿);
      teks bebas hanya dipakai kalau angkanya memang tidak ada — nilainya
      diisi otomatis dari angka saat menyimpan di panel. */

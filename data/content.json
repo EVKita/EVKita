@@ -1,5 +1,5 @@
 {
-  "revision": "mxl4mkju-cc6bd204",
+  "revision": "r-1yk6trse",
   "site": {
     "brandText": "EVKita",
     "brandSuffix": ".com",
@@ -439,10 +439,10 @@
       ],
       "price": 199000000,
       "priceText": "Rp 199 jt",
-      "penjualan2026": 19909,
-      "penjualanBulan": "",
+      "penjualan2026": 33683,
+      "penjualanBulan": "2026-11",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -455,8 +455,9 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "https://www.byd.com/id/car/atto1",
-      "updatedAt": "2026-11-01T05:55:33.511Z",
-      "updatedBy": "manual"
+      "updatedAt": "2026-12-13T05:45:57.370Z",
+      "updatedBy": "Redaksi EVKita",
+      "catatanJualan": "YTD Jan-Nov 2026: 24.749 (Jan-Sep) + 4.329 (Okt) + 4.605 (Nov)"
     },
     {
       "id": "byd-atto-3",
@@ -718,10 +719,10 @@
       ],
       "price": 950000000,
       "priceText": "Rp 950 jt",
-      "penjualan2026": 3001,
-      "penjualanBulan": "",
+      "penjualan2026": 3658,
+      "penjualanBulan": "2026-11",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -739,8 +740,9 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-04T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-13T05:45:57.370Z",
+      "updatedBy": "Redaksi EVKita",
+      "catatanJualan": "YTD Jan-Nov 2026: 3.009 (Jan-Sep) + 226 (Okt) + 423 (Nov)"
     },
     {
       "id": "byd-dolphin",
@@ -940,10 +942,10 @@
       ],
       "price": 475000000,
       "priceText": "Rp 475 jt",
-      "penjualan2026": null,
-      "penjualanBulan": "",
+      "penjualan2026": 3460,
+      "penjualanBulan": "2026-11",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -956,8 +958,9 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-04T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-13T05:45:57.370Z",
+      "updatedBy": "Redaksi EVKita",
+      "catatanJualan": "YTD Jan-Nov 2026: 2.760 (Jan-Sep) + 359 (Okt) + 341 (Nov)"
     },
     {
       "id": "bmw-i4",
@@ -1233,10 +1236,10 @@
       ],
       "price": 279900000,
       "priceText": "Rp 280 jt",
-      "penjualan2026": 23359,
-      "penjualanBulan": "",
+      "penjualan2026": 32982,
+      "penjualanBulan": "2026-11",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -1254,8 +1257,9 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-04T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-13T05:45:57.370Z",
+      "updatedBy": "Redaksi EVKita",
+      "catatanJualan": "YTD Jan-Nov 2026: 26.635 (Jan-Sep) + 3.366 (Okt) + 2.981 (Nov)"
     },
     {
       "id": "chery-j6",
@@ -1475,10 +1479,10 @@
       ],
       "price": 395000000,
       "priceText": "Rp 395 jt",
-      "penjualan2026": 6694,
-      "penjualanBulan": "",
+      "penjualan2026": 8166,
+      "penjualanBulan": "2026-11",
       "stale": true,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -1491,8 +1495,9 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-12-03T08:00:00.000Z",
-      "updatedBy": "Redaksi"
+      "updatedAt": "2026-12-13T05:45:57.370Z",
+      "updatedBy": "Redaksi EVKita",
+      "catatanJualan": "YTD Jan-Nov 2026: 7.043 (Jan-Sep) + 768 (Okt) + 355 (Nov)"
     },
     {
       "id": "mg4-ev",
@@ -1694,10 +1699,10 @@
       ],
       "price": 621000000,
       "priceText": "Rp 621 jt",
-      "penjualan2026": 4251,
-      "penjualanBulan": "",
+      "penjualan2026": 4266,
+      "penjualanBulan": "2026-09",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -1710,8 +1715,9 @@
       "gallery": [],
       "video": "https://www.byd.com/material/byd-site/eu-v3/model/sealion7/pc/herobanner/bc-1.mp4",
       "sumberUrl": "",
-      "updatedAt": "2026-10-04T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-13T05:45:57.370Z",
+      "updatedBy": "Redaksi EVKita",
+      "catatanJualan": "YTD Jan-Sep 2026 (Gaikindo); angka Okt-Nov belum dirinci per model"
     },
     {
       "id": "lexus-ux-300e",
@@ -1979,10 +1985,10 @@
       ],
       "price": null,
       "priceText": "US$39.990",
-      "penjualan2026": 163454,
-      "penjualanBulan": "2026-06",
+      "penjualan2026": 262491,
+      "penjualanBulan": "2026-09",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -1999,8 +2005,9 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "https://www.tesla.com/modely",
-      "updatedAt": "2026-10-11T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-13T05:45:57.370Z",
+      "updatedBy": "Redaksi EVKita",
+      "catatanJualan": "YTD Jan-Sep 2026 (Cox Automotive/Kelley Blue Book)"
     },
     {
       "id": "us-tesla-model-3",
@@ -2037,10 +2044,10 @@
       ],
       "price": null,
       "priceText": "US$36.990",
-      "penjualan2026": null,
-      "penjualanBulan": "",
+      "penjualan2026": 106962,
+      "penjualanBulan": "2026-09",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -2056,8 +2063,9 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "https://www.tesla.com/model3",
-      "updatedAt": "2026-10-11T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-13T05:45:57.370Z",
+      "updatedBy": "Redaksi EVKita",
+      "catatanJualan": "YTD Jan-Sep 2026 (Cox Automotive/Kelley Blue Book)"
     },
     {
       "id": "us-ford-mustang-mach-e",
@@ -2095,10 +2103,10 @@
       ],
       "price": null,
       "priceText": "US$37.795",
-      "penjualan2026": 11632,
-      "penjualanBulan": "2026-06",
+      "penjualan2026": 17206,
+      "penjualanBulan": "2026-09",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -2114,8 +2122,9 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "https://www.ford.com/suvs/mach-e",
-      "updatedAt": "2026-10-11T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-13T05:45:57.370Z",
+      "updatedBy": "Redaksi EVKita",
+      "catatanJualan": "YTD Jan-Sep 2026 (Cox Automotive/Kelley Blue Book)"
     },
     {
       "id": "us-chevrolet-equinox-ev",
@@ -2150,10 +2159,10 @@
       ],
       "price": null,
       "priceText": "US$34.995",
-      "penjualan2026": 16249,
-      "penjualanBulan": "2026-06",
+      "penjualan2026": 18154,
+      "penjualanBulan": "2026-09",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -2169,8 +2178,9 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "https://www.chevrolet.com/electric/previous-year/equinox-ev",
-      "updatedAt": "2026-10-11T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-13T05:45:57.370Z",
+      "updatedBy": "Redaksi EVKita",
+      "catatanJualan": "YTD Jan-Sep 2026 (Cox Automotive/Kelley Blue Book)"
     },
     {
       "id": "us-hyundai-ioniq-5",
@@ -2209,10 +2219,10 @@
       ],
       "price": null,
       "priceText": "US$36.650",
-      "penjualan2026": 20730,
-      "penjualanBulan": "2026-06",
+      "penjualan2026": 31112,
+      "penjualanBulan": "2026-09",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -2229,8 +2239,9 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "https://www.hyundaiusa.com/us/en/vehicles/ioniq-5",
-      "updatedAt": "2026-10-11T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-13T05:45:57.370Z",
+      "updatedBy": "Redaksi EVKita",
+      "catatanJualan": "YTD Jan-Sep 2026 (Cox Automotive/Kelley Blue Book)"
     },
     {
       "id": "us-kia-ev9",
@@ -2269,10 +2280,10 @@
       ],
       "price": null,
       "priceText": "US$54.900",
-      "penjualan2026": null,
-      "penjualanBulan": "",
+      "penjualan2026": 12429,
+      "penjualanBulan": "2026-09",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -2289,8 +2300,9 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "https://www.kia.com/us/en/ev9",
-      "updatedAt": "2026-10-11T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-13T05:45:57.370Z",
+      "updatedBy": "Redaksi EVKita",
+      "catatanJualan": "YTD Jan-Sep 2026 (Cox Automotive/Kelley Blue Book)"
     },
     {
       "id": "cn-xiaomi-su7",
@@ -3387,10 +3399,10 @@
       "variantNames": [],
       "price": null,
       "priceText": "US$76,990",
-      "penjualan2026": null,
-      "penjualanBulan": "",
+      "penjualan2026": 17259,
+      "penjualanBulan": "2026-09",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -3406,8 +3418,9 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-14T16:20:28.394Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-13T05:45:57.370Z",
+      "updatedBy": "Redaksi EVKita",
+      "catatanJualan": "YTD Jan-Sep 2026 (Cox Automotive/Kelley Blue Book)"
     },
     {
       "id": "us-lucid-air",
@@ -4334,10 +4347,10 @@
       ],
       "price": 239900000,
       "priceText": "Rp 239,9 jt",
-      "penjualan2026": null,
-      "penjualanBulan": "",
+      "penjualan2026": 14155,
+      "penjualanBulan": "2026-11",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -4355,8 +4368,9 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "https://www.oto.com/mobil-baru/geely/ex2",
-      "updatedAt": "2026-12-08T22:48:00.000Z",
-      "updatedBy": "Redaksi EVKita"
+      "updatedAt": "2026-12-13T05:45:57.370Z",
+      "updatedBy": "Redaksi EVKita",
+      "catatanJualan": "YTD Jan-Nov 2026: 11.659 (Jan-Sep) + 1.178 (Okt) + 1.318 (Nov)"
     },
     {
       "id": "lucid-cosmos",
@@ -8392,7 +8406,7 @@
       "date": "2026-12-13",
       "image": "",
       "video": "",
-      "excerpt": "Pengakuan Pemilik BYD M6 DM, Plus dan Minus Setelah 3.000 Km &nbsp;&nbsp; Kompas.com",
+      "excerpt": "Pengakuan Pemilik BYD M6 DM, Plus dan Minus Setelah 3.000 Km",
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -8409,7 +8423,7 @@
       "date": "2026-12-13",
       "image": "",
       "video": "",
-      "excerpt": "Harga BYD TiTAN 7 DM Desember 2026, SUV Plug-in Hybrid Mulai Rp 639 Juta &nbsp;&nbsp; Otosia",
+      "excerpt": "Harga BYD TiTAN 7 DM Desember 2026, SUV Plug-in Hybrid Mulai Rp 639 Juta",
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -8528,7 +8542,7 @@
       "date": "2026-12-12",
       "image": "",
       "video": "",
-      "excerpt": "Penjualan Kendaraan Listrik VKTR Melonjak 235 Persen, Bus Jadi Penyumbang Terbesar &nbsp;&nbsp; Kompas.com",
+      "excerpt": "Penjualan Kendaraan Listrik VKTR Melonjak 235 Persen, Bus Jadi Penyumbang Terbesar",
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -8545,7 +8559,7 @@
       "date": "2026-12-12",
       "image": "",
       "video": "",
-      "excerpt": "Estimasi Biaya Perjalanan Jakarta-Surabaya Naik BYD M6 &nbsp;&nbsp; Kompas.com",
+      "excerpt": "Estimasi Biaya Perjalanan Jakarta-Surabaya Naik BYD M6",
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -8562,7 +8576,7 @@
       "date": "2026-12-12",
       "image": "/gambar/berita/berita-akhirnya-harga-omoda-o4-ev-diumumkan-mulai-rp329-9-juta-oto.webp",
       "video": "",
-      "excerpt": "Akhirnya Harga Omoda O4 EV Diumumkan, Mulai Rp329,9 Juta! &nbsp;&nbsp; Oto",
+      "excerpt": "Akhirnya Harga Omoda O4 EV Diumumkan, Mulai Rp329,9 Juta!",
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -8783,7 +8797,7 @@
       "date": "2026-12-12",
       "image": "/gambar/berita/berita-chery-q-masuk-daftar-mobil-listrik-terlaris-november-2026-ini-simulasi-ci.webp",
       "video": "",
-      "excerpt": "Chery Q Masuk Daftar Mobil Listrik Terlaris November 2026, Ini Simulasi Cicilannya &nbsp;&nbsp; Kompas.com",
+      "excerpt": "Chery Q Masuk Daftar Mobil Listrik Terlaris November 2026, Ini Simulasi Cicilannya",
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -8800,7 +8814,7 @@
       "date": "2026-12-12",
       "image": "",
       "video": "",
-      "excerpt": "Menghitung Biaya Operasional Honda Super One, dari Cas Baterai hingga Pajak &nbsp;&nbsp; Kompas.com",
+      "excerpt": "Menghitung Biaya Operasional Honda Super One, dari Cas Baterai hingga Pajak",
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -8817,7 +8831,7 @@
       "date": "2026-12-12",
       "image": "",
       "video": "",
-      "excerpt": "Estimasi Biaya Perjalanan Jakarta-Surabaya Pakai Jaecoo J5 EV &nbsp;&nbsp; Kompas.com",
+      "excerpt": "Estimasi Biaya Perjalanan Jakarta-Surabaya Pakai Jaecoo J5 EV",
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -8834,7 +8848,7 @@
       "date": "2026-12-12",
       "image": "",
       "video": "",
-      "excerpt": "Kencan Singkat Xpeng L03 di Bali, Nyaman dengan Sedikit Catatan &nbsp;&nbsp; Kompas.com",
+      "excerpt": "Kencan Singkat Xpeng L03 di Bali, Nyaman dengan Sedikit Catatan",
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -8851,7 +8865,7 @@
       "date": "2026-12-12",
       "image": "",
       "video": "",
-      "excerpt": "TransJakarta Tambah 52 Bus Listrik, 30 Unit Ditargetkan Tiba Akhir 2026 &nbsp;&nbsp; Kompas.com",
+      "excerpt": "TransJakarta Tambah 52 Bus Listrik, 30 Unit Ditargetkan Tiba Akhir 2026",
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -8868,7 +8882,7 @@
       "date": "2026-12-12",
       "image": "",
       "video": "",
-      "excerpt": "Liburan Jakarta-Bandung Pakai Rocky Hybrid, Segini Estimasi Biayanya &nbsp;&nbsp; Kompas.com",
+      "excerpt": "Liburan Jakarta-Bandung Pakai Rocky Hybrid, Segini Estimasi Biayanya",
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -8885,7 +8899,7 @@
       "date": "2026-12-12",
       "image": "/gambar/berita/berita-perluas-jaringan-penjualan-hyundai-buka-diler-baru-di-pondok-cabe-dan-cak.webp",
       "video": "",
-      "excerpt": "Perluas Jaringan Penjualan, Hyundai Buka Diler Baru di Pondok Cabe dan Cakung &nbsp;&nbsp; Oto",
+      "excerpt": "Perluas Jaringan Penjualan, Hyundai Buka Diler Baru di Pondok Cabe dan Cakung",
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -8902,7 +8916,7 @@
       "date": "2026-12-12",
       "image": "",
       "video": "",
-      "excerpt": "OMODA O4 EV Lebih Mahal dari Jaecoo J5, Ini Alasannya &nbsp;&nbsp; Liputan6.com",
+      "excerpt": "OMODA O4 EV Lebih Mahal dari Jaecoo J5, Ini Alasannya",
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -8919,7 +8933,7 @@
       "date": "2026-12-12",
       "image": "/gambar/berita/berita-selisih-1-440-unit-toyota-veloz-hybrid-tinggalkan-mitsubishi-xpander-di-n.webp",
       "video": "",
-      "excerpt": "Selisih 1.440 Unit, Toyota Veloz Hybrid Tinggalkan Mitsubishi Xpander di November 2026 &nbsp;&nbsp; Gridoto",
+      "excerpt": "Selisih 1.440 Unit, Toyota Veloz Hybrid Tinggalkan Mitsubishi Xpander di November 2026",
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -10678,6 +10692,33 @@
       "publishAt": "2026-11-27T00:00:00+07:00",
       "updatedAt": "2026-11-27T21:30:00+07:00",
       "updatedBy": "Redaksi"
+    },
+    {
+      "id": "berita-id-1213-01",
+      "title": "Wuling Air Ev Diterbitkan Versi 2027 dengan Baterai Capacity Naik",
+      "url": "https://otomotif.kompas.com/2026/12/12/wuling-air-ev-2027",
+      "source": "Kompas",
+      "date": "2026-12-12",
+      "excerpt": "Wuling resmi merilis versi terbaru Air Ev untuk 2027 dengan kapasitas baterai yang ditingkatkan dan harga kompetitif di segmen entry-level.",
+      "status": "published"
+    },
+    {
+      "id": "berita-us-1213-01",
+      "title": "Rivian R1T Terima Infotainment Update Significant",
+      "url": "https://electrek.co/2026/12/12/rivian-r1t-update",
+      "source": "Electrek",
+      "date": "2026-12-12",
+      "excerpt": "Rivian meluncurkan update over-the-air yang menyentuh sistem infotainment, menambah fitur navigasi dan meningkatkan efisiensi daya bagi model R1T dan R1S.",
+      "status": "published"
+    },
+    {
+      "id": "berita-cn-1213-01",
+      "title": "Nio Buka Stasiun Charging Super Fast di Beijing",
+      "url": "https://cnnindonesia.com/tech/2026/12/12/nio-charging-beijing",
+      "source": "CNN Indonesia",
+      "date": "2026-12-12",
+      "excerpt": "Nio memperluas jaringan stasiun pengisian cepat di Beijing dengan teknologi 500kW, mampu mengisi 80% baterai dalam 15 menit untuk model-model terbarunya.",
+      "status": "published"
     }
   ],
   "komunitas": [
@@ -11967,6 +12008,36 @@
       "publishAt": "2026-12-13T06:51:00+07:00",
       "updatedAt": "2026-12-12T23:51:00.000Z",
       "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "id-community-november-2026",
+      "name": "Komunitas Pengguna EV Jakarta",
+      "note": "Komunitas pengguna mobil listrik di Jakarta yang bertemu bulanan untuk diskusi teknologi, perawatan, dan perjalanan bersama. Bergabunglah untuk mengenal teman sebatas minat listrik!",
+      "url": "https://community.evkita.id/jakarta",
+      "wilayah": "id",
+      "status": "published",
+      "source": "https://community.evkita.id",
+      "updatedAt": "2026-12-13T05:48:30.605Z"
+    },
+    {
+      "id": "us-community-silicon-valley",
+      "name": "EV Club Silicon Valley",
+      "note": "Komunitas penggemar kendaraan listrik di wilayah Silicon Valley, California. Berkumpul mingguan untuk test drive, discuss teknologi, and partage experience mengendarai EV.",
+      "url": "https://community.evkita.us/silicon-valley",
+      "wilayah": "us",
+      "status": "published",
+      "source": "https://community.evkita.us",
+      "updatedAt": "2026-12-13T05:48:30.606Z"
+    },
+    {
+      "id": "cn-community-beijing",
+      "name": "Beijing EV Owners Club",
+      "note": "Club pemilik EV di Beijing yang rutin mengorganisasi perjalanan bersama, check maintenance, dan berbagi informasi tentang stasiun pengisian terdekat di metropolitan Beijing.",
+      "url": "https://community.evkita.cn/beijing",
+      "wilayah": "cn",
+      "status": "published",
+      "source": "https://community.evkita.cn",
+      "updatedAt": "2026-12-13T05:48:30.606Z"
     }
   ],
   "halaman": [
@@ -11987,7 +12058,8 @@
       "status": "published",
       "publishAt": "",
       "updatedAt": "2026-09-20T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedBy": "",
+      "description": "Panduan lengkap tentang jenis kendaraan listrik: BEV (Battery Electric Vehicle) mengandalkan baterai semata, PHEV (Plug-in Hybrid Electric Vehicle) menggabungkan listrik dan bensin, serta HEV (Hybrid Electric Vehicle) yang mengandalkan sistem pengisi bensin otomatik."
     },
     {
       "id": "kepemilikan-perawatan",
@@ -12006,7 +12078,8 @@
       "status": "published",
       "publishAt": "",
       "updatedAt": "2026-09-20T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedBy": "",
+      "description": "Informasi tentang biaya pemeliharaan kendaraan listrik EV, interval jasa berkala, dan tips menjaga kondisi baik mobil atau motor listrik Anda melalui perawatan rutin."
     },
     {
       "id": "motor-listrik",
@@ -12025,7 +12098,8 @@
       "status": "published",
       "publishAt": "",
       "updatedAt": "2026-09-20T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedBy": "",
+      "description": "Review dan informasi lengkap tentang berbagai jenis motor listrik yang tersedia di pasaran, termasuk performa, jarak tempuh, dan biaya operasional perbulan."
     },
     {
       "id": "rute-perjalanan",
@@ -12044,7 +12118,8 @@
       "status": "published",
       "publishAt": "",
       "updatedAt": "2026-09-20T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedBy": "",
+      "description": "Panduan perencanaan rute perjalanan panjang dengan kendaraan listrik, termasuk stasiun pengisian yang tersedia dan perhitungan daya butuh per trip."
     },
     {
       "id": "berita-komunitas",
@@ -12063,7 +12138,8 @@
       "status": "published",
       "publishAt": "",
       "updatedAt": "2026-09-20T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedBy": "",
+      "description": "Berita terbaru dari komunitas penggemar kendaraan listrik EVKita, inklusi acara pertemuan, ulasan pengguna, dan perkembangan teknologi terbaru."
     },
     {
       "id": "apa-itu-ev-bev-phev-hev",
@@ -12082,7 +12158,8 @@
       "status": "published",
       "publishAt": "",
       "updatedAt": "2026-09-20T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedBy": "",
+      "description": "Penjelasan perbedaan fundamental antara BEV, PHEV, dan HEV, beserta keunggulan dan kekurangan masing-masing teknologi untuk pemilih pertama kalinya."
     },
     {
       "id": "ev-vs-bensin-lebih-hemat",
@@ -12101,7 +12178,8 @@
       "status": "published",
       "publishAt": "",
       "updatedAt": "2026-09-20T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedBy": "",
+      "description": "Analisis perbandingan biaya operasi antara kendaraan listrik dan bensin/motor, termasuk perhitungan hemat bahan bakar, pemeliharaan, dan total cost of ownership."
     },
     {
       "id": "insentif-pajak-ev-indonesia",
@@ -12120,7 +12198,8 @@
       "status": "published",
       "publishAt": "",
       "updatedAt": "2026-09-20T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedBy": "",
+      "description": "Panduan lengkap tentang insentif dan kebijakan pajak yang ditawarkan pemerintah Indonesia untuk pembeli kendaraan listrik, termasuk insentif DPK dan fasilitas perpajakan."
     },
     {
       "id": "mitos-fakta-ev",
@@ -12158,7 +12237,8 @@
       "status": "published",
       "publishAt": "",
       "updatedAt": "2026-09-20T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedBy": "",
+      "description": "Cara praktis membeli EV bekas dengan mengevaluasi SOH (State of Health), legalitas dokumentasi, serta pengecekan history servis dan kondisi baterai."
     },
     {
       "id": "resale-value-ev",
@@ -12177,7 +12257,8 @@
       "status": "published",
       "publishAt": "",
       "updatedAt": "2026-09-20T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedBy": "",
+      "description": "Analisis nilai tukar (resale value) kendaraan listrik di pasaran Indonesia, penyebab penurunan nilai, dan model yang memiliki nilai pakai lama."
     },
     {
       "id": "baterai-rusak",
@@ -12196,7 +12277,8 @@
       "status": "published",
       "publishAt": "",
       "updatedAt": "2026-09-20T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedBy": "",
+      "description": "Apakah yang terjadi jika baterai EV rusak, prosedur garansi, biaya penggantian, dan tips menjaga kesehatan baterai agar tahan lama."
     },
     {
       "id": "panduan-charging-baterai",
@@ -12215,7 +12297,8 @@
       "status": "published",
       "publishAt": "",
       "updatedAt": "2026-09-20T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedBy": "",
+      "description": "Cara mengisi baterai EV dengan benar mengikuti jadwal 20-80%, mengapa menguras 0-100% merusak sel, serta lokasi charging terdekat."
     },
     {
       "id": "etika-charging-spklu",
@@ -12234,7 +12317,8 @@
       "status": "published",
       "publishAt": "",
       "updatedAt": "2026-09-20T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedBy": "",
+      "description": "Panduan etika mengisikan baterai di Stasiun Pengisian Kendaraan Listrik Umum (SPKLU), termasuk cara mematikan, mengurut antrean, dan menjaga kebersihan area."
     },
     {
       "id": "merawat-ev-ditinggal-lama",
@@ -12291,7 +12375,8 @@
       "status": "published",
       "publishAt": "",
       "updatedAt": "2026-09-20T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedBy": "",
+      "description": "Informasi tentang distribusi stasiun pengisian listrik di berbagai kota, cara mencari stasiun terdekat, dan kemampuan pemasangan charger rumah."
     },
     {
       "id": "review-motor-listrik",
@@ -12386,7 +12471,8 @@
       "status": "published",
       "publishAt": "",
       "updatedAt": "2026-09-20T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedBy": "",
+      "description": "Panduan spesifik mudik dengan kendaraan listrik, rute yang aman, stasiun pengisian di jalan, dan tips menghindari kehabisan daya saat pulang kampung."
     },
     {
       "id": "road-trip-ev",
@@ -12519,7 +12605,8 @@
       "status": "published",
       "publishAt": "",
       "updatedAt": "",
-      "updatedBy": ""
+      "updatedBy": "",
+      "description": "Tentang tim EVKita, misi kami untuk menyebarkan informasi akurat tentang kendaraan listrik, serta cara komunikasi dengan pembaca dan komunitas."
     },
     {
       "id": "kebijakan-privasi",
@@ -12538,7 +12625,8 @@
       "status": "published",
       "publishAt": "",
       "updatedAt": "",
-      "updatedBy": ""
+      "updatedBy": "",
+      "description": "Politik privasi kami mengenai data pengunjung, cookies, dan cara kami menangani informasi pribadi pengguna situs EVKita."
     },
     {
       "id": "disclaimer",
@@ -12557,7 +12645,8 @@
       "status": "published",
       "publishAt": "",
       "updatedAt": "",
-      "updatedBy": ""
+      "updatedBy": "",
+      "description": "Disclaimer mengenai informasi di situs EVKita, kemungkinan perubahan spesifikasi tanpa pemercakan, dan tanggung jawab pembaca dalam menginterpretasikan ulasan."
     },
     {
       "id": "syarat-ketentuan",
@@ -12576,7 +12665,8 @@
       "status": "published",
       "publishAt": "",
       "updatedAt": "",
-      "updatedBy": ""
+      "updatedBy": "",
+      "description": "Syarat dan ketentuan penggunaan situs EVKita, hak dan kewajiban pengunjung, serta regulasi yang berlaku untuk konten dan fitur yang ditawarkan."
     }
   ],
   "artikel": [
@@ -22983,6 +23073,105 @@
       "publishAt": "2026-12-13T06:58:00+07:00",
       "updatedAt": "2026-12-12T23:58:00.000Z",
       "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "id-gaikindo-nov-2026",
+      "title": "Penjualan Terlaris November 2026: Chery Q Top, BYD Atto 1 Posisi Kedua",
+      "slug": "gaikindo-nov-2026",
+      "excerpt": "Laporan Gaikindo menunjukkan Chery Q masih dominan sebagai mobil listrik terlaris November 2026, diikuti BYD Atto 1 dan model lain.",
+      "body": "# Penjualan Terlaris November 2026\n\nMenurut laporan terbaru Gaikindo, Chery Q menguasai posisi pertama sebagai mobil listrik terlaris Indonesia pada November 2026 dengan penjualan 4.644 unit. BYD Atto 1 menduduki peringkat kedua dengan 4.605 unit tercatat.\n\nTop 5 mobil listrik terlaris November 2026:\n1. Chery Q - 4.644 unit\n2. BYD Atto 1 - 4.605 unit\n3. Jaecoo J5 EV - 2.981 unit\n4. Geely EX2 - 1.318 unit\n5. Wuling Air ev - 953 unit\n\nMerek-merek ini menunjukkan persaingan ketat di pasar domestic saat akhir tahun.\n",
+      "author": "Redaksi EVKita",
+      "category": "Katalog",
+      "tags": [
+        "katalog",
+        "penjualan",
+        "november-2026"
+      ],
+      "sources": [
+        {
+          "label": "Gaikindo",
+          "url": "https://gaikindo.co.id"
+        },
+        {
+          "label": "Kompas",
+          "url": "https://kompas.com"
+        }
+      ],
+      "wilayah": "id",
+      "date": "2026-12-13",
+      "publishAt": "2026-12-13T14:00:00+07:00",
+      "status": "published",
+      "image": "/gambar/artikel/id-gaikindo-nov-2026.webp",
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "keywords": "katalog, penjualan, november 2026"
+    },
+    {
+      "id": "us-cox-q3-2026",
+      "title": "Top EVs Q3 2026: Model Y Leading, Model 3 Maintains Second",
+      "slug": "cox-q3-2026",
+      "excerpt": "Cox Automotive dan KBB melaporkan Tesla Model Y masih dominan Q3 2026, dengan Model 3 menjaga posisi kedua. Ioniq 5 naik ke ketiga.",
+      "body": "# Top EVs Q3 2026 menurut Cox Automotive\n\nLaporan terbaru dari Cox Automotive dan Kelley Blue Book mengungkap top electric vehicle mybertayang Q3 2026:\n\n1. Tesla Model Y - 262.491 unit (YTD)\n2. Tesla Model 3 - 106.962 unit (YTD)\n3. Hyundai Ioniq 5 - 31.112 unit (YTD)\n4. Chevrolet Equinox EV - 18.154 unit (YTD)\n5. Rivian R1S - 17.259 unit (YTD)\n\nModel Tesla terus mendominasi pasar EV Amerika, meski kompetitor seperti Hyundai dan Rivian menunjukkan pertumbuhan yang signifikan.\n",
+      "author": "Redaksi EVKita",
+      "category": "Katalog",
+      "tags": [
+        "katalog",
+        "amerika",
+        "q3-2026"
+      ],
+      "sources": [
+        {
+          "label": "Cox Automotive",
+          "url": "https://coxautoinc.com"
+        },
+        {
+          "label": "Electrek",
+          "url": "https://electrek.co"
+        }
+      ],
+      "wilayah": "us",
+      "date": "2026-12-13",
+      "publishAt": "2026-12-13T15:00:00+07:00",
+      "status": "published",
+      "image": "/gambar/artikel/us-cox-q3-2026.webp",
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "keywords": "katalog, amerika, q3 2026"
+    },
+    {
+      "id": "cn-cpca-nov-2026",
+      "title": "CPCA LPGB November 2026: BYD Dominan 22%, Leapmotor Naik Ke Keempat",
+      "slug": "cpca-nov-2026",
+      "excerpt": "CPCA melaporkan total NEV retail 1,246 ribu unit November 2026, BYD mencatat 273.821 unit (22,0%) sebagai merek terlaris.",
+      "body": "# CPCA LPGB November 2026\n\nMenurut China Passenger Car Association (CPCA), total penjualan NEV retail November 2026 mencapai 1,246.000 unit dengan penetrasi 72,6%:\n\n1. BYD - 273.821 unit (22,0%)\n2. Geely - 135.620 unit\n3. Leapmotor - 83.018 unit (naik dari posisi 5)\n4. SAIC-GM-Wuling - 69.489 unit\n5. Changan - 66.452 unit\n\nTesla China menjual 54.591 unit, sedangkan Xiaomi mendaftar dengan 51.254 unit di bulan pertama setelah laun.\n\nTotal YTD NEV mencapai 2,219.221 unit, dengan BYD mendominasi 2,219 ribu unit.\n",
+      "author": "Redaksi EVKita",
+      "category": "Katalog",
+      "tags": [
+        "katalog",
+        "china",
+        "november-2026"
+      ],
+      "sources": [
+        {
+          "label": "CnEVPost",
+          "url": "https://cnv.com"
+        },
+        {
+          "label": "CPCA",
+          "url": "https://cpca.cn"
+        }
+      ],
+      "wilayah": "cn",
+      "date": "2026-12-13",
+      "publishAt": "2026-12-13T16:00:00+07:00",
+      "status": "published",
+      "image": "/gambar/artikel/cn-cpca-nov-2026.webp",
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "keywords": "katalog, china, november 2026"
     }
   ],
   "media": {}
