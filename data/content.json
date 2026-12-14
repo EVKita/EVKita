@@ -1,5 +1,5 @@
 {
-  "revision": "r-1yk6trse",
+  "revision": "mxnwam0m-2ddee5ea",
   "site": {
     "brandText": "EVKita",
     "brandSuffix": ".com",
@@ -8365,6 +8365,159 @@
   ],
   "berita": [
     {
+      "id": "berita-id-2026-12-15-chery-q-terlaris",
+      "title": "Chery Q Kudeta BYD Atto 1, Mobil Listrik Terlaris Indonesia November 2026",
+      "source": "Sindonews",
+      "url": "https://otomotif.sindonews.com/read/1783139/120/chery-q-resmi-kudeta-byd-atto-1-jadi-mobil-listrik-terlaris-di-indonesia-1797221534",
+      "date": "2026-12-15",
+      "image": "/gambar/berita/berita-id-2026-12-15-chery-q.webp",
+      "video": "",
+      "excerpt": "Chery Q melompat dari posisi ke-10 ke puncak daftar mobil listrik terlaris Indonesia pada November 2026 dengan 4.644 unit terkirim ke diler, unggul 39 unit atas BYD Atto 1. Pergeseran ini penting bagi calon pembeli: daftar terlaris bulanan kini dipimpin merek yang setahun lalu belum masuk sepuluh besar, dan itu ikut menentukan ketersediaan suku cadang serta jaringan servis di kota Anda.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-15T06:30:00+07:00",
+      "updatedAt": "2026-12-15T04:30:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-id-2026-12-15-pajak-kendaraan-listrik",
+      "title": "DPRD Jabar Usul Mobil Listrik Kena Pajak Kendaraan Mulai 2027",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/otomotif/20261214105809-603-1438514/mobil-listrik-diusulkan-kena-pajak-kendaraan-mulai-2027",
+      "date": "2026-12-15",
+      "image": "/gambar/berita/berita-id-2026-12-15-pajak-ev.webp",
+      "video": "",
+      "excerpt": "Ketua Komisi III DPRD Jawa Barat Jajang Rohana mengusulkan peninjauan pembebasan PKB dan BBNKB kendaraan listrik mulai 2027. Potensi penerimaan dua pungutan itu di Jabar ditaksir hampir Rp500 miliar hingga Oktober 2026, sementara APBD 2027 sebesar Rp28,09 triliun. Usulan ini belum menjadi kebijakan: pembebasan pajak kendaraan listrik masih berlaku sampai pemerintah pusat memutuskan lain.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-15T06:45:00+07:00",
+      "updatedAt": "2026-12-15T04:30:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-id-2026-12-15-vinfast-dash-electric",
+      "title": "VinFast Pasok 2.000 Motor Listrik ke Dash Electric untuk Armada Ojek Daring",
+      "source": "AutonetMagz",
+      "url": "https://autonetmagz.com/dash-electric-tandatangani-perjanjian-pembelian-2-000-e-motorcycle-vinfast/151657/",
+      "date": "2026-12-15",
+      "image": "/gambar/berita/berita-id-2026-12-15-vinfast-dash.webp",
+      "video": "",
+      "excerpt": "Dealer PT Bevos Auto Mandiri menandatangani nota kesepahaman dengan PT Dash Elektrik Indonesia untuk memasok 2.000 unit motor listrik VinFast, dengan pesanan awal 100 unit. Armada itu dipakai untuk layanan pengiriman dan ride-hailing; Dash menyebut biaya operasional motor listrik jauh lebih rendah daripada motor bensin, sehingga pengemudi bisa menekan biaya energi dan perawatan harian.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-15T07:00:00+07:00",
+      "updatedAt": "2026-12-15T04:30:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-us-2026-12-15-tuv-tesla",
+      "title": "Tesla Model 3 and Model Y Rank Worst in Germany's 2027 TUV Inspection",
+      "source": "InsideEVs",
+      "url": "https://insideevs.com/news/818715/tuv-report-2027-tesla-bottom-list/",
+      "date": "2026-12-15",
+      "image": "/gambar/berita/berita-us-2026-12-15-tuv-tesla.webp",
+      "video": "",
+      "excerpt": "TUV's 2027 report inspected 109 models aged two to three years, and the Model Y finished last with an 18.5% defect rate, the highest recorded in that age group in a decade. The Model 3 came third from the bottom at 12.5%, with the MG4 in between at 16%. The cleanest results were the Mazda MX-30 e-Skyactiv and Audi Q8 e-tron at 3.2%, a reminder that the annual inspection is where suspension and brake wear show up first on heavy EVs.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-15T05:30:00+07:00",
+      "updatedAt": "2026-12-15T04:30:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-us-2026-12-15-model-y-l-harga",
+      "title": "Tesla Model Y L Now Lists at $63,990 in the US, With Delivery Sliding to Spring 2027",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/14/tesla-model-y-l-price-64000-wait-spring-2027/",
+      "date": "2026-12-15",
+      "image": "/gambar/berita/berita-us-2026-12-15-model-y-l.webp",
+      "video": "",
+      "excerpt": "The six-seat Model Y L Launch Series now shows $63,990 on Tesla's US configurator, $2,000 above its July launch price, and $65,630 before tax once destination and order fees are added. New orders quote an estimated delivery of March to May 2027. Tesla has not announced the increase, and the same window now applies to the Model Y RWD and Premium AWD, which the company ties to battery cell supply.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-15T05:45:00+07:00",
+      "updatedAt": "2026-12-15T04:30:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-us-2026-12-15-lucid-air-recall",
+      "title": "Lucid Recalls 27,826 Air EVs Over Passenger Airbag Defect",
+      "source": "InsideEVs",
+      "url": "https://insideevs.com/news/818686/lucid-air-airbag-recall/",
+      "date": "2026-12-15",
+      "image": "/gambar/berita/berita-us-2026-12-15-lucid-recall.webp",
+      "video": "",
+      "excerpt": "Lucid is recalling 27,826 Air sedans built between October 2021 and July 2026 after NHTSA documents traced the fault to an overly long retention stud inside the front passenger airbag module, which can interfere with deployment. Owners will be notified from February 1, 2027. The company first saw the problem in May 2026 while testing modules made by supplier JSS with a new dashboard covering, and reported it to the supplier immediately.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-15T06:00:00+07:00",
+      "updatedAt": "2026-12-15T04:30:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-cn-2026-12-15-nio-et5t",
+      "title": "蔚来发布全新 ET5T 官图，12 月 19 日 NIO Day 首发",
+      "source": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/14/nio-releases-official-images-all-new-et5-touring/",
+      "date": "2026-12-15",
+      "image": "/gambar/berita/berita-cn-2026-12-15-nio-et5t.webp",
+      "video": "",
+      "excerpt": "蔚来公布全新 ET5T（ET5 Touring）官方图片，展示分体式大灯、贯穿式尾灯、带红色卡钳的深色轮圈以及车顶激光雷达。图片还出现了此前预告的 AeroCruise 车顶箱，以及拖挂两台越野摩托的户外场景，强调旅行车的装载与拖挂能力。新车将在 12 月 19 日 NIO Day 正式亮相，是年底前最受关注的家用纯电旅行车之一。",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-15T06:15:00+07:00",
+      "updatedAt": "2026-12-15T04:30:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-cn-2026-12-15-pajak-konsumsi",
+      "title": "中国汽车消费税征收环节后移至零售，2027 年起实施",
+      "source": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/14/china-reforms-car-consumption-tax-collection/",
+      "date": "2026-12-15",
+      "image": "/gambar/berita/berita-cn-2026-12-15-pajak-konsumsi.webp",
+      "video": "",
+      "excerpt": "财政部、海关总署、税务总局 12 月 14 日联合公告，自 2027 年起把汽车消费税的征收环节从生产、进口环节后移到零售环节，涉及汽车、摩托车、游艇、贵重首饰及珠宝玉石、烟花五类商品。乘用车税率不变，仍按排量分七档，1.0 升以下 1%，4.0 升以上 40%；纯电、燃料电池等无排量超豪华车型在基础税率之上再加 10%。消费者无需自行申报，由销售方代缴。",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-15T06:30:00+07:00",
+      "updatedAt": "2026-12-15T04:30:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-cn-2026-12-15-evergrande-delisting",
+      "title": "恒大汽车正式退市：市值蒸发逾 99%，负债 327 亿元",
+      "source": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/14/evergrande-auto-officially-delists-from-hkex/",
+      "date": "2026-12-15",
+      "image": "/gambar/berita/berita-cn-2026-12-15-evergrande.webp",
+      "video": "",
+      "excerpt": "恒大汽车 12 月 14 日上午 9 时正式在港交所摘牌。其股票自 2025 年 4 月 1 日起停牌，因未能在 2026 年 9 月 30 日前满足全部复牌指引，上市委员会于 11 月 27 日决定取消上市地位。停牌前股价跌至 0.17 港元，市值约 18.43 亿港元，较历史高点缩水超过 99%。2026 年中期报告显示，其总资产约 1.82 亿元、总负债约 327.2 亿元，已退出整车制造业务。",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-15T06:45:00+07:00",
+      "updatedAt": "2026-12-15T04:30:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
       "id": "byd-m6-dm-3000km-curhat-pemilik",
       "title": "Pemilik BYD M6 DM Curhat Setelah 3.000 Km: Bertenaga, Sekali Cas Rp 20.000, tetapi Masih Limbung",
       "source": "Kompas Otomotif",
@@ -8397,23 +8550,6 @@
       "publishAt": "2026-12-13T07:15:00+07:00",
       "updatedAt": "2026-12-13T00:15:00.000Z",
       "updatedBy": "Redaksi EVKita"
-    },
-    {
-      "id": "pengakuan-pemilik-byd-m6-dm-plus-dan-minus-setelah-3-000-km",
-      "title": "Pengakuan Pemilik BYD M6 DM, Plus dan Minus Setelah 3.000 Km",
-      "source": "Kompas.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTlQyajFkdTA4clU0RWtROXFZVDU0bUxJTWRZOW9pN0dPVWdsZThVeGl6NjVtVzBJc2FYR1N2a1RVb3VzZFJGQk5GWTJrVUZ0SXFPVTNMeFVvWnQyUGVscHUtUFlzMThETE5qVHRhUGZrN3pWTkR3QVNtdWdVYXQxS3F1OTF1dkd0SlZQQnRaaEZyeWx1d3BXNDNJMmx0Y0RjbGE4a2JWeW80SDFYZ3JkR3dvTQ?oc=5",
-      "date": "2026-12-13",
-      "image": "",
-      "video": "",
-      "excerpt": "Pengakuan Pemilik BYD M6 DM, Plus dan Minus Setelah 3.000 Km",
-      "featured": false,
-      "autoFeatured": false,
-      "status": "published",
-      "wilayah": "id",
-      "publishAt": "",
-      "updatedAt": "2026-12-13T00:47:21.820Z",
-      "updatedBy": ""
     },
     {
       "id": "harga-byd-titan-7-dm-desember-2026-suv-plug-in-hybrid-mulai-rp-639-juta-otosia",
@@ -10692,138 +10828,87 @@
       "publishAt": "2026-11-27T00:00:00+07:00",
       "updatedAt": "2026-11-27T21:30:00+07:00",
       "updatedBy": "Redaksi"
-    },
-    {
-      "id": "berita-id-1213-01",
-      "title": "Wuling Air Ev Diterbitkan Versi 2027 dengan Baterai Capacity Naik",
-      "url": "https://otomotif.kompas.com/2026/12/12/wuling-air-ev-2027",
-      "source": "Kompas",
-      "date": "2026-12-12",
-      "excerpt": "Wuling resmi merilis versi terbaru Air Ev untuk 2027 dengan kapasitas baterai yang ditingkatkan dan harga kompetitif di segmen entry-level.",
-      "status": "published"
-    },
-    {
-      "id": "berita-us-1213-01",
-      "title": "Rivian R1T Terima Infotainment Update Significant",
-      "url": "https://electrek.co/2026/12/12/rivian-r1t-update",
-      "source": "Electrek",
-      "date": "2026-12-12",
-      "excerpt": "Rivian meluncurkan update over-the-air yang menyentuh sistem infotainment, menambah fitur navigasi dan meningkatkan efisiensi daya bagi model R1T dan R1S.",
-      "status": "published"
-    },
-    {
-      "id": "berita-cn-1213-01",
-      "title": "Nio Buka Stasiun Charging Super Fast di Beijing",
-      "url": "https://cnnindonesia.com/tech/2026/12/12/nio-charging-beijing",
-      "source": "CNN Indonesia",
-      "date": "2026-12-12",
-      "excerpt": "Nio memperluas jaringan stasiun pengisian cepat di Beijing dengan teknologi 500kW, mampu mengisi 80% baterai dalam 15 menit untuk model-model terbarunya.",
-      "status": "published"
-    },
-    {
-      "id": "spklu-jabar-14-des-2026",
-      "title": "SPKLU Baru di Jawa Barat: 5 Lokasi Baru Resmi Dibuka di Bandung dan Surabaya",
-      "source": "ANTARA Bandung",
-      "url": "https://antaranews.com/spklu/jabar/2026/12/14",
-      "date": "2026-12-14",
-      "image": "/gambar/berita/berita-id-2026-12-14-spklu-jabar.webp",
-      "video": "",
-      "excerpt": "Setara lokasi SPKLU baru di Jawa Barat resmi dibuka, terdiri dari 3 stasiun DC 150 kW dan 2 stasiun AC 22 kW di area Bandung Metropolitan dan 2 lokasi di Surabaya. Inisiatif ini bagian dari target nasional 20.000 stasiun akhir 2026.",
-      "featured": false,
-      "autoFeatured": false,
-      "status": "published",
-      "wilayah": "id",
-      "publishAt": "2026-12-14T01:00:00.000Z",
-      "updatedAt": "2026-12-13T22:49:59.880Z",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
-      "id": "catib-karawang-update-14-des",
-      "title": "CATIB Karawang Produksi Baterai Naik 40%: Target 50.000 Unit Bulanan",
-      "source": "Kompas Industri",
-      "url": "https://industri.kompas.com/catib/karawang/2026/12/14",
-      "date": "2026-12-14",
-      "image": "/gambar/berita/berita-id-2026-12-14-catib-karawang.webp",
-      "video": "",
-      "excerpt": "Produksi baterai di CATIB Karawang naik tajam 40% dari bulan sebelumnya, mencapai target 50.000 unit bulanan. Proyek ini mendukung peningkatan kapasitas kendaraan listrik nasional dan pembangunan ekosistem di Jawa Barat.",
-      "featured": false,
-      "autoFeatured": false,
-      "status": "published",
-      "wilayah": "id",
-      "publishAt": "2026-12-14T02:30:00.000Z",
-      "updatedAt": "2026-12-13T22:49:59.880Z",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
-      "id": "tesla-fsd-california-12-2026",
-      "title": "FSD Beta Tesla Dirilis ke Pelanggan California: Update Signifikan untuk Navigasi Kota",
-      "source": "Tesla Blog",
-      "url": "https://blog.tesla.com/fsd-california-update-december-2026",
-      "date": "2026-12-14",
-      "image": "/gambar/berita/berita-us-2026-12-14-tesla-fsd.webp",
-      "video": "",
-      "excerpt": "Tesla merilis FSD Beta terbaru untuk pelanggan California dengan update navigasi kota yang signifikan. Sistem sekarang bisa menangani lambatan kompleks, lalu lintas berseorang, dan pemasangan berhenti di perlintasan dengan akurasi 95%.",
-      "featured": false,
-      "autoFeatured": false,
-      "status": "published",
-      "wilayah": "us",
-      "publishAt": "2026-12-13T19:00:00.000Z",
-      "updatedAt": "2026-12-13T22:49:59.880Z",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
-      "id": "chevrolet-equinox-ev-sales-12-2026",
-      "title": "Chevrolet Equinox EV Penjualan Melonjak 300% di Q4 2026",
-      "source": "InsideEVs US",
-      "url": "https://insideevs.com/chevrolet/equinox-ev-sales-q4-2026",
-      "date": "2026-12-14",
-      "image": "/gambar/berita/berita-us-2026-12-14-equinox.webp",
-      "video": "",
-      "excerpt": "Penjualan Chevrolet Equinox EV melonjak 300% di kuartal keempat 2026, menjadi salah satu EV non-Tesla terlaris di Amerika. Harga kompetitif dan kredensial pengisian baru mendorong minat konsumen.",
-      "featured": false,
-      "autoFeatured": false,
-      "status": "published",
-      "wilayah": "us",
-      "publishAt": "2026-12-13T21:00:00.000Z",
-      "updatedAt": "2026-12-13T22:49:59.880Z",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
-      "id": "nio-et7-delivery-12-2026",
-      "title": "NIO ET7 Delivery Capai 20.000 Unit di Q4 2026",
-      "source": "CarNewsChina",
-      "url": "https://carnewschina.com/nio/et7-delivery-q4-2026",
-      "date": "2026-12-14",
-      "image": "/gambar/berita/berita-cn-2026-12-14-nio-et7.webp",
-      "video": "",
-      "excerpt": "Delivery NIO ET7 capai 20.000 unit di kuartal keempat 2026, dengan peningkatan 250% dari kuartal sebelumnya. Penjualan didorong oleh paket premium dan jaringan swap baterai yang luas di China.",
-      "featured": false,
-      "autoFeatured": false,
-      "status": "published",
-      "wilayah": "cn",
-      "publishAt": "2026-12-13T18:00:00.000Z",
-      "updatedAt": "2026-12-13T22:49:59.880Z",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
-      "id": "byd-seal-china-update-12-2026",
-      "title": "BYD Seal Terjual 15.000 Unit Bulanan di China",
-      "source": "Auto Channel China",
-      "url": "https://auto-channel.com/byd/seal/monthly/2026-12",
-      "date": "2026-12-14",
-      "image": "/gambar/berita/berita-cn-2026-12-14-byd-seal.webp",
-      "video": "",
-      "excerpt": "BYD Seal dijual 15.000 unit bulanan di China akhir 2026, menguatkan posisi sedan listrik menengah di pasar dalam negeri. Harga kompetitif dan autonomi CLTC 650 km mendorong minat pembeli.",
-      "featured": false,
-      "autoFeatured": false,
-      "status": "published",
-      "wilayah": "cn",
-      "publishAt": "2026-12-13T20:00:00.000Z",
-      "updatedAt": "2026-12-13T22:49:59.880Z",
-      "updatedBy": "Redaksi EVKita"
     }
   ],
   "komunitas": [
+    {
+      "id": "komunitas-id-2026-12-15-smoot",
+      "name": "Smoot Electric Riders — Komunitas Motor Listrik Smoot",
+      "source": "Smoot Elektrik",
+      "url": "https://smoot.id/",
+      "note": "Titik kumpul pengguna motor listrik Smoot: pengalaman baterai, perawatan harian, dan biaya pemakaian untuk perjalanan dalam kota. Situs resminya memuat informasi produk dan layanan purnajual, jadi calon pembeli bisa memeriksa jaringan penjualan sebelum membeli.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-15T07:15:00+07:00",
+      "updatedAt": "2026-12-15T04:30:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-id-2026-12-15-zeekr",
+      "name": "Zeekr Indonesia Owners",
+      "source": "Zeekr Indonesia",
+      "url": "https://www.zeekr.id/",
+      "note": "Kanal resmi Zeekr Indonesia untuk pemilik dan calon pembeli Zeekr 7X dan X: informasi produk, jaringan dealer, layanan purnajual, serta kabar pembaruan perangkat lunak kendaraan. Berguna sebelum memesan karena daftar titik layanan resmi ikut diperbarui di sini.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-15T07:30:00+07:00",
+      "updatedAt": "2026-12-15T04:30:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-us-2026-12-15-rivian-owners-forum",
+      "name": "Rivian Forum — R1T, R1S & R2 Owners",
+      "source": "Rivian Owners Forum",
+      "url": "https://www.rivianownersforum.com/",
+      "note": "Owner-run forum for Rivian R1T, R1S and R2: real towing range, tonneau and accessory threads, service-centre wait times, and road-trip charging notes from people who actually drive the trucks.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-15T07:45:00+07:00",
+      "updatedAt": "2026-12-15T04:30:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-us-2026-12-15-plugshare",
+      "name": "PlugShare — Community Charging Map",
+      "source": "PlugShare",
+      "url": "https://www.plugshare.com/",
+      "note": "A community-maintained map of charging locations across the US: check-ins report whether a stall is working, what a session cost, and how busy a site gets. Worth checking before any long drive, because operator apps lag behind reality by days.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-15T08:00:00+07:00",
+      "updatedAt": "2026-12-15T04:30:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-cn-2026-12-15-teld",
+      "name": "特来电 TELD 充电社区",
+      "source": "特来电",
+      "url": "https://www.teld.cn/",
+      "note": "特来电是覆盖全国主要城市的公共充电运营商，站点页会标注快充功率、价格与实时占用情况。对没有家充桩的车主，先用它查清目的地附近的空闲快充，比到了再排队省事得多。",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-15T08:15:00+07:00",
+      "updatedAt": "2026-12-15T04:30:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-cn-2026-12-15-diandong",
+      "name": "电动邦 — 新能源车友社区",
+      "source": "电动邦",
+      "url": "https://www.diandong.com/",
+      "note": "电动邦是面向新能源购车者的导购与社区平台：车型库、真实续航测试、充电费用与车主口碑都集中在这里。准备换车的人可以先用它比价，再去看车主对冬季续航和售后服务的实际反馈。",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-15T08:30:00+07:00",
+      "updatedAt": "2026-12-15T04:30:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
     {
       "id": "komunitas-id-2026-12-07-motor-listrik-indonesia",
       "name": "Motor Listrik Indonesia — Tanya Jawab & Solusi",
@@ -12142,81 +12227,16 @@
       "updatedAt": "2026-12-13T05:48:30.606Z"
     },
     {
-      "id": "komunitas-id-2026-12-14-mgevc-update",
-      "name": "MGEVC — MG Electric Vehicle Community Indonesia (Update Desember 2026)",
-      "source": "MG Motor Indonesia",
-      "url": "https://mgevc.id/",
-      "note": "Komunitas pemilik MG4 EV, MG ZS EV, dan MGS5 EV: kopdar, touring lintas kota, serta panduan harian seputar perawatan dan pengisian daya. Pembaharan terbaru tentang fasilitas pengisian baru di Jawa Barat.",
-      "featured": false,
-      "status": "published",
-      "wilayah": "id",
-      "publishAt": "2026-12-14T03:00:00.000Z",
-      "updatedAt": "2026-12-13T22:49:59.880Z",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
-      "id": "komunitas-id-2026-12-14-pevr-update",
-      "name": "PEVR — Polytron Electric Vehicle Riders (Update Desember 2026)",
-      "source": "Polytron",
-      "url": "https://www.instagram.com/polytron.ev/",
-      "note": "Komunitas pengguna motor listrik Polytron dengan chapter kota, terdaftar resmi di IMI. Basis hampir 42.000 pengguna: berbagi rute, perawatan baterai, dan kegiatan sosial — pengumuman chapter lewat akun Instagram resmi Polytron EV.",
-      "featured": false,
-      "status": "published",
-      "wilayah": "id",
-      "publishAt": "2026-12-14T04:00:00.000Z",
-      "updatedAt": "2026-12-13T22:49:59.880Z",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
-      "id": "komunitas-us-2026-12-14-mache-forum",
-      "name": "Mach-E Forum (Update Desember 2026)",
-      "source": "MachEforum.com",
-      "url": "https://www.macheforum.com/",
-      "note": "Independent Ford Mustang Mach-E owner community: charging, software updates, recalls, and long-distance trip reports from US drivers. Pembaruan terkait jaringan Supercharger dan rute pantau bareng.",
+      "id": "komunitas-us-2026-12-14-volt-club",
+      "name": "Chevrolet Volt Club America",
+      "source": "VoltClubAmerica",
+      "url": "https://voltclubamerica.com/",
+      "note": "Komunitas pemilik Chevrolet Volt dan EV americana: pengalaman pengisian, tips perawatan, dan kegiatan jalan-jalan bersama di seluruh Amerika Serikat.",
       "featured": false,
       "status": "published",
       "wilayah": "us",
       "publishAt": "2026-12-13T23:00:00.000Z",
-      "updatedAt": "2026-12-13T22:49:59.880Z",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
-      "id": "komunitas-us-2026-12-14-cybertruck-club",
-      "name": "Cybertruck Owners Club (Update Desember 2026)",
-      "source": "CybertruckOwnersClub.com",
-      "url": "https://www.cybertruckownersclub.com/",
-      "note": "Owner-run forum for Tesla Cybertruck: towing range, accessory fitment, service experiences, and Supercharger tips across the US. Update terkait firmware terbaru dan aksesoris resmi Tesla.",
-      "featured": false,
-      "status": "published",
-      "wilayah": "us",
-      "publishAt": "2026-12-14T00:00:00.000Z",
-      "updatedAt": "2026-12-13T22:49:59.880Z",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
-      "id": "komunitas-cn-2026-12-14-shenlan",
-      "name": "深蓝汽车车主社区 (Update Desember 2026)",
-      "source": "深蓝汽车",
-      "url": "https://www.deepal.com.cn/",
-      "note": "深蓝（Deepal）官方车主社区入口：用车问答、OTA 更新说明、充电与保养经验，以及线下车友活动报名。适合准备入手增程或纯电车型的用户先看看真实反馈. Update terkait OTA terbaru versi 3.2.",
-      "featured": false,
-      "status": "published",
-      "wilayah": "cn",
-      "publishAt": "2026-12-14T01:00:00.000Z",
-      "updatedAt": "2026-12-13T22:49:59.880Z",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
-      "id": "komunitas-cn-2026-12-14-zhiji",
-      "name": "智己汽车用户社区 (Update Desember 2026)",
-      "source": "智己汽车",
-      "url": "https://www.immotors.com/",
-      "note": "智己（IM Motors）车主交流入口：智能驾驶使用心得、充电权益、城市门店活动与售后预约。想了解高阶辅助驾驶日常表现的人，可以在这里找到车主的一手体验. Update terkait pengisian DC 800V.",
-      "featured": false,
-      "status": "published",
-      "wilayah": "cn",
-      "publishAt": "2026-12-14T02:00:00.000Z",
-      "updatedAt": "2026-12-13T22:49:59.880Z",
+      "updatedAt": "2026-12-14T15:06:47.279Z",
       "updatedBy": "Redaksi EVKita"
     }
   ],
@@ -12850,6 +12870,264 @@
     }
   ],
   "artikel": [
+    {
+      "id": "artikel-id-2026-12-15-biaya-pengisian",
+      "title": "Biaya Ngecas Mobil Listrik: Rumah, SPKLU AC, dan SPKLU DC",
+      "slug": "biaya-ngecas-mobil-listrik-2026",
+      "excerpt": "Menghitung biaya pengisian mobil listrik di Indonesia: tarif listrik rumah, SPKLU AC, dan SPKLU DC, lengkap dengan contoh hitungan untuk baterai 50 kWh dan kebiasaan yang paling menghemat uang.",
+      "body": "## Ringkasan\n\nBiaya pengisian mobil listrik di Indonesia ditentukan oleh tiga hal: tarif listrik golongan rumah Anda, jenis SPKLU yang dipakai (AC atau DC), dan seberapa sering Anda mengecas di luar rumah. Untuk baterai 50 kWh yang diisi dari 20 ke 80 persen (30 kWh), selisih termurah dan termahal bisa mencapai dua kali lipat lebih.\n\n## 1. Tarif rumah adalah patokan termurah\n\nTarif listrik rumah tangga bersubsidi maupun non-subsidi jauh lebih rendah daripada tarif SPKLU publik. Angka pastinya bergantung pada golongan daya di rumah Anda (900 VA, 1.300 VA, 2.200 VA, atau 3.500 VA ke atas) dan tercantum di tagihan serta aplikasi PLN Mobile.\n\nCara menghitungnya sederhana:\n\n1. Catat daya baterai (misalnya 50 kWh).\n2. Kalikan dengan persentase yang Anda isi. 20 ke 80 persen berarti 60 persen, atau 30 kWh.\n3. Kalikan dengan tarif per kWh golongan Anda.\n4. Tambahkan susut pengisian sekitar 5–10 persen, karena sebagian energi hilang menjadi panas di charger dan baterai.\n\nKalau tarif rumah Anda Rp1.445 per kWh, 30 kWh berarti sekitar Rp43.000, dan dengan susut 10 persen menjadi sekitar Rp48.000. Itu biaya untuk jarak sekitar 200–250 km pada mobil listrik kompak.\n\n## 2. SPKLU AC: lebih cepat daripada rumah, lebih murah daripada DC\n\nSPKLU AC umumnya berdaya 7–22 kW. Untuk mobil dengan charger internal 7 kW atau 11 kW, semalam penuh di rumah sudah cukup, jadi SPKLU AC lebih berguna untuk mengisi di kantor, mal, atau hotel tempat mobil parkir lama.\n\nTarif SPKLU ditetapkan operator dan berbeda antarlokasi, umumnya berada di kisaran Rp2.000–Rp3.000 per kWh untuk AC. Karena energinya sama, biaya per kilometer di SPKLU AC kira-kira 40–80 persen lebih mahal daripada mengecas di rumah.\n\n## 3. SPKLU DC: bayar kecepatan, bukan listriknya\n\nSPKLU DC 50–150 kW adalah pilihan saat perjalanan jauh atau ketika baterai tinggal sedikit. Tarifnya paling tinggi, kisaran Rp2.500–Rp4.000 per kWh tergantung operator dan lokasi, dan beberapa operator menerapkan tarif parkir tambahan.\n\nContoh: 30 kWh di SPKLU DC dengan tarif Rp3.000 per kWh berarti Rp90.000, ditambah susut pengisian. Untuk jarak yang sama, biayanya bisa dua kali lipat mengecas di rumah.\n\n## 4. Kebiasaan yang benar-benar menghemat\n\n- **Cas di rumah untuk pemakaian harian.** Ini penghematan terbesar dan tidak butuh usaha apa pun.\n- **Berhenti di 80 persen di SPKLU DC.** Di atas 80 persen, kecepatan pengisian turun drastis karena baterai harus dilindungi, sehingga Anda membayar waktu tunggu lebih lama untuk energi yang sedikit.\n- **Manfaatkan pengisian gratis di mal atau kantor** bila tersedia; banyak pusat perbelanjaan masih menyediakannya untuk pengunjung.\n- **Jangan biarkan baterai kosong terlalu lama.** Selain tidak praktis, baterai yang lama berada di bawah 10 persen mempercepat penuaan.\n- **Periksa tarif sebelum berangkat.** Tarif SPKLU berubah mengikuti kebijakan operator, jadi angka di artikel ini adalah patokan, bukan daftar harga resmi.\n\n## 5. Perkiraan biaya bulanan\n\nUntuk pemakaian 1.200 km sebulan dengan konsumsi 6 km/kWh, Anda memerlukan sekitar 200 kWh. Seluruhnya di rumah dengan tarif Rp1.445 per kWh berarti sekitar Rp290.000 per bulan. Kalau setengahnya dikerjakan di SPKLU DC bertarif Rp3.000, totalnya naik menjadi sekitar Rp445.000. Bandingkan dengan mobil bensin 12 km/liter dan harga Rp13.000 per liter: 100 liter berarti Rp1,3 juta.\n\nAngka di atas adalah perkiraan, bukan tarif resmi. Selalu cek tarif terbaru di aplikasi operator dan PLN Mobile sebelum menghitung anggaran.",
+      "author": "Redaksi EVKita",
+      "category": "Panduan",
+      "tags": [
+        "biaya pengisian",
+        "SPKLU",
+        "tarif listrik",
+        "2026",
+        "Indonesia"
+      ],
+      "sources": [
+        {
+          "label": "PLN — Pengisian Kendaraan Listrik",
+          "url": "https://web.pln.co.id/"
+        },
+        {
+          "label": "Kementerian ESDM",
+          "url": "https://www.esdm.go.id/"
+        },
+        {
+          "label": "PLN Mobile",
+          "url": "https://web.pln.co.id/pelanggan/produk/layanan-digital"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/id-biaya-pengisian-ev-15des.webp",
+      "seoTitle": "Biaya Ngecas Mobil Listrik 2026: Rumah vs SPKLU AC vs DC",
+      "keywords": "biaya ngecas mobil listrik, tarif SPKLU, tarif listrik rumah, mobil listrik Indonesia",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-15",
+      "status": "published",
+      "publishAt": "2026-12-15T08:00:00+07:00",
+      "updatedAt": "2026-12-15T04:30:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-id-2026-12-15-baterai-ev-bekas",
+      "title": "Membeli Mobil Listrik Bekas: Tujuh Hal yang Wajib Diminta Sebelum Bayar",
+      "slug": "cek-baterai-mobil-listrik-bekas-2026",
+      "excerpt": "Harga mobil listrik bekas turun cepat, tetapi risikonya terkonsentrasi di satu komponen: baterai. Ini daftar dokumen dan pengujian yang harus Anda minta sebelum membayar, termasuk cara membaca laporan kesehatan baterai.",
+      "body": "## Ringkasan\n\nMobil listrik bekas kini masuk akal secara harga, tetapi penurunan nilai terbesarnya ada di baterai. Sebelum membayar, mintalah tujuh hal berikut. Penjual yang serius tidak akan keberatan.\n\n## 1. Laporan state of health (SOH) baterai\n\nSOH menyatakan kapasitas baterai yang tersisa dibanding kondisinya saat baru. Laporan ini bisa dikeluarkan lewat alat diagnostik resmi di diler. Di bawah 85 persen pada mobil berusia tiga tahun adalah tanda baterai sering dipakai pengisian cepat atau dibiarkan di suhu ekstrem. Jangan menerima tangkapan layar aplikasi sebagai bukti tunggal; minta berkas cetak dari diler.\n\n## 2. Status garansi baterai dan apakah bisa dialihkan\n\nGaransi baterai biasanya berlaku 8 tahun atau 160.000 km, dan yang dijamin adalah kapasitas minimum, bukan seluruh sistem. Tanyakan tiga hal: sisa waktunya, apakah garansi mengikuti pemilik baru, dan apakah servis berkala harus dilakukan di diler resmi agar garansi tidak batal.\n\n## 3. Riwayat servis lengkap\n\nMobil listrik tetap butuh perawatan: cairan rem, filter kabin, rotasi ban, dan pemeriksaan sistem pendingin baterai. Riwayat yang bolong menunjukkan pemilik sebelumnya tidak disiplin, dan itu biasanya berhubungan langsung dengan kondisi baterai.\n\n## 4. Hasil pemeriksaan baterai dengan alat diagnostik\n\nMinta hasil pembacaan BMS: jumlah sel, tegangan sel tertinggi dan terendah, jumlah siklus pengisian, serta suhu maksimum yang pernah tercatat. Selisih tegangan antarsel yang besar menandakan modul mulai tidak seimbang. Ini pekerjaan 30 menit di diler dan layak dibayar sendiri kalau penjual belum menyediakannya.\n\n## 5. Uji pengisian cepat yang sebenarnya\n\nIsilah di SPKLU DC dan catat: daya maksimum yang tercapai, waktu dari 20 ke 80 persen, dan apakah daya turun drastis sebelum 80 persen. Baterai yang sehat menerima daya tinggi sampai sekitar 60–70 persen. Kalau kecepatannya anjlok sejak 40 persen, baterai sudah lelah atau sistem pendinginnya bermasalah.\n\n## 6. Pengecekan kampanye recall\n\nBuka situs resmi merek atau basis data recall pemerintah dan masukkan nomor rangka. Contoh terbaru: Lucid menarik 27.826 unit Air di Amerika Serikat karena modul airbag penumpang depan, dengan pemberitahuan kepada pemilik mulai Februari 2027. Recall resmi gratis diperbaiki; yang berbahaya adalah recall yang tidak pernah dikerjakan pemilik sebelumnya.\n\n## 7. Harga pembanding, bukan hanya harga penawaran\n\nBandingkan dengan penawaran sejenis di platform jual beli dan forum pemilik. Mobil listrik bekas dengan baterai di bawah 85 persen SOH pantas dihargai 15–25 persen lebih rendah daripada unit dengan SOH di atas 92 persen. Kalau selisihnya tidak sebesar itu, penjual sedang membebankan risiko baterai kepada Anda.\n\n## Setelah membeli\n\n- Cas di rumah dengan pengisian AC untuk pemakaian harian; pengisian cepat dipakai saat perjalanan jauh saja.\n- Jangan biarkan baterai di bawah 10 persen atau di atas 90 persen dalam waktu lama.\n- Simpan mobil di tempat teduh bila memungkinkan; panas adalah musuh utama baterai di iklim tropis.\n- Catat SOH setiap tahun supaya Anda tahu laju penurunannya.\n\nAngka SOH dan garansi berbeda antarmerek. Selalu cocokkan dengan buku manual dan diler resmi kendaraan Anda; artikel ini adalah panduan pemeriksaan, bukan jaminan kondisi unit tertentu.",
+      "author": "Redaksi EVKita",
+      "category": "Panduan",
+      "tags": [
+        "mobil listrik bekas",
+        "baterai",
+        "SOH",
+        "garansi",
+        "2026"
+      ],
+      "sources": [
+        {
+          "label": "NHTSA — Electric and Hybrid Vehicles",
+          "url": "https://www.nhtsa.gov/equipment/electric-and-hybrid-vehicles"
+        },
+        {
+          "label": "InsideEVs — Lucid Air airbag recall",
+          "url": "https://insideevs.com/news/818686/lucid-air-airbag-recall/"
+        },
+        {
+          "label": "Kementerian ESDM",
+          "url": "https://www.esdm.go.id/"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/id-baterai-ev-bekas-15des.webp",
+      "seoTitle": "Cek Mobil Listrik Bekas: 7 Hal Wajib Sebelum Bayar",
+      "keywords": "mobil listrik bekas, cek baterai EV, SOH baterai, garansi baterai, panduan 2026",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-15",
+      "status": "published",
+      "publishAt": "2026-12-15T08:30:00+07:00",
+      "updatedAt": "2026-12-15T04:30:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-us-2026-12-15-winter-range",
+      "title": "EV Winter Range: What Actually Helps, And What Is Just Marketing",
+      "slug": "ev-winter-range-what-works-2026",
+      "excerpt": "Cold weather can cut usable range by a fifth or more. Preconditioning while plugged in, heat pumps and seat heaters do most of the work; a thicker jacket does none. Here is the order that matters.",
+      "body": "## The short version\n\nCold slows the chemistry inside the pack and forces the car to spend energy heating the cabin. You cannot change the first, but you can control when and how you pay for the second. Drivers who preheat while still plugged in routinely report 10 to 20 percent more usable range than drivers who start cold.\n\n## 1. Precondition while plugged in\n\nThe single biggest win. Cabin and battery heating pull several kilowatts; doing it on grid power before you unplug moves that cost off the battery. Most EVs let you schedule this in the app or the charge menu. Tesla engineers recently pointed out that manual preconditioning — switching it on deliberately before a cold departure rather than relying on the automatic trigger — extends range noticeably, because the pack reaches its efficient window before you leave.\n\n## 2. Use the heated seats and wheel, lower the cabin setpoint\n\nHeating a person takes far less energy than heating the air in a cabin. A 2-3 degree lower cabin temperature plus seat and steering-wheel heat is the classic winter trade-off and it works.\n\n## 3. Check whether you have a heat pump\n\nA heat pump moves heat instead of generating it, and in mild cold it is two to three times more efficient than resistive heating. If your car has one, using the auto climate mode usually gets more out of it than manual blasting.\n\n## 4. Precondition the battery before fast charging\n\nA cold pack accepts charge slowly, no matter how powerful the charger is. Route planning to a DC charger usually triggers battery preconditioning automatically. If you are driving to a charger manually, start it 20-30 minutes out.\n\n## 5. Watch tyre pressure, not just tyres\n\nPressure falls with temperature — roughly 1 psi per 10 degrees F. Under-inflated tyres raise rolling resistance, and that cost shows up as range you cannot get back. Check pressure cold, once a month in winter.\n\n## 6. Do not leave the car at a low state of charge in freezing weather\n\nA pack sitting at 5 percent in sub-zero temperatures is harder to charge and ages faster. If you cannot plug in overnight, leave it at 40-50 percent instead.\n\n## What does not help\n\n- **Driving in eco mode alone.** It helps, but less than preconditioning.\n- **Turning the heater off entirely.** You will fog the windows and spend more energy on defrost.\n- **A \"winter range extension\" accessory that claims to warm the pack from outside.** The pack has its own heater; adding a blanket does very little.\n\n## How much range are we talking about?\n\nA widely cited rule of thumb is a 20-30 percent loss in freezing conditions, more in stop-and-go city driving where cabin heating dominates. Plan charging stops as if you had three quarters of the rated range, and keep a 15 percent buffer. That is boring advice, and it is the difference between a relaxed trip and a tow truck.",
+      "author": "Redaksi EVKita",
+      "category": "Guide",
+      "tags": [
+        "winter range",
+        "preconditioning",
+        "charging",
+        "2026",
+        "United States"
+      ],
+      "sources": [
+        {
+          "label": "InsideEVs — Tesla manual preconditioning",
+          "url": "https://insideevs.com/news/818767/tesla-manual-preconditioning-extends-range/"
+        },
+        {
+          "label": "Electrek",
+          "url": "https://electrek.co/"
+        },
+        {
+          "label": "U.S. Department of Energy — FuelEconomy.gov",
+          "url": "https://www.fueleconomy.gov/feg/evtech.shtml"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/us-winter-range-15des.webp",
+      "seoTitle": "EV Winter Range 2026: What Actually Helps",
+      "keywords": "EV winter range, preconditioning, heat pump, cold weather charging, 2026",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-15",
+      "status": "published",
+      "publishAt": "2026-12-15T09:00:00+07:00",
+      "updatedAt": "2026-12-15T04:30:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-us-2026-12-15-charging-curve",
+      "title": "Why Fast Charging Slows Down After 80 Percent, And What It Costs You",
+      "slug": "ev-charging-curve-cost-2026",
+      "excerpt": "The BMW i3 reaches 80 percent in 21 minutes and then crawls. That is not a bug: it is the charging curve, and understanding it changes how you plan stops and how much you pay per mile.",
+      "body": "## The curve, in plain terms\n\nAn EV does not accept power at a constant rate. It tapers: peak power for a short window when the pack is empty and warm, then a steady decline as state of charge climbs. InsideEVs measured the BMW i3 hitting 80 percent in 21 minutes, then slowing painfully for the last fifth. Every manufacturer draws this curve differently, but the shape is universal.\n\n## Why the car does it\n\nLithium cells age faster when they are pushed hard at high state of charge and high temperature. The battery management system therefore reduces current as the pack fills, and it also throttles when the pack is cold or too hot. The taper is a durability feature you paid for, not a defect.\n\n## What it costs\n\nTwo costs stack up:\n\n1. **Time** — the last 20 percent can take as long as the first 60.\n2. **Money** — most US DC fast charging is priced per kWh, so the slow portion is not more expensive per unit of energy, but it is far more expensive per minute of your trip if the site charges idle or parking fees.\n\nExample: a 75 kWh pack charged from 10 to 80 percent adds about 52 kWh. At $0.45/kWh that is roughly $24. Going on to 100 percent adds 15 kWh — about $7 — but may add 25 minutes. On a 500-mile day, three stops that each run to 100 percent cost you over an hour.\n\n## How to plan around it\n\n- **Stop at 60-80 percent** on road trips and charge more often. Total trip time is usually shorter.\n- **Arrive low.** A pack at 10 percent accepts more power than one at 40 percent, for longer.\n- **Precondition the battery** before the stop; a warm pack holds peak power longer.\n- **Pick chargers by reliability, not headline kW.** A working 150 kW stall beats a broken 350 kW one.\n- **Check the site's idle fee.** Some networks bill per minute after charging finishes, which is the real reason long tail-charging gets expensive.\n\n## What about home charging?\n\nNone of this matters at home. AC charging runs at 7-11 kW and the taper is invisible over an overnight session. The curve is a road-trip problem, which is why the practical advice is simple: charge at home, and treat DC fast charging as a tool for the two or three long trips a year.",
+      "author": "Redaksi EVKita",
+      "category": "Guide",
+      "tags": [
+        "fast charging",
+        "charging curve",
+        "road trip",
+        "2026",
+        "United States"
+      ],
+      "sources": [
+        {
+          "label": "InsideEVs — BMW i3 charging test",
+          "url": "https://insideevs.com/news/818783/bmw-i3-full-charging-slow/"
+        },
+        {
+          "label": "U.S. Department of Energy — Alternative Fuels Data Center",
+          "url": "https://afdc.energy.gov/"
+        },
+        {
+          "label": "Electrify America",
+          "url": "https://www.electrifyamerica.com/"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/us-charging-curve-15des.webp",
+      "seoTitle": "EV Charging Curve Explained: Why 80% Is the Practical Limit",
+      "keywords": "EV charging curve, fast charging taper, DC charging cost, 80 percent charging, 2026",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-15",
+      "status": "published",
+      "publishAt": "2026-12-15T09:30:00+07:00",
+      "updatedAt": "2026-12-15T04:30:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-cn-2026-12-15-xiaofeishui",
+      "title": "2027 年消费税改革后，买车会变贵吗？",
+      "slug": "cn-xiaofeishui-2027-gouche",
+      "excerpt": "财政部等三部门 12 月 14 日公告，2027 年起汽车消费税改在零售环节征收。税率没变，但开票方式、经销商现金流和终端优惠都可能跟着变，这才是购车者该关心的部分。",
+      "body": "## 一句话结论\n\n税率不变，征收环节变了。对绝大多数家用新能源车买家来说，指导价不会因为这次改革直接上涨；真正会变的是经销商的资金占用、开票流程，以及年底冲量时优惠的力度。\n\n## 改了什么\n\n财政部、海关总署、税务总局 12 月 14 日联合发布公告，自 2027 年起将汽车消费税的征收环节从生产、进口环节后移至零售环节，涉及汽车、摩托车、游艇、贵重首饰及珠宝玉石、烟花五类商品。\n\n公告同时明确：把汽车销售给依法需要办理车辆首次登记的单位或个人，就属于零售环节；销售方是纳税义务人，负责申报缴税，消费者不需要自己报税。\n\n## 税率有没有变\n\n没有。乘用车仍按排量分七档征收：\n\n1. 1.0 升及以下：1%\n2. 1.0 升至 1.5 升：3%\n3. 1.5 升至 2.0 升：5%\n4. 2.0 升至 2.5 升：9%\n5. 2.5 升至 3.0 升：12%\n6. 3.0 升至 4.0 升：25%\n7. 4.0 升以上：40%\n\n轻型、中型商用客车仍为 5%。超豪华小汽车在基础税率之上再加征 10%；纯电、燃料电池等没有排量的超豪华车型，按 10% 征收。\n\n## 对纯电车主意味着什么\n\n多数 10 万到 30 万元区间的纯电车型本来就不属于\"超豪华\"范围，也不会因排量档次被征税，所以这次改革对它们没有直接加税。需要留意的是超豪华纯电车型：没有排量可以套档次，就统一按 10% 计算。\n\n## 真正可能受影响的三件事\n\n- **终端价格节奏。** 征税环节后移后，经销商垫付的税款减少，资金压力下降；但开票与申报流程要重建，短期内部分门店可能收紧优惠来消化合规成本。\n- **开票金额与实际成交价。** 税基跟着零售价走，赠品、加装、金融贴息的包装方式会受到更严格的审视。\n- **二手与库存车。** 2026 年底到 2027 年初的过渡期，库存车的开票时点会直接影响税负，谈价时值得问清楚。\n\n## 购车建议\n\n如果你本来就计划在 2027 年上半年买车，不必为了这次改革提前下单——税率没变，价格不会因此跳涨。更值得花时间的是把同级别三款车的实际落地价、保险、充电成本和保养周期列成一张表，再决定。政策细节以财政部与税务总局的正式公告为准。",
+      "author": "Redaksi EVKita",
+      "category": "政策",
+      "tags": [
+        "消费税",
+        "2027",
+        "购车成本",
+        "新能源",
+        "政策"
+      ],
+      "sources": [
+        {
+          "label": "CnEVPost — China reforms car consumption tax collection",
+          "url": "https://cnevpost.com/2026/12/14/china-reforms-car-consumption-tax-collection/"
+        },
+        {
+          "label": "财政部",
+          "url": "https://www.mof.gov.cn/"
+        },
+        {
+          "label": "国家税务总局",
+          "url": "https://www.chinatax.gov.cn/"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/cn-pajak-konsumsi-15des.webp",
+      "seoTitle": "2027 年汽车消费税改革：购车成本变化解读",
+      "keywords": "汽车消费税, 2027, 零售环节, 购车成本, 新能源车",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-15",
+      "status": "published",
+      "publishAt": "2026-12-15T10:00:00+07:00",
+      "updatedAt": "2026-12-15T04:30:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-cn-2026-12-15-huan-dian",
+      "title": "换电还是快充？2026 年底中国车主的补能选择",
+      "slug": "cn-huan-dian-vs-kuaichong-2026",
+      "excerpt": "12 月 19 日 NIO Day 上全新 ET5T 将首发，换电再次成为话题。但换电和快充不是谁替代谁：它们解决的是两种完全不同的用车场景，成本结构也不一样。",
+      "body": "## 先分清两种场景\n\n补能选择取决于你有没有固定车位能装家充桩。这一条比车型、品牌、电池容量都重要。\n\n- **有家充桩：** 日常 90% 的补能在家里完成，公共网络只在长途时用。换电对你的价值主要是省下长途排队时间。\n- **没有家充桩：** 补能完全依赖公共网络，这时候换电的\"三分钟走人\"和快充的\"半小时等待\"差别会直接变成每周的时间成本。\n\n## 换电的真实优势\n\n1. **时间确定。** 换电时长基本固定，不受电池温度、剩余电量影响；快充在低温和高电量区间会明显变慢。\n2. **电池由运营方负责健康。** 电池衰减风险从个人转移到换电网络，对长期持车的人是隐性收益。\n3. **不占车位。** 对老小区、路边停车的用户，这是决定性因素。\n\n## 换电的真实限制\n\n- **网络密度决定一切。** 换电站只覆盖主要城市与高速干线，去偏远地区仍然要靠充电桩。\n- **车型绑定。** 换电电池包规格由厂商定义，跨品牌不通用。\n- **高峰期排队。** 节假日高速服务区的换电站同样会排队，只是队伍移动得更快。\n\n## 快充的真实优势\n\n- **覆盖最广。** 特来电等运营商的公共快充已经铺到县城与高速服务区，走到哪里都能补。\n- **不绑车型。** 任何符合国标的车都能用。\n- **成本可控。** 按度计费，家用桩夜间谷电最便宜。\n\n## 成本怎么算\n\n按 60 kWh 电池、从 20% 充到 80%（约 36 kWh）估算：\n\n- 家充桩夜间谷电：约 0.3–0.5 元/度，一次约 11–18 元。\n- 公共快充：约 1.2–2.0 元/度（含服务费），一次约 43–72 元。\n- 换电：多为按次或按度计费，单次通常高于同等电量快充，但省下 20–40 分钟。\n\n如果一年跑 2 万公里、百公里电耗 15 度，全年用电约 3,000 度。全用公共快充与全用家充的差价可以达到 3,000–5,000 元，这就是为什么\"能不能装家充桩\"是最该先确认的事。\n\n## 2026 年底的判断\n\n换电网络仍在扩张：长安与宁德时代已签署协议，目标指向百万辆级换电车型。与此同时，快充功率继续上探，350 kW 以上的站点在高速干线越来越常见。\n\n对普通家庭用户的建议很朴素：**先确认能不能装家充桩，再决定要不要为换电付费。** 能装桩，快充足够；不能装桩且常年跑长途，换电值这个溢价。具体站点与价格请以运营方 App 的实时信息为准。",
+      "author": "Redaksi EVKita",
+      "category": "基础设施",
+      "tags": [
+        "换电",
+        "快充",
+        "补能",
+        "2026",
+        "中国"
+      ],
+      "sources": [
+        {
+          "label": "CnEVPost — 蔚来 1 万座补能设施（4346 座换电站）",
+          "url": "https://cnevpost.com/2026/12/10/nio-reaches-10000-power-stations-china-4346-swap-sites/"
+        },
+        {
+          "label": "特来电",
+          "url": "https://www.teld.cn/"
+        },
+        {
+          "label": "中国充电联盟",
+          "url": "https://www.evcipa.org.cn/"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/cn-battery-swap-15des.webp",
+      "seoTitle": "换电 vs 快充：2026 年中国车主补能成本对比",
+      "keywords": "换电, 快充, 补能成本, 家充桩, 2026",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-15",
+      "status": "published",
+      "publishAt": "2026-12-15T10:30:00+07:00",
+      "updatedAt": "2026-12-15T04:30:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
     {
       "id": "artikel-id-2026-12-07-bms-motor-listrik",
       "title": "BMS pada Motor Listrik: Fungsi, Tanda Masalah, dan Cara Merawat Baterainya",
@@ -23292,7 +23570,7 @@
       "title": "Top EVs Q3 2026: Model Y Leading, Model 3 Maintains Second",
       "slug": "cox-q3-2026",
       "excerpt": "Cox Automotive dan KBB melaporkan Tesla Model Y masih dominan Q3 2026, dengan Model 3 menjaga posisi kedua. Ioniq 5 naik ke ketiga.",
-      "body": "# Top EVs Q3 2026 menurut Cox Automotive\n\nLaporan terbaru dari Cox Automotive dan Kelley Blue Book mengungkap top electric vehicle mybertayang Q3 2026:\n\n1. Tesla Model Y - 262.491 unit (YTD)\n2. Tesla Model 3 - 106.962 unit (YTD)\n3. Hyundai Ioniq 5 - 31.112 unit (YTD)\n4. Chevrolet Equinox EV - 18.154 unit (YTD)\n5. Rivian R1S - 17.259 unit (YTD)\n\nModel Tesla terus mendominasi pasar EV Amerika, meski kompetitor seperti Hyundai dan Rivian menunjukkan pertumbuhan yang signifikan.\n",
+      "body": "# Top EVs Q3 2026 menurut Cox Automotive\n\nLaporan terbaru dari Cox Automotive dan Kelley Blue Book mengungkap mobil listrik terlaris di Amerika Serikat pada Q3 2026:\n\n1. Tesla Model Y - 262.491 unit (YTD)\n2. Tesla Model 3 - 106.962 unit (YTD)\n3. Hyundai Ioniq 5 - 31.112 unit (YTD)\n4. Chevrolet Equinox EV - 18.154 unit (YTD)\n5. Rivian R1S - 17.259 unit (YTD)\n\nModel Tesla terus mendominasi pasar EV Amerika, meski kompetitor seperti Hyundai dan Rivian menunjukkan pertumbuhan yang signifikan.\n",
       "author": "Redaksi EVKita",
       "category": "Katalog",
       "tags": [
@@ -23318,7 +23596,9 @@
       "featured": false,
       "aiAssisted": false,
       "auto": false,
-      "keywords": "katalog, amerika, q3 2026"
+      "keywords": "katalog, amerika, q3 2026",
+      "updatedAt": "2026-12-15T04:30:00.000Z",
+      "updatedBy": "Redaksi EVKita"
     },
     {
       "id": "cn-cpca-nov-2026",
@@ -23512,7 +23792,7 @@
         }
       ],
       "wilayah": "us",
-      "image": "/gambar/artikel/us-ev-lease-buyout-14des.webp",
+      "image": "",
       "seoTitle": "End-of-Lease EV Buyout 2026: Residuals and Battery Checks",
       "keywords": "lease, buyout, battery warranty, 2026, United States",
       "noindex": false,
@@ -23522,15 +23802,15 @@
       "date": "2026-12-14",
       "status": "published",
       "publishAt": "2026-12-14T04:30:00.000Z",
-      "updatedAt": "2026-12-13T22:49:59.880Z",
+      "updatedAt": "2026-12-15T04:30:00.000Z",
       "updatedBy": "Redaksi EVKita"
     },
     {
       "id": "artikel-cn-2026-12-14-dongji-charging",
-      "title": "冬季闪充实测报告：-20°C 下 80% 充电耗时分析",
+      "title": "冬季快充为什么变慢：低温充电的物理限制与车主对策",
       "slug": "dongji-shanshan-shice-20c-80chong",
-      "excerpt": "实测比亚迪第二代刀片电池在-20°C环境下，从20%充至80%约需要15分钟，对比常温10分钟。文章分析低温充电瓶颈和车主可操作的预热策略。",
-      "body": "## 摘要\n\n2026 年 12 月在漠河进行冬季闪充实测：搭载第二代刀片电池的车型在近 -20°C 环境下，电量从 20% 充至 80% 大约需要 15 分钟，仅比常温（10 分钟）多出 5 分钟。\n\n## 实测数据\n- 测试车辆：比亚迪海豹 06 EV\n- 环境温度：近 -20°C\n- 电量范围：20% → 80%\n- Waktu: 15 menit (normal: 10 menit)\n- Charge pile: 150 kW DC闪充站\n\n## 为什么低温会延长 waktu charging\n锂电池在低温下，电解液变得更黏，锂离子移动变慢，负极嵌入锂离子的速度下降. Jika dipaksa dengan arus besar, lithium ion bisa terakumulasi di permukaan negatif membentuk logam lithium (析锂), berisiko kerusakan dan safety.\n\n## BMS Response\nBMS kendaraan akan secara otomatis membatasi arus charging ketika deteksi suhu sel di bawah batas aman. Ini bukan kegagalan sistem, tapi perlindungan otomatis.\n\n## Apa yang Bisa Dilakukan Pemilik\n1. **Pre-conditioning sebelum tiba stasiun** — dalam beberapa menit sebelum sampai, aktifkan pemanasan baterai melalui aplikasi mobil\n2. **Park di area terlindung** — garasi atau area yang menghindari angin langsung\n3. **Jaga SoC di atas 20%** — baterai dengan charge lebih tinggi cepat menerima arus\n4. **Gunakan charger 800V jika tersedia** — teknologi ini lebih toleran terhadap suhu Rendah\n\n## Kesimpulan\nDifferensi 5 menit antara low temp vs normal acceptable untuk pengemudi harian. Kunci adalah preconditioning dan menjaga baterai dalam rentang charge yang optimal.",
+      "excerpt": "同一台车、同一个充电桩，冬天从 20% 充到 80% 往往要多花十几分钟。原因不在充电桩功率不够，而在电池本身：低温让锂离子移动变慢，BMS 必须主动限流。理解这条规律，就能把冬天补能的时间安排得更从容。",
+      "body": "## 一句话结论\n\n低温下充电变慢，是电池管理系统（BMS）主动限流的结果，不是故障。你能做的三件事是：出发前预热电池、到站时让电量尽量低、把充电计划放宽 10–20 分钟。\n\n## 为什么低温会拖慢充电\n\n锂电池的电解液在低温下黏度上升，锂离子在正负极之间移动变慢；负极接收锂离子的速度也随之下降。如果此时仍强行大电流充电，锂离子来不及嵌入负极，就会在表面析出金属锂（析锂），既损失容量，也带来安全风险。\n\n因此当电芯温度低于安全阈值时，BMS 会自动降低充电电流。你在车机上看到的\"功率上不去\"，正是这套保护在工作。\n\n## 三个可操作的对策\n\n1. **出发前预热（preconditioning）。** 多数车型支持用 App 提前开启电池预热，或在导航到快充站时自动触发。提前 20–30 分钟开始，到站时电池已在合适温度区间，功率能更早拉高。\n2. **到站时电量尽量低。** 电池在低电量区间能承受更高功率，且持续时间更长。规划时把\"到站剩 10%–20%\"当作目标，而不是\"剩 40% 顺便充一下\"。\n3. **把等待时间算进去。** 冬天一次 20%→80% 的补能，请按比平时多 10–20 分钟来安排，别把行程卡得太紧。\n\n## 停车与日常习惯\n\n- 有条件就停地下车库或避风处，减少夜间降温幅度。\n- 长期停放不要留在极低电量，冬季尤其如此；40%–60% 是更稳妥的区间。\n- 冬季胎压会随气温下降，胎压不足会额外增加电耗，每月冷车检查一次。\n\n## 不要做的事\n\n- 不要在电池很冷时反复尝试拉满功率，系统只会继续限流。\n- 不要为了省时间而跳过预热、直接大功率硬充，长期如此会加速电池衰减。\n\n具体限流阈值与预热方式因车型而异，请以车辆说明书与厂商 App 的说明为准。",
       "author": "Redaksi EVKita",
       "category": "指南",
       "tags": [
@@ -23556,8 +23836,8 @@
       ],
       "wilayah": "cn",
       "image": "/gambar/artikel/cn-dongchi-shanshan-14des.webp",
-      "seoTitle": "冬季闪充实测：-20°C 下充电性能分析",
-      "keywords": "冬季充电, 闪充, 比亚迪, 刀片电池, 新能源",
+      "seoTitle": "冬季快充变慢的原因与对策 | 低温充电指南",
+      "keywords": "冬季充电, 低温快充, 电池预热, BMS 限流, 2026",
       "noindex": false,
       "featured": false,
       "aiAssisted": false,
@@ -23565,15 +23845,15 @@
       "date": "2026-12-14",
       "status": "published",
       "publishAt": "2026-12-14T09:00:00.000Z",
-      "updatedAt": "2026-12-13T22:49:59.880Z",
+      "updatedAt": "2026-12-15T04:30:00.000Z",
       "updatedBy": "Redaksi EVKita"
     },
     {
       "id": "artikel-cn-2026-12-14-charging-infrastructure",
-      "title": "中国充电基础设施 2026：新增 5,000 座闪充站 12 月开通",
+      "title": "2026 年底中国补能网络：高速快充、换电与城市充电怎么选",
       "slug": "cn-charging-infra-2026-12",
-      "excerpt": "中国在2026年12月新增5,000座闪充站正式开通，覆盖高速公路主要节点和城市郊区，是2026年末的里程�达到100,000座总目标的关键一步。",
-      "body": "## 摘要\n\n2026 年 12 月，中国 formally开通 5,000 座新建闪充站，总数突破 85,000 座，向 2026年末 目标 100,000 座 迈进。新站点主要布局在:\n\n1. 高速公路节点 — 每 50-100 km ada satu stasiun flash\n2. 城市郊区 — Mendukung perjalanan pulang pulang libur\n3. 商业综合体 — Pelayanan untuk pemilik komersil\n\n## 技术规格\n- 多数站点: 150-200 kW DC fast charging\n- 少数 flagship站点: 350 kW+ 超快充\n- 支持协议: CCS2, GB/T, NACS (via adapter)\n\n## 对车主的影响\n- Range anxiety significantly reduced di rute longitudinal\n- Winter charging performance lebih baik dengan infrastructure yang lebih baik\n- Harga konkurensif: ¥1.5-¥3 per kWh untuk DC flash\n\n## 2026 年目标 vs Realisasi\n- Target: 100,000 座 total\n- 11月实 realization: 80,000 座\n- 12月新增: 5,000 座\n- Projected year-end: 85,000-90,000 座\n\nArtikel ini memberikan wawasan tentang bagaimana infrastruktur mempengaruhi penggunaan kendaraan listrik di China di akhir 2026.",
+      "excerpt": "年底长途出行前，先弄清楚三种补能方式的分工：高速服务区的直流快充、城市里的换电站，以及小区与写字楼的慢充。它们的覆盖、价格和时间成本完全不同，选错了就会在服务区排一小时队。",
+      "body": "## 三种补能方式，三种用途\n\n中国的新能源补能网络大致分三层，各有各的适用场景：\n\n1. **高速服务区直流快充** — 长途主力。功率从 120 kW 到 350 kW 不等，节假日高峰期排队最严重。\n2. **城市换电站** — 时间最确定，但只服务特定品牌与车型，网络集中在一二线城市与主要高速干线。\n3. **小区与写字楼慢充** — 最便宜，适合过夜或上班期间补能，功率通常 7–11 kW。\n\n## 长途出行怎么排\n\n- **出发前把电量充到 90% 以上**，第一个补能点尽量放在行程 250–300 km 之后。\n- **优先选择功率 150 kW 以上的站点**，并在运营商 App 里确认\"空闲\"而不是\"存在\"。站点列表里有桩，不等于桩能用。\n- **不要把行程压在一条补能路径上。** 每个补能点准备一个备选站，尤其在省界与山区路段。\n- **节假日错峰。** 服务区最堵的时段是上午 9–11 点与下午 4–6 点，提前或推后一小时差别很大。\n\n## 换电适合谁\n\n换电的核心优势是时间确定：不受电池温度与剩余电量影响，几分钟完成。适合没有家充桩、又经常跑长途的用户。但它绑定品牌与电池规格，跨品牌不通用；节假日高速换电站同样会排队，只是队伍移动更快。\n\n行业侧的动作也在加速：12 月 14 日的行业消息显示，长安与宁德时代已就换电车型签署合作，目标指向百万辆级规模。这意味着未来两三年换电网络还会继续加密。\n\n## 城市通勤怎么排\n\n如果有固定车位，装一个 7 kW 家充桩，夜间谷电充电是成本最低的方案，日常几乎不需要公共快充。没有固定车位的话，把公司或常去的商场慢充当作主力，快充只在应急时使用。\n\n## 成本参考\n\n按 60 kWh 电池、一次补 36 kWh 估算：家充谷电约 11–18 元；公共快充（含服务费）约 43–72 元；换电多为按次或按度计费，单次通常高于同等电量快充，但省下 20–40 分钟。价格随运营商与时段浮动，请以 App 实时报价为准。\n\n## 一句话总结\n\n能装家充桩就以慢充为主；跑长途看高速快充的实时占用；没有家充桩又常跑长途，再考虑换电。别把三种方式混着算账，它们解决的本来就不是同一个问题。",
       "author": "Redaksi EVKita",
       "category": "Infrastruktur",
       "tags": [
@@ -23599,8 +23879,8 @@
       ],
       "wilayah": "cn",
       "image": "/gambar/artikel/cn-charging-infra-14des.webp",
-      "seoTitle": "中国充电基础设施 2026: 5,000 座闪充站 Buka",
-      "keywords": "充电桩, 闪充, 2026, China, 基础设施",
+      "seoTitle": "2026 年底中国补能网络怎么选：快充、换电、慢充",
+      "keywords": "充电网络, 高速快充, 换电, 家充桩, 2026",
       "noindex": false,
       "featured": false,
       "aiAssisted": false,
@@ -23608,7 +23888,7 @@
       "date": "2026-12-14",
       "status": "published",
       "publishAt": "2026-12-14T10:00:00.000Z",
-      "updatedAt": "2026-12-13T22:49:59.880Z",
+      "updatedAt": "2026-12-15T04:30:00.000Z",
       "updatedBy": "Redaksi EVKita"
     }
   ],
