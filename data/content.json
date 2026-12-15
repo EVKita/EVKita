@@ -7284,31 +7284,6 @@
       "updatedBy": "Redaksi EVKita"
     },
     {
-      "id": "us-ionna-rechargery-westminster-ca",
-      "name": "IONNA Rechargery — Westminster, CA",
-      "operator": "IONNA",
-      "jenis": "Mobil",
-      "area": "California (Orange County)",
-      "address": "6260 Westminster Blvd, Westminster, CA 92683, United States",
-      "power": "400 kW",
-      "connector": "NACS, CCS",
-      "arus": "DC",
-      "baruSampai": "2027-01-09",
-      "count": 22,
-      "hours": "Lihat locator IONNA",
-      "price": "US$0,39/kWh (tarif standar)",
-      "website": "https://www.ionna.com/rechargeries",
-      "mapUrl": "https://maps.google.com/?q=6260+Westminster+Blvd+Westminster+CA",
-      "note": "Situs IONNA terbesar saat dibuka: 22 bay pengisian cepat 400 kW di tepi Interstate 405. Mendukung Plug & Charge dan kedua jenis konektor, NACS maupun CCS.",
-      "image": "",
-      "featured": false,
-      "status": "published",
-      "wilayah": "us",
-      "publishAt": "2026-12-09T05:38:00+07:00",
-      "updatedAt": "2026-12-08T22:38:00.000Z",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
       "id": "cn-byd-flash-charging",
       "name": "BYD 兆瓦闪充站 (Megawatt Flash Charging)",
       "operator": "BYD",
@@ -7456,6 +7431,81 @@
       "wilayah": "us",
       "publishAt": "2026-12-13T07:28:00+07:00",
       "updatedAt": "2026-12-13T00:28:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "spklu-igreen-sanur-bali",
+      "name": "iGreen+ SPKLU Ultra Fast Charging — Sanur, Bali",
+      "operator": "iGreen+",
+      "jenis": "Mobil",
+      "area": "Denpasar, Bali",
+      "address": "Kawasan Bypass Ngurah Rai, Sanur, Denpasar Selatan, Kota Denpasar, Bali",
+      "power": "8 × 120 kW",
+      "connector": "16 × DC",
+      "arus": "DC",
+      "baruSampai": "2027-01-16",
+      "count": 16,
+      "hours": "Cek aplikasi iGreen+",
+      "price": "Cek tarif di aplikasi iGreen+",
+      "website": "https://igreenplus.co.id/",
+      "mapUrl": "https://maps.google.com/?q=SPKLU+iGreen+Sanur+Bypass+Ngurah+Rai",
+      "note": "Stasiun signature pertama iGreen+ di Indonesia, diresmikan Desember 2026 di kawasan Bypass Ngurah Rai, Sanur. Delapan unit DC ultra fast charger berkapasitas 120 kW dengan 16 konektor mampu melayani 16 mobil listrik sekaligus; pengisian hingga 80 persen diklaim sekitar 30 menit. Menambah jaringan iGreen+ menjadi empat SPKLU di Bali dan 31 unit nasional, menyasar wisatawan, ekspatriat, armada hotel, dan warga Bali Selatan.",
+      "image": "/gambar/spklu/id-igreen-sanur.webp",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-16T06:00:00+07:00",
+      "updatedAt": "2026-12-15T23:12:53.090Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "spklu-ionna-dallas-north-hall",
+      "name": "IONNA Rechargery — Dallas (2500 N Hall St)",
+      "operator": "IONNA",
+      "jenis": "Mobil",
+      "area": "Dallas, Texas",
+      "address": "2500 North Hall Street, Dallas, TX 75204, United States",
+      "power": "Up to 400 kW",
+      "connector": "6 × NACS + 8 × CCS",
+      "arus": "DC",
+      "baruSampai": "2027-01-16",
+      "count": 14,
+      "hours": "24/7",
+      "price": "$0.39/kWh plus tax; pay by card at dispenser, no app required",
+      "website": "https://www.ionna.com/ev-charging-stations/tx/dallas/2500-n-hall-st-75204/",
+      "mapUrl": "https://maps.google.com/?q=2500+North+Hall+Street+Dallas+TX+75204",
+      "note": "IONNA’s Dallas Rechargery in Uptown offers DC fast charging at up to 400 kW with 6 NACS and 8 CCS connectors. The site has a market and restrooms, and accepts card payment at the dispenser with no app or membership required. It sits at 2500 North Hall Street near Griggs Park and the Uptown dining district.",
+      "image": "/gambar/spklu/us-ionna-dallas-hall-st.webp",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-16T06:01:00+07:00",
+      "updatedAt": "2026-12-15T23:12:53.090Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "spklu-cn-nio-wuhan-10000",
+      "name": "蔚来第 10,000 座充换电站 — 武汉",
+      "operator": "NIO 蔚来",
+      "jenis": "Mobil",
+      "area": "武汉，湖北",
+      "address": "湖北省武汉市（具体位置见蔚来 App）",
+      "power": "换电 + 超充（以站点页面为准）",
+      "connector": "换电接口 + 国标直流",
+      "arus": "DC",
+      "baruSampai": "2027-01-16",
+      "count": null,
+      "hours": "以蔚来 App 为准",
+      "price": "蔚来 App 计费",
+      "website": "https://www.nio.com/nio-power",
+      "mapUrl": "https://maps.google.com/?q=武汉+蔚来+第10000座+充换电站",
+      "note": "2026 年 12 月 10 日在武汉投运，是蔚来在中国第 10,000 座充换电站。截至当日，蔚来已建成 4,346 座换电站和 5,654 座充电站（33,053 根充电桩），并接入 1,802,601 根第三方充电桩；充换电网络累计服务超过 2.38 亿次，其中换电超过 1.33 亿次、充电超过 1.05 亿次。非蔚来品牌用户贡献了充电网络 86.9% 的电量。",
+      "image": "/gambar/spklu/cn-nio-10000-wuhan.webp",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-16T06:02:00+07:00",
+      "updatedAt": "2026-12-15T23:12:53.090Z",
       "updatedBy": "Redaksi EVKita"
     }
   ],
@@ -9827,23 +9877,6 @@
       "updatedBy": "Redaksi EVKita"
     },
     {
-      "id": "lucid-platform-midsize-cosmos-earth",
-      "title": "Lucid Buka Platform Midsize: Cosmos dan Earth Dibanderol di Bawah US$50.000",
-      "source": "EVXL",
-      "url": "https://evxl.co/2026/12/09/lucid-midsize-cosmos-earth-atlas-battery-pif-750-million",
-      "date": "2026-12-10",
-      "image": "/gambar/berita/berita-us-2026-12-10-lucid-midsize.webp",
-      "video": "",
-      "excerpt": "Lucid memperkenalkan arsitektur Midsize dan unit penggerak Atlas untuk Cosmos serta Earth. Keduanya berbagi sekitar 95 persen komponen, memakai paket baterai 800 volt yang diklaim 60 persen lebih murah, dan masuk produksi pada 2027.",
-      "featured": false,
-      "autoFeatured": false,
-      "status": "published",
-      "wilayah": "us",
-      "publishAt": "2026-12-10T21:05:00+07:00",
-      "updatedAt": "2026-12-10T14:05:00.000Z",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
       "id": "nio-xpeng-li-auto-pasokan-chip-adas-aman",
       "title": "Nio, Xpeng, dan Li Auto Pastikan Pasokan Chip Bantuan Mengemudi Tetap Aman",
       "source": "CnEVPost",
@@ -10828,6 +10861,159 @@
       "publishAt": "2026-11-27T00:00:00+07:00",
       "updatedAt": "2026-11-27T21:30:00+07:00",
       "updatedBy": "Redaksi"
+    },
+    {
+      "id": "berita-id-2026-12-16-asdp-ferry-baterai",
+      "title": "ASDP: Mobil Listrik Naik Kapal Feri Nataru Wajib Baterai di Bawah 50 Persen",
+      "source": "Sindonews",
+      "url": "https://ekbis.sindonews.com/read/1783773/34/intip-syarat-mobil-listrik-naik-ke-atas-kapal-baterai-harus-di-bawah-50-1797340320",
+      "date": "2026-12-16",
+      "image": "/gambar/berita/berita-id-2026-12-16-asdp-ferry.webp",
+      "video": "",
+      "excerpt": "PT ASDP Indonesia Ferry menegaskan kendaraan listrik yang menyeberang selama libur Nataru 2026/2027 wajib memiliki kapasitas baterai di bawah 50 persen sesuai SKB Kementerian Perhubungan. Tidak ada tambahan tarif, tetapi kendaraan wajib diparkir di area khusus EV dengan pengamanan kebakaran yang memadai.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-16T06:00:00+07:00",
+      "updatedAt": "2026-12-15T23:12:53.090Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-id-2026-12-16-ev-lampaui-lcgc",
+      "title": "Mobil Listrik Kini Lebih Laris dari LCGC di Indonesia",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/otomotif/20261214155726-579-1438696/mobil-listrik-kini-lebih-laris-dari-lcgc-di-indonesia",
+      "date": "2026-12-16",
+      "image": "/gambar/berita/berita-id-2026-12-16-ev-lampaui-lcgc.webp",
+      "video": "",
+      "excerpt": "Data wholesales Gaikindo Januari–November 2026 menunjukkan penjualan mobil listrik berbasis baterai (BEV) mencapai 150.666 unit, melampaui LCGC yang tercatat 106.815 unit. Pergeseran ini ditopang makin banyaknya pilihan BEV dengan harga di bawah Rp300 juta.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-16T06:01:00+07:00",
+      "updatedAt": "2026-12-15T23:12:53.090Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-id-2026-12-16-phev-november",
+      "title": "Penjualan PHEV Turun ke 842 Unit pada November 2026, BYD M6 DM Tetap Terlaris",
+      "source": "CNN Indonesia",
+      "url": "https://www.cnnindonesia.com/otomotif/20261215104127-579-1438956/penjualan-phev-melorot-di-november-byd-m6-dm-tetap-terlaris",
+      "date": "2026-12-16",
+      "image": "/gambar/berita/berita-id-2026-12-16-phev-november.webp",
+      "video": "",
+      "excerpt": "Distribusi mobil hybrid plug-in (PHEV) pada November 2026 turun hampir setengahnya menjadi 842 unit dari 1.725 unit pada Oktober. BYD M6 DM masih memimpin dengan 599 unit, disusul Jaecoo J7 SHS 59 unit, seiring makin dekatnya insentif PHEV ke batas akhir.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-16T06:02:00+07:00",
+      "updatedAt": "2026-12-15T23:12:53.090Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-us-2026-12-16-rivian-r2-premium",
+      "title": "Rivian Opens R2 Premium Orders With $51,990 RWD, 345 Miles of Range",
+      "source": "InsideEVs",
+      "url": "https://insideevs.com/news/818952/rivian-r2-premium-trim-avaialble/",
+      "date": "2026-12-16",
+      "image": "/gambar/berita/berita-us-2026-12-16-rivian-r2-premium.webp",
+      "video": "",
+      "excerpt": "Rivian opened orders for the R2 Premium on December 15, led by a rear-wheel-drive trim priced at $51,990 with an EPA-estimated 345 miles of range. The lineup also includes a $54,990 AWD version for 2027, a $57,990 Performance Launch model, and the optional Autonomy+ driver-assistance package at $2,500 one-time or $50 per month.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-16T06:03:00+07:00",
+      "updatedAt": "2026-12-15T23:12:53.090Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-us-2026-12-16-hyundai-kona-gen3",
+      "title": "Hyundai Reportedly Skipping Kona Facelift for a Boxier Third-Generation SUV",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/15/hyundais-next-kona-electric/",
+      "date": "2026-12-16",
+      "image": "/gambar/berita/berita-us-2026-12-16-hyundai-kona-gen3.webp",
+      "video": "",
+      "excerpt": "Hyundai is expected to bypass a mid-cycle refresh and move straight to a third-generation Kona with a more upright, SUV-like design inspired by the Crater Concept. Prototypes have been spotted testing in the US, Europe, and Korea, and the electric version could return in 2027 or 2028 after being left out of the 2026 lineup.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-16T06:04:00+07:00",
+      "updatedAt": "2026-12-15T23:12:53.090Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-us-2026-12-16-faraday-future",
+      "title": "Faraday Future Exits Car Business After Selling Automotive Assets to Focus on Robotics",
+      "source": "InsideEVs",
+      "url": "https://insideevs.com/news/818885/faraday-future-dead/",
+      "date": "2026-12-16",
+      "image": "/gambar/berita/berita-us-2026-12-16-faraday-future.webp",
+      "video": "",
+      "excerpt": "Faraday Future is leaving the automotive business after agreeing to sell its remaining auto assets and pivoting toward robotics. The company delivered fewer than 20 FF91 vehicles in nearly a decade, closing a turbulent chapter for one of the highest-profile EV startups of the 2010s.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-16T06:05:00+07:00",
+      "updatedAt": "2026-12-15T23:12:53.090Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-cn-2026-12-16-aito-m7-2027",
+      "title": "2027 款问界 M7 上市：起售价 28.98 万元，全系 800V 平台",
+      "source": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/15/aito-launches-new-m7/",
+      "date": "2026-12-16",
+      "image": "/gambar/berita/berita-cn-2026-12-16-aito-m7-2027.webp",
+      "video": "",
+      "excerpt": "2027 款问界 M7 正式上市，起售价 28.98 万元，较老款下调 2 万元（约 6.5%）。新车全系采用 800V 平台，搭载乾崑 ADS 5 辅助驾驶系统；纯电版配备 100 kWh 三元锂电池，后驱 CLTC 续航 715 公里，增程版综合续航可达 1,475 公里。",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-16T06:06:00+07:00",
+      "updatedAt": "2026-12-15T23:12:53.090Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-cn-2026-12-16-baterai-123-gwh",
+      "title": "中国 11 月动力电池装机量首次突破 100 GWh：123.3 GWh，磷酸铁锂占 88.2%",
+      "source": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/15/china-ev-battery-installations-exceed-100-gwh-first-time/",
+      "date": "2026-12-16",
+      "image": "/gambar/berita/berita-cn-2026-12-16-baterai-123-gwh.webp",
+      "video": "",
+      "excerpt": "中国汽车动力电池产业创新联盟数据显示，11 月国内动力电池装机量达到 123.3 GWh，同比增长 31.8%、环比增长 24.1%，首次单月突破 100 GWh。其中磷酸铁锂电池装机 108.8 GWh，占比 88.2%；宁德时代以 42.74% 居首，比亚迪占 18.65%。",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-16T06:07:00+07:00",
+      "updatedAt": "2026-12-15T23:12:53.090Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-cn-2026-12-16-nio-es9-l3",
+      "title": "蔚来 ES9 获上海、合肥 L3 级测试牌照，最高测试车速 120 km/h",
+      "source": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/15/nio-es9-cleared-l3-tests-maximum-highway-speed-limit/",
+      "date": "2026-12-16",
+      "image": "/gambar/berita/berita-cn-2026-12-16-nio-es9-l3.webp",
+      "video": "",
+      "excerpt": "蔚来 ES9 已获准在上海和合肥开展 L3 级自动驾驶道路测试，最高测试车速达到 120 公里/小时，对应中国高速公路最高限速。测试需在非极端天气条件下进行，覆盖自动变道与匝道通行等场景。",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-16T06:08:00+07:00",
+      "updatedAt": "2026-12-15T23:12:53.090Z",
+      "updatedBy": "Redaksi EVKita"
     }
   ],
   "komunitas": [
@@ -12238,6 +12424,84 @@
       "publishAt": "2026-12-13T23:00:00.000Z",
       "updatedAt": "2026-12-14T15:06:47.279Z",
       "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-id-2026-12-16-neta-community",
+      "name": "Neta Community Indonesia (NCI)",
+      "source": "Neta Auto Indonesia",
+      "url": "https://www.instagram.com/netacommunityindonesia/",
+      "note": "Komunitas resmi pemilik Neta di Indonesia yang diresmikan bersama PT Neta Auto Indonesia. Anggotanya berbagi pengalaman harian Neta V, Neta X, dan model lain soal jarak tempuh, pengisian di rumah maupun SPKLU, serta akses layanan purnajual yang kini merambah jaringan Otoklix di berbagai kota.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-16T06:00:00+07:00",
+      "updatedAt": "2026-12-15T23:12:53.090Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-id-2026-12-16-a1c-atto1",
+      "name": "A1C — ATTO 1 Community",
+      "source": "Komunitas Pengguna BYD Atto 1",
+      "url": "https://www.facebook.com/groups/1424553308838461/",
+      "note": "Grup khusus pemilik dan calon pemilik BYD Atto 1, mobil listrik terlaris di Indonesia pada November 2026. Isinya seputar proses pemesanan dan serah terima, pengisian daya di rumah dan SPKLU, pemilihan aksesori, sampai tips servis berkala di dealer resmi.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-16T06:01:00+07:00",
+      "updatedAt": "2026-12-15T23:12:53.090Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-us-2026-12-16-prologue-talk",
+      "name": "Prologue Talk — Honda Prologue EV Forum",
+      "source": "PrologueTalk",
+      "url": "https://prologuetalk.com/",
+      "note": "An independent owner forum for the Honda Prologue and its Acura ZDX sibling. Members compare real-world range across seasons, share home-charging and public-network tips, track software updates and recalls, and swap lease and purchase numbers.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-16T06:02:00+07:00",
+      "updatedAt": "2026-12-15T23:12:53.090Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-us-2026-12-16-kia-ev9-reddit",
+      "name": "r/KiaEV9 — Kia EV9 Owners on Reddit",
+      "source": "Reddit",
+      "url": "https://www.reddit.com/r/KiaEV9/",
+      "note": "A Reddit community for Kia EV9 owners and shoppers, focused on the three-row electric SUV. Threads cover 800V fast-charging sessions, family road trips, software updates, cargo and child-seat fitment, and lease versus finance math.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-16T06:03:00+07:00",
+      "updatedAt": "2026-12-15T23:12:53.090Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-cn-2026-12-16-byd-app",
+      "name": "比亚迪 App 官方车主社区",
+      "source": "比亚迪",
+      "url": "https://www.byd.com/cn",
+      "note": "比亚迪官方 App 内的车主社区入口，覆盖王朝网、海洋网以及腾势、方程豹等品牌车主。用户可远程控制车辆、查看充电地图与预约充电、预约保养维修、接收 OTA 推送说明，并在社区里交流冬季续航与充电经验。",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-16T06:04:00+07:00",
+      "updatedAt": "2026-12-15T23:12:53.090Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-cn-2026-12-16-ninebot-app",
+      "name": "九号出行 App 社区",
+      "source": "九号公司 Segway-Ninebot",
+      "url": "https://ninebot.com/app.html",
+      "note": "九号电动两轮车官方 App 社区，车主可查看骑行记录、电池健康与固件升级，参与骑行路线分享和同城车友活动。对于日常通勤的电动摩托与电动自行车用户，这里是了解电池保养、充电安全和配件兼容性的集中渠道。",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-16T06:05:00+07:00",
+      "updatedAt": "2026-12-15T23:12:53.090Z",
+      "updatedBy": "Redaksi EVKita"
     }
   ],
   "halaman": [
@@ -13129,56 +13393,6 @@
       "updatedBy": "Redaksi EVKita"
     },
     {
-      "id": "artikel-id-2026-12-07-bms-motor-listrik",
-      "title": "BMS pada Motor Listrik: Fungsi, Tanda Masalah, dan Cara Merawat Baterainya",
-      "slug": "bms-motor-listrik-fungsi-tanda-masalah",
-      "excerpt": "BMS adalah otak yang menjaga baterai motor listrik tetap aman dan awet. Ini yang dikerjakannya, tanda-tanda ia bermasalah, dan kebiasaan yang membuat baterai bertahan lama.",
-      "body": "## Ringkasan\n\nDi dalam pak baterai motor listrik ada satu komponen yang jarang terlihat tetapi menentukan hampir semua hal: **Battery Management System (BMS)**. Ia memantau tegangan setiap sel, suhu, dan arus; lalu memutus aliran listrik ketika ada yang tidak beres. Baterai lithium tidak boleh dicharge atau dikosongkan melewati batasnya, dan BMS-lah yang menjaga batas itu.\n\nBagi pemilik, artinya sederhana: sebagian besar keluhan \"baterai cepat habis\" atau \"charger berhenti sendiri\" adalah pesan dari BMS. Memahami cara kerjanya membuat Anda bisa membedakan masalah kebiasaan pemakaian, charger, dan kerusakan yang harus dibawa ke bengkel.\n\n## Apa saja yang dikerjakan BMS\n\n- **Memantau tegangan per sel.** Sel yang tegangannya menyimpang dari kelompoknya adalah tanda awal masalah.\n- **Mengukur arus masuk dan keluar.** BMS menutup aliran bila arus melebihi batas aman, misalnya saat tanjakan panjang atau charger yang terlalu besar.\n- **Membaca suhu.** Pengisian diperlambat atau dihentikan ketika pak terlalu panas atau terlalu dingin.\n- **Menyeimbangkan sel (cell balancing).** Sel yang lebih penuh dibuang sedikit energinya agar seluruh pak menua bersama.\n- **Melindungi dari overcharge, overdischarge, dan korsleting.**\n- **Menaksir sisa daya (SoC) dan kesehatan baterai (SoH).** Angka persentase di layar dan indikator jarak berasal dari perhitungan ini, bukan dari pengukuran langsung isi baterai.\n- **Berbicara dengan charger dan controller.** Pada motor listrik modern, charger dan motor mengetahui batas pengisian lewat BMS.\n\n## Kenapa motor listrik sangat bergantung pada BMS\n\nPak baterai motor tersusun dari banyak sel kecil yang dirangkai seri dan paralel. Satu sel yang lemah dapat menahan seluruh rangkaian, dan satu sel yang terlalu panas dapat merusak pak. Baterai lithium juga tidak memiliki \"memori\" seperti baterai lama, tetapi sangat tidak suka berada di dua ujung ekstrem: hampir kosong atau terus-menerus penuh.\n\nItu sebabnya motor listrik yang dipakai harian di iklim panas dan lembap, dengan jalan yang sering berlubang dan tanjakan, membutuhkan BMS yang bekerja lebih keras daripada motor yang dipakai sesekali. Getaran dan panas adalah dua hal yang paling sering mempercepat penuaan sambungan listrik di dalam pak.\n\n## Tanda BMS atau baterai perlu diperiksa\n\nBeberapa gejala berikut layak dianggap peringatan:\n\n1. **Jarak tempuh turun mendadak**, bukan perlahan. Penurunan wajar terjadi bertahun-tahun; penurunan tajam dalam beberapa hari biasanya bukan penuaan normal.\n2. **Pengisian berhenti di angka yang tidak wajar**, misalnya selalu berhenti di 80 persen meski indikator belum penuh.\n3. **Muncul kode galat atau lampu indikator baterai** di layar.\n4. **Pak terasa hangat saat motor tidak dipakai.** Baterai yang sehat tidak menghasilkan panas berarti ketika diam.\n5. **Motor mati saat tanjakan atau saat gas dibuka.** Bisa jadi BMS memutus arus karena tegangan salah satu sel drop terlalu dalam.\n6. **Kapasitas terlihat tidak seimbang**: satu baterai penuh lebih cepat daripada baterai lainnya pada motor dengan dua pak.\n\nTegangan sel yang tidak seimbang tidak bisa disimpulkan dari layar. Itu harus diukur dengan alat diagnostik di bengkel resmi.\n\n## Yang tidak boleh dilakukan\n\n- **Jangan membuka pak baterai sendiri.** Di dalamnya ada tegangan tinggi dan sel lithium yang bisa terbakar bila tergores atau tertekuk. Pekerjaan ini bukan pekerjaan rumahan.\n- **Jangan memakai charger sembarangan.** Charger dengan tegangan atau arus yang tidak sesuai memaksa BMS bekerja di batasnya terus-menerus.\n- **Jangan \"bypass\" BMS** untuk mengejar kecepatan atau jarak. Cara itu mematikan satu-satunya perlindungan yang ada.\n- **Jangan mengisi saat pak baru saja dipakai menanjak dan masih panas.** Beri waktu suhu turun.\n- **Jangan menyimpan motor dengan baterai kosong** dalam waktu lama, apalagi di tempat panas.\n\n## Kebiasaan yang membuat baterai dan BMS bertahan\n\n- **Isi di rentang 20–80 persen untuk pemakaian harian.** Isi penuh hanya sebelum perjalanan jauh.\n- **Hindari mengosongkan sampai 0 persen.** Isi ulang ketika indikator mendekati 20 persen.\n- **Gunakan charger bawaan atau charger resmi** dengan spesifikasi yang sama.\n- **Cas di tempat berventilasi dan tidak terkena matahari langsung.**\n- **Simpan di sekitar 40–60 persen** bila motor tidak dipakai lebih dari dua minggu.\n- **Periksa kabel, konektor, dan port charger** dari kotoran dan karat. Konektor kotor membuat arus tidak stabil dan BMS bekerja lebih keras.\n- **Ikuti jadwal servis resmi.** Pemeriksaan baterai mencakup pembersihan konektor, pembaruan firmware, dan pengukuran kesehatan pak.\n- **Perhatikan pembaruan software.** Beberapa merek memperbaiki logika pengisian dan pembacaan SoC lewat pembaruan firmware.\n\n## Kapan harus ke bengkel\n\nBawa ke bengkel resmi bila muncul kode galat yang tidak hilang setelah motor dimatikan, bila jarak tempuh turun lebih dari seperempat dalam hitungan minggu, bila pak menggembung atau mengeluarkan bau tidak biasa, atau bila pengisian berhenti sebelum penuh secara konsisten. Bengkel yang benar akan mengukur tegangan sel dan kesehatan pak, bukan langsung menawarkan penggantian.\n\nBaterai motor listrik yang dirawat dengan benar umumnya masih melayani beberapa tahun. BMS tidak bisa memperbaiki sel yang sudah rusak, tetapi ia mencegah kerusakan kecil menjadi kebakaran atau penggantian pak yang mahal.\n\n## Kesimpulan\n\nBMS adalah alasan mengapa baterai motor listrik bisa aman dipakai sehari-hari. Ia tidak perlu dipahami sampai tingkat elektronika, tetapi gejalanya perlu dikenali. Isi daya di rentang wajar, pakai charger yang benar, jangan membuka pak sendiri, dan segera periksa bila ada perubahan drastis. Kebiasaan kecil itu jauh lebih murah daripada satu pak baterai baru.",
-      "author": "Redaksi EVKita",
-      "category": "Perawatan",
-      "tags": [
-        "BMS",
-        "baterai motor listrik",
-        "perawatan",
-        "motor listrik"
-      ],
-      "sources": [
-        {
-          "label": "Polytron — Kendaraan Listrik",
-          "url": "https://polytron.co.id/"
-        },
-        {
-          "label": "Gesits Motor Nusantara",
-          "url": "https://www.gesitsmotors.com/"
-        },
-        {
-          "label": "ALVA — Kendaraan Listrik",
-          "url": "https://alvaauto.com/"
-        },
-        {
-          "label": "Badan Standardisasi Nasional (BSN)",
-          "url": "https://bsn.go.id/"
-        },
-        {
-          "label": "Foto: Lithium-Ion Battery for BMW i3 / Wikimedia Commons (CC BY-SA 3.0) — RudolfSimon",
-          "url": "https://commons.wikimedia.org/wiki/File:Lithium-Ion_Battery_for_BMW_i3_-_Battery_Pack.JPG"
-        }
-      ],
-      "wilayah": "id",
-      "image": "/gambar/artikel/id-bms-motor-listrik.webp",
-      "seoTitle": "",
-      "keywords": "",
-      "noindex": false,
-      "featured": false,
-      "aiAssisted": false,
-      "auto": false,
-      "date": "2026-12-07",
-      "status": "published",
-      "publishAt": "2026-12-07T10:15:00+07:00",
-      "updatedAt": "2026-12-07T10:15:00+07:00",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
       "id": "artikel-id-2026-12-07-ban-motor-listrik",
       "title": "Ban Motor Listrik: Kapan Harus Ganti, Tekanan Angin, dan Biaya yang Wajar",
       "slug": "ban-motor-listrik-kapan-ganti-tekanan-biaya",
@@ -13354,56 +13568,6 @@
       ],
       "wilayah": "cn",
       "image": "/gambar/artikel/cn-winter-fast-charging.webp",
-      "seoTitle": "",
-      "keywords": "",
-      "noindex": false,
-      "featured": false,
-      "aiAssisted": false,
-      "auto": false,
-      "date": "2026-12-07",
-      "status": "published",
-      "publishAt": "2026-12-07T10:15:00+07:00",
-      "updatedAt": "2026-12-07T10:15:00+07:00",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
-      "id": "artikel-cn-2026-12-07-huandian-kuaichong",
-      "title": "换电还是快充：2026 年中国车主怎么选",
-      "slug": "huandian-haishi-kuaichong-2026-zenme-xuan",
-      "excerpt": "换电几分钟完成，快充功率越来越高，两种补能方式正在同时扩张。选哪一种，取决于你有没有固定车位、跑不跑长途，以及愿不愿意为电池租用付费。",
-      "body": "## 摘要\n\n在中国买电动车，补能方式已经不只是“家里充还是外面充”。换电站和超大功率快充正在同时扩张：一边是几分钟完成电池更换，一边是 -30°C 下 12 分钟从 20% 充到 97% 的闪充实测。\n\n两种方式不是谁取代谁，而是服务不同的人。选错的代价，是每天多花时间，或者为用不上的能力持续付费。\n\n## 两种补能方式的本质\n\n**换电**是把整块电池换下来，由运营方统一充电、检测和管理。车主不拥有那块电池，或者只拥有电池的使用权。换电时间通常接近加油，但前提是车辆支持换电，且附近有对应品牌的换电站。\n\n**快充**是把电能直接充进车里的电池。速度取决于车辆的最大充电功率、电池温度、当前电量和充电桩能力。它的优势是网络更通用，劣势是每次都要等，且高峰时段可能排队。\n\n## 换电适合谁\n\n- **没有固定车位、无法安装家充的人。** 换电把补能变成几分钟的事，不需要每天找桩。\n- **高频长途或营运车辆。** 出租车、网约车对停驶时间敏感，换电的时间优势更明显。\n- **不想承担电池衰减风险的人。** 电池由运营方管理，健康度不理想的电池会被退出网络。\n- **接受电池租用模式的人。** 车电分离可以降低购车门槛，但每月要付租金或服务费。\n\n换电的局限也很清楚：只能去支持该品牌的站，跨品牌不通用；站点覆盖决定体验；长期租金需要算进总成本。\n\n## 快充适合谁\n\n- **有家充或单位充电条件的人。** 日常慢充，长途才用快充，是最省钱的组合。\n- **偶尔跑长途的人。** 一年几次高速出行，为换电网络支付溢价不一定划算。\n- **车辆支持高功率快充的人。** 800V 平台或高倍率电芯才能把桩端功率真正用起来。\n- **不想被单一品牌网络绑定的人。** 公共快充桩覆盖面更广，跨品牌可用。\n\n快充的局限是排队和功率不确定性。桩标称 480 kW，不代表你的车能接受 480 kW；电量超过 80% 后，功率通常会明显下降。\n\n## 成本怎么比\n\n不要只比单次费用。把下面几项放在一起算：\n\n- 家充电价与公共快充服务费；\n- 换电的月租或按次服务费；\n- 保险、保养和轮胎等共同开支；\n- 三年或五年后的残值。\n\n如果每年只跑一两次长途，为换电网络多付的租金可能高于快充的额外电费。反过来，如果每天依赖公共补能，时间成本往往比电费更值得计算。\n\n## 电池健康怎么看\n\n换电模式下，电池由运营方检测和维护，车主不需要自己判断某块电池的衰减。快充模式下，电池健康取决于使用习惯：避免长期满充、避免频繁深度放电、冬季充电前预热、以慢充为主。\n\n两种模式都不是“随便用都不坏”。换电只是把电池管理的责任转移给了运营方，费用已经包含在租金或服务费里。\n\n## 2026 年的新变量\n\n- **闪充功率继续上升。** 比亚迪漠河站展示了 -30°C 下接近常温的充电速度，说明热管理和电芯技术正在缩小冬季差距。\n- **换电网络仍在扩张。** 蔚来等品牌继续建设换电站，但跨品牌标准尚未统一。\n- **超充站密度提高。** 高速服务区的大功率桩越来越多，节假日排队仍是现实问题。\n- **电价与服务费分开计价。** 不同运营商、不同时段的费用差异很大，出行前查 App 比看标牌更准确。\n\n## 决策清单\n\n1. 你能安装家充吗？能，优先“家充 + 偶尔快充”。\n2. 你每天跑多少公里？高频长途，换电的时间优势更大。\n3. 附近有支持你车型的换电站吗？没有，换电模式的意义有限。\n4. 你愿意每月为电池租用付费吗？不愿意，直接买断电池更简单。\n5. 你的车最大快充功率是多少？低于 100 kW，超充站的优势发挥不出来。\n6. 你打算开几年？短期持有，残值和租金的影响更明显。\n\n## 结论\n\n换电买的是时间与电池管理，快充买的是通用性与更低的日常成本。没有固定车位、每天跑得多、附近有站，换电值得考虑；有家充、长途不多、车型支持高功率快充，快充组合更划算。先算自己的时间和钱花在哪里，再决定站在哪一边。",
-      "author": "Redaksi EVKita",
-      "category": "指南",
-      "tags": [
-        "换电",
-        "快充",
-        "补能",
-        "购车建议"
-      ],
-      "sources": [
-        {
-          "label": "蔚来官方网站",
-          "url": "https://www.nio.com/"
-        },
-        {
-          "label": "比亚迪官方网站",
-          "url": "https://www.byd.com/"
-        },
-        {
-          "label": "CnEVPost — BYD opens China northernmost flash charging station",
-          "url": "https://cnevpost.com/2026/12/06/byd-opens-china-northernmost-flash-charging-station-mohe/"
-        },
-        {
-          "label": "工业和信息化部",
-          "url": "https://www.miit.gov.cn/"
-        },
-        {
-          "label": "图片：NIO Power Battery Swap / Wikimedia Commons (CC BY 2.0) — bfishadow",
-          "url": "https://commons.wikimedia.org/wiki/File:NIO_Power_Battery_Swap.jpg"
-        }
-      ],
-      "wilayah": "cn",
-      "image": "/gambar/artikel/cn-battery-swap-vs-fast-charging.webp",
       "seoTitle": "",
       "keywords": "",
       "noindex": false,
@@ -13911,53 +14075,6 @@
       "updatedBy": "Redaksi EVKita"
     },
     {
-      "id": "artikel-cn-2026-12-01-huanzhuang-bushi-chaochong",
-      "title": "换电还是超充：2026年中国车主补能方式怎么选",
-      "slug": "2026",
-      "excerpt": "蔚来换电站已达4388座、吉利加入换电标准，比亚迪闪充站开到第10000座。两条路线各自的适用场景与真实成本。",
-      "body": "## 摘要\n\n中国的补能网络在2026年走向两条不同的路：一条是换电，几分钟把空电池换成满电池；另一条是大功率超充，把充电时间压缩到十几分钟。两者都在快速扩张，但对车主的意义完全不同。\n\n## 换电：把等待变成几分钟\n\n12月1日，蔚来NO.4325换电站上线，全国充换电站达到9959座，其中换电站4326座、充电站5633座、充电桩32981根，累计换电超过1.3亿次。李斌在第三季度财报电话会上表示，蔚来已在全球布局4388座换电站，并建成33010根超充桩和目的地充电桩。\n\n更重要的变化是标准开放。蔚来与吉利在9月底达成充换电全面战略合作，蔚来主导换电业务运营，双方共建统一技术标准，吉利体系后续将推出适配蔚来换电标准的车型。\n\n换电的优势很明确：单次补能3到5分钟，电池由运营方统一管理，衰减风险不完全由车主承担。限制也很明确：只有支持换电的车型才能用，站点密度决定体验。\n\n## 超充：把充电桩变成公共设施\n\n比亚迪第10000座闪充站已在深圳投运，网络覆盖325座城市，年底目标2万座。其闪充站面向所有新能源品牌开放，累计357万用户中其他品牌车主占比接近40%，闪充枪总数约31014把，其中超过5000把位于高速服务区。\n\n超充的优势是通用：只要车辆接口和协议匹配，任何品牌都能充。瓶颈在车端——要吃到高功率，车辆需要800V级平台和高倍率电芯，电池温度与电量区间也会限制实际速度。\n\n## 怎么选\n\n- **家里能装桩**：以家用慢充为主，公共快充只用于长途。这是成本最低的组合。\n- **城市通勤、没有固定车位**：优先选择换电车型或公司/小区附近有稳定快充站的车型。\n- **经常跑高速**：看两条路线的服务区覆盖，而不是看单站峰值功率。\n- **在意电池长期健康**：换电把电池管理交给运营方；超充则需要自己养成20%–80%区间的习惯。\n\n## 成本要看全周期\n\n换电车型通常采用车电分离，购车价降低但需支付电池租金；超充车型购车价包含电池，但高峰时段服务费更高。把三到五年的补能支出、保险和残值放在一起比较，结论往往与“单次充电多少钱”不同。\n\n## 结论\n\n换电和超充不是替代关系，而是覆盖不同场景的两套方案。对多数家庭而言，家用慢充仍是主力，换电解决城市高频补能，超充解决跨城出行。真正决定体验的，是你常走的路线上一公里内有没有可用的站，而不是发布会上宣布的峰值功率。",
-      "author": "EVKita 编辑部",
-      "category": "指南",
-      "tags": [
-        "换电",
-        "闪充",
-        "蔚来",
-        "比亚迪",
-        "补能"
-      ],
-      "sources": [
-        {
-          "label": "观点网 — 蔚来全国充换电站达9959座",
-          "url": "https://www.guandian.cn/m/show/635606"
-        },
-        {
-          "label": "新浪财经 — 蔚来换电站突破4388座，吉利加入换电标准",
-          "url": "https://finance.sina.com.cn/roll/2026-12-01/doc-inkarxea9683435.shtml"
-        },
-        {
-          "label": "北京邮报 — 比亚迪第10000座闪充站",
-          "url": "https://beijingpost.com/byd-opens-ten-thousandth-flash-charging-station-as-china-network-expands"
-        },
-        {
-          "label": "Foto: NIO Power Battery Swap (cropped).jpg / Wikimedia Commons (CC BY 2.0) — bfishadow",
-          "url": "https://commons.wikimedia.org/wiki/File:NIO_Power_Battery_Swap_(cropped).jpg"
-        }
-      ],
-      "wilayah": "cn",
-      "image": "/gambar/artikel/cn-nio-swap-chaoyang.webp",
-      "seoTitle": "",
-      "keywords": "",
-      "noindex": false,
-      "featured": false,
-      "aiAssisted": false,
-      "auto": false,
-      "date": "2026-12-01",
-      "status": "published",
-      "publishAt": "2026-12-01T09:00:00+07:00",
-      "updatedAt": "2026-12-01T16:18:24.243Z",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
       "id": "artikel-id-2026-11-30-1",
       "title": "Panduan Memilih SPKLU untuk Perjalanan Jarak Jauh di Indonesia",
       "slug": "panduan-memilih-spklu-untuk-perjalanan-jarak-jauh-di-indones",
@@ -14371,50 +14488,6 @@
       "image": "/gambar/artikel/us-bev-phev-erev.webp",
       "seoTitle": "BEV vs PHEV vs EREV: Which Fits Your Life",
       "keywords": "BEV vs PHEV vs EREV, electric car types, which EV to buy",
-      "noindex": false,
-      "featured": false,
-      "aiAssisted": true,
-      "auto": false,
-      "date": "2026-11-28",
-      "status": "published",
-      "publishAt": "2026-11-28T00:00:00+07:00",
-      "updatedAt": "2026-11-28T21:30:00+07:00",
-      "updatedBy": "Redaksi"
-    },
-    {
-      "id": "huan-dian-yu-chongdian-zenme-xuan-cn-2026-11-28",
-      "title": "新能源车换电与充电怎么选：适用场景、成本与体验对比",
-      "slug": "huan-dian-yu-chongdian-zenme-xuan-cn-2026-11-28",
-      "excerpt": "换电速度快，充电更普及。本文从补能效率、成本、电池所有权、网络覆盖和车型选择五个维度，帮你判断哪种方式更适合。",
-      "body": "## 两种补能方式，两种逻辑\n\n充电是把电能送进车里，换电是把整块电池换成满电的。两者都能让车继续跑，但背后的成本、体验和适用场景完全不同。\n\n## 换电的优势\n\n### 1. 补能速度快\n\n换电通常在 3-5 分钟内完成，接近加油体验。对时间敏感的用户，尤其是运营车辆，吸引力很强。\n\n### 2. 电池寿命与衰减由运营商承担\n\n在 BaaS（电池即服务）模式下，用户不拥有电池，运营商负责电池健康、衰减和更换。这降低了用户对电池寿命的焦虑。\n\n### 3. 可以根据需求选择电池容量\n\n部分品牌允许在不同容量电池间切换，例如日常用小电池、长途用大电池，避免为低频需求长期付费。\n\n## 换电的局限\n\n### 1. 网络覆盖有限\n\n换电站主要集中在一二线城市和高速公路沿线。三四线城市和偏远地区覆盖不足。\n\n### 2. 车型锁定\n\n换电需要车辆结构、接口和软件与换电站兼容。目前只有少数品牌支持。\n\n### 3. 电池一致性问题\n\n不同批次、不同循环次数的电池混用，可能影响体验一致性，运营商需要做好管理。\n\n## 充电的优势\n\n### 1. 网络最普及\n\n公共充电桩和家用充电桩覆盖最广，几乎任何电动车都能用。\n\n### 2. 设备成本低\n\n用户只需购买充电桩或使用公共桩，无需依赖专用换电站。\n\n### 3. 车型选择自由\n\n所有电动车都支持充电，不受品牌限制。\n\n## 充电的局限\n\n### 1. 时间长\n\n慢充需要数小时，快充到 80% 通常 30-60 分钟，且受电池温度和桩功率影响。\n\n### 2. 峰值功率衰减\n\n快充时功率会随 SOC 上升而下降，后半段充电较慢。\n\n### 3. 电池长期快充的担忧\n\n虽然现代电池有热管理，但长期高频快充仍可能加速衰减。\n\n## 对比表\n\n| 维度 | 换电 | 充电 |\n|---|---|---|\n| 补能时间 | 3-5 分钟 | 30-60 分钟（快充） |\n| 网络覆盖 | 有限 | 广泛 |\n| 车型兼容 | 少数品牌 | 所有电动车 |\n| 电池所有权 | 运营商 | 用户 |\n| 成本模式 | 租赁/服务费 | 电费 |\n| 长途便利性 | 高（有站） | 中（需规划） |\n\n## 适用场景建议\n\n### 适合换电\n\n- 城市通勤、运营车辆、出租车、网约车\n- 一二线城市，换电站覆盖好\n- 对时间敏感、不愿等待充电\n- 愿意接受 BaaS 模式\n\n### 适合充电\n\n- 多数私家车主\n- 有固定停车位和家用充电桩\n- 长途出行，沿途充电桩充足\n- 希望车型选择自由\n\n## 成本怎么算\n\n换电成本 = 电池租赁费 + 换电服务费。充电成本 = 电费 + 停车费（如有）。在电价低谷时段充电，成本可能低于换电；在高峰时段或公共快充，成本可能更高。\n\n计算时要考虑：\n- 日均行驶里程\n- 公共充电 vs 家用充电比例\n- 换电套餐价格\n- 电池租赁月费\n\n## 未来趋势\n\n充电网络仍在快速扩张，换电也在特定场景深化。两种方式不会互相替代，而是互补：城市日常用换电提升效率，长途和偏远地区用充电保证覆盖。消费者应根据自己的城市、出行习惯和车型偏好选择。\n\n## 小结\n\n换电快但网络有限，充电慢但普及。如果你在一二线城市、每天跑很多公里，换电可能更省时间；如果你有固定车位、每天里程不高，家用充电更经济。最终选择应基于实际使用数据，而不是营销宣传。",
-      "author": "Redaksi EVKita",
-      "category": "指南",
-      "tags": [
-        "换电",
-        "充电",
-        "补能",
-        "新能源车",
-        "成本",
-        "中国"
-      ],
-      "sources": [
-        {
-          "label": "蔚来 — 服务与支持",
-          "url": "https://www.nio.com"
-        },
-        {
-          "label": "工业和信息化部",
-          "url": "https://www.miit.gov.cn"
-        },
-        {
-          "label": "中国电动汽车充电基础设施促进联盟",
-          "url": "https://www.evcipa.org.cn"
-        }
-      ],
-      "wilayah": "cn",
-      "image": "/gambar/artikel/cn-swap-vs-charge.webp",
-      "seoTitle": "新能源车换电与充电怎么选",
-      "keywords": "新能源车换电与充电, 换电站, 补能方式对比",
       "noindex": false,
       "featured": false,
       "aiAssisted": true,
@@ -21671,53 +21744,6 @@
       "updatedBy": "Redaksi EVKita"
     },
     {
-      "id": "artikel-us-2026-12-09-ionna-plug-and-charge",
-      "title": "IONNA Plug & Charge and the Stellantis Discount: A Practical Charging Guide",
-      "slug": "ionna-plug-and-charge-stellantis-discount-guide",
-      "excerpt": "Jeep, Dodge, Ram, and Fiat EV owners now get 10% off at IONNA, or 25% with Connect PLUS, but only via Plug & Charge or the Free2move app. Here is how to enroll and when it does not apply.",
-      "body": "## Summary\n\nStarting in December 2026, drivers of eligible Jeep, Dodge, Ram, and Fiat electric vehicles get a 10 percent discount at every IONNA Rechargery. Owners with an eligible Connect PLUS or Connect WiFi PLUS subscription get another 15 percent, for 25 percent total. IONNA also switched on Plug & Charge for those vehicles, so the discount can apply without opening an app at the charger.\n\nThe catch is in the fine print: the discount only applies to sessions started through Plug & Charge or the Free2move Charge app. Paying with a credit card at the dispenser, or starting through a third-party app, forfeits it.\n\n## What IONNA is\n\nIONNA is a charging joint venture founded by eight automakers: BMW, General Motors, Honda, Hyundai, Kia, Mercedes-Benz, Stellantis, and Toyota. Its sites, called Rechargeries, offer both NACS and CCS connectors and charging speeds up to 400 kW. The network ranked highest among DC fast-charging networks in the J.D. Power 2026 U.S. Electric Vehicle Experience Public Charging Study.\n\nIONNA does not require a paid membership. Its standard rate is capped at $0.39 per kWh, though promotional events sometimes lower that. The value of the Stellantis program is that it stacks a brand discount on top of an already simple pricing model.\n\n## Which vehicles qualify\n\nEligible Stellantis BEVs named by the companies include:\n\n- Dodge Charger Daytona\n- Jeep Recon\n- Jeep Wagoneer S\n- Ram ProMaster EV\n- Fiat 500e\n\nMaserati vehicles are not eligible for the Stellantis discount or Plug & Charge yet; the companies say support will come later.\n\n## How to enroll\n\n1. Download the Free2move Charge app and create an account.\n2. Add a payment method.\n3. Open the \"My vehicles\" tab and add your vehicle.\n4. Tap \"View Details,\" select the IONNA network, and tap \"Enroll\" to turn on Plug & Charge.\n5. At an IONNA Rechargery, plug in. Authentication and payment happen automatically, and the discount applies.\n\nIf you have GO Package credits, read the next section carefully, because the order in which credits and discounts apply changes the math.\n\n## When the discount does not apply\n\n- **Card reader at the dispenser.** No discount.\n- **Third-party apps.** No discount; the session must start through Free2move or Plug & Charge.\n- **GO Package credits.** Sessions paid with any amount of GO Package credits are not eligible for the discount.\n- **Maserati.** Not eligible yet.\n\nFiat drivers have an extra wrinkle: Plug & Charge enrollment opens only after their GO Package credits are used up. Until then, charging uses the credits and does not earn the discount.\n\nTo see whether a session was discounted, press the Cost Detail button on the charger after unplugging.\n\n## Is 25 percent actually a good deal?\n\nAt the $0.39 per kWh standard rate, a 10 percent discount brings the effective rate to about $0.351 per kWh. A 25 percent discount brings it to about $0.293 per kWh.\n\nFor a 50 kWh session, that is roughly $19.50 at full price, $17.55 with the 10 percent discount, and $14.63 with 25 percent. Over a year of mostly public charging, the difference between 10 and 25 percent can reach several hundred dollars.\n\nThe Connect PLUS subscription is provided and managed by Stellantis, not IONNA. Whether it is worth it depends on the subscription price and how much you fast-charge. If you mostly charge at home, the extra 15 percent will not repay a monthly fee.\n\n## Practical tips for IONNA sessions\n\n- **Precondition the battery.** Many EVs can warm the pack before a DC stop. A warm battery accepts more power, especially in winter.\n- **Target 10 to 80 percent.** The fastest part of the curve is in the middle. Charging past 80 percent is usually slower and more expensive per mile added.\n- **Check the connector before parking.** IONNA sites offer NACS and CCS; make sure the stall you choose matches your car.\n- **Use the locator for amenities.** The Rechargery locator shows live availability, connector types, and nearby facilities, which matters on a road trip.\n- **Keep the receipt.** The Cost Detail screen is your proof if a discount fails to apply and you need to request a adjustment.\n\n## The bigger picture\n\nPlug & Charge is becoming the default way to pay for public charging, and automaker discounts are increasingly tied to it. That is convenient when it works, but it also means drivers need to understand which app owns the session. Starting a charge through the wrong app can silently cost 10 to 25 percent more.\n\nThe Stellantis program is a useful case study: the hardware is not the differentiator, the software enrollment is. A driver who takes five minutes to enroll once will save on every session afterward.\n\n## Bottom line\n\nEligible Stellantis owners should enroll in Plug & Charge through Free2move Charge before their next road trip. The 10 percent discount is automatic once enrolled, and the 25 percent tier is worth evaluating if you fast-charge often. Just remember that the card reader and third-party apps do not qualify, and that GO Package credits override the discount.",
-      "author": "Redaksi EVKita",
-      "category": "Charging",
-      "tags": [
-        "IONNA",
-        "Plug & Charge",
-        "Stellantis",
-        "EV charging",
-        "Free2move"
-      ],
-      "sources": [
-        {
-          "label": "Electrek — IONNA brings discounted charging and Plug & Charge to Stellantis EVs",
-          "url": "https://electrek.co/2026/12/08/ionna-brings-discounted-charging-plug-charge-stellantis-evs"
-        },
-        {
-          "label": "IONNA — Stellantis EV drivers save 10%",
-          "url": "https://www.ionna.com/partner-brand/stellantis"
-        },
-        {
-          "label": "IONNA — Plug & Charge FAQ",
-          "url": "https://www.ionna.com/faq/will-plug-charge-work-at-ionna-rechargeries"
-        },
-        {
-          "label": "IONNA — Rechargery locator",
-          "url": "https://www.ionna.com/rechargeries"
-        }
-      ],
-      "wilayah": "us",
-      "image": "/gambar/artikel/us-ionna-plug-and-charge.webp",
-      "seoTitle": "",
-      "keywords": "",
-      "noindex": false,
-      "featured": false,
-      "aiAssisted": false,
-      "auto": false,
-      "date": "2026-12-09",
-      "status": "published",
-      "publishAt": "2026-12-09T05:30:00+07:00",
-      "updatedAt": "2026-12-08T22:30:00.000Z",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
       "id": "artikel-cn-2026-12-09-toushilv-70",
       "title": "渗透率破70%之后：2027年买电动车该看什么",
       "slug": "shentoulv-70-hou-goumaiche-kan-shenme",
@@ -22243,100 +22269,6 @@
       "status": "published",
       "publishAt": "2026-12-10T21:34:00+07:00",
       "updatedAt": "2026-12-10T14:34:00.000Z",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
-      "id": "artikel-us-2026-12-10-lucid-midsize",
-      "title": "Lucid Cosmos dan Earth: Platform Murah yang Harus Membuktikan Diri di Bawah US$50.000",
-      "slug": "lucid-cosmos-earth-platform-murah",
-      "excerpt": "Lucid membuka arsitektur Midsize dan unit penggerak Atlas untuk Cosmos serta Earth. Biaya baterai diklaim 60 persen lebih rendah dan 95 persen komponen dibagi, tetapi jadwal produksi dan riwayat keter",
-      "body": "## Ringkasan\n\nPada 8 Desember 2026, Lucid memperkenalkan arsitektur Midsize dan unit penggerak Atlas yang akan menjadi dasar keluarga mobil listrik barunya. Dua model pertama adalah Cosmos dan Earth, keduanya ditargetkan mulai di bawah US$50.000.\n\nIni pergeseran besar bagi Lucid. Selama ini perusahaan dikenal lewat Air dan Gravity, mobil mewah dengan harga jauh di atas rata-rata. Midsize adalah taruhan bahwa Lucid bisa membawa efisiensi dan teknologi 800 volt ke segmen yang jauh lebih besar.\n\n## Empat model, dua nama\n\nLucid menunjukkan empat kendaraan di atas platform Midsize:\n\n1. **Lucid Cosmos** — SUV yang akan diperkenalkan pada paruh pertama 2027.\n2. **Lucid Earth** — SUV kedua yang menyusul sekitar setahun kemudian.\n3. **SUV kotak tanpa nama** — model yang belum diumumkan namanya.\n4. **Robotaksi tanpa nama** — debut publiknya dijadwalkan di CES Januari 2027.\n\nCosmos dan Earth diklaim berbagi sekitar 95 persen komponen. Bagi Lucid, itu berarti biaya pengembangan dan produksi bisa ditekan tanpa membuat kedua mobil terlihat identik. Bagi pembeli, artinya suku cadang dan prosedur servis kemungkinan lebih mudah dan lebih murah.\n\nSemua model Midsize akan diproduksi di Arab Saudi, di pabrik AMP-2 yang dijadwalkan dibuka awal 2027. Cosmos dijadwalkan masuk produksi pada paruh kedua 2027.\n\n## Atlas: unit penggerak yang lebih ringan dan murah\n\nAtlas adalah nama unit penggerak Lucid yang menggabungkan motor, inverter, gearbox, dan diferensial dalam satu rumah. Angka yang diklaim Lucid:\n\n- Berat sekitar 150 pon atau 68 kilogram.\n- Massa 23 persen lebih ringan dari unit Zeus yang dipakai Air dan Gravity.\n- Lebih dari 30 persen lebih sedikit komponen.\n- Biaya bahan baku 37 persen lebih rendah.\n- Berjalan pada 800 volt.\n- Versi dasar memakai satu motor permanen magnet di belakang.\n- Versi all-wheel drive menambahkan motor induksi di depan, tanpa kopling pemutus.\n\nLucid mengklaim versi dual-motor bisa mencapai 0–60 mph dalam 3,5 detik. Angka itu masih proyeksi dari desain praproduksi dan bisa berubah.\n\nYang menarik bukan hanya angkanya, tetapi pendekatannya. Motor induksi di depan tidak perlu kopling untuk dilepas saat tidak digunakan. Itu menyederhanakan mekanisme dan mengurangi biaya, dengan trade-off efisiensi yang harus dibuktikan di jalan.\n\n## Baterai: 80 persen lebih sedikit komponen\n\nLucid mengklaim paket baterai Midsize punya 80 persen lebih sedikit komponen, di luar sel, dan biaya 60 persen lebih rendah daripada paket Gravity Touring. Paket itu memakai arsitektur 800 volt terbelah yang bisa mengecas pada 400 atau 800 volt.\n\nBeberapa proyeksi dari investor day Maret 2026:\n\n- Jarak tempuh sekitar 300 mil dari paket 69 kWh.\n- Tambahan lebih dari 200 mil dalam 14 menit pengisian.\n- Efisiensi lebih tinggi daripada pesaing di kelas harga yang sama.\n\nAngka-angka itu belum diuji dalam siklus EPA dan belum tentu bertahan pada produksi. Lucid sendiri menyebut sebagian angka berasal dari desain praproduksi.\n\n## Kenapa biaya baterai penting\n\nBaterai adalah komponen termahal mobil listrik. Jika klaim penurunan biaya 60 persen benar, itu bisa mengubah struktur harga seluruh mobil. Tetapi ada beberapa catatan.\n\n**Pertama, biaya sel tetap ditentukan pasar global.** Lucid bisa mengurangi biaya paket, kabel, dan perakitan, tetapi harga lithium, nikel, dan katoda tetap mengikuti pasar. Penurunan biaya paket tidak otomatis menurunkan harga sel.\n\n**Kedua, volume menentukan.** Pabrik baru mencapai biaya rendah setelah produksi stabil dan volume tinggi. Pada tahun pertama, biaya per unit biasanya masih tinggi.\n\n**Ketiga, klaim efisiensi harus dibuktikan di jalan.** Angka 300 mil dari 69 kWh akan menjadi salah satu yang paling ditunggu, karena itu menentukan apakah Cosmos benar-benar bersaing dengan Tesla Model Y dan Rivian R2.\n\n## Pesaing sudah punya angka nyata\n\nRivian R2 sudah punya rating EPA 335 mil dan dijual mulai US$57.990. Tesla Model Y sudah lama menjadi acuan di segmen ini. Lucid Cosmos harus menawarkan sesuatu yang lebih dari sekadar harga di bawah US$50.000.\n\nYang bisa menjadi keunggulan Lucid adalah efisiensi, kecepatan pengisian, dan ruang kabin. Yang menjadi tantangan adalah jaringan servis, reputasi keandalan, dan waktu pengiriman.\n\n## Tekanan keuangan\n\nPada 4 Desember 2026, Lucid menarik US$750 juta dari pinjaman dengan Ayar Third Investment Company, afiliasi Public Investment Fund (PIF) Arab Saudi. Pokok pinjaman itu kini sekitar US$2,88 miliar, dengan sisa kapasitas sekitar US$1,4 miliar.\n\nPada hasil kuartal ketiga, Lucid melaporkan likuiditas US$2,0 miliar, atau US$3,75 miliar termasuk penambahan pinjaman. Perusahaan menyebut dana itu cukup sampai kuartal keempat 2027, melintasi masa awal produksi Midsize.\n\nAngka itu memberi ruang, tetapi juga menunjukkan betapa besar ketergantungan Lucid pada PIF. Jika produksi Cosmos mundur lagi, kebutuhan dana bisa bertambah. Cosmos sendiri sudah pernah bergeser jadwal setahun.\n\n## Apa yang perlu ditunggu pembeli\n\nSebelum memutuskan, tunggu lima hal:\n\n1. **Harga akhir.** \"Di bawah US$50.000\" bisa berarti US$49.999 atau US$39.999. Selisihnya besar.\n2. **Rating EPA.** Ini angka independen yang bisa dibandingkan dengan R2 dan Model Y.\n3. **Kurva pengisian.** Tambahan 200 mil dalam 14 menit hanya berarti jika kurvanya lebar, bukan hanya puncak sesaat.\n4. **Ketersediaan dan pajak.** Produksi di Arab Saudi bisa memengaruhi harga akhir di Amerika karena tarif impor. Periksa juga insentif yang berlaku saat itu.\n5. **Jaringan servis.** Mobil listrik jarang butuh servis, tetapi ketika butuh, jarak ke pusat layanan tetap penting.\n\n## Kesimpulan\n\nPlatform Midsize dan Atlas adalah bukti teknis bahwa Lucid serius masuk segmen harga menengah. Angka-atomnya masuk akal: unit penggerak lebih ringan, paket baterai lebih sederhana, dan dua model berbagi hampir semua komponen.\n\nTetapi sejarah Lucid mengajarkan satu hal: teknologi yang mengesankan tidak selalu datang tepat waktu. Pembeli sebaiknya menunggu harga final, rating EPA, dan bukti produksi sebelum memesan. Jika Cosmos benar-benar hadir di bawah US$50.000 dengan jarak tempuh dan pengisian sebaik klaimnya, ia bisa menjadi pesaing serius. Sebelum itu, ia masih janji yang perlu dibuktikan.",
-      "author": "Redaksi EVKita",
-      "category": "Industri",
-      "tags": [
-        "Lucid",
-        "Cosmos",
-        "Earth",
-        "platform",
-        "EV murah"
-      ],
-      "sources": [
-        {
-          "label": "EVXL — Lucid Shows Cheaper Cosmos Pack as It Draws Another $750M From PIF",
-          "url": "https://evxl.co/2026/12/09/lucid-midsize-cosmos-earth-atlas-battery-pif-750-million"
-        },
-        {
-          "label": "Lucid Group — Pengumuman platform Midsize dan Atlas",
-          "url": "https://www.prnewswire.com/news-releases/lucid-reveals-next-generation-midsize-vehicle-architecture-and-atlas-drive-unit-the-basis-for-lucids-next-generation-family-of-affordable-evs-302960100.html"
-        },
-        {
-          "label": "Car and Driver — 2028 Lucid Cosmos and Earth Confirmed",
-          "url": "https://www.caranddriver.com/news/a74632781/2028-lucid-cosmos-and-earth-confirmed/"
-        },
-        {
-          "label": "SEC — Form 8-K Lucid Group, 4 Desember 2026",
-          "url": "https://www.sec.gov/Archives/edgar/data/1811210/000162828026077925/lcid-20261204.htm"
-        }
-      ],
-      "wilayah": "us",
-      "image": "/gambar/artikel/us-lucid-atlas.webp",
-      "seoTitle": "",
-      "keywords": "",
-      "noindex": false,
-      "featured": false,
-      "aiAssisted": false,
-      "auto": false,
-      "date": "2026-12-10",
-      "status": "published",
-      "publishAt": "2026-12-10T21:36:00+07:00",
-      "updatedAt": "2026-12-10T14:36:00.000Z",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
-      "id": "artikel-cn-2026-12-10-nio-huandian-chaochong",
-      "title": "蔚来第10000座站之后：换电和超充，长途出行到底怎么选",
-      "slug": "nio-10000-zhan-huandian-chaochong",
-      "excerpt": "蔚来第10000座充换电站落地武汉，换电站已达4346座。数字背后，换电与超充并不是互相替代的关系；对普通车主来说，选择取决于路线、车型和是否愿意为时间付费。",
-      "body": "## 摘要\n\n2026年12月10日，蔚来在武汉启用第10000座充换电站。截至当天，蔚来在中国拥有4346座换电站和5654座充电站，充电桩总数达到33053根，并接入了超过180万根第三方充电桩。\n\n这个数字容易被读成“蔚来赢了补能战”。但对普通车主来说，真正有用的问题不是谁的网络更大，而是：长途出行时，换电和超充到底该怎么选。\n\n## 10000座意味着什么\n\n先看几个关键数据：\n\n- 换电站4346座，充电站5654座，充电桩33053根。\n- 累计提供超过2.38亿次充换电服务，其中换电超过1.33亿次，充电超过1.05亿次。\n- 蔚来称，相比同级燃油车，其补能体系累计为用户节省345.8亿元，平均每位用户约3.5万元。\n- 蔚来充电网络向所有品牌开放，86.9%的电量服务于非蔚来品牌用户。\n- 覆盖超过1600个县级行政区，江苏、浙江、广东、海南、安徽等10个省级行政区实现县级换电全覆盖。\n- 高速换电网络覆盖9条南北向和11条东西向高速，连接550多座城市，高速换电站超过1090座。\n\n这些数字说明，换电已经不是“尝鲜”，而是一张真实存在的网络。但它仍然有边界：网络越密，体验越好；离开网络，优势就会迅速消失。\n\n## 换电的真正优势\n\n换电最直接的价值是时间。一次换电通常只要几分钟，和加油接近。对于经常跑高速、没有家充桩、或者不愿意在服务区等半小时的人来说，这个优势很难被超充完全替代。\n\n第二个优势是电池健康。换电模式下，电池由运营商统一管理，用户不需要长期承担电池衰减的焦虑。对于打算开五六年以上的车主，这一点比“每次省十分钟”更重要。\n\n第三个优势是灵活升级。需要长途时临时租用大电池，平时用标准电池，这种模式在换电体系里更自然。超充做不到这一点。\n\n但换电也有代价：站点覆盖不均、高峰期排队、部分老站兼容性有限，以及换电费用并不总是比充电便宜。\n\n## 超充的真正优势\n\n超充的优势是普适。只要接口和协议匹配，任何品牌的车都能用。对于非蔚来车主，超充几乎是唯一选择；对于蔚来车主，超充也是离开换电网络后的兜底。\n\n第二个优势是成本。随着800V平台和5C电池普及，超充速度越来越快，单位电量的服务费也往往低于换电。对于时间不那么敏感、又能在低谷时段充电的用户，超充更划算。\n\n第三个优势是布点灵活。超充站可以建在商场、写字楼、酒店，不需要像换电站那样占用较大面积和电力容量。未来几年，超充的数量很可能继续快于换电站增长。\n\n## 长途出行怎么选\n\n一个简单的判断顺序：\n\n1. **先看路线。** 打开蔚来 App 或地图，确认沿途换电站是否在计划停靠点附近。如果换电站离高速出口很远，专门绕路并不划算。\n2. **再看时间。** 如果换电站排队少于10分钟，换电通常比超充快。如果排队超过20分钟，超充可能更省时间。\n3. **看电池状态。** 电量低于20%时，换电和超充都处于较快的区间；电量高于70%时，超充速度会明显下降，换电反而更合适。\n4. **看费用。** 换电按次数或电量计费，超充按电量加服务费。跑长途前比较一下两者在当天的价格，差距可能比想象中大。\n5. **看目的地。** 如果目的地有目的地充电或酒店慢充，长途途中只需要补一次电，选择就更灵活。\n\n## 非蔚来车主也能用\n\n蔚来充电网络向所有品牌开放，86.9%的电量服务于非蔚来品牌用户。这一点值得肯定：它让高速服务区的补能选择更多，也减少了“品牌专属桩闲置、其他车主排长队”的浪费。\n\n不过，非蔚来车主使用换电站仍然受限。换电只适用于支持换电的车型，其他品牌只能使用蔚来的充电桩。因此，“蔚来网络大”对非蔚来车主的实际意义，主要是充电桩更多，而不是换电更方便。\n\n## 换电和超充不是二选一\n\n更准确的理解是：换电适合“时间敏感、路线固定、没有家充”的场景；超充适合“目的地分散、品牌多样、成本敏感”的场景。\n\n对蔚来车主来说，最合理的策略是两者都用：日常在家或公司慢充，长途优先换电，离开网络时用超充兜底。对非蔚来车主来说，超充是主线，换电网络的存在主要提升了高速沿线的充电供给。\n\n## 结论\n\n第10000座站是蔚来补能体系的里程碑，但它不是终点。换电的优势在时间和电池管理，超充的优势在普适和成本。长途出行时，先看路线和排队，再算时间和费用，比单纯比较“换电快还是超充快”更有意义。\n\n对准备买车的人来说，补能网络应该成为选车的一部分，但不是唯一部分。先确认自己的用车场景，再判断哪种补能方式真正适合自己。",
-      "author": "Redaksi EVKita",
-      "category": "用车指南",
-      "tags": [
-        "蔚来",
-        "换电",
-        "超充",
-        "长途出行",
-        "补能"
-      ],
-      "sources": [
-        {
-          "label": "CnEVPost — Nio reaches 10,000 power stations in China, including 4,346 swap sites",
-          "url": "https://cnevpost.com/2026/12/10/nio-reaches-10000-power-stations-china-4346-swap-sites"
-        },
-        {
-          "label": "CnEVPost — Nio launches first batch of fifth-generation battery swap stations",
-          "url": "https://cnevpost.com/2026/08/07/nio-launches-1st-5th-gen-swap-stations-opening-to-firefly/"
-        },
-        {
-          "label": "蔚来 — 充换电网络",
-          "url": "https://www.nio.cn/"
-        },
-        {
-          "label": "新华社 — 中国新能源汽车销量占比继续提升",
-          "url": "https://english.news.cn/20261210/90848dcc4ca84a6cb5422bc27f9fc14d/c.html"
-        }
-      ],
-      "wilayah": "cn",
-      "image": "/gambar/artikel/cn-nio-swap-5th.webp",
-      "seoTitle": "",
-      "keywords": "",
-      "noindex": false,
-      "featured": false,
-      "aiAssisted": false,
-      "auto": false,
-      "date": "2026-12-10",
-      "status": "published",
-      "publishAt": "2026-12-10T21:38:00+07:00",
-      "updatedAt": "2026-12-10T14:38:00.000Z",
       "updatedBy": "Redaksi EVKita"
     },
     {
@@ -23763,49 +23695,6 @@
       "updatedBy": "Redaksi EVKita"
     },
     {
-      "id": "artikel-us-2026-12-14-leasing-ev",
-      "title": "End-of-Lease EV Buyout di AS 2026: Residual Values dan Battery Warranty",
-      "slug": "ev-lease-buyout-2026-as",
-      "excerpt": "Bagaimana menghitung biaya buyout akhir lease EV di Amerika Serikat, termasuk pengecekan kesehatan baterai dan transfer jaminan yang lebih penting pada tahun 2026.",
-      "body": "## Ringkasan\n\nKetika lease EV berakhir di AS, Anda biasanya punya tiga pilihan: kembalikan mobil, lease model baru, atau beli mobil yang Anda pengemudi. Harga buyout ditetapkan berdasarkan nilai residual di kontrak, plus biaya dan pajak. Artikel ini membahas cara membandingkan harga buyout dengan nilai pasar, mengevaluasi kesehatan baterai, dan memahami transfer jaminan.\n\n## Checklist EV-Specific\n1. Transfer jaminan baterai 8-year/100,000-mile federal\n2. Evaluasi SOH (State of Health) baterai dari teknisi terpisah\n3. Bandingkan harga buyout dengan listing model sama di market tempat Anda\n4. Pertimbangkan mileage excess dan korelasi dengan nilai residual\n5. Tanya dealer tentang equity yang bisa digunakan ke mobil lain\n\nJangan hanya mengandalkan angka di kontrak — nilai pasar aktual sering kali berbeda, terutama dengan kondisi baterai yang memengaruhi nilai residual di 2026.",
-      "author": "Redaksi EVKita",
-      "category": "Buying Guide",
-      "tags": [
-        "lease",
-        "buyout",
-        "battery warranty",
-        "2026",
-        "United States"
-      ],
-      "sources": [
-        {
-          "label": "CFPB — Auto loans",
-          "url": "https://www.consumerfinance.gov/consumer-tools/auto-loans/"
-        },
-        {
-          "label": "Chevrolet — 2027 Bolt EV",
-          "url": "https://www.chevrolet.com/electric/bolt-ev"
-        },
-        {
-          "label": "FuelEconomy.gov — All-electric vehicles",
-          "url": "https://www.fueleconomy.gov/feg/evtech.shtml"
-        }
-      ],
-      "wilayah": "us",
-      "image": "",
-      "seoTitle": "End-of-Lease EV Buyout 2026: Residuals and Battery Checks",
-      "keywords": "lease, buyout, battery warranty, 2026, United States",
-      "noindex": false,
-      "featured": false,
-      "aiAssisted": false,
-      "auto": false,
-      "date": "2026-12-14",
-      "status": "published",
-      "publishAt": "2026-12-14T04:30:00.000Z",
-      "updatedAt": "2026-12-15T04:30:00.000Z",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
       "id": "artikel-cn-2026-12-14-dongji-charging",
       "title": "冬季快充为什么变慢：低温充电的物理限制与车主对策",
       "slug": "dongji-shanshan-shice-20c-80chong",
@@ -23889,6 +23778,253 @@
       "status": "published",
       "publishAt": "2026-12-14T10:00:00.000Z",
       "updatedAt": "2026-12-15T04:30:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-id-2026-12-16-panduan-ferry-listrik",
+      "title": "Mudik Nataru 2026/2027 Naik Kapal Feri: Panduan Lengkap Membawa Mobil Listrik",
+      "slug": "panduan-mobil-listrik-naik-kapal-feri-nataru-2026",
+      "excerpt": "Aturan ASDP terbaru mewajibkan mobil listrik yang menyeberang selama libur Nataru memiliki kapasitas baterai di bawah 50 persen. Berikut persiapan, dokumen, tata letak parkir, dan tips pengisian agar perjalanan lintas pulau tetap aman dan lancar.",
+      "body": "## Aturan inti: baterai di bawah 50 persen\n\nMenjelang libur Natal dan Tahun Baru 2026/2027, PT ASDP Indonesia Ferry menegaskan bahwa kendaraan listrik yang akan naik ke kapal penyeberangan wajib memenuhi sejumlah syarat keselamatan. Syarat utama yang disorot adalah **kapasitas baterai tidak boleh melebihi 50 persen**.\n\nKetentuan ini mengacu pada Surat Keputusan Bersama (SKB) antara Kementerian Perhubungan, Kementerian Pekerjaan Umum, dan Korlantas Polri. Menurut Direktur Utama ASDP Heru Widodo, pembatasan itu diterapkan untuk mengurangi risiko gangguan kelistrikan di dalam kapal. Tidak ada tambahan tarif khusus untuk mobil listrik.\n\n## Sebelum berangkat ke pelabuhan\n\n- **Atur pengisian daya.** Datanglah dengan baterai di bawah 50 persen, misalnya 30–45 persen. Jangan memaksa menurunkan baterai sampai mendekati nol hanya demi memenuhi aturan; sisakan cadangan untuk antrean di pelabuhan dan perjalanan setelah turun kapal.\n- **Rencanakan titik pengisian di kedua ujung rute.** Cek ketersediaan SPKLU di sekitar pelabuhan asal dan pelabuhan tujuan melalui aplikasi operator seperti PLN Mobile atau aplikasi SPKLU lain. Isi daya secukupnya sebelum masuk area pelabuhan.\n- **Siapkan dokumen kendaraan.** Pastikan STNK, tiket penyeberangan, dan dokumen pengemudi tersedia. Untuk kendaraan niaga atau angkutan tertentu, siapkan juga dokumen uji berkala yang berlaku.\n- **Datang lebih awal.** Libur Nataru adalah puncak arus penyeberangan. Datang sesuai jadwal yang disarankan operator agar tidak terjebak antrean panjang di area dermaga.\n\n## Di pelabuhan dan di atas kapal\n\nOperator wajib menyediakan area parkir khusus untuk kendaraan listrik beserta peralatan pemadam kebakaran yang memadai. Sebagai pengemudi, ada beberapa hal yang perlu diperhatikan:\n\n1. **Ikuti arahan petugas.** Parkirkan mobil di area yang ditentukan untuk EV, bukan di barisan kendaraan bahan bakar biasa.\n2. **Matikan kendaraan dan seluruh fitur yang tidak perlu.** Lepas kabel pengisian portabel dan pastikan tidak ada perangkat elektronik tambahan yang tertinggal menyala di kabin.\n3. **Jangan meninggalkan barang mudah terbakar.** Baterai cadangan, kaleng aerosol, dan jeriken bahan bakar sebaiknya tidak dibawa masuk ke dek kendaraan.\n4. **Catat posisi kendaraan dan jalur evakuasi.** Saat kapal bersandar, ikuti instruksi penurunan kendaraan satu per satu sesuai aba-aba petugas.\n\n## Soal biaya dan pengisian selama perjalanan\n\nASDP memastikan tidak ada tarif tambahan bagi pengguna jasa yang membawa kendaraan listrik. Biaya penyeberangan tetap mengikuti golongan kendaraan yang berlaku. Yang berubah hanyalah persyaratan keselamatan dan penempatan parkir.\n\nUntuk perjalanan panjang, manfaatkan waktu menunggu di pelabuhan atau jeda istirahat untuk menambah daya. Ingat bahwa pengisian cepat di SPKLU umumnya melambat setelah 80 persen, jadi cukup isi sampai 70–80 persen bila belum diperlukan. Jika membawa mobil dengan jarak tempuh terbatas, pilih rute yang memiliki lebih dari satu SPKLU cadangan.\n\n## Ringkasan daftar periksa\n\n- Baterai di bawah 50 persen saat naik kapal, tetap sisakan cadangan aman.\n- Tiket, STNK, dan dokumen kendaraan lengkap.\n- Rencana pengisian di pelabuhan asal dan tujuan sudah dicek.\n- Parkir di area khusus EV dan ikuti petunjuk petugas.\n- Tidak ada perangkat atau bahan mudah terbakar di kendaraan.\n- Tidak ada biaya tambahan tarif penyeberangan untuk mobil listrik.\n\nAturan teknis di lapangan dapat menyesuaikan kondisi operator dan pelabuhan, jadi selalu cek informasi terbaru dari ASDP atau Kementerian Perhubungan sebelum berangkat.",
+      "author": "Redaksi EVKita",
+      "category": "Panduan",
+      "tags": [
+        "Mobil Listrik",
+        "Nataru",
+        "Kapal Feri",
+        "ASDP",
+        "Keselamatan"
+      ],
+      "sources": [
+        {
+          "label": "Katadata — ASDP Tetapkan Sejumlah Syarat Agar Mobil Listrik Bisa Naik Kapal Penyebrangan",
+          "url": "https://katadata.co.id/berita/industri/6b213e432aabe/asdp-tetapkan-sejumlah-syarat-agar-mobil-listrik-bisa-naik-kapal-penyebrangan"
+        },
+        {
+          "label": "Sindonews — Intip Syarat Mobil Listrik Naik ke Atas Kapal",
+          "url": "https://ekbis.sindonews.com/read/1783773/34/intip-syarat-mobil-listrik-naik-ke-atas-kapal-baterai-harus-di-bawah-50-1797340320"
+        },
+        {
+          "label": "Suara — Tak Ada Tambahan Tarif, Ini Ketentuan Bawa Mobil Listrik Naik Ferry saat Nataru",
+          "url": "https://suara.com/bisnis/2026/12/15/200020/tak-ada-tambahan-tarif-ini-ketentuan-bawa-mobil-listrik-naik-ferry-saat-nataru"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/id-ferry-listrik-16des.webp",
+      "seoTitle": "Syarat Mobil Listrik Naik Kapal Feri Nataru 2026/2027 | Panduan ASDP",
+      "keywords": "mobil listrik naik kapal feri, aturan baterai 50 persen, ASDP Nataru 2026, mudik lintas pulau mobil listrik, SKB Kemenhub",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-16",
+      "status": "published",
+      "publishAt": "2026-12-16T06:00:00+07:00",
+      "updatedAt": "2026-12-15T23:12:53.090Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-id-2026-12-16-cek-daya-listrik-home-charging",
+      "title": "Cek Daya Listrik Rumah Sebelum Pasang Home Charging Mobil Listrik",
+      "slug": "cek-daya-listrik-rumah-home-charging-2026",
+      "excerpt": "Bukan sekadar cukup colokan: memasang charger rumah untuk mobil listrik bergantung pada daya PLN, jenis charger, proteksi keselamatan, dan pola pemakaian listrik rumah. Ini cara menilai kesiapan daya dari 900 VA sampai 7.700 VA.",
+      "body": "## Mengapa daya listrik jadi pertanyaan pertama\n\nMobil listrik bisa diisi daya dari colokan rumah, tetapi kecepatannya sangat ditentukan oleh daya yang tersedia. Charger portabel bawaan umumnya menarik sekitar 1,5–2,2 kW (sekitar 7–10 ampere), sedangkan wallbox AC 7 kW membutuhkan daya khusus yang jauh lebih besar. Sebelum membeli mobil atau memesan charger, cek dulu daya terpasang di rumah.\n\n## Peta kebutuhan daya rumah\n\n- **900 VA:** terlalu kecil untuk mengisi mobil listrik secara rutin. Beban rumah tangga dasar saja sudah mendekati batas; tambah daya lebih dulu.\n- **1.300 VA:** hanya untuk pengisian darurat dengan charger portabel berdaya sangat rendah, dan sebaiknya tidak bersamaan dengan alat masak atau penyejuk ruangan.\n- **2.200 VA:** charger portabel berdaya rendah masih mungkin dilakukan dengan manajemen beban ketat, tetapi tidak nyaman untuk pengisian harian.\n- **3.500–5.500 VA:** mulai memadai untuk charger portabel atau wallbox AC 3,7 kW, selama kapasitas terpakai rumah tidak terlalu tinggi.\n- **7.700 VA ke atas:** rekomendasi umum PLN untuk wallbox AC 7 kW satu fasa. Idealnya ada sirkuit khusus dari panel listrik ke charger.\n\n## Wallbox atau charger portabel?\n\n**Charger portabel** cocok untuk kebutuhan darurat atau pengisian semalam dengan daya rendah. Kecepatannya lambat: dengan daya efektif sekitar 2 kW, menambah 20 kWh bisa memakan waktu sekitar 10 jam. **Wallbox AC 7 kW** lebih praktis untuk pemakaian harian karena bisa menambah sekitar 7 kWh per jam dalam kondisi ideal.\n\nUntuk pemasangan wallbox, beberapa hal wajib diperhatikan:\n\n1. **Sirkuit khusus dan MCB sesuai.** Jangan berbagi stopkontak dengan peralatan rumah tangga lain.\n2. **Grounding yang benar.** Instalasi tanpa pembumian yang baik berisiko bagi pengguna dan kendaraan.\n3. **Proteksi arus bocor (RCCB/RCBO).** Ikuti standar instalasi dan rekomendasi pabrikan kendaraan.\n4. **NIDI dan SLO.** Pastikan instalasi diperiksa oleh lembaga yang berwenang sebelum dipakai rutin.\n\n## Tarif listrik dan diskon pengisian malam\n\nBerdasarkan golongan rumah tangga, tarif listrik yang berlaku umum di Indonesia:\n\n- **R-1/TR 1.300–2.200 VA:** sekitar Rp1.444,70 per kWh.\n- **R-2/TR 3.500–5.500 VA:** sekitar Rp1.699,53 per kWh.\n- **R-3/TR 6.600 VA ke atas:** tarif lebih tinggi sesuai ketentuan yang berlaku.\n\nPLN juga memiliki layanan Home Charging Services dengan sejumlah kemudahan, termasuk promo tambah daya dan diskon tarif pengisian pada malam hari. Skema promo dan besar diskon dapat berubah, jadi cek ketentuan terbaru di PLN Mobile sebelum mendaftar.\n\n## Hitung kasar biaya mengisi di rumah\n\nMisalkan baterai 40 kWh dan pengisian rutin menambah 25 kWh per minggu. Dengan tarif R-2 sekitar Rp1.700 per kWh, biaya listriknya sekitar Rp42.500 per minggu. Bandingkan dengan SPKLU DC publik yang tarifnya bisa beberapa kali lipat. Angka ini belum termasuk biaya instalasi charger dan peningkatan daya.\n\n## Kapan sebaiknya menambah daya?\n\n- Jarak tempuh harian di atas 40–50 km dan mobilitas malam tinggi.\n- Berencana memasang wallbox 7 kW.\n- Rumah sering memakai beberapa peralatan besar bersamaan, seperti dua AC dan pompa air.\n- Ingin memanfaatkan pengisian malam tanpa mengganggu kenyamanan listrik rumah.\n\n## Kesimpulan\n\nLangkah paling aman adalah mencatat daya terpasang, memperkirakan beban harian, lalu memilih charger sesuai kebutuhan. Jika ragu, konsultasikan dengan instalatir listrik tersertifikasi atau layanan PLN sebelum membeli wallbox. Pengisian rumah tetap cara termurah untuk menjalankan mobil listrik, asalkan instalasinya benar dan aman.",
+      "author": "Redaksi EVKita",
+      "category": "Panduan",
+      "tags": [
+        "Home Charging",
+        "Listrik Rumah",
+        "PLN",
+        "Biaya",
+        "Wallbox"
+      ],
+      "sources": [
+        {
+          "label": "Kompas Otomotif — Biaya Wall Charger Mobil Listrik di Rumah: Panduan Lengkap",
+          "url": "https://otomotif.kompas.com/read/2026/08/12/070200715/biaya-wall-charger-mobil-listrik-di-rumah--panduan-lengkap"
+        },
+        {
+          "label": "Kompas Otomotif — Punya Mobil Listrik, Perlukah Pasang Meteran Listrik Baru?",
+          "url": "https://otomotif.kompas.com/read/2026/08/12/134100615/punya-mobil-listrik-perlukah-pasang-meteran-listrik-baru-"
+        },
+        {
+          "label": "Suara — Berapa Daya Minimal Cas Mobil Listrik di Rumah?",
+          "url": "https://suara.com/otomotif/2026/05/01/115127/berapa-daya-minimal-cas-mobil-listrik-di-rumah-cek-batas-minimalnya"
+        },
+        {
+          "label": "PT PLN (Persero)",
+          "url": "https://web.pln.co.id/"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/id-home-charging-16des.webp",
+      "seoTitle": "Daya Listrik Rumah untuk Home Charging Mobil Listrik | Panduan 2026",
+      "keywords": "daya listrik home charging, pasang wallbox mobil listrik, PLN home charging service, 7700 VA mobil listrik, biaya charge mobil listrik di rumah",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-16",
+      "status": "published",
+      "publishAt": "2026-12-16T06:01:00+07:00",
+      "updatedAt": "2026-12-15T23:12:53.090Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-us-2026-12-16-rivian-r2-premium-guide",
+      "title": "Rivian R2 2027: Premium Trims Compared — RWD, AWD, and Performance",
+      "slug": "rivian-r2-2027-premium-trims-guide",
+      "excerpt": "Rivian opened R2 Premium orders on December 15 with a $51,990 rear-wheel-drive model and 345 miles of EPA range. Here is how the RWD, AWD, and Performance Launch trims differ, and when paying extra actually makes sense.",
+      "body": "## The R2 lineup just became concrete\n\nRivian began taking orders for the R2 Premium on December 15, settling the pricing and range question that has followed the midsize SUV since its reveal. The headline is a rear-wheel-drive R2 at **$51,990** with an EPA-estimated **345 miles** of range. That undercuts the $60,000-plus positioning many observers expected and puts the R2 squarely against well-equipped compact and midsize EVs.\n\nRivian is offering three trims at launch, each with a distinct role.\n\n## Premium RWD: the range and value pick\n\n- **Price:** $51,990\n- **EPA range:** 345 miles\n- **Power:** 365 hp\n- **0–60 mph:** about 5.6 seconds\n- **Drivetrain:** rear-wheel drive\n\nThis is the trim that makes the strongest case on paper. It has the longest range in the lineup and the lowest price, with acceleration that is still quick by SUV standards. For buyers who mostly commute, road-trip on major corridors, and want to keep the monthly payment down, the RWD is the rational choice.\n\n## Premium AWD: traction and pace for $3,000 more\n\n- **Price:** $54,990\n- **EPA range:** 330 miles\n- **Power:** 450 hp\n- **0–60 mph:** about 4.6 seconds\n- **Drivetrain:** all-wheel drive\n- **Availability:** 2027\n\nThe AWD trim gives up 15 miles of range for an extra drive motor, noticeably stronger acceleration, and winter traction. In snow states or on unpaved access roads, that trade-off is easy to justify. If you do not need all-wheel drive, the RWD saves money and charges slightly less often.\n\n## Performance Launch: the halo trim\n\n- **Price:** $57,990\n- **EPA range:** 330 miles\n- **Power:** 656 hp\n- **0–60 mph:** about 3.6 seconds\n- **Drivetrain:** all-wheel drive\n\nThe Performance Launch edition is for buyers who want the quickest R2 and are willing to pay for it. It matches the AWD's 330-mile range while adding more than 200 horsepower. Whether that is worth roughly $3,000 over the standard AWD depends on how much you value straight-line performance; it does not add range or utility.\n\n## Autonomy+ is a separate decision\n\nRivian's driver-assistance package, Autonomy+, is priced at **$2,500 as a one-time purchase or $50 per month**. Treat it as a subscription decision rather than part of the vehicle's base price. Before committing, ask what features are included today, what requires a subscription, and whether the trial period is long enough to test on your regular routes.\n\n## Charging and ownership notes\n\nThe R2 uses the NACS charging standard, giving owners access to Tesla's Supercharger network as well as Rivian's own Adventure Network and other CCS sites via adapters. DC fast charging is a core part of the ownership experience for a vehicle with this range, so check the charging curve and preconditioning behavior in real-world tests rather than relying only on peak kW claims.\n\nAlso budget for insurance, tires, and registration in your state. EV incentives vary by state, income, and vehicle price, and federal rules can change; confirm eligibility before assuming a lower out-the-door price.\n\n## Which R2 should you order?\n\n- **Choose RWD** if you want maximum range per dollar and do not need all-wheel drive.\n- **Choose AWD** if you face snow, gravel, or simply want stronger acceleration for a modest premium.\n- **Choose Performance Launch** only if the 656-hp output is a priority and you are comfortable spending near $58,000 before taxes and fees.\n- **Add Autonomy+ only after testing** whether the available assistance features fit your commute.\n\nPrices and EPA figures are manufacturer-stated and can change by model year, wheel choice, and destination charges. Always confirm final numbers with Rivian or a dealer-like showroom before ordering.",
+      "author": "Redaksi EVKita",
+      "category": "Buying Guide",
+      "tags": [
+        "Rivian R2",
+        "Electric SUV",
+        "Buying Guide",
+        "2027",
+        "EV Range"
+      ],
+      "sources": [
+        {
+          "label": "InsideEVs — Rivian R2 Premium Trim Available",
+          "url": "https://insideevs.com/news/818952/rivian-r2-premium-trim-avaialble/"
+        },
+        {
+          "label": "Electrek — Rivian’s R2 just got $6,000 cheaper and more range",
+          "url": "https://electrek.co/2026/12/15/rivians-r2-just-got-6000-cheaper-and-more-range/"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/us-rivian-r2-2027-16des.webp",
+      "seoTitle": "Rivian R2 2027 Premium Trims Compared: RWD vs AWD vs Performance",
+      "keywords": "Rivian R2, Rivian R2 Premium, R2 RWD range, R2 AWD price, Rivian Autonomy+",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-16",
+      "status": "published",
+      "publishAt": "2026-12-16T06:02:00+07:00",
+      "updatedAt": "2026-12-15T23:12:53.090Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-us-2026-12-16-hyundai-kona-gen3",
+      "title": "Hyundai’s Next Kona: What the Third-Generation Redesign Means for Compact EV Buyers",
+      "slug": "hyundai-kona-gen3-ev-compact-buyers-2026",
+      "excerpt": "Hyundai is reportedly skipping a facelift and moving straight to a third-generation Kona with a boxier, more rugged design. For compact EV shoppers, the big question is whether the electric version returns in 2027 or 2028.",
+      "body": "## A bigger change than a facelift\n\nThe current second-generation Kona has been on sale for nearly four years, which normally would put it due for a mid-cycle refresh. Reports say Hyundai is taking a different route: skipping the facelift and developing a third-generation Kona with a more upright, traditional SUV silhouette.\n\nThat matters beyond styling. A full generation change usually brings a newer platform, updated electrical architecture, and a fresh interior with newer software and driver-assistance hardware. For compact EV buyers, it could be worth waiting rather than leasing the outgoing model.\n\n## What we know so far\n\n- **Design direction:** prototypes spotted in Korea look boxier and more rugged than the current rounded Kona, with styling cues linked to Hyundai's Crater Concept shown at the LA Auto Show.\n- **XRT possibility:** Hyundai has been expanding its off-road-flavored XRT trim across the lineup, including the Ioniq 5 XRT. A rugged Kona could give the brand a smaller XRT entry.\n- **Testing:** early prototypes and test mules have been seen in the United States, Europe, and Korea, suggesting the model is being engineered for multiple markets.\n- **Electric variant:** Hyundai skipped a 2026 Kona EV in the US, but reports indicate the electric version could return with the third generation in 2027 or 2028.\n\nNone of this is an official launch announcement. Timelines, powertrains, and US availability can still change.\n\n## Why compact EV buyers should care\n\nThe compact crossover is where the next wave of EV adoption will be decided. Buyers in this segment want a practical size, a usable back seat, enough range for weekend trips, and a price that does not require luxury-car math. Hyundai already has the E-GMP-based Ioniq 5 above the Kona, so a next-generation Kona Electric would need to be positioned carefully to avoid cannibalizing its larger sibling.\n\nIf Hyundai brings back the Kona Electric, expect it to compete on efficiency and value rather than raw charging speed. A boxier footprint could also improve interior space and cargo usability, two common complaints about smaller electric crossovers.\n\n## Should you wait or buy now?\n\n- **Wait if** you can keep your current car for another year or two and want the latest platform, software, and potentially a refreshed EV option.\n- **Buy now if** you need a vehicle immediately and find a strong lease or purchase deal on the current Kona Electric or a rival compact EV.\n- **Watch the used market too.** Lease returns from the current generation could offer lower entry prices once the redesigned model is announced.\n\nBefore committing to any compact EV, compare real-world winter range, charging curve, warranty terms, and local service coverage. Those factors matter more than a redesign's styling changes.\n\n## Bottom line\n\nThe third-generation Kona looks set to be a more substantial overhaul than a typical facelift, with a tougher SUV shape and a decent chance of an electric comeback. Compact EV shoppers should keep an eye on official announcements in 2027, but they should also compare whatever is on dealer lots today rather than assuming a future model will solve every trade-off.",
+      "author": "Redaksi EVKita",
+      "category": "Guide",
+      "tags": [
+        "Hyundai Kona",
+        "Compact SUV",
+        "Electric SUV",
+        "2027",
+        "Hyundai"
+      ],
+      "sources": [
+        {
+          "label": "Electrek — Hyundai’s next Kona could bring back the electric version after all",
+          "url": "https://electrek.co/2026/12/15/hyundais-next-kona-electric/"
+        },
+        {
+          "label": "Electrek — Hyundai is overhauling the Kona, and it looks like it may still be offered as an EV after all",
+          "url": "https://electrek.co/2026/11/13/hyundai-overhauling-kona-ev/"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/us-hyundai-kona-gen3-16des.webp",
+      "seoTitle": "Hyundai Kona Third Generation: What It Means for Compact EV Buyers",
+      "keywords": "Hyundai Kona 2027, third generation Kona, Kona Electric, compact EV SUV, Hyundai Crater Concept",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-16",
+      "status": "published",
+      "publishAt": "2026-12-16T06:03:00+07:00",
+      "updatedAt": "2026-12-15T23:12:53.090Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-cn-2026-12-16-aito-m7-panduan",
+      "title": "2027 款问界 M7 怎么选：纯电还是增程，800V 与 ADS 5 值不值？",
+      "slug": "aito-m7-2027-beidian-zengcheng-zenme-xuan",
+      "excerpt": "2027 款问界 M7 起售价下调至 28.98 万元，全系升级 800V 平台与乾崑 ADS 5。纯电版最长 CLTC 续航 715 公里，增程版综合续航 1,475 公里。不同动力形式适合什么样的家庭，这篇帮你理清。",
+      "body": "## 价格与核心变化\n\n2027 款问界 M7 已正式上市，起售价为 **28.98 万元**，比老款的 30.98 万元下调 2 万元，降幅约 6.5%。对于一款中大型 SUV 来说，这次改款的重点不只是价格，而是全系平台和智能化配置的升级。\n\n主要变化可以概括为三点：\n\n1. **全系 800V 平台。** 纯电与增程版本都采用 800V 高压架构，为更快的补能和更低的能耗打基础。\n2. **乾崑 ADS 5 辅助驾驶系统。** 高配车型提供更高阶的感知硬件，部分版本可见 4 颗激光雷达的布局。\n3. **两种动力形式并行。** 纯电版主打长续航与低使用成本，增程版继续解决长途补能焦虑。\n\n## 纯电版：续航与补能\n\n纯电版搭载 100 kWh 三元锂电池，提供后驱与四驱选择：\n\n- **后驱版 CLTC 续航 715 公里**，适合日常通勤和城际出行。\n- **四驱版 CLTC 续航 661 公里**，动力更强，但续航略短。\n\n800V 平台的意义在于，高速服务区使用高功率直流桩时，补能速度更有保障。不过实际充电功率仍取决于充电桩能力、电池温度和剩余电量，不能只看峰值数字。\n\n## 增程版：长途更省心\n\n增程版采用 1.5T 增程器搭配 56 kWh 磷酸铁锂电池：\n\n- 纯电续航约 **350 公里（CLTC）**，市区通勤基本可以当纯电车使用。\n- 满油满电综合续航可达 **1,475 公里**，适合经常跨省、节假日跑长途且途中充电条件不稳定的用户。\n\n增程版的优势是补能方式灵活，劣势是结构更复杂，需要同时照顾电池与增程器两套系统，长期使用成本和保值率要结合当地保有量与售后服务来判断。\n\n## 怎么选更合适\n\n- **家里有固定充电桩、以城市通勤为主：** 优先考虑纯电后驱版，续航长、结构简单、使用成本低。\n- **经常跑长途、或充电条件一般：** 增程版更稳妥，纯电续航 350 公里也足以覆盖日常工作日。\n- **看重高阶辅助驾驶：** 关注搭载完整 ADS 5 硬件与激光雷达的配置版本，并确认当地开放的功能范围。\n- **预算敏感：** 入门版已经把 800V 平台和核心空间保留下来，不必盲目上顶配。\n\n## 购买前需要确认的事项\n\n问界品牌累计交付量已超过 126 万辆，保有量和服务网络在持续扩张。但买车前仍建议核实：\n\n- 所在城市的交付与售后网点位置。\n- 电池质保条款、首任车主权益和二手车过户后的保修变化。\n- 800V 快充在常用充电桩上的实际功率。\n- ADS 5 各项功能是标配、选装还是需要后续订阅。\n\n## 一句话总结\n\n2027 款问界 M7 用更低的价格补齐了 800V 平台和智能驾驶配置。有家充桩选纯电后驱，长途多或补能不便选增程，看重智驾再按预算选择带激光雷达的高配版本。",
+      "author": "Redaksi EVKita",
+      "category": "购车指南",
+      "tags": [
+        "问界M7",
+        "AITO",
+        "增程",
+        "800V",
+        "购车指南"
+      ],
+      "sources": [
+        {
+          "label": "CnEVPost — Aito launches new M7",
+          "url": "https://cnevpost.com/2026/12/15/aito-launches-new-m7/"
+        },
+        {
+          "label": "CarNewsChina — 2027 Aito M7 SUV launched in China with 4 LiDARs",
+          "url": "https://carnewschina.com/2026/12/15/2027-aito-m7-suv-launched-in-china-with-4-lidars-at-43390-usd/"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/cn-aito-m7-2027-16des.webp",
+      "seoTitle": "2027 款问界 M7 买纯电还是增程？价格、续航与 ADS 5 解析",
+      "keywords": "问界M7 2027, 问界M7 价格, 问界M7 纯电续航, 问界M7 增程, 乾崑ADS 5",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-16",
+      "status": "published",
+      "publishAt": "2026-12-16T06:04:00+07:00",
+      "updatedAt": "2026-12-15T23:12:53.090Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-cn-2026-12-16-baterai-123gwh-panduan",
+      "title": "单月装机 123.3 GWh 背后：磷酸铁锂占 88.2%，买车该看什么？",
+      "slug": "dongli-dianchi-123gwh-lfp-88-persen-2026",
+      "excerpt": "11 月中国动力电池装机量首次突破 100 GWh，达到 123.3 GWh，磷酸铁锂占比升至 88.2%。电池技术路线越来越集中，普通消费者在选车时应重点关注电池类型、质保条款、低温表现与售后网络。",
+      "body": "## 一组值得记住的数字\n\n中国汽车动力电池产业创新联盟（CABIA）数据显示，2026 年 11 月国内动力电池装机量达到 **123.3 GWh**，同比增长 31.8%，环比增长 24.1%，首次单月突破 100 GWh。\n\n结构变化同样明显：\n\n- **磷酸铁锂电池：** 装机 108.8 GWh，占比 **88.2%**，同比增长 44.4%。\n- **三元锂电池：** 装机 14.0 GWh，同比下降 23.1%。\n- **宁德时代：** 装机 52.44 GWh，份额 42.74%，继续位居第一。\n- **比亚迪：** 装机 22.88 GWh，份额 18.65%，位列第二。\n\n这组数据不只是行业新闻，它也解释了为什么市面上越来越多新车的入门和主销版本都改用磷酸铁锂电池。\n\n## 磷酸铁锂为什么成为主流\n\n1. **成本更低。** 不含镍、钴等价格波动较大的金属，电池包成本更容易控制，车企可以把价格让给消费者。\n2. **循环寿命长。** 在合理使用和温度管理下，磷酸铁锂电池通常有较好的循环寿命，适合高频充放电的家用场景。\n3. **安全性表现稳定。** 热稳定性相对更好，配合整车热管理和电池管理系统，能降低热失控风险。\n\n它的短板也要看清：低温和高电量区间的充电速度可能不如三元锂，部分车型在北方冬季的续航达成率会明显下降。\n\n## 对买车的人意味着什么\n\n- **不要只看电池类型。** 同样是磷酸铁锂，不同车企的电池包结构、热管理能力和 BMS 策略差别很大。试驾时关注低温充电、空调耗电和快充曲线。\n- **重点读质保条款。** 确认电池质保年限、里程上限、首任车主限制、二手车过户后是否继续有效，以及容量衰减到多少可以索赔。\n- **考虑售后网络。** 电池维修和更换需要授权服务网点。保有量小、网点少的品牌，后期维修等待时间和配件价格可能更高。\n- **看保值率而非只看新车价。** 电池健康度检测标准和换电/维修体系会影响二手车残值。\n- **快充不是越大越好。** 日常家充或单位慢充够用的人，不必为极少使用到的峰值功率支付过高溢价。\n\n## 行业集中度提升的另一面\n\n宁德时代与比亚迪合计占据超过六成装机份额，意味着主流车型的电池供应和售后配件体系相对成熟，但这并不自动等于每款车都值得买。消费者仍应比较整车质保、软件更新承诺、充电网络兼容性和本地服务能力。\n\n## 一句话总结\n\n123.3 GWh 和 88.2% 的磷酸铁锂占比说明：电池成本下降正在推动电动车普及。普通买家不必执着于“哪种电池更高级”，而要把注意力放在质保条款、低温与快充表现、售后网点和长期残值上。",
+      "author": "Redaksi EVKita",
+      "category": "行业",
+      "tags": [
+        "动力电池",
+        "磷酸铁锂",
+        "CABIA",
+        "宁德时代",
+        "比亚迪",
+        "2026"
+      ],
+      "sources": [
+        {
+          "label": "CnEVPost — China EV battery installations exceed 100 GWh for first time",
+          "url": "https://cnevpost.com/2026/12/15/china-ev-battery-installations-exceed-100-gwh-first-time/"
+        },
+        {
+          "label": "CarNewsChina — China’s monthly EV battery installations top 100 GWh for first time",
+          "url": "https://carnewschina.com/2026/12/15/chinas-monthly-ev-battery-installations-top-100-gwh-for-first-time-as-byd-loses-ground/"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/cn-baterai-100gwh-16des.webp",
+      "seoTitle": "11 月动力电池装机 123.3 GWh：磷酸铁锂占 88.2%，买车该看什么",
+      "keywords": "动力电池装机量 2026, 11 月电池装机, 磷酸铁锂占比, 宁德时代份额, 比亚迪电池",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-16",
+      "status": "published",
+      "publishAt": "2026-12-16T06:05:00+07:00",
+      "updatedAt": "2026-12-15T23:12:53.090Z",
       "updatedBy": "Redaksi EVKita"
     }
   ],
