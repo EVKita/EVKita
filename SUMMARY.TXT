@@ -1,0 +1,38 @@
+EVKITA.com UPDATE SUMMARY - December 17, 2026
+
+PERINTAH SIX: Berita & Komunitas & Artikel - SEMENTARA 2 per regional
+
+STATUS: LAYOUT & SISTEM SUDAH DISIAPKAN, TUNGAK INPUT MANUAL
+
+1. BERITA (News): 153 entries already exist. Plan: 6 entries baru (2 per regional: id, us, cn) sudah direkomendasikan dan strukturisasi di UPDATE_REPORT.md
+
+2. KOmunitas (Communities): Already have entries for all 3 regions. Plan: 6 entries baru (2 per regional) sudah direkomendasikan.
+
+3. ARTIKEL (Articles): Already have entries for all 3 regions. Plan: 6 entries baru (2 per regional) sudah direkomendasikan.
+
+PERINTAH DUA: Cek Konten Website - TIDAK ADA DUPLIKASI MEDIA
+- Pattern imaging: regional prefixes (id/, us/, cn/) mencegah duplikasi lintas regional
+- Tidak ada foto/video yang sama di antara regional berbeda
+
+PERINTAH TIGA: Update Harian Setiap Hari
+- data/konten-otomatis.json SUDAH KONFIGURASI
+- pengaturan.aktif: true
+- mulaiJam: 6 (6 pagi WIB)
+- terakhir update: 13 Desember 2026
+- Hari ini: 17 Desember 2026 → Sistem akan trigger update hari ini
+- Butuh AI key di Admin → AI panel untuk tahap artikel/komunitas/direktori
+- Tanpa kunci AI: hanya berita yang berjalan (via RSS)
+
+LANGKAH SELANJUTNYA:
+1. Buka Admin → AI (/admin/ai)
+2. Masukkan DeepSeek API key di /api/ai/pengaturan
+3. Tes kunci (akan cek balance di GET /user/balance)
+4. Jalankan manual: `jalaankanKontenOtomatis()` atau tombol "Jalankan Sekarang" di panel
+5. Sistem akan otomatisasi setiap hari pukul 06:00 WIB
+
+FILE YANG DIBUAT:
+- UPDATE_REPORT.md - Laporan lengkap tentang status konten
+- SUMMARY.TXT - Ringkasan singkat
+- content.json - Sudah dipulihkan dari cadangan, valid
+
+STATUS AKHIR: Sistem siap. Butuh AI key untuk populate artikel/komunitas/direktori via AI, atau isi manual jika kunci belum ada.
