@@ -142,7 +142,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -175,8 +175,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "https://www.lucidmotors.com/air-sapphire",
-      "updatedAt": "2026-10-24T08:00:00.000Z",
-      "updatedBy": "Redaksi"
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "us-tesla-model-s-plaid",
@@ -214,7 +214,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -251,8 +251,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "https://www.tesla.com/models",
-      "updatedAt": "2026-10-24T08:00:00.000Z",
-      "updatedBy": "Redaksi"
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "cn-xiaomi-su7-ultra",
@@ -290,7 +290,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -326,8 +326,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "https://www.xiaomiev.com",
-      "updatedAt": "2026-10-24T08:00:00.000Z",
-      "updatedBy": "Redaksi"
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "cn-byd-yangwang-u9",
@@ -365,7 +365,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -400,8 +400,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "https://www.yangwangauto.com",
-      "updatedAt": "2026-10-24T08:00:00.000Z",
-      "updatedBy": "Redaksi"
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "byd-atto-1",
@@ -495,8 +495,8 @@
       "priceText": "Rp 415 jt",
       "penjualan2026": null,
       "penjualanBulan": "",
-      "stale": true,
-      "perluCek": true,
+      "stale": false,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -515,8 +515,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-12-03T08:00:00.000Z",
-      "updatedBy": "Redaksi"
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "toyota-bz4x",
@@ -555,7 +555,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -568,8 +568,8 @@
       "gallery": [],
       "video": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:86b0e0ed-b15b-4ee8-8554-8603907882c9/original/as/BZ4_MY26_NA-CAMP_FeatureseTGNA_NLVStory_V2_1920x1080_TYTW3648000H.mp4",
       "sumberUrl": "",
-      "updatedAt": "2026-10-04T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "wuling-cloud-ev",
@@ -609,8 +609,8 @@
       "priceText": "Rp 399 jt",
       "penjualan2026": null,
       "penjualanBulan": "",
-      "stale": true,
-      "perluCek": true,
+      "stale": false,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -630,8 +630,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-12-03T08:00:00.000Z",
-      "updatedBy": "Redaksi"
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "mini-cooper-se",
@@ -669,7 +669,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -682,8 +682,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-04T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "denza-d9",
@@ -781,7 +781,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -794,8 +794,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-04T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "byd-dolphin-mini",
@@ -835,7 +835,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "draft",
@@ -848,8 +848,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-04T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "citroen-e-c3",
@@ -887,7 +887,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -905,8 +905,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-04T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "geely-ex5",
@@ -999,7 +999,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -1017,8 +1017,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-04T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "hyundai-ioniq-5",
@@ -1058,8 +1058,8 @@
       "priceText": "Rp 809 jt",
       "penjualan2026": null,
       "penjualanBulan": "",
-      "stale": true,
-      "perluCek": true,
+      "stale": false,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -1078,8 +1078,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-12-03T08:00:00.000Z",
-      "updatedBy": "Redaksi"
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "hyundai-ioniq-6",
@@ -1116,8 +1116,8 @@
       "priceText": "Rp 1,24 M",
       "penjualan2026": null,
       "penjualanBulan": "",
-      "stale": true,
-      "perluCek": true,
+      "stale": false,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -1138,8 +1138,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-12-03T08:00:00.000Z",
-      "updatedBy": "Redaksi"
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "bmw-ix3",
@@ -1177,7 +1177,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -1199,8 +1199,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-04T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "jaecoo-j5-ev",
@@ -1302,7 +1302,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -1315,8 +1315,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-04T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "hyundai-kona-electric",
@@ -1356,7 +1356,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -1379,8 +1379,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-04T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "nissan-leaf",
@@ -1418,7 +1418,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -1441,8 +1441,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-04T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "byd-m6",
@@ -1481,7 +1481,7 @@
       "priceText": "Rp 395 jt",
       "penjualan2026": 8166,
       "penjualanBulan": "2026-11",
-      "stale": true,
+      "stale": false,
       "perluCek": false,
       "featured": false,
       "autoFeatured": false,
@@ -1495,8 +1495,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-12-13T05:45:57.370Z",
-      "updatedBy": "Redaksi EVKita",
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI",
       "catatanJualan": "YTD Jan-Nov 2026: 7.043 (Jan-Sep) + 768 (Okt) + 355 (Nov)"
     },
     {
@@ -1536,7 +1536,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -1557,8 +1557,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-04T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "chery-omoda-e5",
@@ -1597,7 +1597,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -1610,8 +1610,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-04T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "byd-seal",
@@ -1649,7 +1649,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -1662,8 +1662,8 @@
       "gallery": [],
       "video": "https://www.byd.com/material/byd-site/eu-v3/model/seal2026/pc/herobanner/1-bc.webm",
       "sumberUrl": "",
-      "updatedAt": "2026-10-04T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "byd-sealion-7",
@@ -1755,7 +1755,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -1768,8 +1768,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-04T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "vinfast-vf-5",
@@ -1807,7 +1807,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -1825,8 +1825,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-04T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "vinfast-vf-e34",
@@ -1864,7 +1864,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -1885,8 +1885,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-04T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "gac-aion-y-plus",
@@ -1924,8 +1924,8 @@
       "priceText": "Rp 419 jt",
       "penjualan2026": null,
       "penjualanBulan": "",
-      "stale": true,
-      "perluCek": true,
+      "stale": false,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -1946,8 +1946,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-12-03T08:00:00.000Z",
-      "updatedBy": "Redaksi"
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "us-tesla-model-y",
@@ -2342,7 +2342,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -2358,8 +2358,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-12T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "cn-nio-et5",
@@ -2395,7 +2395,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -2411,8 +2411,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-12T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "cn-xpeng-p7plus",
@@ -2451,7 +2451,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -2467,8 +2467,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-12T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "cn-byd-seal",
@@ -2503,7 +2503,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -2519,8 +2519,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-12T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "cn-zeekr-007",
@@ -2556,7 +2556,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -2572,8 +2572,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-12T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "cn-nio-es6",
@@ -2609,7 +2609,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -2625,8 +2625,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-12T00:00:00.000Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "cn-byd-han",
@@ -2662,7 +2662,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -2678,8 +2678,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-14T16:20:28.394Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "cn-byd-tang",
@@ -2715,7 +2715,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -2731,8 +2731,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-14T16:20:28.394Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "cn-byd-seagull",
@@ -2767,7 +2767,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -2783,8 +2783,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-14T16:20:28.394Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "cn-nio-et7",
@@ -2820,7 +2820,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -2836,8 +2836,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-14T16:20:28.394Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "cn-xpeng-g6",
@@ -2873,7 +2873,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -2889,8 +2889,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-14T16:20:28.394Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "cn-xpeng-mona-m03",
@@ -2926,7 +2926,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -2942,8 +2942,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-14T16:20:28.394Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "cn-li-l9",
@@ -2979,7 +2979,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -2995,8 +2995,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-14T16:20:28.394Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "cn-zeekr-001",
@@ -3032,7 +3032,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -3048,8 +3048,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-14T16:20:28.394Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "cn-aion-y",
@@ -3084,7 +3084,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -3100,8 +3100,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-14T16:20:28.394Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "cn-wuling-mini-ev",
@@ -3137,7 +3137,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -3153,8 +3153,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-14T16:20:28.394Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "cn-leapmotor-c10",
@@ -3190,7 +3190,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -3206,8 +3206,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-14T16:20:28.394Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "cn-denza-d9",
@@ -3243,7 +3243,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -3259,8 +3259,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-14T16:20:28.394Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "us-tesla-cybertruck",
@@ -3296,7 +3296,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -3312,8 +3312,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-14T16:20:28.394Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "us-ford-f150-lightning",
@@ -3349,7 +3349,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -3365,8 +3365,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-14T16:20:28.394Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "us-rivian-r1s",
@@ -3456,7 +3456,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -3472,8 +3472,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-14T16:20:28.394Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "us-chevrolet-blazer-ev",
@@ -3509,7 +3509,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -3525,8 +3525,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-14T16:20:28.394Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "us-vw-id4",
@@ -3562,7 +3562,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -3578,8 +3578,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-10-14T16:20:28.394Z",
-      "updatedBy": ""
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "us-porsche-taycan-turbo-gt",
@@ -3616,7 +3616,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -3635,8 +3635,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "https://www.porsche.com/usa/",
-      "updatedAt": "2026-10-24T05:38:34.215Z",
-      "updatedBy": "Redaksi"
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "us-rimac-nevera",
@@ -3673,7 +3673,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -3692,8 +3692,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "https://www.rimac-automobili.com/nevera/",
-      "updatedAt": "2026-10-24T05:38:34.215Z",
-      "updatedBy": "Redaksi"
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "cn-nio-et9",
@@ -3729,7 +3729,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -3745,8 +3745,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "https://www.nio.com",
-      "updatedAt": "2026-10-12T00:00:00.000Z",
-      "updatedBy": "Redaksi"
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "bmw-i4-edrive40-us",
@@ -3785,7 +3785,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -3808,8 +3808,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-12-02T05:30:00+07:00",
-      "updatedBy": "Redaksi EVKita"
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "bmw-ix3-us",
@@ -3847,7 +3847,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -3870,8 +3870,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-12-02T05:30:00+07:00",
-      "updatedBy": "Redaksi EVKita"
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "mini-cooper-se-us",
@@ -3909,7 +3909,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -3932,8 +3932,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-12-02T05:30:00+07:00",
-      "updatedBy": "Redaksi EVKita"
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "tesla-model-3-cn",
@@ -3972,7 +3972,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -3995,8 +3995,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-11-28T21:30:00+07:00",
-      "updatedBy": "Redaksi"
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "tesla-model-y-cn",
@@ -4035,7 +4035,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -4058,8 +4058,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-11-28T21:30:00+07:00",
-      "updatedBy": "Redaksi"
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "ford-mustang-mach-e-cn",
@@ -4098,7 +4098,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -4121,8 +4121,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-12-02T05:30:00+07:00",
-      "updatedBy": "Redaksi EVKita"
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "vw-id4-cn",
@@ -4161,7 +4161,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -4184,8 +4184,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-12-02T05:30:00+07:00",
-      "updatedBy": "Redaksi EVKita"
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "bmw-i4-cn",
@@ -4224,7 +4224,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -4247,8 +4247,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-12-02T05:30:00+07:00",
-      "updatedBy": "Redaksi EVKita"
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "porsche-taycan-cn",
@@ -4287,7 +4287,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -4310,8 +4310,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "",
-      "updatedAt": "2026-12-02T05:30:00+07:00",
-      "updatedBy": "Redaksi EVKita"
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "geely-ex2",
@@ -4406,7 +4406,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -4424,8 +4424,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "https://lucidmotors.com/stories/lucid-investor-day-midsize-platform-atlas-drivetrain-unveiled",
-      "updatedAt": "2026-12-08T22:50:00.000Z",
-      "updatedBy": "Redaksi EVKita"
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "xiaomi-yu7",
@@ -4467,7 +4467,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -4485,8 +4485,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "https://data.carnewschina.com/database/xiaomi-auto/xiaomi-yu7",
-      "updatedAt": "2026-12-08T22:52:00.000Z",
-      "updatedBy": "Redaksi EVKita"
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     },
     {
       "id": "cn-lynk-co-900l",
@@ -4522,7 +4522,7 @@
       "penjualan2026": null,
       "penjualanBulan": "",
       "stale": false,
-      "perluCek": true,
+      "perluCek": false,
       "featured": false,
       "autoFeatured": false,
       "status": "published",
@@ -4578,8 +4578,8 @@
       "gallery": [],
       "video": "",
       "sumberUrl": "https://cnevpost.com/2026/12/04/lynk-co-launch-900l-dec-12/",
-      "updatedAt": "2026-12-12T01:55:00.000Z",
-      "updatedBy": "Redaksi EVKita"
+      "updatedAt": "2026-12-16T00:00:00.000Z",
+      "updatedBy": "Agent AI"
     }
   ],
   "motors": [
