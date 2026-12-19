@@ -1,6 +1,11 @@
 import assert from "node:assert/strict";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { spawnSync } from "node:child_process";
 import { describe, it } from "node:test";
-import { kuartalCoxTerbaru, tandaiJualanAmerika } from "../src/lib/penjualan-amerika";
+import { pathToFileURL } from "node:url";
+import { kuartalCoxTerbaru } from "../src/lib/penjualan-amerika";
 
 /**
  * Padanan Gaikindo untuk Amerika: angka penjualan EV AS keluar kuartalan
@@ -35,7 +40,50 @@ describe("kuartalCoxTerbaru", () => {
 
 describe("tandaiJualanAmerika", () => {
   it("tidak pernah melempar dan berbentuk hasil", () => {
-    const hasil = tandaiJualanAmerika({ paksa: false });
+    /*
+     * Dijalankan di PROSES TERPISAH dengan cwd direktori sementara, seperti
+     * uji penjualan-bulanan: store.ts mengikat alamat data/content.json saat
+     * modul dimuat, dan pernah terbukti panggilan langsung di sini menulis
+     * perluCek ke data/content.json milik pengembang.
+     */
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), "evkita-jualan-us-"));
+    fs.mkdirSync(path.join(dir, "data"), { recursive: true });
+    fs.writeFileSync(
+      path.join(dir, "data", "content.json"),
+      JSON.stringify({
+        site: {},
+        cars: [
+          {
+            id: "x",
+            brand: "Merek",
+            name: "Model X",
+            wilayah: "us",
+            status: "published",
+            penjualan2026: 100,
+            penjualanBulan: "2025-01",
+          },
+        ],
+        motors: [],
+      })
+    );
+
+    const modul = pathToFileURL(path.resolve("src/lib/penjualan-amerika.ts")).href;
+    const resolver = pathToFileURL(path.resolve("tools/ts-resolver.mjs")).href;
+    const skrip = [
+      `const m = await import(${JSON.stringify(modul)});`,
+      `const hasil = m.tandaiJualanAmerika({ paksa: false });`,
+      `console.log("HASIL " + JSON.stringify(hasil));`,
+    ].join("\n");
+
+    const jalan = spawnSync(process.execPath, ["--import", resolver, "-e", skrip], {
+      cwd: dir,
+      encoding: "utf8",
+      timeout: 120000,
+    });
+    assert.equal(jalan.status, 0, jalan.stderr);
+    const baris = String(jalan.stdout).split("\n").find((b) => b.startsWith("HASIL "));
+    assert.ok(baris, "skenario anak harus mencetak HASIL");
+    const hasil = JSON.parse(baris.slice("HASIL ".length));
     assert.equal(typeof hasil.dilewati, "boolean");
     assert.equal(typeof hasil.bulan, "string");
     assert.ok(Array.isArray(hasil.ditandai));

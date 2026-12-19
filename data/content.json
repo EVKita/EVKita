@@ -1,5 +1,5 @@
 {
-  "revision": "mxs5uw2f-ce060948",
+  "revision": "mxttt8ub-0c6bc0f3",
   "site": {
     "brandText": "EVKita",
     "brandSuffix": ".com",
@@ -11379,6 +11379,108 @@
       "publishAt": "2026-12-18T06:05:00+07:00",
       "updatedAt": "2026-12-17T23:10:00.000Z",
       "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-id-2026-12-19-wuling-air-ev-flaming-fire",
+      "title": "Cuma 1 di Dunia, Wuling Rilis Air ev Edisi Flaming Fire di BYON World Grand Prix",
+      "source": "iNews.id",
+      "url": "https://www.inews.id/otomotif/mobil/cuma-1-di-dunia-wuling-rilis-air-ev-edisi-flaming-fire-di-byon-world-grand-prix/all",
+      "date": "2026-12-19",
+      "image": "/gambar/berita/berita-id-2026-12-19-wuling-air-ev-flaming-fire.webp",
+      "video": "",
+      "excerpt": "Wuling Motors bersama NMAA memperkenalkan Air ev Flaming Fire, satu-satunya unit di dunia hasil kolaborasi modifikasi yang tampil di BYON World Grand Prix. Berbasis Air ev Long Range, edisi ini memakai stiker Avery Dennison, velg GIO Wheels BRUNO R15, dan sayap aero custom, lalu menjadi hadiah utama bagi pemenang undian.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-19T06:00:00+07:00",
+      "updatedAt": "2026-12-18T23:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-id-2026-12-19-toyota-bz4x-tkdn-60",
+      "title": "Toyota Kaji Target TKDN 60 Persen untuk Mobil Listrik bZ4X",
+      "source": "KatadataOTO",
+      "url": "https://otomotif.katadata.co.id/mobil/toyota-kaji-target-tkdn-60-persen-untuk-mobil-listrik-bz4x-25810",
+      "date": "2026-12-19",
+      "image": "/gambar/berita/berita-id-2026-12-19-toyota-bz4x-tkdn-60.webp",
+      "video": "",
+      "excerpt": "Toyota sedang mengkaji target TKDN 60 persen untuk bZ4X sesuai Perpres 79/2023. Meski bZ4X sudah dirakit lokal di TMMIN dengan TKDN sekitar 40 persen, Presdir TMMIN Nandi Julyanto menyebut kenaikan target masih berat karena skala volume belum besar.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-19T06:01:00+07:00",
+      "updatedAt": "2026-12-18T23:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-us-2026-12-19-gm-energy-pass-red-e",
+      "title": "GM EV Drivers Get Seamless Access To Over 2,300 New Fast Chargers",
+      "source": "InsideEVs",
+      "url": "https://insideevs.com/news/819309/chevrolet-cadillac-gmc-ev-seamless-red-e-charging/",
+      "date": "2026-12-19",
+      "image": "/gambar/berita/berita-us-2026-12-19-gm-energy-pass-red-e.webp",
+      "video": "",
+      "excerpt": "GM has added about 900 Red E DC fast-charging stations, totaling more than 2,300 plugs, to GM Energy Pass. The free enrollment and Plug & Charge feature are available through the myChevrolet, myGMC, and myCadillac apps as the automaker works toward covering roughly 70 percent of US public DC fast chargers.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-19T06:02:00+07:00",
+      "updatedAt": "2026-12-18T23:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-us-2026-12-19-nissan-leaf-2027-harga",
+      "title": "2027 Nissan LEAF priced from $35,190",
+      "source": "Nissan USA Newsroom",
+      "url": "https://usa.nissannews.com/en-US/releases/2027-nissan-leaf-priced-from-35190",
+      "date": "2026-12-19",
+      "image": "/gambar/berita/berita-us-2026-12-19-nissan-leaf-2027-harga.webp",
+      "video": "",
+      "excerpt": "Nissan has streamlined the 2027 LEAF lineup to two grades: the SV+ at $35,190 and the PLATINUM+ at $39,990, before a $1,575 destination fee. Both use a 75-kWh battery, and the upgraded 11-kW onboard charger cuts a 10–100 percent Level 2 charge from about 11.5 hours to 7.5 hours.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-19T06:03:00+07:00",
+      "updatedAt": "2026-12-18T23:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-cn-2026-12-19-nio-et5t-three-trims",
+      "title": "蔚来全新 ET5T 公布 3 款配置，12 月 19 日 NIO Day 公布最终售价",
+      "source": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/18/nio-3-trims-new-et5t-final-prices-dec-19/",
+      "date": "2026-12-19",
+      "image": "/gambar/berita/berita-cn-2026-12-19-nio-et5t-three-trims.webp",
+      "video": "",
+      "excerpt": "蔚来公布全新 ET5T 的三款配置：长续航豪华版、高性能签名版和等高线特别版，最终售价将在 12 月 19 日 NIO Day 2026 上揭晓。新车基于 NT 3.0 平台，采用 900V 架构与 102kWh 电池，并提供品牌首款单电机后驱版本。",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-19T06:04:00+07:00",
+      "updatedAt": "2026-12-18T23:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-cn-2026-12-19-gac-toyota-bz3x-recall",
+      "title": "广汽丰田召回 50,191 辆铂智 3X：泊车辅助软件存在安全隐患",
+      "source": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/18/gac-toyota-recalls-bz3x-parking-assist-software/",
+      "date": "2026-12-19",
+      "image": "/gambar/berita/berita-cn-2026-12-19-gac-toyota-bz3x-recall.webp",
+      "video": "",
+      "excerpt": "广汽丰田自 2026 年 12 月 18 日起召回 50,191 辆铂智 3X，召回编号 S2026M0156V。部分车辆泊车辅助软件控制策略不完善，系统退出时驻车制动可能无法有效施加，存在刮碰风险，官方将通过免费 OTA 升级解决。",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-19T06:05:00+07:00",
+      "updatedAt": "2026-12-18T23:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
     }
   ],
   "komunitas": [
@@ -12953,6 +13055,84 @@
       "wilayah": "cn",
       "publishAt": "2026-12-18T06:11:00+07:00",
       "updatedAt": "2026-12-17T23:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-id-2026-12-19-forum-evcar-id",
+      "name": "Forum EVCar.id",
+      "source": "EVCar.id",
+      "url": "https://forum.evcar.id/",
+      "note": "Forum komunitas resmi EVCar.id yang mewadahi KOMLI, Wuling EV Owners, Hyundai Ioniq & Kona EV Club, MG4 EV Community, dan BYD Owners Indonesia. Anggota bisa berdiskusi per merek, tanya jawab, berbagi info SPKLU, hingga informasi kegiatan.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-19T06:06:00+07:00",
+      "updatedAt": "2026-12-18T23:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-id-2026-12-19-wuling-air-ev-indonesia",
+      "name": "Wuling Air EV Indonesia (Grup Facebook)",
+      "source": "Facebook / Wuling Air EV Indonesia",
+      "url": "https://www.facebook.com/groups/863488587955188",
+      "note": "Grup Facebook publik dengan sekitar 47,2 ribu anggota untuk pemilik dan penggemar Wuling Air ev serta Aira ev. Anggota berbagi tips pengisian daya harian, perawatan, pengalaman servis, dan aksesori.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-19T06:07:00+07:00",
+      "updatedAt": "2026-12-18T23:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-us-2026-12-19-bzforums",
+      "name": "BZForums — Toyota bZ4X Forum",
+      "source": "BZForums",
+      "url": "https://www.bzforums.com/",
+      "note": "Independent Toyota bZ4X and bZ owner forum covering real-world range, charging, software updates, tires, leasing, and common ownership issues. A practical place for US shoppers and owners to compare notes before buying or taking a road trip.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-19T06:08:00+07:00",
+      "updatedAt": "2026-12-18T23:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-us-2026-12-19-rivianr2",
+      "name": "r/RivianR2 — Rivian R2 Community on Reddit",
+      "source": "Reddit",
+      "url": "https://www.reddit.com/r/RivianR2/",
+      "note": "Active Reddit community for Rivian R2 reservation holders and owners. Discussions center on delivery timelines, charging, efficiency, software, accessories, and comparisons with other midsize electric SUVs.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-19T06:09:00+07:00",
+      "updatedAt": "2026-12-18T23:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-cn-2026-12-19-niu-community",
+      "name": "小牛社区（NIU App）",
+      "source": "小牛电动 NIU",
+      "url": "https://app.niu.com/",
+      "note": "小牛电动官方社区，车主可在 App 内分享骑行路线、参与城市聚会、交流用车与保养经验，并获取官方活动及服务信息，适合新车主快速融入本地骑行圈。",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-19T06:10:00+07:00",
+      "updatedAt": "2026-12-18T23:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-cn-2026-12-19-yadea-diquan",
+      "name": "雅迪智行 App — 迪圈车主社区",
+      "source": "雅迪 Yadea",
+      "url": "https://www.yadea.com.cn/",
+      "note": "雅迪官网提供的雅迪智行 App 内设“迪圈”车主社区，支持实名认证车主交流用车体验、寻找附近车友、参与线下活动，并查看官方服务信息。",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-19T06:11:00+07:00",
+      "updatedAt": "2026-12-18T23:10:00.000Z",
       "updatedBy": "Redaksi EVKita"
     }
   ],
@@ -24728,6 +24908,294 @@
       "status": "published",
       "publishAt": "2026-12-18T06:17:00+07:00",
       "updatedAt": "2026-12-17T23:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-id-2026-12-19-wuling-air-ev-flaming-fire-modifikasi",
+      "title": "Wuling Aira ev Flaming Fire Cuma 1 di Dunia: Modifikasi dan Pelajaran untuk Pemilik Air ev",
+      "slug": "wuling-aira-ev-flaming-fire-modifikasi-panduan",
+      "excerpt": "Wuling dan NMAA membangun Air ev Flaming Fire sebagai satu-satunya unit di dunia untuk BYON World Grand Prix. Dari stiker Avery Dennison sampai velg GIO Wheels BRUNO R15, berikut rincian modifikasinya",
+      "body": "## Fakta singkat Air ev Flaming Fire\n\nWuling Motors bersama NMAA memperkenalkan Wuling Air ev edisi **Flaming Fire** di ajang BYON World Grand Prix. Mobil ini disebut sebagai satu-satunya unit di dunia, dibangun di atas basis **Air ev Long Range**, lalu dijadikan hadiah utama bagi penonton yang memenangkan undian. Pemenangnya, **Rahmat Hidayat Irwan**, berhak membawa pulang unit modifikasi tersebut. Acara BYON World Grand Prix sendiri mempertemukan 16 petarung dari tujuh negara.\n\nAir ev Long Range yang menjadi basis memiliki spesifikasi yang sudah tidak asing bagi pemilik di Indonesia: kabin empat penumpang, dimensi **3.268 x 1.550 x 1.575 mm**, radius putar **4,5 meter**, baterai **LFP 25,1 kWh**, dan pengisian cepat DC dari 30 ke 80 persen dalam sekitar **35 menit**. Ukuran kompak itulah yang membuat Air ev lincah di kota, sekaligus menjadi kanvas menarik untuk modifikasi tampilan.\n\n## Apa saja yang diubah?\n\nSecara garis besar, modifikasi Flaming Fire menyentuh tampilan luar dan aero, bukan sistem penggerak atau baterai tegangan tinggi:\n\n- **Stiker Avery Dennison** yang dikerjakan oleh Pro XTREME PPF, memberi karakter grafis Flaming Fire pada bodi.\n- **Velg GIO Wheels BRUNO R15** dengan lebar **6,5 inci**, PCD **4x100**, dan offset **ET+40**, dipasok melalui Arvia Group.\n- **Sayap aero spoiler custom** di bagian belakang untuk memperkuat siluet sporty.\n\nMenurut Yan Ferdiendo Xaturangga, Communication & Customer Acquisition Senior Manager Wuling Motors, edisi ini merupakan hasil kolaborasi dengan NMAA dan dipamerkan untuk memberi warna berbeda pada ajang tersebut. Wuling juga pernah membawa empat mobil modifikasi ke IMX 2026, jadi edisi seperti ini bukan sekadar konsep yang hilang setelah pameran.\n\n## Pelajaran untuk pemilik Air ev yang ingin modifikasi\n\n### 1. Wrapping atau cat? Pahami konsekuensinya\n\nStiker seperti Avery Dennison banyak dipilih karena bisa diganti tanpa menghapus cat asli dan relatif cepat dikerjakan. Namun wrapping tetap membutuhkan persiapan permukaan yang bersih dan tukang yang berpengalaman, terutama pada panel kecil dan lengkungan bodi. Jangan memilih bahan murah yang cepat menguning atau meninggalkan residu perekat saat dilepas. Untuk mobil listrik harian, perhatikan juga ketebalan stiker di area yang sering terkena gesekan.\n\n### 2. Velg: cocok di mata belum tentu cocok di jalan\n\nVelg BRUNO R15 dengan lebar 6,5 inci, PCD 4x100, dan offset ET+40 menunjukkan bahwa perubahan velg Air ev harus mengikuti ukuran mounting yang tepat. Sebelum membeli, pastikan:\n\n- PCD dan center bore sesuai, sehingga tidak perlu spacer yang berlebihan.\n- Offset tidak membuat ban menyembul keluar bodi atau bersentuhan dengan fender saat suspensi bekerja.\n- Diameter keseluruhan roda tetap wajar agar odometer, kecepatan, dan konsumsi daya tidak meleset jauh.\n- Beban dan kualitas velg sesuai pemakaian harian, bukan hanya untuk pajangan.\n\nJangan ragu menanyakan garansi velg dan meminta pemasangan dilakukan bengkel resmi atau spesialis yang punya alat balancing memadai.\n\n### 3. Aksesori aero: gaya boleh, fungsi keselamatan nomor satu\n\nSayap aero dan spoiler bisa mengubah tampilan, tetapi pastikan pemasangannya kuat, tidak mengganggu pandangan, dan tidak membuat overhang berlebihan. Di Indonesia, modifikasi yang tidak mengubah dimensi utama kendaraan umumnya lebih aman dari sisi aturan, tetapi tetap gunakan akal sehat: jangan memasang bagian yang tajam, mudah lepas saat kecepatan tinggi, atau menghalangi lampu dan pelat nomor.\n\n### 4. Jangan sentuh baterai dan penggerak tanpa alasan jelas\n\nPelajaran terpenting dari Flaming Fire: modifikasinya berfokus pada estetika. Sistem baterai LFP 25,1 kWh dan drivetrain tegangan tinggi sebaiknya tidak diutak-atik oleh bengkel umum. Perubahan wiring, pendinginan, atau perangkat lunak pengisian bisa memengaruhi keselamatan dan garansi. Untuk kebutuhan performa, diskusikan dulu dengan jaringan resmi Wuling.\n\n### 5. Pilih bengkel yang kredibel\n\nKolaborasi dengan NMAA dan pemakaian merek bahan seperti Avery Dennison menunjukkan pentingnya reputasi pengerjaan. Untuk pemilik yang ingin mengikuti jejak Flaming Fire, mintalah portofolio bengkel, cek bahan yang dipakai, dan sepakati garansi pengerjaan secara tertulis.\n\n## Apakah Flaming Fire dijual bebas?\n\nTidak. Unit ini adalah edisi terbatas satu-satunya yang diperebutkan lewat undian pada rangkaian BYON World Grand Prix. Bagi pemilik Air ev yang terinspirasi, cara paling realistis adalah meniru gaya tanpa mengklaim sebagai edisi resmi, lalu membangun modifikasi bertahap sesuai anggaran.\n\n## Kesimpulan\n\nAir ev Flaming Fire menunjukkan bahwa kendaraan listrik kota bisa tampil lebih ekspresif lewat stiker berkualitas, velg yang tepat, dan aksesori aero yang terukur. Bagi pemilik Air ev, kuncinya adalah memilih modifikasi yang tidak mengganggu keselamatan, performa, dan garansi: mulai dari tampilan, pilih komponen yang terbukti, dan serahkan pekerjaan sensitif kepada pihak berkompeten.",
+      "author": "Redaksi EVKita",
+      "category": "Panduan",
+      "tags": [
+        "Wuling Aira ev",
+        "Air ev",
+        "Flaming Fire",
+        "Modifikasi EV",
+        "NMAA",
+        "Panduan"
+      ],
+      "sources": [
+        {
+          "label": "iNews.id — Cuma 1 di Dunia, Wuling Rilis Air ev Edisi Flaming Fire di BYON World Grand Prix",
+          "url": "https://www.inews.id/otomotif/mobil/cuma-1-di-dunia-wuling-rilis-air-ev-edisi-flaming-fire-di-byon-world-grand-prix/all"
+        },
+        {
+          "label": "Uzone.id — Wuling Aira ev Diperebutkan di Ajang BYON World Grand Prix",
+          "url": "https://uzone.id/wuling-aira-ev-diperebutkan-di-ajang-byon-world-grand-prix"
+        },
+        {
+          "label": "Transportasi Media — Cuma Satu Unit di Dunia, Pembeli PPV BYON World Grand Prix Bawa Pulang Wuling Aira ev Modifikasi",
+          "url": "https://transportasimedia.com/detail/22620/cuma-satu-unit-di-dunia-pembeli-ppv-byon-world-grand-prix-bawa-pulang-wuling-aira-ev-modifikasi"
+        },
+        {
+          "label": "Oto.com — Wuling Bawa Empat Mobil Modifikasi ke IMX 2026, Tebar Promo hingga Rp5 Juta",
+          "url": "https://www.oto.com/berita-mobil/wuling-bawa-empat-mobil-modifikasi-ke-imx-2026-tebar-promo-hingga-rp5-juta"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/artikel-id-2026-12-19-wuling-air-ev-flaming-fire-modifikasi.webp",
+      "seoTitle": "Wuling Aira ev Flaming Fire: Modifikasi & Pelajaran untuk Pemilik Air ev",
+      "keywords": "Wuling Aira ev Flaming Fire, modifikasi Air ev, Air ev Long Range, NMAA, GIO Wheels BRUNO, Avery Dennison, velg EV",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-19",
+      "status": "published",
+      "publishAt": "2026-12-19T06:12:00+07:00",
+      "updatedAt": "2026-12-18T23:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-id-2026-12-19-kota-besar-vs-daerah-mobil-listrik",
+      "title": "Kota Besar vs Daerah: Panduan Memilih Mobil Listrik, Hybrid, atau Bensin Sesuai Kondisi Anda",
+      "slug": "kota-besar-vs-daerah-panduan-memilih-mobil-listrik",
+      "excerpt": "Sebanyak 79,4 persen penjualan BEV di Indonesia terkonsentrasi di kota-kota besar, sementara daerah lain baru menyumbang 4,1 persen. Toyota memetakan tiga klaster kebutuhan kendaraan; berikut panduan",
+      "body": "## Data yang perlu diketahui\n\nPasar mobil listrik Indonesia tumbuh, tetapi sebarannya belum merata. Data Toyota-Astra Motor (TAM) menunjukkan sekitar **79,4 persen penjualan BEV** terpusat di kota-kota besar seperti **Jakarta, Surabaya, Bandung, dan Yogyakarta**, sementara daerah lain hanya menyumbang **4,1 persen**. Artinya, keputusan membeli mobil listrik sangat dipengaruhi kondisi tempat tinggal, bukan hanya harga atau model.\n\nToyota melalui Wakil Presiden Direktur Jap Ernando Demily memaparkan bahwa pendekatan produk tidak bisa hanya berfokus pada satu teknologi. Ia melihat kebutuhan Indonesia terbagi ke dalam beberapa klaster, masing-masing dengan karakter konsumen dan infrastruktur berbeda.\n\n## Tiga klaster pilihan kendaraan\n\n**1. Kota metropolitan: mobil listrik dan elektrifikasi untuk keluarga kecil**\n\nDi kota besar, akses SPKLU lebih banyak dan jarak tempuh harian relatif pendek. Beberapa kota utama memiliki penetrasi BEV sekitar **79 persen**, sementara penetrasi hybrid di kota besar tercatat **54 persen**. Konsumen di kota metropolitan juga cenderung memiliki jumlah anak lebih sedikit, sehingga mobil **lima penumpang** atau kendaraan kompak lebih sesuai.\n\n**2. Ibu kota provinsi dan kota besar di Jawa: ruang untuk tujuh penumpang**\n\nDi klaster ini, kebutuhan keluarga lebih besar dan budaya bergotong royong masih kuat. Kendaraan **tujuh penumpang** menjadi pilihan populer, baik hybrid maupun bensin, tergantung kesiapan pengisian daya. Penetrasi hybrid di wilayah ini menunjukkan minat yang tumbuh tanpa menuntut infrastruktur pengisian seketat BEV.\n\n**3. Daerah lainnya: mesin bensin masih dominan**\n\nUntuk daerah di luar kota-kota besar, kondisi jalan yang belum merata dan jaringan layanan yang terbatas membuat banyak konsumen memilih **mesin bensin** dan penggerak roda belakang. Data TAM menunjukkan mesin bensin masih menguasai sekitar **42,5 persen** segmen di klaster ini.\n\n## Pertanyaan sebelum memilih\n\nSebelum memutuskan BEV, hybrid, atau bensin, jawab enam pertanyaan berikut:\n\n1. **Apakah Anda bisa mengisi daya di rumah?** Mobil listrik paling nyaman jika ada parkir dengan stopkontak atau charger. Tanpa itu, BEV akan bergantung pada SPKLU publik.\n2. **Berapa jarak tempuh harian Anda?** Perjalanan pendek dalam kota lebih ramah untuk BEV. Jika sering menempuh jarak jauh, pertimbangkan hybrid atau pastikan ada SPKLU di rute.\n3. **Berapa banyak orang yang biasa ikut?** Keluarga kecil lebih cocok lima penumpang; keluarga besar atau kebiasaan membawa orang tua dan tetangga lebih pas tujuh penumpang.\n4. **Seperti apa kondisi jalan di sekitar Anda?** Jalan bergelombang atau tanah kerap membuat penggerak roda belakang dengan ground clearance memadai terasa lebih percaya diri.\n5. **Seberapa mudah akses servis?** Pastikan merek pilihan memiliki bengkel resmi dan ketersediaan suku cadang di kota Anda.\n6. **Siap mengubah kebiasaan?** Menggunakan kendaraan listrik berarti merencanakan pengisian daya, terutama saat bepergian jauh.\n\n## Infrastruktur SPKLU belum merata\n\nCatatan Kementerian ESDM hingga Desember 2026 mencatat **5.887 SPKLU** beroperasi, atau baru sekitar **61 persen** dari target tahun ini, dan sebarannya masih timpang. Karena itu, panduan memilih kendaraan tidak bisa berhenti pada hitungan biaya produk, tetapi harus mempertimbangkan kesiapan infrastruktur di lingkungan tempat tinggal.\n\n## Kesimpulan\n\nTidak ada satu teknologi yang paling cocok untuk seluruh Indonesia. Di kota besar dengan akses pengisian memadai, mobil listrik menjadi pilihan logis, sedangkan hybrid menjembatani kebutuhan tanpa risiko antrean SPKLU. Di daerah dengan infrastruktur terbatas, bensin dan penggerak roda belakang masih menjadi jawaban paling praktis. Mulailah dari kondisi Anda sendiri, bukan dari tren.",
+      "author": "Redaksi EVKita",
+      "category": "Panduan",
+      "tags": [
+        "Mobil Listrik",
+        "Hybrid",
+        "Panduan Membeli",
+        "Toyota",
+        "Infrastruktur EV",
+        "Daerah"
+      ],
+      "sources": [
+        {
+          "label": "Suara.com — Kota Besar Pilih Mobil Listrik, Daerah Bertahan dengan Penggerak Roda Belakang dan Mesin Bensin",
+          "url": "https://www.suara.com/otomotif/2026/12/17/185500/kota-besar-pilih-mobil-listrik-daerah-bertahan-dengan-penggerak-roda-belakang-dan-mesin-bensin"
+        },
+        {
+          "label": "Sindonews — Mobil Listrik Menumpuk di Kota Besar, Daerah Setia Mesin Konvensional",
+          "url": "https://otomotif.sindonews.com/read/1784361/120/mobil-listrik-menumpuk-di-kota-besar-daerah-setia-mesin-konvensional-1797484328"
+        },
+        {
+          "label": "CNBC Indonesia — Mobil Listrik Menjamur di RI, tapi SPKLU Baru 61% dari Target 2026",
+          "url": "https://www.cnbcindonesia.com/news/20261217131144-4-795083/mobil-listrik-menjamur-di-ri-tapi-spklu-baru-61-dari-target-2026"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/artikel-id-2026-12-19-kota-besar-vs-daerah-mobil-listrik.webp",
+      "seoTitle": "Kota Besar vs Daerah: Panduan Memilih Mobil Listrik, Hybrid, atau Bensin",
+      "keywords": "mobil listrik kota besar, hybrid vs bensin, pilih mobil listrik daerah, penetrasi BEV Indonesia, SPKLU 2026, panduan membeli mobil",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-19",
+      "status": "published",
+      "publishAt": "2026-12-19T06:13:00+07:00",
+      "updatedAt": "2026-12-18T23:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-us-2026-12-19-gm-energy-pass-red-e-panduan",
+      "title": "GM Energy Pass Adds Red E: How Plug & Charge Works and What GM EV Owners Should Know",
+      "slug": "gm-energy-pass-red-e-plug-and-charge-guide",
+      "excerpt": "GM has added about 900 Red E DC fast-charging stations, more than 2,300 plugs, to GM Energy Pass. Here is how to enroll, set up Plug & Charge, check connector compatibility, and plan a road trip witho",
+      "body": "## What changed on December 17\n\nGeneral Motors added **Red E** to its **GM Energy Pass** network. According to GM, that brings roughly **900 Red E DC fast-charging stations** and more than **2,300 fast-charging plugs** into the program, based on US Department of Energy Alternative Fuels Data Center data. The move expands Energy Pass toward GM's goal of covering around **70 percent of US public DC fast chargers**.\n\nEnergy Pass launched in **June 2026** as a single way for Chevrolet, Cadillac, and GMC EV drivers to find and pay for charging across multiple networks. Red E is a Detroit-based charging company that is adding both CCS and NACS connectors at its sites. GM's head of public charging, Will Hotchkiss, framed the addition around charging access in Detroit, underserved rural areas, and city centers along interstate corridors.\n\n## What is GM Energy Pass?\n\nEnergy Pass is built into the **myChevrolet, myGMC, and myCadillac** mobile apps. Instead of juggling separate charging accounts, drivers can locate compatible stations and start a session through the app. The program now includes networks such as:\n\n- **Tesla Superchargers**\n- **IONNA**\n- **Electrify America**\n- **ChargePoint**\n- **Red E**\n\nGM says enrollment is **free and one-time**. Once enrolled, drivers can enable **Plug & Charge** where supported, letting the vehicle and charger authenticate automatically when the cable is connected.\n\n## Step-by-step: activate Energy Pass and Plug & Charge\n\n1. **Update your GM brand app.** Make sure myChevrolet, myGMC, or myCadillac is current and that your EV is linked to your account.\n2. **Enroll in Energy Pass.** The enrollment is free and only needs to be done once.\n3. **Turn on Plug & Charge.** Follow the app prompts to authorize automatic authentication. GM notes that not every Energy Pass charger supports Plug & Charge.\n4. **Find a station in the app.** Check the map or ask the app's voice assistant for a charger along your route.\n5. **Confirm the network accepts Energy Pass.** Look for the Energy Pass indicator before relying on a stop.\n6. **Plug in.** At a Plug & Charge-enabled station, the session should start without extra cards or taps. If the station does not support Plug & Charge, use the app to begin charging manually.\n\n## Which networks support what?\n\nGM has been steadily adding partners. Electrify America chargers have been available with Plug & Charge for CCS-port GM EVs since **November 17**, while ChargePoint was added in **July**. Red E joined on **December 17**. EVgo has been announced but, as of this writing, is not live in Energy Pass, so don't count on it for a trip yet.\n\nBecause Plug & Charge support varies by network and even by individual station, treat the Energy Pass logo as a signal that the network participates, not a guarantee that every charger will start automatically.\n\n## CCS vs NACS: check your connector and adapter\n\nConnector compatibility is the most common source of road-trip surprises for GM EV owners.\n\n- **2027 and newer GM EVs** are expected to adopt the **NACS** port natively, so they can use NACS plugs directly.\n- **Older GM EVs with CCS ports** may need a **GM-approved NACS adapter** to use Tesla Superchargers or NACS plugs at Red E and other networks. Do not assume an unapproved adapter is safe or will work.\n- Red E is adding both **CCS and NACS** connectors, but each station may not have both live yet.\n\nBefore a long drive, check the specific station in the app for connector type, availability, and any adapter requirement.\n\n## Road-trip tips from real-world charging\n\n- **Charge to 80 percent on busy corridors.** Most EVs slow down above 80 percent; unplugging then keeps the stall moving.\n- **Have a backup stop.** Coverage percentages describe networks, not the specific charger you are driving toward. Pick an alternative 30–50 miles away in case a stall is down.\n- **Precondition the battery.** If your GM EV offers route-based battery preconditioning, set the charger as your destination so the pack arrives at an ideal temperature.\n- **Check the app before leaving the highway.** Station status and pricing in the app are more reliable than signs at the exit.\n- **Keep a fallback payment method.** Manual session start in the app works when Plug & Charge does not, but you still need an active Energy Pass account.\n\n## The bottom line\n\nAdding Red E gives GM drivers more than 2,300 new plugs and another reason to keep charging inside one app. The convenience is real, but the smartest habit is still to verify the exact station, connector, and Plug & Charge support before you rely on it. For CCS-port owners, budget for a GM-approved NACS adapter if your route leans on Tesla Superchargers or newer Red E sites.",
+      "author": "Redaksi EVKita",
+      "category": "Guide",
+      "tags": [
+        "GM Energy Pass",
+        "Red E",
+        "Plug & Charge",
+        "EV Charging",
+        "Chevrolet",
+        "Cadillac"
+      ],
+      "sources": [
+        {
+          "label": "GM News — Energy Pass adds Red E charging stations",
+          "url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2026/dec/1217-energy-pass.html"
+        },
+        {
+          "label": "InsideEVs — GM EV Drivers Get Seamless Access To Over 2,300 New Fast Chargers",
+          "url": "https://insideevs.com/news/819309/chevrolet-cadillac-gmc-ev-seamless-red-e-charging/"
+        },
+        {
+          "label": "GM Authority — Red E EV Charging Stations Now Accessible Through GM Energy Pass App",
+          "url": "https://gmauthority.com/blog/2026/12/red-e-ev-charging-stations-now-accessible-through-gm-energy-pass-app/"
+        },
+        {
+          "label": "The EV Report — GM Energy Pass Adds Red E DC Fast Charging",
+          "url": "https://theevreport.com/gm-energy-pass-red-e-dc-fast-charging"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/artikel-us-2026-12-19-gm-energy-pass-red-e-panduan.webp",
+      "seoTitle": "GM Energy Pass Adds Red E: Plug & Charge Setup and Road-Trip Guide",
+      "keywords": "GM Energy Pass, Red E, Plug & Charge, GM EV charging, Chevrolet charging app, Cadillac charging, NACS adapter",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-19",
+      "status": "published",
+      "publishAt": "2026-12-19T06:14:00+07:00",
+      "updatedAt": "2026-12-18T23:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-us-2026-12-19-colorado-insentif-ev-2027",
+      "title": "Colorado's 2027 EV Tax Credit and E-Drive Rebate: How to Stack Up to $7,500",
+      "slug": "colorado-ev-tax-credit-e-drive-2027-guide",
+      "excerpt": "Colorado's state EV tax credit rises to $2,000 on January 1, 2027, and a new E-Drive rebate adds $3,000 at participating dealers — but the MSRP cap drops to $50,000. Here is how the math works and how",
+      "body": "## What Colorado is offering for 2027\n\nColorado is changing its electric vehicle incentives on **January 1, 2027**, and the updates could be worth up to **$7,500** for buyers of eligible new vehicles. Two programs matter:\n\n- **State EV tax credit:** under HB 26-1289, the credit rises from **$750 to $2,000** for a new BEV or plug-in hybrid with an MSRP up to **$50,000**. An extra **$2,500** is available if the MSRP is under **$40,000**, up from the previous $35,000 threshold.\n- **E-Drive rebate:** announced by Governor Jared Polis on **December 16, 2026**, this point-of-sale rebate gives **$3,000** to more than **600 randomly selected Coloradans** who buy or lease a new BEV or PHEV with an MSRP up to $50,000 from a participating Colorado dealer.\n\nThere is no income cap for E-Drive and no scrappage requirement. It also cannot be combined with Vehicle Exchange Colorado on the same vehicle.\n\n## How the $7,500 maximum adds up\n\nThe top figure applies only to a vehicle with an MSRP **under $40,000** and a buyer selected for E-Drive:\n\n- $2,000 state tax credit\n- $2,500 additional credit for MSRP under $40,000\n- $3,000 E-Drive rebate\n- **Total: $7,500**\n\nFor a vehicle priced from **$40,000 to $50,000**, the extra $2,500 credit does not apply, so the maximum with E-Drive is **$5,000**. Vehicles with an MSRP **above $50,000** no longer qualify for the 2027 state credit, and the E-Drive rebate is also capped at the $50,000 MSRP limit. That is a significant change: the older credit allowed vehicles up to an $80,000 MSRP, so higher-priced EV buyers may want to compare buying before January 1.\n\n## E-Drive: how to apply and what happens next\n\nThe E-Drive application window is narrow:\n\n- **Applications open:** January 4, 2027 at **8:00 AM MT**\n- **Applications close:** January 8, 2027 at **5:00 PM MT**\n- **Winners notified:** by email by **January 11, 2027**\n\nThe list of participating dealers is expected to be posted in early January. Winners must complete their purchase or lease by **February 28, 2027**, and the transaction must happen after they are selected. The primary buyer must be named on the title.\n\nTo apply, you must be a Colorado resident, at least 18 years old, with a Colorado driver's license and proof of address. Since the rebate goes through the dealer, expect to show your selection notice when you buy. The tax credit portion is generally claimed on your Colorado state income tax return unless it is assigned, so keep your paperwork organized.\n\n## Who should pay attention\n\nE-Drive is a lottery, so do not plan a purchase assuming you will win. But the expected value is meaningful if you are already shopping for a vehicle under $40,000.\n\n**Households buying under $40,000:** this is the sweet spot. If selected for E-Drive, the combined $7,500 is one of the strongest state-level incentives in the country. Even without E-Drive, the $4,500 state credit is available for eligible vehicles.\n\n**Households shopping between $40,000 and $50,000:** the state credit is $2,000, and E-Drive can add $3,000. Still worthwhile, but check whether a trim just under $40,000 changes the math, and confirm the exact MSRP treatment with the dealer.\n\n**Households shopping above $50,000:** the 2027 state credit is gone, and E-Drive does not apply. If the vehicle you want is priced between $50,000 and $80,000, buying before January 1, 2027 may still capture the old $750 credit instead.\n\n## A note on leases and timing\n\nEligible leases must run at least **two years**, and the vehicle must be new and titled or registered in Colorado. Because the E-Drive rebate is applied at the point of sale by a participating dealer, confirm before signing that the dealer is on the official list and understands how to process it.\n\nAlso remember the federal $7,500 EV tax credit ended on **September 30, 2025**, so these state programs are now the main purchase incentives for most Colorado buyers.\n\n## The bottom line\n\nColorado's 2027 changes reward buyers who keep the vehicle price under $40,000, but they narrow the field at the top. If you are shopping now, decide whether waiting for the larger 2027 credit is worth losing eligibility above $50,000. If your target is under $40,000, mark the January 4–8 E-Drive window and make sure your chosen dealer is participating.",
+      "author": "Redaksi EVKita",
+      "category": "Buying Guide",
+      "tags": [
+        "Colorado EV Tax Credit",
+        "E-Drive",
+        "EV Rebate",
+        "EV Incentives 2027",
+        "Plug-In Hybrid",
+        "Buying Guide"
+      ],
+      "sources": [
+        {
+          "label": "Electrek — Colorado is offering up to $7,500 off a new EV, but there’s a catch",
+          "url": "https://electrek.co/2026/12/17/colorado-is-offering-up-to-7500-off-a-new-ev-but-theres-a-catch/"
+        },
+        {
+          "label": "InsideEVs — Colorado Introduces New EV Incentive",
+          "url": "https://insideevs.com/news/819410/colorad-introduces-new-ev-incentive/"
+        },
+        {
+          "label": "Colorado Energy Office — E-Drive",
+          "url": "https://energyoffice.colorado.gov/e-drive"
+        },
+        {
+          "label": "Colorado Energy Office — Electric Vehicle Tax Credits",
+          "url": "https://energyoffice.colorado.gov/transportation/grants-incentives/electric-vehicle-tax-credits"
+        },
+        {
+          "label": "Colorado Department of Revenue — Innovative Motor Vehicle Credit",
+          "url": "https://tax.colorado.gov/income-tax-topics-innovative-motor-vehicle-credit"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/artikel-us-2026-12-19-colorado-insentif-ev-2027.webp",
+      "seoTitle": "Colorado 2027 EV Tax Credit and E-Drive Rebate: How to Get $7,500",
+      "keywords": "Colorado EV tax credit 2027, E-Drive rebate, Colorado EV incentive, HB 26-1289, Colorado EV tax credit $7500, EV buying guide 2027",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-19",
+      "status": "published",
+      "publishAt": "2026-12-19T06:15:00+07:00",
+      "updatedAt": "2026-12-18T23:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-cn-2026-12-19-nio-et5t-900v-panduan",
+      "title": "蔚来全新 ET5T 购车指南：900V、102kWh 电池与首款单电机怎么选",
+      "slug": "quanxin-et5t-900v-102kwh-xuangou-zhinan",
+      "excerpt": "蔚来公布全新 ET5T 三款配置：长续航豪华版、高性能签名版、等高线特别版，最终售价将于 12 月 19 日 NIO Day 2026 公布。900V 架构、102kWh 电池、首次推出的单电机后驱版，以及 2027 年初的交付节奏，准备下定的用户需要先弄清这些差别。",
+      "body": "## 三款配置与时间表\n\n蔚来已经公布全新 ET5T 的三款配置：**长续航豪华版、高性能签名版、等高线特别版**。最终售价与详细配置将在 **12 月 19 日 NIO Day 2026（武汉）** 正式发布，本文不猜测具体价格，建议以下定当晚官方公布为准。\n\n节奏方面，全新 ET5T 预计 **2027 年 3 月**进入展厅，同期开启试驾，**2027 年 4 月初**开始交付，交付顺序大致按预订金支付时间排列。准备在春节后换车的用户，需要把等车周期考虑进去。\n\n## 全新 ET5T 的核心变化\n\n现款 ET5T 起售价为 **29.8 万元**（含电池）或 **19 万元起**（BaaS 电池租用）。全新一代的变化不只是改款，而是平台和电子电气架构的整体升级：\n\n- 基于 **NT 3.0 平台**，采用 **900V 高压架构**和 **102kWh 电池**，支持 **5C 超快充**；据 Autohome 报道，换电体验也进一步优化，约 3 分钟可完成换电。\n- 车身尺寸为 **5060×1996×1505 mm**，轴距 **3050 mm**，比上一代加长 270 mm、轴距增加 162 mm，定位于中大型旅行车。\n- 前备厢容积：后驱版 **216L**，四驱版 **175L**。\n- 配备双腔空气悬架与双阀 CDC 减振器，最大涉水深度 **600 mm**。\n- 采用半隐藏式门把手，集成电容感应、微动开关与机械结构三种开启方式，以满足 **2027 年 1 月 1 日**起实施的工信部强制性标准。\n\n## 单电机与双电机怎么选\n\n全新 ET5T 首次在蔚来主品牌车型上提供**单电机后驱版**，这是本次最值得关注的购车分水岭。\n\n**后驱单电机版：** 电机最大功率 **300kW（约 402 马力）**，CLTC 续航 **超过 800 km**，官方 0–100 km/h 加速 **不到 6 秒**。对于日常通勤、偶尔长途的用户，这台车在续航、价格和驾驶轻松感之间更均衡。\n\n**四驱双电机版：** 前电机 **180kW** 加后电机 **300kW**，0–100 km/h 加速 **3.7 秒**，比上一代快 0.3 秒。北方冬季、经常跑山路或对加速有执念的用户，四驱更合适，但续航与购车成本需要权衡。\n\n如果你所在城市冬季雨雪较多，或者经常满载出行，四驱带来的抓地力更踏实；如果主要是城市代步和高速巡航，后驱长续航版在 102kWh 大电池加持下更有性价比。\n\n## 空间与舒适配置\n\n作为旅行车，装载能力是 ET5T 的核心卖点。据 Autohome 与 PChome 等媒体信息，后备厢常规容积 **529L**，包含隐藏空间可达 **609L**，后排座椅放倒后扩展至 **1687L**。前备厢还能额外放下充电线与小件行李，适合周末露营和长途自驾。\n\n座舱方面，全新 ET5T 的前排提供 **120° 零重力座椅**，中央扶手箱内置 **9.6L 冷暖冰箱**，温控范围 **-10℃ 至 55℃**。对带娃家庭或喜欢自驾游的用户，这些配置的实用价值比单纯堆屏幕更高。\n\n## 与现款 ET5T 怎么选\n\n现款 ET5T 采用 400V 架构，双电机综合功率为 150kW 前电机加 210kW 后电机，电池提供 75kWh、100kWh、150kWh 三种选择，CLTC 续航分别为 550km、710km、1010km，指导价区间约 **29.8 万至 31 万元**（含电池），BaaS 方案 **19 万元起**。\n\n如果预算敏感且急需用车，现款在终端可能有更多优惠与现车；如果不着急，全新一代在 900V、102kWh、空间和智能化上的提升更明显，尤其后驱版把购车门槛拉低，值得等。\n\n## 市场背景与购车提醒\n\n蔚来 ET5T 在 2026 年 11 月交付 **988 辆**，同比下降 69.92%，环比下降 16.41%；同期 ES8 与 ES9 合计交付 **13,913 辆**，占蔚来主品牌当月交付量的 **86.16%**。蔚来创始人李斌希望全新 ET5T 与全新 ES6 合计实现每月 **1 万至 1.5 万辆**的销量目标。对消费者而言，这意味着新 ET5T 的定价和配置策略会很有进攻性，但也需要观察交付初期的品控与软件成熟度。\n\n## 小结\n\n全新 ET5T 值得等待的理由很清楚：900V、102kWh、5C 超快充、更大的车身与更实用的旅行车空间，再加上首次出现的单电机后驱版。建议在 12 月 19 日公布价格后，先对比三款配置的续航与舒适性差异，再结合是否需要四驱、是否接受 BaaS 方案做决定。如果不急着用车，等 2027 年 3 月试驾车到店后再定也不迟。",
+      "author": "Redaksi EVKita",
+      "category": "购车指南",
+      "tags": [
+        "蔚来 ET5T",
+        "全新 ET5T",
+        "900V",
+        "102kWh",
+        "购车指南",
+        "NIO Day 2026"
+      ],
+      "sources": [
+        {
+          "label": "CnEVPost — NIO announces 3 trims for new ET5T, final prices to be announced Dec 19",
+          "url": "https://cnevpost.com/2026/12/18/nio-3-trims-new-et5t-final-prices-dec-19/"
+        },
+        {
+          "label": "CnEVPost — NIO new ET5T breaks brand tradition with single-motor variant",
+          "url": "https://cnevpost.com/2026/12/18/nio-new-et5t-breaks-brand-tradition-with-single-motor-variant/"
+        },
+        {
+          "label": "CnEVPost — NIO reveals interior details of all-new ET5T",
+          "url": "https://cnevpost.com/2026/12/18/nio-reveals-interior-details-all-new-et5t/"
+        },
+        {
+          "label": "Autohome — 蔚来全新 ET5T 配置与空间信息",
+          "url": "https://www.autohome.com.cn/news/202612/1319084.html"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/artikel-cn-2026-12-19-nio-et5t-900v-panduan.webp",
+      "seoTitle": "蔚来全新 ET5T 购车指南：三款配置、900V 与单电机怎么选",
+      "keywords": "蔚来全新ET5T, 全新ET5T配置, ET5T单电机, ET5T 900V, ET5T 102kWh, NIO Day 2026, ET5T购车指南",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-19",
+      "status": "published",
+      "publishAt": "2026-12-19T06:16:00+07:00",
+      "updatedAt": "2026-12-18T23:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-cn-2026-12-19-gac-toyota-bz3x-recall-ota",
+      "title": "广汽丰田召回 50,191 辆铂智 3X：泊车辅助软件问题与 OTA 升级指南",
+      "slug": "gac-toyota-bz3x-zhaohui-ota-zhinan",
+      "excerpt": "广汽丰田自 2026 年 12 月 18 日起召回 50,191 辆铂智 3X，原因是泊车辅助软件控制策略不完善，系统退出时驻车制动可能无法有效施加。官方提供免费 OTA 升级，车主无需进店即可完成，具体操作与注意事项如下。",
+      "body": "## 召回基本情况\n\n根据国家市场监督管理总局与广汽丰田公告，广汽丰田自 **2026 年 12 月 18 日**起召回部分铂智 3X（bZ3X）纯电车型，召回编号 **S2026M0156V**，共计 **50,191 辆**。涉及车辆的生产日期区间为 **2026 年 4 月 17 日至 2026 年 11 月 20 日**。\n\n铂智 3X 是广汽丰田于 2025 年 3 月推出的纯电 SUV，官方共提供 8 款配置，指导价区间 **10.98 万至 15.98 万元**，限时优惠后曾低至 **9.48 万元起**。全系采用磷酸铁锂电池，CLTC 续航覆盖 **430km、520km、610km**，高配车型配备激光雷达。该车主要面向中国市场，并未在美国销售。\n\n## 问题出在哪里\n\n本次召回的原因在于**泊车辅助软件控制策略不完善**。在特定条件下，当系统判断车辆不满足泊车辅助运行要求并退出功能时，驻车制动可能无法有效施加。官方表示，这种情况可能增加车辆发生刮碰的风险，存在安全隐患。\n\n换句话说，问题不在电池或动力系统，而在智能泊车功能退出时的制动衔接逻辑。对车主而言，这意味着在完成软件升级前，使用自动泊车时应保持警惕，随时准备踩下制动踏板接管车辆。\n\n## 车主需要做什么\n\n广汽丰田将为召回范围内车辆**免费升级泊车辅助软件**，且本次升级通过 **OTA 远程升级**完成，车主无需专程前往经销商。具体流程如下：\n\n1. **留意通知。** 广汽丰田将通过手机 App 和电话通知车主。请确认车辆 App 绑定的手机号可正常接收消息。\n2. **选择安全环境升级。** OTA 升级时车辆应停放在平稳、安全的位置，保持网络信号稳定，并确保电量充足，不要在充电或行驶过程中启动升级。\n3. **按提示完成安装。** 升级完成后确认车机软件版本已更新。如果多次尝试仍无法 OTA，可联系广汽丰田经销商协助处理，经销商将主动邀约车主到店完成升级。\n4. **升级前谨慎使用泊车辅助。** 在确认软件版本已更新之前，使用自动泊车时请把脚放在制动踏板附近，遇到异常立即接管。\n\n车主可拨打广汽丰田客户服务热线 **800-830-8888** 或 **400-830-8888** 咨询召回详情。\n\n## OTA 召回为何越来越常见\n\n过去汽车召回往往意味着进店维修、更换零部件；如今随着汽车软件定义程度提高，越来越多涉及控制逻辑、辅助驾驶和车机系统的问题可以通过 OTA 修复。国家市场监管总局对 OTA 召回同样有备案与监督要求，车企不能以“远程升级”为由规避召回责任。\n\n对消费者来说，OTA 召回的好处是省时省力，但也带来两个提醒：一是收到通知后不要拖延，尽快完成升级；二是升级前留意车辆提示，确认升级内容和版本号，避免因网络中断导致升级失败。\n\n## 小结\n\n本次铂智 3X 召回涉及 50,191 辆车，核心是泊车辅助软件在退出时驻车制动可能失效。解决方案是免费 OTA 升级，无需进店。车主应关注 App 与电话通知，在安全环境下完成升级，并在升级前谨慎使用自动泊车功能。如果你身边有铂智 3X 车主，不妨把这篇文章转发给他们。",
+      "author": "Redaksi EVKita",
+      "category": "用车指南",
+      "tags": [
+        "广汽丰田 bZ3X",
+        "铂智 3X",
+        "召回",
+        "OTA 升级",
+        "泊车辅助",
+        "用车指南"
+      ],
+      "sources": [
+        {
+          "label": "CnEVPost — GAC Toyota recalls 50,191 bZ3X cars over parking assist software issue",
+          "url": "https://cnevpost.com/2026/12/18/gac-toyota-recalls-bz3x-parking-assist-software/"
+        },
+        {
+          "label": "广汽丰田官网 — 召回公告 A202612152022",
+          "url": "https://www.gac-toyota.com.cn/news/A202612152022"
+        },
+        {
+          "label": "国家市场监督管理总局 — 广汽丰田汽车有限公司召回部分铂智 3X 汽车",
+          "url": "https://www.samr.gov.cn/zw/zh/art/2026/art_2fef13e152ab4f1a81768645dc12f47d.html"
+        },
+        {
+          "label": "CnEVPost — Toyota launches bZ3X in China with prices starting at 109,800 yuan",
+          "url": "https://cnevpost.com/2025/03/07/toyota-launches-bz3x-china/"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/artikel-cn-2026-12-19-gac-toyota-bz3x-recall-ota.webp",
+      "seoTitle": "广汽丰田召回铂智 3X：泊车辅助软件隐患与免费 OTA 升级指南",
+      "keywords": "铂智3X召回, 广汽丰田召回, 铂智3X OTA升级, S2026M0156V, 泊车辅助召回, 铂智3X 2026",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-19",
+      "status": "published",
+      "publishAt": "2026-12-19T06:17:00+07:00",
+      "updatedAt": "2026-12-18T23:10:00.000Z",
       "updatedBy": "Redaksi EVKita"
     }
   ],
