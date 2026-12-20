@@ -1,5 +1,5 @@
 {
-  "revision": "mxttt8ub-0c6bc0f3",
+  "revision": "mxv6snp6-f9f4c689",
   "site": {
     "brandText": "EVKita",
     "brandSuffix": ".com",
@@ -4730,6 +4730,165 @@
       "sumberUrl": "https://cnevpost.com/2026/12/17/im-motors-launches-updated-ls9/",
       "updatedAt": "2026-12-17T23:10:00.000Z",
       "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "zeekr-009",
+      "kind": "mobil",
+      "brand": "Zeekr",
+      "name": "009",
+      "bodyType": "MPV",
+      "tagline": "MPV listrik mewah tujuh penumpang dengan arsitektur 800V.",
+      "description": "Zeekr 009 adalah MPV listrik tujuh penumpang yang dipasarkan di Indonesia mulai Rp2,299 miliar OTR Jakarta. Mobil ini memakai arsitektur 800V dengan pengisian DC 10–80 persen dalam 11,5 menit, jarak tempuh 640 km (NEDC), kabin tujuh seater dengan kursi eksekutif NAPPA dan pijat 22 titik, layar hiburan 17 inci di plafon, serta sistem audio Naim 33 speaker. Pengiriman perdana ke konsumen dijadwalkan mulai kuartal I 2027.",
+      "highlights": [
+        "Arsitektur 800V, pengisian 10–80% dalam 11,5 menit",
+        "Jarak tempuh 640 km (NEDC)",
+        "Tujuh penumpang, kursi eksekutif dan audio Naim 33 speaker"
+      ],
+      "rangeKm": 640,
+      "rangeStandard": "NEDC",
+      "batteryKwh": null,
+      "powerHp": null,
+      "torqueNm": null,
+      "topSpeedKph": null,
+      "accelSec": null,
+      "seats": 7,
+      "year": 2026,
+      "driveType": "",
+      "chargeDcKw": null,
+      "chargeAcKw": null,
+      "chargeTime": "10–80% dalam 11,5 menit (800V)",
+      "warranty": "",
+      "variants": 0,
+      "variantNames": [],
+      "price": 2299000000,
+      "priceText": "Rp 2,299 miliar",
+      "penjualan2026": null,
+      "penjualanBulan": "",
+      "stale": false,
+      "perluCek": false,
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "",
+      "tags": [
+        "Zeekr",
+        "009",
+        "MPV",
+        "800V",
+        "Tujuh Penumpang"
+      ],
+      "specs": [
+        {
+          "label": "Dimensi",
+          "value": "5.217 x 2.024 x 1.812 mm, wheelbase 3.205 mm"
+        },
+        {
+          "label": "Pengisian",
+          "value": "10–80% dalam 11,5 menit (800V)"
+        },
+        {
+          "label": "Hiburan",
+          "value": "Layar OLED 3K 17 inci di plafon, audio Naim 33 speaker"
+        },
+        {
+          "label": "Kenyamanan",
+          "value": "Kursi eksekutif NAPPA, pijat 22 titik, kulkas 8,6 liter"
+        }
+      ],
+      "colors": [],
+      "image": "/gambar/mobil/zeekr-009.webp",
+      "gallery": [],
+      "video": "",
+      "sumberUrl": "https://www.zeekr.com/",
+      "updatedAt": "2026-12-20T02:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "cn-wey-v8x-ev",
+      "kind": "mobil",
+      "brand": "Wey",
+      "name": "V8X EV",
+      "bodyType": "SUV",
+      "tagline": "魏牌五座中大型纯电SUV，900V平台与100 kWh混合固液电池。",
+      "description": "魏牌 V8X EV 是长城汽车旗下魏牌于 2026 年 12 月 18 日上市的五座中大型纯电 SUV，官方零售价 27.98 万元，2027 年 1 月 31 日前下订可享 26.98 万元限时价。搭载 900V 高压平台、6C 超充与 100 kWh 蜂巢能源“龙鳞甲”混合固液电池，双电机四驱综合功率 540 kW（724 马力）、扭矩 667 牛·米，0–100 km/h 加速 4.0 秒，CLTC 续航 665 公里，电量 10%–80% 充电约 10.6 分钟。",
+      "highlights": [
+        "900V 平台与 6C 超充",
+        "CLTC 续航 665 km",
+        "双电机 540 kW / 724 hp，0–100 km/h 4.0 s",
+        "五座中大型 SUV，车长 5,125 mm"
+      ],
+      "rangeKm": 665,
+      "rangeStandard": "CLTC",
+      "batteryKwh": 100,
+      "powerHp": 724,
+      "torqueNm": 667,
+      "topSpeedKph": null,
+      "accelSec": 4,
+      "seats": 5,
+      "year": 2026,
+      "driveType": "AWD",
+      "chargeDcKw": null,
+      "chargeAcKw": null,
+      "chargeTime": "约 10.6 分钟（10%–80%）",
+      "warranty": "首任车主电池终身质保（以官方条款为准）",
+      "variants": 0,
+      "variantNames": [],
+      "price": 269800,
+      "priceText": "26.98 万元（限时）",
+      "penjualan2026": null,
+      "penjualanBulan": "",
+      "stale": false,
+      "perluCek": false,
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "",
+      "tags": [
+        "魏牌",
+        "V8X EV",
+        "五座SUV",
+        "900V",
+        "混合固液电池"
+      ],
+      "specs": [
+        {
+          "label": "电池",
+          "value": "100 kWh 龙鳞甲混合固液电池"
+        },
+        {
+          "label": "CLTC 续航",
+          "value": "665 km"
+        },
+        {
+          "label": "动力",
+          "value": "双电机 540 kW / 667 N·m"
+        },
+        {
+          "label": "0–100 km/h",
+          "value": "4.0 s"
+        },
+        {
+          "label": "高压平台",
+          "value": "900V，6C 超充"
+        },
+        {
+          "label": "尺寸",
+          "value": "5,125 x 2,025 x 1,821 mm，轴距 3,050 mm"
+        },
+        {
+          "label": "座椅",
+          "value": "五座"
+        }
+      ],
+      "colors": [],
+      "image": "/gambar/mobil/cn-wey-v8x-ev.webp",
+      "gallery": [],
+      "video": "",
+      "sumberUrl": "https://www.wey.com/V8X.html",
+      "updatedAt": "2026-12-20T02:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
     }
   ],
   "motors": [
@@ -7681,6 +7840,56 @@
       "wilayah": "id",
       "publishAt": "2026-12-18T06:22:00+07:00",
       "updatedAt": "2026-12-17T23:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "spklu-cn-byd-zhaoqing-megawatt-2026",
+      "name": "比亚迪兆瓦级闪充站 — 肇庆新区朝阳里",
+      "operator": "比亚迪",
+      "jenis": "Mobil",
+      "area": "广东 肇庆新区",
+      "address": "肇庆新区新投·新砚能源朝阳里加油站",
+      "power": "兆瓦级闪充（最高 1000 kW）",
+      "connector": "国标直流",
+      "arus": "DC",
+      "baruSampai": "2026-12-19",
+      "count": null,
+      "hours": "以站点现场公示为准",
+      "price": "按度电计费（以现场公示为准）",
+      "website": "https://www.byd.com/cn",
+      "mapUrl": "https://maps.google.com/?q=肇庆新区+新投新砚能源朝阳里加油站",
+      "note": "2026 年 12 月 19 日投运，是肇庆新区首座比亚迪兆瓦级闪充站，位于油、电、光、储一体化站点内。官方称充电 5 分钟可增加约 400 公里续航，配套光伏车棚与储能，利用现有 800 kVA 变压器即可运行，可服务物流重卡、网约车与货运车辆。",
+      "image": "",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-20T10:30:00+07:00",
+      "updatedAt": "2026-12-20T02:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "spklu-us-tesla-megacharger-bloomington-2026",
+      "name": "Tesla Megacharger — Bloomington, CA (18 Stalls)",
+      "operator": "Tesla",
+      "jenis": "Mobil",
+      "area": "Bloomington, California",
+      "address": "Bloomington, CA (Tesla Semi charging site)",
+      "power": "1.2 MW per stall",
+      "connector": "Tesla Megacharger (Semi)",
+      "arus": "DC",
+      "baruSampai": "2026-12-17",
+      "count": 18,
+      "hours": "24 Hours",
+      "price": "Tesla Semi fleet charging",
+      "website": "https://tesla.com/en_ca/support/charging/semi-charging",
+      "mapUrl": "https://maps.google.com/?q=Tesla+Megacharger+Bloomington+California",
+      "note": "Expanded from 6 to 18 stalls in December 2026, making it Tesla's largest Megacharger site for the Tesla Semi. The Megacharger network reached about 10 locations across six states, with 1.2 MW per stall and up to 60% range added in 30 minutes for the Semi.",
+      "image": "",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-20T10:35:00+07:00",
+      "updatedAt": "2026-12-20T02:00:00.000Z",
       "updatedBy": "Redaksi EVKita"
     }
   ],
@@ -11481,6 +11690,108 @@
       "publishAt": "2026-12-19T06:05:00+07:00",
       "updatedAt": "2026-12-18T23:10:00.000Z",
       "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-id-2026-12-20-pln-bisnis-spklu",
+      "title": "PLN Buka Peluang Bisnis SPKLU untuk Masyarakat dan Pelaku Usaha",
+      "source": "Rmol.id",
+      "url": "https://www.rmol.id/read/2026/12/20/732407/pln-buka-pintu-bisnis-spklu-untuk-semua-orang",
+      "date": "2026-12-20",
+      "image": "/gambar/berita/berita-id-2026-12-20-pln-bisnis-spklu.webp",
+      "video": "",
+      "excerpt": "PLN membuka skema kemitraan SPKLU bagi masyarakat dan pelaku usaha. Menjelang Nataru, 5.887 SPKLU disiagakan, termasuk 18 unit mobile dan sekitar 5.000 personel layanan 24 jam.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-20T09:00:00+07:00",
+      "updatedAt": "2026-12-20T01:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-id-2026-12-20-zeekr-009-indonesia",
+      "title": "Zeekr 009 800V Resmi Dijual di Indonesia Rp2,299 Miliar, Kirim Q1 2027",
+      "source": "Suara.com",
+      "url": "https://www.suara.com/otomotif/2026/12/18/161500/zeekr-009-800v-siap-mengaspal-di-indonesia-awal-2027-harga-tembus-rp-23-miliar",
+      "date": "2026-12-20",
+      "image": "/gambar/berita/berita-id-2026-12-20-zeekr-009-indonesia.webp",
+      "video": "",
+      "excerpt": "Zeekr Indonesia memasarkan MPV listrik 009 800V dengan harga Rp2,299 miliar OTR Jakarta. Tujuh penumpang, 640 km NEDC, pengisian 10–80 persen 11,5 menit, kirim mulai kuartal I 2027.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-20T09:05:00+07:00",
+      "updatedAt": "2026-12-20T01:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-us-2026-12-20-tesla-megacharger-bloomington",
+      "title": "Tesla Expands Bloomington Megacharger to 18 Stalls, Its Largest Semi Charging Site",
+      "source": "Drive Tesla Canada",
+      "url": "https://driveteslacanada.ca/news/tesla-bloomington-megacharger-expansion-18-stalls/",
+      "date": "2026-12-20",
+      "image": "/gambar/berita/berita-us-2026-12-20-tesla-megacharger-bloomington.webp",
+      "video": "",
+      "excerpt": "Tesla has expanded its Bloomington, California Megacharger from 6 to 18 stalls, its largest Semi charging site, as the Megacharger network reaches about 10 locations across six states.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-20T09:10:00+07:00",
+      "updatedAt": "2026-12-20T01:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-us-2026-12-20-audi-suv-offroad-as",
+      "title": "Audi Confirms Rugged Scout-Based Electric SUV for North America",
+      "source": "Audi",
+      "url": "https://www.audi.com/en/media-releases/audi-accelerates-us-growth-strategy-with-new-suv-to-be-built-in-south-carolina-18705",
+      "date": "2026-12-20",
+      "image": "/gambar/berita/berita-us-2026-12-20-audi-suv-offroad-as.webp",
+      "video": "",
+      "excerpt": "Audi will build a rugged body-on-frame electric SUV on the Scout platform in Blythewood, South Carolina, backed by an $800 million investment and up to 800 jobs.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-20T09:15:00+07:00",
+      "updatedAt": "2026-12-20T01:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-cn-2026-12-20-nio-10097-stasiun",
+      "title": "蔚来充换电站突破 10,097 座：换电站 4,402 座，2027 年再建 1,000 座",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/0/844/594.htm",
+      "date": "2026-12-20",
+      "image": "/gambar/berita/berita-cn-2026-12-20-nio-10097-stasiun.webp",
+      "video": "",
+      "excerpt": "截至 12 月 19 日，蔚来在全国布局 10,097 座充换电站，其中换电站 4,402 座，累计换电超 1.35 亿次；官方计划 2027 年再建 1,000 座换电站。",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-20T09:20:00+07:00",
+      "updatedAt": "2026-12-20T01:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-cn-2026-12-20-byd-zhaoqing-megawatt",
+      "title": "肇庆新区首个比亚迪兆瓦级闪充站投运：充电 5 分钟续航增加 400 公里",
+      "source": "21世纪经济报道",
+      "url": "https://m.21jingji.com/article/20261219/herald/98bce3e13f0a5baba35b2a12d2f84355.html",
+      "date": "2026-12-20",
+      "image": "/gambar/berita/berita-cn-2026-12-20-byd-zhaoqing-megawatt.webp",
+      "video": "",
+      "excerpt": "肇庆新区首座比亚迪兆瓦级闪充站在新投·新砚能源朝阳里加油站投运，充电 5 分钟可增加约 400 公里续航，站点配套光伏车棚与储能，利用现有 800 kVA 变压器即可运行。",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-20T09:25:00+07:00",
+      "updatedAt": "2026-12-20T01:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
     }
   ],
   "komunitas": [
@@ -13133,6 +13444,84 @@
       "wilayah": "cn",
       "publishAt": "2026-12-19T06:11:00+07:00",
       "updatedAt": "2026-12-18T23:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-id-2026-12-20-sevia",
+      "name": "SEVIA — Seres Electric Vehicle IndonesiA",
+      "source": "SEVIA",
+      "url": "https://sevia.club/",
+      "note": "Komunitas pemilik dan penggemar mobil listrik Seres (DFSK) di Indonesia. Anggota berbagi pengalaman pemakaian, tips pengisian daya, perawatan baterai, serta informasi layanan resmi dan kegiatan kopdar.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-20T09:30:00+07:00",
+      "updatedAt": "2026-12-20T01:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-id-2026-12-20-indonesia-ev-enthusiasts",
+      "name": "Indonesia EV Enthusiasts (Grup Facebook)",
+      "source": "Facebook",
+      "url": "https://www.facebook.com/groups/801792488632841",
+      "note": "Grup diskusi publik yang aktif membahas kabar mobil listrik di Indonesia, mulai dari pengalaman mengisi daya di SPKLU, promo, sampai tanya jawab teknis antar pemilik dan calon pembeli.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-20T09:35:00+07:00",
+      "updatedAt": "2026-12-20T01:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-us-2026-12-20-sierra-ev-forum",
+      "name": "Sierra EV Forum — GMC Sierra EV Owners & Enthusiasts",
+      "source": "SierraEVForum.com",
+      "url": "https://www.sierraevforum.com/",
+      "note": "Independent GMC Sierra EV owner forum covering real-world range, towing, charging, recalls, and ownership tips. A practical place to check owner reports before buying or taking a long trip.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-20T09:40:00+07:00",
+      "updatedAt": "2026-12-20T01:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-us-2026-12-20-jeep-recon-forum",
+      "name": "Jeep Recon Forum — Owner & Reservation Community",
+      "source": "JeepReconForum.com",
+      "url": "https://www.jeepreconforum.com/",
+      "note": "Community for Jeep Recon reservation holders and owners to compare trims, off-road use, charging, and order timelines, with discussion threads and a Q&A forum for questions.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-20T09:45:00+07:00",
+      "updatedAt": "2026-12-20T01:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-cn-2026-12-20-changan-qiyuan",
+      "name": "长安启源 App 社区",
+      "source": "长安启源",
+      "url": "https://www.changan.com.cn/qiyuan",
+      "note": "长安启源官方 App 内的车主社区，提供发现、社区、购车、服务与商城入口，车主可交流用车体验、查看官方活动和服务信息。",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-20T09:50:00+07:00",
+      "updatedAt": "2026-12-20T01:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-cn-2026-12-20-dongfeng-yipai",
+      "name": "东风奕派 App 车主社区",
+      "source": "东风奕派",
+      "url": "https://www.yipai.com.cn/",
+      "note": "东风奕派官方 App 与车主社区，支持发帖交流、查找与预约充电站、维保服务及道路救援，适合新车主了解用车与补能信息。",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-20T09:55:00+07:00",
+      "updatedAt": "2026-12-20T01:00:00.000Z",
       "updatedBy": "Redaksi EVKita"
     }
   ],
@@ -25196,6 +25585,275 @@
       "status": "published",
       "publishAt": "2026-12-19T06:17:00+07:00",
       "updatedAt": "2026-12-18T23:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-id-2026-12-20-spklu-tol-nataru-panduan",
+      "title": "Nataru 2026/2027: Panduan Isi Daya di SPKLU Tol, 20 Menit Sudah Cukup",
+      "slug": "nataru-2026-2027-panduan-spklu-tol",
+      "excerpt": "Menghadapi libur Nataru 2026/2027, Jasa Marga dan PLN menyiagakan ribuan SPKLU di rest area. Ini panduan praktis mengisi daya di tol: target 20 menit, pilih charger, dan siapkan rencana cadangan.",
+      "body": "## Ringkasan cepat\n\nLibur Natal dan Tahun Baru (Nataru) 2026/2027 diprediksi kembali ramai kendaraan pribadi. Bagi pengguna mobil listrik, kabar baiknya infrastruktur pengisian daya ikut ditambah: Jasa Marga menambah 48 SPKLU baru di rest area, termasuk 28 unit ultra fast charging, sementara PLN menyiagakan 5.887 SPKLU, 18 unit SPKLU mobile, dan sekitar 5.000 personel layanan 24 jam.\n\nNamun jumlah charger yang banyak tidak otomatis membuat perjalanan bebas antre. Kuncinya adalah mengatur ritme: jangan menunggu baterai kosong, cukup isi sekitar 20 menit di titik yang tepat, lalu lanjutkan perjalanan.\n\n## Kenapa 20 menit sudah cukup?\n\nMobil listrik modern umumnya mengisi paling cepat saat state of charge (SoC) rendah, biasanya dari 10–20 persen sampai sekitar 70–80 persen. Setelah 80 persen, kecepatan pengisian sengaja diturunkan untuk melindungi sel baterai. Karena itu, menunggu sampai 100 persen hanya cocok kalau memang tidak ada charger lain di rute berikutnya.\n\nDengan charger DC ultra fast 100–200 kW, menambah 30–40 kWh dalam 20 menit sudah cukup untuk menempuh 150–250 km tergantung efisiensi kendaraan. Jasa Marga sendiri mengimbau pengguna EV cukup mengisi ulang sekitar 20 menit di rest area agar antrean tidak menumpuk.\n\n## Sebelum berangkat\n\n1. **Unduh aplikasi yang dipakai operator di rute Anda.** Aplikasi seperti PLN Mobile, Shell Recharge, atau aplikasi operator lain membantu melihat status charger, daya tersedia, dan tarif.\n2. **Isi penuh di rumah atau di charger AC.** Berangkat dengan baterai 90–100 persen mengurangi ketergantungan pada charger publik di awal perjalanan.\n3. **Rencanakan titik berhenti, bukan hanya tujuan.** Pilih rest area dengan charger DC dan fasilitas lengkap, lalu catat satu atau dua alternatif di sekitarnya.\n4. **Periksa tekanan angin ban dan beban bawaan.** Ban kurang angin dan atap penuh barang menaikkan konsumsi daya cukup besar di kecepatan tol.\n\n## Di rest area: urutan yang membuat antrean cepat\n\n- **Pilih charger DC untuk singgah singkat**, bukan AC. Charger AC dengan daya 7–22 kW lebih cocok untuk parkir lama di hotel atau mal.\n- **Tujuan awal 70–80 persen**, lalu pindah saat kecepatan pengisian mulai melambat. Di panel kendaraan biasanya terlihat daya yang masuk mulai turun signifikan setelah 70–80 persen.\n- **Antre dengan antrean mobil, bukan antrean orang.** Jika semua slot penuh, ikuti petugas dan jangan memarkir mobil di area yang menghalangi akses charger.\n- **Jangan tinggalkan mobil terlalu lama setelah selesai.** Pasang notifikasi di ponsel supaya segera memindahkan kendaraan saat pengisian selesai.\n- **Perhatikan kabel dan konektor.** Pastikan konektor masuk penuh dan terkunci, terutama pada charger dengan standar berbeda. Jangan memaksa konektor yang tidak cocok.\n\n## Pilih SPKLU, bukan sekadar \"pompa terdekat\"\n\nDi jalur tol, sebaran SPKLU sudah cukup rapat di banyak ruas, tetapi tetap ada ruas yang belum memiliki charger DC. Beberapa hal yang perlu dicek di aplikasi sebelum turun ke rest area:\n\n- **Status online/offline** dan jumlah konektor yang sedang terpakai.\n- **Daya charger** dalam kW, bukan hanya label \"fast charging\".\n- **Kesesuaian konektor** (CCS2 untuk mayoritas mobil listrik di Indonesia, atau standar lain sesuai kendaraan).\n- **Tarif dan metode pembayaran**, serta apakah ada biaya tambahan parkir.\n\n## Rencana cadangan yang wajib ada\n\nPerjalanan Nataru identik dengan cuaca tidak menentu, kemacetan, dan rest area yang penuh. Siapkan rencana B:\n\n- Catat minimal satu SPKLU alternatif di ruas yang sama atau di kota terdekat.\n- Kalau antrean charger sangat panjang, lakukan pengisian singkat 10–15 menit dalam jumlah kecil dulu untuk memastikan cukup sampai charger berikutnya.\n- Simpan nomor bantuan darurat operator dan call center kendaraan.\n- Jika membawa mobil listrik ke kapal feri atau menyeberang, ikuti aturan operator penyeberangan soal batas SoC baterai (umumnya diminta di bawah 50 persen).\n\n## Kesimpulan\n\nNataru 2026/2027 lebih ramah bagi pengguna EV dibanding tahun-tahun sebelumnya, tetapi perjalanan tetap harus direncanakan. Isi di rumah, berhenti sekitar 20 menit di charger DC, berhenti di 70–80 persen, dan selalu punya satu rencana cadangan. Dengan begitu, waktu di jalan lebih banyak dipakai untuk menikmati liburan, bukan menunggu antrean charger.",
+      "author": "Redaksi EVKita",
+      "category": "Panduan",
+      "tags": [
+        "SPKLU",
+        "Nataru 2026",
+        "Jasa Marga",
+        "PLN",
+        "Mobil Listrik",
+        "Panduan"
+      ],
+      "sources": [
+        {
+          "label": "Kompas.com — Ini Daftar Ruas Tol Jasa Marga yang Dilengkapi SPKLU",
+          "url": "https://www.kompas.com/properti/read/2026/12/19/181909821/ini-daftar-ruas-tol-jasa-marga-yang-dilengkapi-spklu"
+        },
+        {
+          "label": "CNN Indonesia — Jasa Marga Imbau Isi Ulang Baterai Mobil Listrik Cukup 20 Menit di Tol",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261216151418-92-1439588/jasa-marga-imbau-isi-ulang-baterai-mobil-listrik-cukup-20-menit-di-tol"
+        },
+        {
+          "label": "Republika — PLN Siagakan 5.887 SPKLU Selama Libur Natal dan Tahun Baru",
+          "url": "https://ekonomi.republika.co.id/berita/tq8sbf348/pln-siagakan-5887-spklu-selama-libur-natal-dan-tahun-baru"
+        },
+        {
+          "label": "CNBC Indonesia — Mobil Listrik Menjamur di RI, tapi SPKLU Baru 61% dari Target 2026",
+          "url": "https://www.cnbcindonesia.com/news/20261217131144-4-795083/mobil-listrik-menjamur-di-ri-tapi-spklu-baru-61-dari-target-2026"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/artikel-id-2026-12-20-spklu-tol-nataru-panduan.webp",
+      "seoTitle": "Panduan SPKLU Tol Nataru 2026/2027: Cukup 20 Menit, Aman Sampai Tujuan",
+      "keywords": "SPKLU tol Nataru 2026, pengisian mobil listrik tol, rest area Jasa Marga, SPKLU PLN, tips mudik mobil listrik",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-20",
+      "status": "published",
+      "publishAt": "2026-12-20T10:00:00+07:00",
+      "updatedAt": "2026-12-20T01:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-id-2026-12-20-baterai-lfp-iklim-tropis",
+      "title": "Baterai LFP di Iklim Tropis: Kebiasaan Mengisi Daya yang Membuat Paket Awet",
+      "slug": "baterai-lfp-iklim-tropis-kebiasaan-pengisian",
+      "excerpt": "Baterai LFP populer di mobil listrik Indonesia karena tahan siklus dan lebih aman. Namun panas dan kebiasaan pengisian tetap menentukan umurnya. Berikut panduan menjaga paket LFP di iklim tropis.",
+      "body": "## Kenapa baterai LFP banyak dipakai di Indonesia\n\nBaterai lithium iron phosphate (LFP) menjadi pilihan utama banyak pabrikan mobil listrik di Indonesia, mulai dari kendaraan kota sampai MPV dan SUV. Alasannya cukup masuk akal untuk iklim tropis: struktur kimianya lebih stabil, tahan terhadap siklus pengisian panjang, dan tidak terlalu bergantung pada kobalt.\n\nNamun \"lebih tahan panas\" bukan berarti \"kebal panas\". Suhu lingkungan di Indonesia sering berada di atas 30°C, ditambah panas dari pengisian cepat dan dari bawah mobil saat melaju di siang hari. Kombinasi itu tetap mempercepat penuaan sel kalau kebiasaan pengisiannya salah.\n\n## Apa yang terjadi pada baterai saat cuaca panas?\n\nSel baterai bekerja paling nyaman pada rentang suhu tertentu. Ketika terlalu dingin, reaksi kimianya melambat; ketika terlalu panas, reaksi sampingan meningkat dan kapasitas menurun lebih cepat.\n\nCATL dalam pengumuman baterai Shenxing generasi ketiga menyebutkan bahwa menjaga kenaikan suhu saat pengisian cepat adalah kunci umur baterai. Perusahaan mengklaim baterai LFP tersebut tetap mempertahankan kapasitas di atas 90 persen setelah 1.000 siklus penuh, berkat pengendalian panas, pendinginan bahu sel, dan pemantauan suhu yang lebih presisi.\n\nUntuk pemakaian harian di Indonesia, prinsipnya sederhana: jangan biarkan baterai terlalu sering berada di dua ekstrem sekaligus — panas dan state of charge (SoC) sangat tinggi dalam waktu lama.\n\n## Kebiasaan pengisian yang membuat LFP awet\n\n### 1. Batasi mengecas ke 100 persen untuk perjalanan jauh\n\nLFP memang tidak sesensitif NMC terhadap pengisian penuh. Tetapi menyimpan mobil dengan baterai 100 persen lalu terpanggang di parkiran luar ruangan setiap hari bukan kebiasaan yang baik. Untuk pemakaian harian, cukup isi sampai 80–90 persen. Isi penuh saat benar-benar akan perjalanan jauh, dan usahakan mobil segera dipakai setelahnya.\n\n### 2. Utamakan pengisian AC di rumah\n\nPengisian AC dengan daya 7–11 kW jauh lebih lembut daripada fast charging DC. Pakai charger DC saat singgah di perjalanan; pakai AC untuk pengisian harian semalaman. Kalau harus memakai DC, atur timer agar pengisian selesai mendekati jam berangkat sehingga mobil tidak menyimpan baterai 100 persen dalam keadaan panas.\n\n### 3. Hindari parkir lama di bawah sinar matahari langsung\n\nSebisa mungkin parkir di tempat teduh atau carport. Panas lantai aspal dan sinar matahari langsung membuat suhu paket baterai meningkat bahkan saat mobil tidak dipakai. Ini kecil pengaruhnya per hari, tetapi berarti untuk kepemilikan lima sampai delapan tahun.\n\n### 4. Jangan biarkan baterai kosong terlalu lama\n\nUntuk LFP, pengisian penuh sesekali (misalnya sebulan sekali) berguna agar sistem manajemen baterai mengkalibrasi pembacaan SoC. Sebaliknya, menyimpan baterai dalam keadaan sangat rendah (di bawah 10–20 persen) untuk waktu lama juga tidak dianjurkan. Setelah dipakai, segera isi setidaknya sampai sekitar 50 persen jika mobil akan diparkir beberapa hari.\n\n### 5. Pahami arti \"fast charging\" di kendaraan dan charger\n\nPengisian cepat hanya optimal jika baterai berada pada suhu dan SoC yang tepat. Banyak mobil memerlukan waktu pemanasan atau pendinginan baterai sebelum menerima daya maksimal. Jangan kecewa kalau kecepatan pengisian di charger 100 kW tidak selalu mencapai angka puncak; itu normal dan merupakan bagian dari perlindungan baterai.\n\n## Tanda paket baterai perlu diperiksa\n\n- Jarak tempuh per persen menurun drastis dibanding saat mobil baru.\n- Waktu pengisian melambat jauh dari kebiasaan, padahal suhu dan charger sama.\n- Muncul pesan galat sistem baterai atau pendingin.\n- Kapasitas baterai saat pengecekan di bengkel resmi turun tajam dalam waktu singkat.\n\nJika terjadi salah satu hal di atas, segera minta pemeriksaan di bengkel resmi. Jangan menambahkan alat atau modifikasi wiring baterai di bengkel umum, karena sistem tegangan tinggi dan pendinginannya dirancang menyatu dengan kendaraan.\n\n## Mitos yang perlu diluruskan\n\n**\"LFP tidak bisa panas.\"** LFP lebih stabil, tetapi tetap punya batas suhu operasi. Panas mempercepat penuaan semua jenis sel.\n\n**\"Harus selalu diisi 100 persen.\"** Kalibrasi penuh sesekali membantu, tetapi penyimpanan harian di 100 persen dalam kondisi panas bukanlah kebiasaan ideal.\n\n**\"Fast charging merusak baterai.\"** Fast charging yang dipakai secara wajar, dengan manajemen termal kendaraan yang bekerja, tidak otomatis merusak baterai. Yang lebih berpengaruh adalah kombinasi pengisian cepat, suhu tinggi, dan SoC ekstrem yang berulang.\n\n## Kesimpulan\n\nBaterai LFP cocok untuk Indonesia, asalkan pemiliknya memahami bahwa panas adalah faktor utama yang harus dikelola. Isi di 80–90 persen untuk harian, utamakan AC di rumah, parkir di tempat teduh, dan lakukan pengecekan berkala. Dengan kebiasaan itu, paket baterai punya peluang jauh lebih besar bertahan melewati masa garansi.",
+      "author": "Redaksi EVKita",
+      "category": "Panduan",
+      "tags": [
+        "Baterai LFP",
+        "Iklim Tropis",
+        "Pengisian Daya",
+        "Perawatan EV",
+        "Mobil Listrik"
+      ],
+      "sources": [
+        {
+          "label": "CATL — CATL Unveils Six Major Innovations: Multi-Chemistry Systems",
+          "url": "https://www.catl.com/en/news/6811.html"
+        },
+        {
+          "label": "CATL — CATL Unveils Shenxing PLUS, Enabling 1,000-km Range and 4C Superfast Charging",
+          "url": "https://www.catl.com/en/news/6239.html"
+        },
+        {
+          "label": "PLN — Pengisian Kendaraan Listrik",
+          "url": "https://web.pln.co.id/"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/artikel-id-2026-12-20-baterai-lfp-iklim-tropis.webp",
+      "seoTitle": "Cara Merawat Baterai LFP Mobil Listrik di Iklim Tropis Indonesia",
+      "keywords": "baterai LFP, iklim tropis, cara ngecas mobil listrik, baterai LFP awet, perawatan mobil listrik Indonesia",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-20",
+      "status": "published",
+      "publishAt": "2026-12-20T10:05:00+07:00",
+      "updatedAt": "2026-12-20T01:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-us-2026-12-20-winter-ev-road-trip",
+      "title": "Winter EV Road Trip Checklist: Range, Charging Stops, and Backup Plans",
+      "slug": "winter-ev-road-trip-checklist-2026",
+      "excerpt": "Cold weather can cut EV range by 20–30% and slow fast charging. Use this winter road trip checklist to plan charging stops, precondition the battery, and keep a backup plan.",
+      "body": "## Why winter cuts EV range\n\nCold weather changes how an EV uses energy. The battery itself is less willing to accept or release power, cabin heating draws several kilowatts, and denser cold air adds aerodynamic drag. Depending on temperature, cabin settings, and speed, a winter road trip can consume 20–30 percent more energy than the same drive in mild weather.\n\nFast charging can also slow down when the pack is cold. That does not mean an EV is a bad winter car — it means the trip has to be planned around charging, not just the route.\n\n## Before you leave\n\n1. **Precondition while plugged in.** If your EV has scheduled departure or battery preconditioning, use it while still connected to home or a Level 2 charger. A warm cabin and warm pack can make the first leg much more efficient.\n2. **Set a realistic range target.** Take the EPA range and subtract 20–30 percent for winter, then subtract another 10 percent as a safety buffer. Plan to arrive at each charger with 15–20 percent remaining.\n3. **Check tire pressure.** Tire pressure drops in cold weather and underinflated tires increase rolling resistance. Check it at cold ambient temperature, not after a long drive.\n4. **Install the charging apps.** Electrify America, ChargePoint, EVgo, Tesla, and IONNA each have their own networks; some also support roaming. Use the app that matches the station you plan to visit.\n5. **Confirm the charger is online before you rely on it.** Cross-check recent check-ins on PlugShare and, where possible, have an alternate site 20–40 miles down the road.\n\n## Charging stops that work in winter\n\n- **Arrive lower and leave sooner.** Charging is fastest at low state of charge. Aim for a 10–70 percent window rather than sitting from 40 to 100 percent.\n- **Warm the battery before a fast charge.** Many EVs automatically precondition when a DC charger is set as a destination in the navigation system. Use that feature 15–30 minutes before arrival.\n- **Choose stops with food and shelter.** A 10-plug IONNA station at a Wawa, for example, lets drivers use the restroom and grab a hot drink while the car charges. Wawa passed 300 charging stations in December 2026; its latest IONNA site in Chadds Ford, Pennsylvania has 10 connectors (six CCS and four NACS) at up to 400 kW.\n- **Avoid arriving at 0 percent.** Cold weather leaves less margin if a charger is broken, occupied, or derated.\n- **Condition the cabin while charging.** Keep the climate on and preheat while plugged in so the car does not spend battery energy warming up after you leave.\n\n## Carry a winter backup kit\n\nA winter EV road trip should carry the same basics as any winter drive: blankets, gloves, water, snacks, a flashlight, and a phone charger. Add a 12-volt power bank, a small shovel, and a thermal blanket if traveling through mountain areas. Keep the charge cable that came with the car and a NACS-to-CCS adapter if your vehicle uses one.\n\nIf roads are hazardous, it is better to wait at a well-lit station than to push on with a low state of charge. A warm station or convenience store is the safest place to wait out a snow squall.\n\n## A simple trip plan\n\n1. Charge at home or at a hotel Level 2 charger overnight.\n2. Start the first leg with a 15–20 percent buffer above the car's estimate.\n3. Stop at a 150–350 kW station every 120–180 miles, depending on weather and elevation.\n4. Charge to about 70 percent, then move on. Save a full charge for the final overnight stop or a long leg where you know there is no reliable DCFC.\n5. Check the next station while you charge. If it is down, pick a different one before leaving.\n\n## Bottom line\n\nWinter is workable for EVs when you plan the charging window instead of the full battery. Preheat while plugged in, keep a buffer, stop at reliable stations with amenities, and carry a winter kit. The difference between a stressful winter drive and a smooth one is usually preparation, not the car.",
+      "author": "Redaksi EVKita",
+      "category": "Guide",
+      "tags": [
+        "Winter Driving",
+        "EV Road Trip",
+        "Charging",
+        "Battery Range",
+        "NACS",
+        "IONNA"
+      ],
+      "sources": [
+        {
+          "label": "U.S. Department of Energy — FuelEconomy.gov: Winter Driving Tips",
+          "url": "https://www.fueleconomy.gov/feg/coldweather.shtml"
+        },
+        {
+          "label": "InsideEVs — Wawa Now Has More Than 300 Charging Stations",
+          "url": "https://insideevs.com/news/819136/ionna-ev-wawa-new-station/"
+        },
+        {
+          "label": "Electrify America — Public Charging",
+          "url": "https://www.electrifyamerica.com/"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/artikel-us-2026-12-20-winter-ev-road-trip.webp",
+      "seoTitle": "Winter EV Road Trip Checklist: Range, Charging Stops & Backup Plans",
+      "keywords": "winter EV road trip, cold weather EV range, EV charging in winter, precondition battery, IONNA Wawa charging",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-20",
+      "status": "published",
+      "publishAt": "2026-12-20T10:10:00+07:00",
+      "updatedAt": "2026-12-20T01:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-us-2026-12-20-nacs-ccs-adapter-panduan",
+      "title": "NACS vs CCS in 2027: Adapters, Plug & Charge, and What GM's Red E Deal Means",
+      "slug": "nacs-vs-ccs-2027-adapters-plug-and-charge",
+      "excerpt": "GM's Red E addition brings more than 2,300 fast-charging plugs into Energy Pass. Here is how NACS and CCS fit together, when to use an adapter, and how Plug & Charge works.",
+      "body": "## What GM's Red E deal means\n\nOn December 17, General Motors added Red E to GM Energy Pass. According to GM, Red E brings roughly 900 DC fast-charging stations and more than 2,300 fast-charging plugs into the program. Red E built stations in Detroit and other areas that need charging access, and it is adding both CCS and NACS connectors at its sites.\n\nEnergy Pass is GM's way of making public charging simpler for Chevrolet, Cadillac, and GMC EV drivers. Instead of managing separate accounts for each network, drivers can find and start a session through the myChevrolet, myGMC, or myCadillac app. GM says enrollment is free and one-time.\n\n## NACS vs CCS in one minute\n\nThe two names describe the connector and the communication protocol used at a public DC fast charger in North America:\n\n- **CCS** (Combined Charging System) uses a large, multi-pin connector that carries DC power plus communications. Many 2019–2024 EVs from brands other than Tesla use CCS.\n- **NACS** (North American Charging Standard) is Tesla's connector, now used by many newer vehicles across brands. It is smaller and supports both AC and DC charging.\n\nSince 2025, most new EVs sold in North America have been moving to NACS. But the road still has plenty of CCS and plenty of NACS chargers. That is why the practical question in 2026–2027 is not which plug wins, but whether your car and adapter can use the site in front of you.\n\n## When you need an adapter\n\nIf your car has a CCS port and you want to use a NACS charger, you need a NACS-to-CCS adapter approved for DC fast charging. If your car has a NACS port and you encounter a CCS charger, you need a compatible CCS-to-NACS adapter.\n\nBuy the adapter recommended or sold by your vehicle manufacturer. Cheap unapproved adapters can overheat, fail to lock, or confuse the charger's communication. Always plug the adapter securely into the car first, then attach the station cable, and check that the latch is fully engaged.\n\n## Plug & Charge: what it actually does\n\nPlug & Charge lets the vehicle and charger handle authentication automatically when you connect the cable, so you do not need to open an app to start a session. It requires three things: a compatible vehicle, a charger that supports the standard, and an account or certificate set up before the trip.\n\nGM Energy Pass supports Plug & Charge at compatible stations. For stations or vehicles without it, start the session through the brand app or the charging network's app. Even with Plug & Charge enabled, it is wise to keep the network app installed as a backup.\n\n## A simple road-trip routine\n\n1. Identify the station in the vehicle or the app and check that it is online.\n2. Choose the right connector: NACS or CCS, with the correct adapter if needed.\n3. Start the session by Plug & Charge if offered, otherwise through the app.\n4. Watch the charging speed for the first minute. If it is far below what the car and charger should deliver, check that the cable is fully seated and the battery is warm.\n5. Set a target of 70–80 percent and move on.\n\n## What to watch in 2027\n\nMore new EVs will arrive with NACS ports, and more stations will add NACS cables alongside CCS. GM's goal is to cover around 70 percent of US public DC fast chargers through Energy Pass; the Red E addition moves that number closer. For drivers, the practical result is more stations where a single app or Plug & Charge session works, even though the connector variety means keeping an adapter in the trunk is still sensible.\n\n## Bottom line\n\nNACS and CCS will coexist for years. Check your port, buy the OEM-approved adapter if you need one, enable Plug & Charge where supported, and keep the network apps as backup. That combination matters more than the label on the connector.",
+      "author": "Redaksi EVKita",
+      "category": "Guide",
+      "tags": [
+        "NACS",
+        "CCS",
+        "Plug & Charge",
+        "GM Energy Pass",
+        "Red E",
+        "EV Charging"
+      ],
+      "sources": [
+        {
+          "label": "GM News — GM Energy Pass Adds Red E",
+          "url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2026/dec/1217-energy-pass.html"
+        },
+        {
+          "label": "General Motors — GM Energy Pass",
+          "url": "https://www.gm.com/energy-pass"
+        },
+        {
+          "label": "Drive Tesla Canada — Tesla Expands Bloomington Megacharger to 18 Stalls",
+          "url": "https://driveteslacanada.ca/news/tesla-bloomington-megacharger-expansion-18-stalls/"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/artikel-us-2026-12-20-nacs-ccs-adapter-panduan.webp",
+      "seoTitle": "NACS vs CCS in 2027: Adapters, Plug & Charge and GM Energy Pass",
+      "keywords": "NACS vs CCS, CCS adapter, Plug and Charge, GM Energy Pass, Red E charging, EV charging adapter 2027",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-20",
+      "status": "published",
+      "publishAt": "2026-12-20T10:15:00+07:00",
+      "updatedAt": "2026-12-20T01:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-cn-2026-12-20-dongji-chongdian-zhinan",
+      "title": "冬季电动车充电与续航指南：低温掉电、预热与换电的正确顺序",
+      "slug": "dongji-dianche-chongdian-xuhang-zhinan-2026",
+      "excerpt": "冬季低温会让电池活性下降、充电变慢。掌握出发前预热、低电量充电、换电优先的顺序，可以少掉电、少排队，让冬季用车更省心。",
+      "body": "## 为什么冬天掉电更快\n\n低温和电动车的关系，可以从三个地方看：电池里的化学反应变慢，可用容量和放电功率下降；暖风、座椅加热和玻璃除雾要额外耗电；冬季空气密度更大，高速行驶时风阻也更高。综合下来，同样的路况冬季电耗比春秋高出 15%–30% 并不少见。\n\n低温还会让快充变慢。电芯温度低时，电池管理系统会先限制功率，等电池加热到合适范围才逐步拉高充电速度。所以冬天规划行程时，不能只看续航数字，还要把“加热”和“排队”的时间算进去。\n\n## 出发前：先预热，再出发\n\n1. **停车时预约空调和电池预热。** 有家充或目的地充电桩的车主，最好在插着电的情况下预热座舱和电池。用桩上的电取暖，比出发后消耗电池电量更划算。\n2. **留出 20% 的余量。** 表显续航在低温和高速下往往偏乐观。把预计到达充电站的剩余电量定在 15%–20%，不要按仪表剩余里程刚好跑到。\n3. **检查胎压。** 气温下降后胎压会自然降低，胎压不足会增加滚阻和电耗。冷车状态按车主手册建议值补气。\n4. **提前看充电站状态。** 冬季高速服务区排队更明显，出门前用蔚来、小桔、特来电等 App 查看站点空闲情况和功率。\n\n## 充电顺序：低电量快充、预热、少充到满\n\n- **尽量在电量较低时开始快充。** 电池在 10%–60% 区间通常能接受更高的充电功率；超过 70%–80% 后功率会明显下降，赶时间的话充到 70%–80% 就继续走。\n- **让车机提前预热电池。** 很多车型在导航到快充站时会自动启动电池预热，冬季这个功能能明显缩短充电时间。\n- **优先选择支持高功率的站点。** 如果车辆支持高压快充，但站点只有 60–120 kW，实际速度会被充电桩限制；反之，桩很快而电池温度不够，也跑不到峰值。\n- **换电作为备选。** 对支持换电的车型，低温叠加节假日排队时，3 分钟换电往往比等待快充更省时间。\n\n## 冬季补能网络：看真实覆盖，不看单点宣传\n\n截至 2026 年 12 月 19 日，蔚来全国充换电站达到 10,097 座，其中换电站 4,402 座，累计换电服务超过 1.35 亿次；换电网络覆盖主要高速与 1,493 个区县，并计划 2027 年再建 1,000 座换电站。第 100 条“加电风景线”G331 北国边境线沿线的 46 座充换电站也说明，严寒地区正在被纳入补能规划。\n\n不过，车主仍要提前知道自己走的路线上“哪一站可以用、排队多久”。长途出行前把沿途 2–3 个补能点记下来，遇到站点维护或排队，可以直接切换到下一站。\n\n## 电池技术也在针对低温改进\n\n宁德时代第三代神行电池在官方发布中表示，自加热技术可以在 -30°C 环境下把 20%–98% 的充电时间控制在约 9 分钟，同时通过更低的产热和更精确的温度监测兼顾寿命。这类技术会逐步出现在新车型上，但老车主更现实的做法还是：冬季尽量插枪预热、避免低电量长时间停放、长途提前规划。\n\n## 冬季用车清单\n\n- 出发前插枪预热，玻璃除雾用低风挡加合理温度，避免一直开最大暖风。\n- 维持电量在 20%–80% 区间，避免长时间满电或亏电停放。\n- 长途每 200–250 公里安排一次补能；有换电条件时把换电站点纳入路线。\n- 后备箱常备除霜刷、拖车绳和充电转接头（如车辆需要）。\n- 到达目的地后如果气温很低，尽量停在地库或插枪过夜，第二天早上更省电。\n\n冬季电动车不是不能跑，而是要顺着电池的节奏来：先预热、低电量快充、按需换电、留足余量。把这套顺序做熟，低温掉电和充电排队都会变成可以管理的变量。",
+      "author": "Redaksi EVKita",
+      "category": "用车指南",
+      "tags": [
+        "冬季用车",
+        "低温充电",
+        "电池预热",
+        "换电",
+        "续航"
+      ],
+      "sources": [
+        {
+          "label": "蔚来 — NIO Power 充换电网络",
+          "url": "https://www.nio.com/nio-power"
+        },
+        {
+          "label": "IT之家 — 蔚来已布局 10097 座充换电站，2027 年计划再建 1000 座换电站",
+          "url": "https://www.ithome.com/0/844/594.htm"
+        },
+        {
+          "label": "CATL — 第三代神行超充电池",
+          "url": "https://www.catl.com/en/news/6811.html"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/artikel-cn-2026-12-20-dongji-chongdian-zhinan.webp",
+      "seoTitle": "冬季电动车充电与续航指南：低温掉电、预热与换电顺序",
+      "keywords": "冬季电动车续航, 低温充电, 电池预热, 蔚来换电, 电动车冬季用车",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-20",
+      "status": "published",
+      "publishAt": "2026-12-20T10:20:00+07:00",
+      "updatedAt": "2026-12-20T01:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-cn-2026-12-20-900v-bandaoguti-dianchi-panduan",
+      "title": "900V 与半固态电池上车：2026 年底买电动车该看什么",
+      "slug": "900v-bandaoguti-dianchi-goumai-zhinan-2026",
+      "excerpt": "蔚来 ET5T 全系 900V、魏牌 V8X/V9X 用上 100 kWh 混合固液电池。2026 年底买电动车，除了续航数字，更该看电压平台、充电倍率、电池质保和真实补能条件。",
+      "body": "## 900V 和半固态电池为什么突然成了热门词\n\n2026 年底的几场新车发布，把两项技术推到了台前：一是 900V 高压平台，二是混合固液（半固态）电池。\n\n蔚来在 12 月 19 日 NIO Day 上发布全新 ET5T，全系升级到 900V 架构，标配 102 kWh 电池，支持 5C 超快充和 3 分钟换电；长续航版 CLTC 续航 805 公里，双电机版综合功率 480 kW、零百加速 3.7 秒。另一边，长城魏牌在 12 月 18 日上市 V8X EV 和 V9X EV，两款车都搭载 100 kWh“龙鳞甲”混合固液电池、900V 平台和 6C 超充，V8X EV 的 CLTC 续航为 665 公里，官方称 10%–80% 充电约 10.6 分钟。\n\n这些数字看起来很美，但买车时不能只看发布会上的峰值。下面几件事更值得逐项确认。\n\n## 1. 900V 是上限，不是每根桩都能跑满\n\n900V 平台的意义在于：在同样电流下能传输更高功率，或者在同样功率下降低电流和发热。但实际充电速度取决于“木桶最短的那块板”：\n\n- **充电桩能力**：附近是否有 500 kW 以上的超充桩，还是只有 120–180 kW 的普通快充。\n- **电池温度**：低温或电量过高时，电池管理系统会主动限功率。\n- **车辆剩余电量**：通常 10%–60% 区间最快，80% 以后明显变慢。\n- **充电曲线**：有的车峰值功率高但维持时间短，有的车峰值略低但平台宽，实际补能体验后者可能更好。\n\n买车前可以问销售要一份真实充电曲线，或者看看第三方实测；如果没有，就按普通 180–250 kW 桩的体验去预估，不要把 6C 当作日常补能速度。\n\n## 2. 半固态电池看什么\n\n“半固态”“混合固液”本质上是把部分液态电解质替换为固态材料，目标是兼顾能量密度和安全性，同时保留现有液态电池的部分工艺。魏牌这两款车搭载的 100 kWh 电池由蜂巢能源供应，官方强调了电解质阻隔、耐高温、底部防护和 CTP 3.0 结构，并给出电池相关质保承诺。\n\n对普通买家来说，可以重点确认：\n\n- **质保条款**：电池衰减到什么程度可以理赔？是否限首任车主、是否要求在 4S 店保养？\n- **低温表现**：官方是否给出 -10°C 或 -20°C 的续航和充电数据，而不只是常温 25°C 的数据。\n- **安全测试**：是否公布针刺、热扩散、底部撞击等测试结果，测试条件是否清晰。\n- **维修成本**：电池包能否局部维修，还是只能整体更换；保险费用是否明显上涨。\n\n## 3. 价格和版本：限时价不等于长期价\n\n魏牌 V8X EV 的限时价是 26.98 万元（截至 2027 年 1 月 31 日），官方零售价为 27.98 万元；V8X EV 是五座中大型 SUV，CLTC 续航 665 公里，双电机 540 kW、667 牛·米，零百 4.0 秒。蔚来全新 ET5T 的起售价为 27.88 万元，BaaS 电池租用方案起售价 17.08 万元，但每月需要支付电池租金。\n\n下订前要把限时权益、选装包、保险和充电权益加在一起算总账，不要只比较一个起售价。\n\n## 4. 补能生态比电压数字更实在\n\n900V 车型如果经常在 120 kW 桩上充电，优势会被削掉大半。对没有固定车位和家充的用户，品牌补能网络的密度、换电能力、第三方桩兼容性比“支持 900V”更重要。以蔚来为例，截至 12 月 19 日全国有 4,402 座换电站，覆盖主要高速和 1,493 个区县；经常跑长途的用户，这些站点是否在常走路线上比多 100 公里 CLTC 续航更有感知。\n\n## 2026 年底购车检查清单\n\n- 试驾并查看车机显示的充电曲线、预热功能和热管理说明。\n- 打开常用地图，数一数家和公司 3 公里内的大功率快充站。\n- 逐条阅读电池质保、衰减标准和免责条款。\n- 对比同价位车型的真实能耗、保险和保养成本。\n- 如果经常跑高速，确认服务区快充与换电布局，而不是只看城市通勤。\n\n900V 和半固态电池确实让补能体验往前迈了一步，但它们只是“条件”，不是“保证”。真正决定用车体验的，是车、桩、温度和路线四件事能不能同时匹配。",
+      "author": "Redaksi EVKita",
+      "category": "购车指南",
+      "tags": [
+        "900V",
+        "半固态电池",
+        "购车指南",
+        "超充",
+        "电池质保"
+      ],
+      "sources": [
+        {
+          "label": "蔚来 — 全新 ET5T 正式发布",
+          "url": "https://www.nio.com/news/20261219001"
+        },
+        {
+          "label": "CnEVPost — Nio launches all-new ET5T",
+          "url": "https://cnevpost.com/2026/12/19/nio-launches-all-new-et5t/"
+        },
+        {
+          "label": "NihaoCar — GWM Wey V8X EV and V9X EV launch in China",
+          "url": "https://nihaocar.com/news/gwm-wey-v8x-v9x-ev-launch-price-solid-liquid-battery"
+        },
+        {
+          "label": "CATL — Multi-Chemistry Systems",
+          "url": "https://www.catl.com/en/news/6811.html"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/artikel-cn-2026-12-20-900v-bandaoguti-dianchi-panduan.webp",
+      "seoTitle": "900V 与半固态电池怎么选：2026 年底电动车购车指南",
+      "keywords": "900V 电动车, 半固态电池, 混合固液电池, 蔚来 ET5T, 魏牌 V8X EV, 购车指南",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-20",
+      "status": "published",
+      "publishAt": "2026-12-20T10:25:00+07:00",
+      "updatedAt": "2026-12-20T01:10:00.000Z",
       "updatedBy": "Redaksi EVKita"
     }
   ],
