@@ -1,5 +1,5 @@
 {
-  "revision": "my0as6s7-89a73775",
+  "revision": "my2fb0xu-75e0d68a",
   "site": {
     "brandText": "EVKita",
     "brandSuffix": ".com",
@@ -7452,31 +7452,6 @@
       "updatedBy": ""
     },
     {
-      "id": "shell-recharge",
-      "name": "Shell Recharge",
-      "operator": "PT Shell Indonesia",
-      "jenis": "Mobil",
-      "area": "Jakarta dan Jabodetabek (SPBU Shell)",
-      "address": "",
-      "power": "",
-      "connector": "",
-      "arus": "AC & DC",
-      "baruSampai": "",
-      "count": null,
-      "hours": "",
-      "price": "",
-      "website": "https://www.shell.co.id",
-      "mapUrl": "",
-      "note": "",
-      "image": "/gambar/spklu/shell.webp",
-      "featured": false,
-      "status": "published",
-      "wilayah": "id",
-      "publishAt": "",
-      "updatedAt": "",
-      "updatedBy": ""
-    },
-    {
       "id": "pertamina-green-energy-station",
       "name": "Pertamina (Green Energy Station)",
       "operator": "PT Pertamina Patra Niaga",
@@ -8204,7 +8179,7 @@
       "website": "https://www.hyundai.com/id/id",
       "mapUrl": "https://www.hyundai.com/id/id/find-a-dealer",
       "note": "Teknisi tersertifikasi global High Voltage Expert (HVE) dengan peralatan bengkel berisolasi khusus.",
-      "image": "/gambar/bengkel/hyundai-kona-electric.jpg",
+      "image": "/gambar/bengkel/hyundai-ioniq-5-service.webp",
       "video": "",
       "featured": false,
       "status": "published",
@@ -9101,7 +9076,7 @@
       "source": "detikOto",
       "url": "https://oto.detik.com/motor/d-8811305/yamaha-luncurkan-skutik-hybrid-murah-harga-mulai-rp-15-jutaan",
       "date": "2026-12-23",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/23/yamaha-rayzr-125-hybrid-1798005815527_169.jpeg?w=360&q=90",
+      "image": "/gambar/berita/yamaha-luncurkan-skutik-hybrid-murah-harga-mulai-rp-15-jutaan.webp",
       "video": "",
       "excerpt": "Yamaha meluncurkan skutik hybrid RayZR 125 Fi di India dengan harga mulai Rp 15 juta. Dikenal dengan desain agresif dan teknologi canggih, termasuk SMG.",
       "featured": false,
@@ -9118,7 +9093,7 @@
       "source": "detikOto",
       "url": "https://oto.detik.com/editors-choice/d-8810670/iritnya-baterai-indomobil-qt-pro-jalan-25-km-cuma-kepotong-22",
       "date": "2026-12-23",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/indomobil-emotor-qt-pro-1797913830949_169.jpeg?w=360&q=90",
+      "image": "/gambar/berita/iritnya-baterai-indomobil-qt-pro-jalan-25-km-cuma-kepotong-22.webp",
       "video": "",
       "excerpt": "Indomobil eMotor QT Pro, skuter listrik mungil dengan baterai kuat dan fitur canggih. Ideal untuk mobilitas harian, mampu menempuh jarak hingga 135 km.",
       "featured": false,
@@ -9135,7 +9110,7 @@
       "source": "detikOto",
       "url": "https://oto.detik.com/mobil-listrik/d-8810654/dari-motor-hingga-mobil-vinfast-perluas-pasar-kendaraan-listrik-di-ri",
       "date": "2026-12-23",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/23/ceo-vinfast-asia-tapan-ghosh-1798005816097_169.png?w=360&q=90",
+      "image": "/gambar/berita/dari-motor-hingga-mobil-vinfast-perluas-pasar-kendaraan-listrik-di-ri.webp",
       "video": "",
       "excerpt": "VinFast masuki pasar sepeda motor listrik di Indonesia, menawarkan solusi mobilitas ramah lingkungan dengan jaringan diler yang berkembang.",
       "featured": false,
@@ -9152,7 +9127,7 @@
       "source": "detikOto",
       "url": "https://oto.detik.com/mobil-listrik/d-8810641/3-tahun-mengaspal-ini-jurus-vinfast-tetap-eksis-di-pasar-otomotif-ri",
       "date": "2026-12-23",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/23/ceo-vinfast-asia-tapan-ghosh-1798005816036_169.png?w=360&q=90",
+      "image": "/gambar/berita/3-tahun-mengaspal-ini-jurus-vinfast-tetap-eksis-di-pasar-otomotif-ri.webp",
       "video": "",
       "excerpt": "VinFast, produsen otomotif Vietnam, memperkuat eksistensinya di Indonesia dengan pabrik di Subang dan produk yang sesuai kebutuhan lokal. Pelajari lebih lanjut!",
       "featured": false,
@@ -9169,7 +9144,7 @@
       "source": "detikOto",
       "url": "https://oto.detik.com/mobil-listrik/d-8810625/ceo-vinfast-ungkap-arah-strategis-untuk-pasar-tanah-air",
       "date": "2026-12-23",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/23/ceo-vinfast-asia-tapan-ghosh-1798005815958.png?w=360&q=90",
+      "image": "/gambar/berita/ceo-vinfast-ungkap-arah-strategis-untuk-pasar-tanah-air.webp",
       "video": "",
       "excerpt": "CEO VinFast Asia, Tapan Ghosh, berkomitmen membangun bisnis otomotif berkelanjutan di Indonesia dengan fokus pada elektrifikasi dan lokalisasi produksi.",
       "featured": false,
@@ -9186,7 +9161,7 @@
       "source": "detikOto",
       "url": "https://oto.detik.com/mobil-listrik/d-8810572/dipakai-50-ribu-km-battery-health-mobil-listrik-tesla-berkurang-segini",
       "date": "2026-12-23",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/23/tesla-model-3-di-suhu-dingin-1797986375184_169.webp?w=360&q=90",
+      "image": "/gambar/berita/dipakai-50-ribu-km-battery-health-mobil-listrik-tesla-berkurang-segini.webp",
       "video": "",
       "excerpt": "Baterai Tesla Model 3 hanya turun 6% setelah 50.000 km meski digunakan di suhu ekstrem. Kesehatan baterai tetap 94% setelah dua tahun pemakaian.",
       "featured": false,
@@ -9203,7 +9178,7 @@
       "source": "detikOto",
       "url": "https://oto.detik.com/tips-and-tricks/d-8810408/mobil-listrik-aman-ditinggal-liburan-di-rumah-ini-tipsnya",
       "date": "2026-12-23",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/23/ilustrasi-mobil-listrik-diparkir-di-rumah-1797992764614_169.jpeg?w=360&q=90",
+      "image": "/gambar/berita/mobil-listrik-aman-ditinggal-liburan-di-rumah-ini-tipsnya.webp",
       "video": "",
       "excerpt": "Mobil listrik tetap boleh ditinggalkan saat pemilik berlibur. Tapi ada sejumlah hal yang perlu diperhatikan.",
       "featured": false,
@@ -9220,7 +9195,7 @@
       "source": "detikOto",
       "url": "https://oto.detik.com/otosport/d-8810319/hot-muncul-rumor-byd-gabung-f1-mulai-2030",
       "date": "2026-12-23",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/ilustrasi-mobil-byd-di-f1-1797901822323_169.jpeg?w=360&q=90",
+      "image": "/gambar/berita/hot-muncul-rumor-byd-gabung-f1-mulai-2030.webp",
       "video": "",
       "excerpt": "Rumor menyebut BYD akan bergabung dengan Formula 1 mulai 2030, berpotensi akuisisi Racing Bulls atau kolaborasi dengan Williams.",
       "featured": false,
@@ -9237,7 +9212,7 @@
       "source": "detikOto",
       "url": "https://oto.detik.com/motor/d-8810185/thailand-beri-subsidi-motor-listrik-harga-per-unit-bisa-dipangkas-rp-14-jutaan",
       "date": "2026-12-23",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/07/07/honda-wn7-1783409511770_169.webp?w=360&q=90",
+      "image": "/gambar/berita/thailand-beri-subsidi-motor-listrik-harga-per-unit-bisa-dipangkas-rp-14-jutaan.webp",
       "video": "",
       "excerpt": "Pemerintah Thailand akan memberikan subsidi untuk pembelian motor listrik. Bila memenuhi syarat, harganya bisa dipotong Rp 14 jutaan.",
       "featured": false,
@@ -9254,7 +9229,7 @@
       "source": "AutonetMagz",
       "url": "https://autonetmagz.com/mercedes-amg-glc-53-perpaduan-performa-khas-amg-dengan-fleksibilitas-ev/151833/",
       "date": "2026-12-23",
-      "image": "https://i0.wp.com/autonetmagz.com/wp-content/uploads/2026/12/mercedes-glc-ev-2.jpg?w=860&amp;ssl=1",
+      "image": "/gambar/berita/mercedes-amg-glc-53-perpaduan-performa-khas-amg-dengan-fleksibilitas-ev.webp",
       "video": "",
       "excerpt": "Mercedes-Benz baru saja memperkenalkan varian baru dari GLC yaitu GLC53 4Matic Electric. Dengan demikian, AMG kini memiliki dua model GLC dengan emblem &#8220;53&#8221; yang sangat berbeda. Yang satu ",
       "featured": false,
@@ -9271,7 +9246,7 @@
       "source": "CNN Indonesia",
       "url": "https://www.cnnindonesia.com/otomotif/20261223160626-579-1442372/255-mobil-byd-terbakar-usai-diterjang-badai-di-spanyol",
       "date": "2026-12-23",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/23/brazil-byd-1798017194730_169.jpeg?w=360&q=90",
+      "image": "/gambar/berita/ratusan-mobil-byd-hangus-terbakar-di-pelabuhan-spanyol.webp",
       "video": "",
       "excerpt": "Sekitar 320 mobil BYD rusak dan 255 di antaranya terbakar setelah Badai Diane menerjang Pelabuhan El Musel di Gijon, Spanyol.",
       "featured": false,
@@ -9288,7 +9263,7 @@
       "source": "CNN Indonesia",
       "url": "https://www.cnnindonesia.com/otomotif/20261222130715-603-1441777/keluhan-baterai-mobil-listrik-di-china-melonjak-hampir-60-tahun-ini",
       "date": "2026-12-23",
-      "image": "https://akcdn.detik.net.id/visual/2025/07/24/booth-byd-di-giias-2025-1753340137830_169.jpeg?w=360&q=90",
+      "image": "/gambar/berita/belasan-ribu-keluhan-kendaraan-elektrifikasi-menggema-di-china.webp",
       "video": "",
       "excerpt": "Keluhan baterai kendaraan listrik di China naik hampir 60 persen pada Januari hingga Agustus 2026 di tengah sengketa garansi dan mahalnya biaya perbaikan.",
       "featured": false,
@@ -9305,7 +9280,7 @@
       "source": "Sindonews",
       "url": "https://otomotif.sindonews.com/read/1786731/183/mayoritas-pemilik-kendaraan-listrik-keluhkan-soal-baterai-dan-asuransi-1798031567",
       "date": "2026-12-23",
-      "image": "https://pict.sindonews.com/dyn/850/pena/news/2026/12/23/183/1786731/mayoritas-pemilik-kendaraan-listrik-keluhkan-soal-baterai-dan-asuransi-ubu.jpg",
+      "image": "/gambar/berita/mayoritas-pemilik-kendaraan-listrik-keluhkan-soal-baterai-dan-asuransi.webp",
       "video": "",
       "excerpt": "Seiring dengan peningkatan tajam jumlah kendaraan listrik di jalan raya, keluhan tentang kinerja baterai dan layanan purna jual juga semakin sering terjadi di China",
       "featured": false,
@@ -9322,7 +9297,7 @@
       "source": "Sindonews",
       "url": "https://otomotif.sindonews.com/read/1786593/120/kenapa-sih-baterai-mobil-listrik-harus-di-bawah-50-persen-di-kapal-1798013564",
       "date": "2026-12-23",
-      "image": "https://pict.sindonews.com/dyn/850/pena/news/2026/12/23/120/1786593/kenapa-sih-baterai-mobil-listrik-harus-di-bawah-50-persen-di-kapal-why.jpg",
+      "image": "/gambar/berita/kenapa-sih-baterai-mobil-listrik-harus-di-bawah-50-persen-di-kapal.webp",
       "video": "",
       "excerpt": "Indonesia mensyaratkan daya mobil listrik di bawah 50 persen untuk menyeberang, sedangkan pedoman Eropa bagi kapal penumpang tidak memasang angka.",
       "featured": false,
@@ -9339,7 +9314,7 @@
       "source": "Sindonews",
       "url": "https://otomotif.sindonews.com/read/1786495/120/jangan-sampai-lowbat-saat-mobil-listrik-anda-ditinggal-liburan-1798002750",
       "date": "2026-12-23",
-      "image": "https://pict.sindonews.com/dyn/850/pena/news/2026/12/23/120/1786495/jangan-sampai-lowbat-saat-mobil-listrik-anda-ditinggal-liburan-zxi.jpg",
+      "image": "/gambar/berita/jangan-sampai-lowbat-saat-mobil-listrik-anda-ditinggal-liburan.webp",
       "video": "",
       "excerpt": "Libur Natal dan Tahun Baru bisa membuat mobil listrik menganggur berhari-hari. Berapa sisa baterai yang aman, dan apa lagi yang perlu dicek sebelum berangkat?",
       "featured": false,
@@ -9356,7 +9331,7 @@
       "source": "Sindonews",
       "url": "https://otomotif.sindonews.com/read/1786455/120/gm-patenkan-teknologi-ev-untuk-cegah-kebakaran-menjalar-ke-properti-lain-1797991923",
       "date": "2026-12-23",
-      "image": "https://pict.sindonews.com/dyn/850/pena/news/2026/12/23/120/1786455/gm-patenkan-teknologi--ev-untuk-cegah-kebakaran-menjalar-ke-properti-lain-qkm.jpg",
+      "image": "/gambar/berita/gm-patenkan-teknologi-ev-untuk-cegah-kebakaran-menjalar-ke-properti-lain.webp",
       "video": "",
       "excerpt": "GM Patenkan Teknologi EV untuk Cegah Kebakaran Menjalar ke Properti Lain",
       "featured": false,
@@ -9373,7 +9348,7 @@
       "source": "Kompas.com",
       "url": "https://otomotif.kompas.com/read/2026/12/23/182100215/byd-catat-lonjakan-mobil-listrik-untuk-liburan-naik-60-persen",
       "date": "2026-12-23",
-      "image": "https://asset.kompas.com/crops/0cbpZBr5Hs-5aDlbxf8R6-Bn0Jo=/0x0:0x0/1200x675/filters:watermark(data/photo/2026/01/30/697c81750a668.png,0,-0,1)/data/photo/2026/12/23/6b2b781d61dbe.jpg",
+      "image": "/gambar/berita/byd-catat-lonjakan-mobil-listrik-untuk-liburan-naik-60-persen.webp",
       "video": "",
       "excerpt": "BYD Catat Lonjakan Mobil Listrik untuk Liburan, Naik 60 Persen &nbsp;&nbsp; Kompas.com",
       "featured": false,
@@ -9388,9 +9363,9 @@
       "id": "tips-jaga-keamanan-siber-mobil-listrik-dan-mobil-modern",
       "title": "Tips Jaga Keamanan Siber Mobil Listrik dan Mobil Modern",
       "source": "Kompas.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOWZMckd0WmljQ1E3Vnc1VTVhRjBKdlRRT29mWDdKR20xLWJ0bFR6OVVFRHowQndLcXlSb2RiVzBHSlpxUmxUTjlGY2ZnMWkyZG1wVV9SaFJmVlRQYmFTa2lMV1d0SktPa1lpa01vYy0xWUJmOThZaHBGazdHbWhEcTFkSjQ3X1hGNWg5cDVCaV9CWm5IWDBOSmVlMklMNXd0RWxfYUJQWkw0RmpyX0E?oc=5",
+      "url": "https://otomotif.kompas.com/read/2026/12/23/114200815/tips-jaga-keamanan-siber-mobil-listrik-dan-mobil-modern",
       "date": "2026-12-23",
-      "image": "",
+      "image": "/gambar/berita/tips-jaga-keamanan-siber-mobil-listrik-dan-mobil-modern.webp",
       "video": "",
       "excerpt": "Tips Jaga Keamanan Siber Mobil Listrik dan Mobil Modern &nbsp;&nbsp; Kompas.com",
       "featured": false,
@@ -9405,9 +9380,9 @@
       "id": "infografik-muncul-hoaks-menkeu-suahasil-usul-mobil-listrik-kena-pajak-mulai-2029",
       "title": "INFOGRAFIK: Muncul Hoaks Menkeu Suahasil Usul Mobil Listrik Kena Pajak Mulai 2029",
       "source": "Kompas.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNR09uWjZoRG5ha3hzbW9ZUnNyYVB5ZG5Kbi1zRkRWYmxjTW5wSFhzUkhzajEyanNHN21yV253Y0pHcEduTnJLOXFmbC1zMXg3NDFtZHRBTUNrWllDbENxNk9lQ0N4dEtkOEJzWkxTRkdfbzRfanNMWEZNdW55S2FPU2s4NGZ0eXgxS1BhZVk3MjE3WmFyczZLSHFTUkpxeTk2S3JYekR1dDh3Tjk1OXYteEFmSnpDdDc4Qllsb09fR3JiN0NYVldF?oc=5",
+      "url": "https://www.kompas.com/cekfakta/read/2026/12/23/173400582/infografik--muncul-hoaks-menkeu-suahasil-usul-mobil-listrik-kena-pajak",
       "date": "2026-12-23",
-      "image": "",
+      "image": "/gambar/berita/infografik-muncul-hoaks-menkeu-suahasil-usul-mobil-listrik-kena-pajak-mulai-2029.webp",
       "video": "",
       "excerpt": "INFOGRAFIK: Muncul Hoaks Menkeu Suahasil Usul Mobil Listrik Kena Pajak Mulai 2029 &nbsp;&nbsp; Kompas.com",
       "featured": false,
@@ -9422,9 +9397,9 @@
       "id": "jadwal-peluncuran-supercar-listrik-denza-z-harga-tembus-rp-3-2-miliar",
       "title": "Jadwal Peluncuran Supercar Listrik Denza Z, Harga Tembus Rp 3,2 Miliar",
       "source": "Kompas.com",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNkZNamt0aEMxSXpSM1ZfLW13VWNPVDhxcHBBSUVZOHFpYkQ5elo4Y01BM25EOGFPZHZIbEQ0TUFlYks3VnEwamI3X3d6djBYc3otdXhNQ2JQdDl3STF3MlFXTUpzbVk0UGI3aHRUYmJjSllDOERjdGZia0ludXpXa28wRkdBczF4OTNZdmtNWGtaay1PNGNUbnVnWU9zNEFtS2FQV01QX2ttQnotNVNTdVFzaGZpSG9hSnBCeFNkS0lnZ1RNdXhjRzRqcXlPbF9tS2NzR3FHTDVGeGx1MGc?oc=5",
+      "url": "http://otomotif.kompas.com/read/2026/12/23/144100315/jadwal-peluncuran-supercar-listrik-denza-z-harga-tembus-rp-3-2-miliar?source",
       "date": "2026-12-23",
-      "image": "",
+      "image": "/gambar/berita/jadwal-peluncuran-supercar-listrik-denza-z-harga-tembus-rp-3-2-miliar.webp",
       "video": "",
       "excerpt": "Jadwal Peluncuran Supercar Listrik Denza Z, Harga Tembus Rp 3,2 Miliar &nbsp;&nbsp; Kompas.com",
       "featured": false,
@@ -9439,9 +9414,9 @@
       "id": "united-e-motor-hadirkan-solusi-mobilitas-listrik-di-big-bang-festival",
       "title": "United E-Motor Hadirkan Solusi Mobilitas Listrik di Big Bang Festival",
       "source": "Kompas.com",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOc3pwTFpNR1NCVXJjRDZVaDFRN0p3ckVZRE5iclB4MURlUFQwQmdMVGhORU5PMEt1U2xFMS16WmNMc251S1lMbkRaa0g3QVZyQ285YkZock50UGxIdGotNnVOSC01ak5sRlhyd2VZMzNKbERFTndfd0lfenhpV1pkQmNOcEZIbnlNUGd5QWxJN2lVNlZrZktEdGtJSmNmVU9vWmx6akE2MS1GUlB6VDZCSERxZFRXV1N4dWtfUXRmdUxDWGFPcXNwT2tvS2xyZmp6bFdfS0lETldUNUc2Qml6N1FzLUJJNG1MTVpJcDlVVEVsVmRFRHZ6VGxVdTRkcnJLSmw3UUZwTEFNRW1kQVJnN0NmdmRPVWVPaWw0?oc=5",
+      "url": "https://otomotif.kompas.com/read/2026/12/23/183100515/united-e-motor-hadirkan-solusi-mobilitas-listrik-di-big-bang-festival?page",
       "date": "2026-12-23",
-      "image": "",
+      "image": "/gambar/berita/united-e-motor-hadirkan-solusi-mobilitas-listrik-di-big-bang-festival.webp",
       "video": "",
       "excerpt": "United E-Motor Hadirkan Solusi Mobilitas Listrik di Big Bang Festival &nbsp;&nbsp; Kompas.com",
       "featured": false,
@@ -9456,9 +9431,9 @@
       "id": "vinfast-patenkan-motor-cruiser-listrik-sudub-intip-detailnya",
       "title": "VinFast Patenkan Motor Cruiser Listrik Sudub, Intip Detailnya",
       "source": "Kompas.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdW85VW1uNlFzcWFEU0V1S18yQWdwNzlrYm5ERy1QR1NTdTAxV0xGNDFaUkRnbnNlaFd1WEU2Zm5Bb2NNMlhMeXo1QzNweU5jc3F4a19JTE1jN2xYaWg0MUJ4LTFrNS1icjBBMENYb25jODQybFBGYUVOeEJpN1NkSXpUTFVsZE9lUGhWeXNTdjJqTTVWNnA1bGg1RE1kdmJScF85bmNrVS1QVENNZnR1Z1liVmY?oc=5",
+      "url": "https://otomotif.kompas.com/read/2026/12/23/100200415/vinfast-patenkan-motor-cruiser-listrik-sudub-intip-detailnya",
       "date": "2026-12-23",
-      "image": "",
+      "image": "/gambar/berita/vinfast-patenkan-motor-cruiser-listrik-sudub-intip-detailnya.webp",
       "video": "",
       "excerpt": "VinFast Patenkan Motor Cruiser Listrik Sudub, Intip Detailnya &nbsp;&nbsp; Kompas.com",
       "featured": false,
@@ -9473,9 +9448,9 @@
       "id": "catat-ini-daftar-spklu-di-rest-area-tol-jawa-tengah-dan-jawa-timur",
       "title": "Catat, Ini Daftar SPKLU di Rest Area Tol Jawa Tengah dan Jawa Timur",
       "source": "Kompas.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY1dyd19zZERETHJNMTR6UC1RVVZrQ0ZyWGxCR2Zsd1lSSXBrWW9lV3JoTTFaVmVGa1FpUXNLSXdsbXZKRWhpWUdIbkJZWDM3UVR4VUhfamVEbjloUmxRNE5oMGNuam1YeWY3NFpISUFSV0QzZHdaSjdIRTJ1VzF0c0FKb2V5a3czUXF3bnV5RGhycUVIZ19yQWd5eUgyYmloRDViXzVMVnJNdGZCMHFZMnB1dnN5TnNsX2lZYg?oc=5",
+      "url": "https://otomotif.kompas.com/read/2026/12/23/143100515/catat-ini-daftar-spklu-di-rest-area-tol-jawa-tengah-dan-jawa-timur",
       "date": "2026-12-23",
-      "image": "",
+      "image": "/gambar/berita/catat-ini-daftar-spklu-di-rest-area-tol-jawa-tengah-dan-jawa-timur.webp",
       "video": "",
       "excerpt": "Catat, Ini Daftar SPKLU di Rest Area Tol Jawa Tengah dan Jawa Timur &nbsp;&nbsp; Kompas.com",
       "featured": false,
@@ -9490,9 +9465,9 @@
       "id": "byd-resmikan-posko-nataru-di-km-57a-ada-flash-charging-9-menit-penuh",
       "title": "BYD Resmikan Posko Nataru di KM 57A, Ada Flash Charging 9 Menit Penuh",
       "source": "Kompas.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSDU5ckhFYjg5V0RuWURxc2hmVk5YRmE3b0d2cjRveWE4LVRGd284U2tlQVZ6N1E5NFNvNVM4QXVtaXJPVWx5R280U2w3UXN0ajdhaXZBTS1fazJTcmwzQlJFZk1nbDFDUVJBSDdfSWpaWTMzUUdTSDZRVmlpSFdWVTBILTE1ekdZaEF6NlR1a3ZWTTRJc3UyeFVReE5VN09ZRkpkMU16LU9WOG9GcG93amhheWlualpFcDVZbzZWaw?oc=5",
+      "url": "https://otomotif.kompas.com/read/2026/12/23/162100915/byd-resmikan-posko-nataru-di-km-57a-ada-flash-charging-9-menit-penuh",
       "date": "2026-12-23",
-      "image": "",
+      "image": "/gambar/berita/byd-resmikan-posko-nataru-di-km-57a-ada-flash-charging-9-menit-penuh.webp",
       "video": "",
       "excerpt": "BYD Resmikan Posko Nataru di KM 57A, Ada Flash Charging 9 Menit Penuh &nbsp;&nbsp; Kompas.com",
       "featured": false,
@@ -9507,9 +9482,9 @@
       "id": "daftar-lokasi-spklu-di-rest-area-tol-trans-jawa-ada-ultra-fast-charging",
       "title": "Daftar Lokasi SPKLU di Rest Area Tol Trans-Jawa, Ada Ultra-fast Charging",
       "source": "Kompas.com",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON0RnRkN6ZFBDUVdOX0dpQW5VMS1RZEZZWVZnZ2U5TVJpSVFPaG44NWxfajF0ZkpmOVI2Zm4tZk5TNldZeHhpQUpIU2F6bE5rbGRidWFWSk1mVm8tRHQzaFJ1TjdxZG5xZXFHSkI4SDM4OEhKaXJYemxuQ1A4T3ZSZWZOdnNCVGdjd3N6SVppVE9TLVQwdWF2Uk1pU3g5M0ZORFNvZkYxTnlDcDBydk15blZES1N0XzhqRFJneTg3bkNCWHNhNnU3Ng?oc=5",
+      "url": "https://www.kompas.com/properti/read/2026/12/23/190000921/daftar-lokasi-spklu-di-rest-area-tol-trans-jawa-ada-ultra-fast-charging",
       "date": "2026-12-23",
-      "image": "",
+      "image": "/gambar/berita/daftar-lokasi-spklu-di-rest-area-tol-trans-jawa-ada-ultra-fast-charging.webp",
       "video": "",
       "excerpt": "Daftar Lokasi SPKLU di Rest Area Tol Trans-Jawa, Ada Ultra-fast Charging &nbsp;&nbsp; Kompas.com",
       "featured": false,
@@ -9526,7 +9501,7 @@
       "source": "Electrek",
       "url": "https://electrek.co/2026/12/23/tesla-robotaxi-missing-tire-bare-rim-sparks/",
       "date": "2026-12-23",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/tesla-robotaxi-missing-tire-sparks-miami.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "image": "/gambar/berita/tesla-robotaxi-loses-a-tire-keeps-driving-on-bare-rim-as-sparks-fly.webp",
       "video": "",
       "excerpt": "A Tesla Robotaxi was filmed driving at night with no rear left tire, grinding along on the bare wheel and throwing sparks down the street. The 17-second clip was posted on X today. It shows a black Mo",
       "featured": false,
@@ -9543,7 +9518,7 @@
       "source": "Electrek",
       "url": "https://electrek.co/2026/12/23/kia-hit-pv5-electric-van-lineup-about-to-grow/",
       "date": "2026-12-23",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/Kia-PV5-sales-2026.jpeg?quality=82&#038;strip=all&#038;w=1400",
+      "image": "/gambar/berita/kia-has-a-hit-on-its-hands-with-the-pv5-and-its-electric-van-lineup-is-about-to-grow.webp",
       "video": "",
       "excerpt": "Kia’s first electric van is proving to be a bigger hit than the automaker expected. The PV5 has already topped 70,000 global sales, accounting for roughly one in every three electric vans sold in its ",
       "featured": false,
@@ -9560,7 +9535,7 @@
       "source": "CleanTechnica",
       "url": "https://cleantechnica.com/2026/12/23/xpeng-bmw-factories-show-different-advanced-manufacturing-approaches/",
       "date": "2026-12-23",
-      "image": "https://cleantechnica.com/wp-content/uploads/2026/12/PXL_20261124_024623220-scaled.jpg",
+      "image": "/gambar/berita/xpeng-038-bmw-factories-show-different-advanced-manufacturing-approaches.webp",
       "video": "",
       "excerpt": "Over the past few months, I had the opportunity to tour two of the most advanced vehicle assembly factories in the world with BMW and XPENG. Both factories produce premium vehicles intended for global",
       "featured": false,
@@ -9577,7 +9552,7 @@
       "source": "CleanTechnica",
       "url": "https://cleantechnica.com/2026/12/22/robot-meets-robotaxi-hyundai-motor-group-teases-campaign-celebrating-motional-driverless-operations-in-las-vegas/",
       "date": "2026-12-23",
-      "image": "https://cleantechnica.com/wp-content/uploads/2026/12/Hyundai-Boston-Dynamics-robot-robotaxi.jpeg",
+      "image": "/gambar/berita/robot-meets-robotaxi-hyundai-motor-group-teases-campaign-celebrating-motional-driverless-operations-in-las-vegas.webp",
       "video": "",
       "excerpt": "Boston Dynamics’ humanoid robot Atlas® and the Motional IONIQ 5 robotaxi meet in a campaign teaser video set in Boston, where Hyundai Motor Group’s physical AI capabilities have a strong foundation At",
       "featured": false,
@@ -9594,7 +9569,7 @@
       "source": "CleanTechnica",
       "url": "https://cleantechnica.com/2026/12/22/xpeng-opens-its-yoyo-robotaxi-service-to-the-public-in-guangzhou/",
       "date": "2026-12-23",
-      "image": "https://cleantechnica.com/wp-content/uploads/2026/12/XPENG-YOYO-robotaxi-2.png",
+      "image": "/gambar/berita/xpeng-opens-its-yoyo-robotaxi-service-to-the-public-in-guangzhou.webp",
       "video": "",
       "excerpt": "XPENG YOYO opens its Level 4 Robotaxi service to the public in designated areas of Guangzhou, China. Since internal testing began in July 2026, XPENG YOYO has served more than 5,000 internal users and",
       "featured": false,
@@ -9611,7 +9586,7 @@
       "source": "CnEVPost",
       "url": "https://cnevpost.com/2026/12/23/dutch-court-dismisses-jlr-copyright-lawsuit-byd-ti7/?ref=rss",
       "date": "2026-12-23",
-      "image": "https://cnevpost.com/wp-content/uploads/2026/12/2026122310174343.jpg",
+      "image": "/gambar/berita/dutch-court-dismisses-jaguar-land-rover-s-copyright-lawsuit-against-byd-over-ti7.webp",
       "video": "",
       "excerpt": "The District Court of Rotterdam ruled that an earlier EU sales ban from a Hague court is sufficient and that BYD's social media images of the Ti7 do not infringe copyright. Read the full article on Cn",
       "featured": false,
@@ -9628,7 +9603,7 @@
       "source": "CnEVPost",
       "url": "https://cnevpost.com/2026/12/23/byd-begins-assembling-yuan-up-uzbekistan-plans-capacity-expansion/?ref=rss",
       "date": "2026-12-23",
-      "image": "https://cnevpost.com/wp-content/uploads/2026/12/2026122309054929.jpg",
+      "image": "/gambar/berita/byd-begins-assembling-yuan-up-in-uzbekistan-and-plans-capacity-expansion.webp",
       "video": "",
       "excerpt": "The plant plans to increase output to 60,000 vehicles in 2027 and has already produced more than 41,000 vehicles in 2026. Read the full article on CnEVPost .",
       "featured": false,
@@ -9645,7 +9620,7 @@
       "source": "CnEVPost",
       "url": "https://cnevpost.com/2026/12/23/zeekr-teases-batman-edition-2027-001/?ref=rss",
       "date": "2026-12-23",
-      "image": "https://cnevpost.com/wp-content/uploads/2026/12/2026122306532683.jpg",
+      "image": "/gambar/berita/zeekr-teases-batman-edition-of-2027-zeekr-001-as-pre-sales-kick-off-december-24.webp",
       "video": "",
       "excerpt": "The new edition features Batman-themed door panel patterns, instrument cluster backgrounds, welcome lights, and an in-car Eva assistant. Read the full article on CnEVPost .",
       "featured": false,
@@ -9662,7 +9637,7 @@
       "source": "CnEVPost",
       "url": "https://cnevpost.com/2026/12/23/geely-e5-arrive-port-of-vancouver-canada-2027-launch/?ref=rss",
       "date": "2026-12-23",
-      "image": "https://cnevpost.com/wp-content/uploads/2026/12/2026122301461447.jpg",
+      "image": "/gambar/berita/geely-s-first-canadian-spec-e5-electric-suvs-arrive-at-port-of-vancouver-ahead-of-2027-launch.webp",
       "video": "",
       "excerpt": "The Geely E5 is Geely's first model for the Canadian market, with more than 1,000 units expected to arrive in Canada by year-end. Read the full article on CnEVPost .",
       "featured": false,
@@ -9679,7 +9654,7 @@
       "source": "CnEVPost",
       "url": "https://cnevpost.com/2026/12/23/nio-catl-deepen-partnership-cylindrical-batteries-next-focus/?ref=rss",
       "date": "2026-12-23",
-      "image": "https://cnevpost.com/wp-content/uploads/2026/12/2026122300374716.jpg",
+      "image": "/gambar/berita/nio-catl-deepen-strategic-partnership-making-large-cylindrical-batteries-next-stage-focus.webp",
       "video": "",
       "excerpt": "Nio and CATL have signed a new agreement to deepen cooperation across large cylindrical batteries, battery swapping, and long-life battery technology. Read the full article on CnEVPost .",
       "featured": false,
@@ -9696,7 +9671,7 @@
       "source": "Gasgoo",
       "url": "https://autonews.gasgoo.com/articles/news/nio-inc-catl-deepen-strategic-cooperation-in-battery-technology-battery-swapping-2135554970719879169",
       "date": "2026-12-23",
-      "image": "https://gascloud.gasgoo.com/production/2026/12/785ea306-aa02-43a9-ade5-4465da957566-1798019696.png",
+      "image": "/gambar/berita/nio-inc-catl-deepen-strategic-cooperation-in-battery-technology-battery-swapping.webp",
       "video": "",
       "excerpt": "NIO Inc., CATL Deepen Strategic Cooperation in Battery Technology, Battery Swapping &nbsp;&nbsp; Gasgoo",
       "featured": false,
@@ -9713,7 +9688,7 @@
       "source": "Gasgoo",
       "url": "https://autonews.gasgoo.com/articles/news/skf-and-wolong-electric-drive-sign-strategic-partnership-agreement-focusing-on-fields-such-as-computing-power-centers-and-embodied-intelligence-2135708965216186368",
       "date": "2026-12-23",
-      "image": "https://gascloud.gasgoo.com/production/2026/12/1706c6e0-94a2-4202-9bc9-7fe7e07c3b8b-1798056320.png",
+      "image": "/gambar/berita/skf-and-wolong-electric-drive-sign-strategic-partnership-agreement-focusing-on-fields-such-as-computing-power-centers-and-embodied-intelligence.webp",
       "video": "",
       "excerpt": "SKF and Wolong Electric Drive sign strategic partnership agreement, focusing on fields such as computing power centers and embodied intelligence &nbsp;&nbsp; Gasgoo",
       "featured": false,
@@ -9730,7 +9705,7 @@
       "source": "Gasgoo",
       "url": "https://autonews.gasgoo.com/articles/news/national-ev-charging-facilities-connectors-reached-26066-million-by-end-of-november-2135711895554093057",
       "date": "2026-12-23",
-      "image": "https://seal-img.nos-jd.163yun.com/obj/w5rCgMKVw6DCmGzCmsK-/77029912149/2300/123e/0f11/738d825e66fc6ec9625eb44eedda98e1.png",
+      "image": "/gambar/berita/national-ev-charging-facilities-connectors-reached-26-066-million-by-end-of-november.webp",
       "video": "",
       "excerpt": "National EV charging facilities (connectors) reached 26.066 million by end of November &nbsp;&nbsp; Gasgoo",
       "featured": false,
@@ -9745,9 +9720,9 @@
       "id": "top-10-destinations-by-byd-passenger-vehicle-exports-jan-oct-2026-brazil-leads-with-250-976-units-gasgoo-automotive-research-institute",
       "title": "Top 10 destinations by BYD passenger vehicle exports (Jan.–Oct. 2026): Brazil leads with 250,976 units| Gasgoo Automotive Research Institute",
       "source": "Gasgoo",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOSHlBaFNyYndXaG9YOXRmd0lIUlFub1FpOHhmMU1VTGJOVWljb2V4V3JoVGdXV2NDblBRWkNNWTlFMTRyZmdmWTF3cE1mT3dPaDd0bFFEUlZKZW9uaHB1T1Z4YUctVWxBWkhQQXN5X1pFVjJYR1BWMHFJZzlkWktLUU9BUy1INlRDbEVHRmIwZlNOb1JLYnlhLS1OcE5fS1BhYkJkeVhIc1FUXzh0QkF0bE1JOXJpQ1lZc1ZlSEVrYjVLTDA4eXBWZDhCTUlXbklfa1lUdkNkV3pOdEF2cm1SUTVjODBJYlNOb0VwLUpXM01jdHRXS3IzVHBIcWtGRTNuSmR5OHlmRXROUUx5NnAyMkt0dkFzbTI0UVJZcTZzcw?oc=5",
+      "url": "https://autonews.gasgoo.com/articles/news/top-10-destinations-by-byd-passenger-vehicle-exports-janoct-2026-brazil-leads-with-250976-units-gasgoo-automotive-research-institute-2135669277021437953",
       "date": "2026-12-23",
-      "image": "",
+      "image": "/gambar/berita/top-10-destinations-by-byd-passenger-vehicle-exports-jan-oct-2026-brazil-leads-with-250-976-units-gasgoo-automotive-research-institute.webp",
       "video": "",
       "excerpt": "Top 10 destinations by BYD passenger vehicle exports (Jan.–Oct. 2026): Brazil leads with 250,976 units| Gasgoo Automotive Research Institute &nbsp;&nbsp; Gasgoo",
       "featured": false,
@@ -9762,9 +9737,9 @@
       "id": "nio-s-william-li-battery-swapping-is-the-ultimate-fix-for-ev-battery-lifespan-gaps",
       "title": "NIO's William Li: Battery Swapping Is the Ultimate Fix for EV-Battery Lifespan Gaps",
       "source": "Gasgoo",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS2ZHNDRzUkd4RFFaQlBxVm9fSnY4RlB6cFpVcGRqRHkxZVFsakFtOFQ5cnpnN0plR3Q5UXcxRnExTnVXMGgxUDhuVS1VWEhYWFEyY2FXRno0UHhyRl9LWjgwVDRCTFJ1TU1tQkljSVBxMFZ4RDJSRXY0UHZYZks4TWZONXE2ZlNDX0l0VGpDWkpxbFpPdW9sTVpGenROenZES2Q3RENhaE9CLUptMnNSbXpOakUxbWlpV2VKS1FfV2pQVXRSVE1XSnV5MTFDd0MyZmpNdXJZY2o?oc=5",
+      "url": "https://autonews.gasgoo.com/articles/ev/nios-william-li-battery-swapping-is-the-ultimate-fix-for-ev-battery-lifespan-gaps-2135622779126681601",
       "date": "2026-12-23",
-      "image": "",
+      "image": "/gambar/berita/nio-s-william-li-battery-swapping-is-the-ultimate-fix-for-ev-battery-lifespan-gaps.webp",
       "video": "",
       "excerpt": "NIO's William Li: Battery Swapping Is the Ultimate Fix for EV-Battery Lifespan Gaps &nbsp;&nbsp; Gasgoo",
       "featured": false,
@@ -9815,7 +9790,7 @@
       "source": "Electrek",
       "url": "https://electrek.co/2026/12/21/made-in-america-toyotas-new-100-million-electric-forklift-factory/",
       "date": "2026-12-22",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/toyota_forklift.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "image": "/gambar/berita/made-in-america-toyota-s-100-million-electric-forklift-factory.webp",
       "video": "",
       "excerpt": "Toyota Material Handling “officially” kicked off production at its new $100 million electric forklift factory in Indiana to much fanfare this past summer – and now, the first American-made electric fo",
       "featured": false,
@@ -9832,7 +9807,7 @@
       "source": "Electrek",
       "url": "https://electrek.co/2026/12/21/maybe-robots-should-steal-some-jobs-minings-most-explosive-gigs-go-electric/",
       "date": "2026-12-22",
-      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/JEVONS-ROBOTICS_MAIN.jpg?quality=82&#038;strip=all&#038;w=1300",
+      "image": "/gambar/berita/maybe-robots-should-steal-some-jobs-mining-s-most-explosive-gigs-go-electric.webp",
       "video": "",
       "excerpt": "Jevons Robotics is building a fleet of electric machines designed to automate some of the mining industry’s most hazardous explosive work – but these aren’t futuristic concepts. Jevons’ ARTEV robots a",
       "featured": false,
@@ -9849,7 +9824,7 @@
       "source": "CleanTechnica",
       "url": "https://cleantechnica.com/2026/12/21/the-nio-all-new-et5t-unveiled-starting-at-rmb-278800-41575/",
       "date": "2026-12-22",
-      "image": "https://cleantechnica.com/wp-content/uploads/2026/12/NIO-ET5T-6.jpeg",
+      "image": "/gambar/berita/the-nio-all-new-et5t-unveiled-starting-at-rmb-278-800-41-575.webp",
       "video": "",
       "excerpt": "On December 19, at NIO Day 2026 in Wuhan, NIO officially launched the All-New ET5T, its smart electric tourer, and announced the pricing. The Long Range Version starts at RMB 278,800, or RMB 170,800 w",
       "featured": false,
@@ -9866,7 +9841,7 @@
       "source": "CleanTechnica",
       "url": "https://cleantechnica.com/2026/12/21/nio-day-2026-journey-ahead/",
       "date": "2026-12-22",
-      "image": "https://cleantechnica.com/wp-content/uploads/2026/12/NIO-Day-2026-3.jpeg",
+      "image": "/gambar/berita/nio-day-2026-journey-ahead.webp",
       "video": "",
       "excerpt": "Wuhan, China — NIO Day 2026 was held at the Optics Valley International Tennis Center in Wuhan under the theme “Journey Ahead.” The All-New ET5T, a smart electric tourer, made its official debut at th",
       "featured": false,
@@ -9883,7 +9858,7 @@
       "source": "CleanTechnica",
       "url": "https://cleantechnica.com/2026/12/21/byd-sales-outside-of-china-up-84-7-in-2026/",
       "date": "2026-12-22",
-      "image": "https://cleantechnica.com/wp-content/uploads/2026/06/Outta-Gas-Book.png",
+      "image": "/gambar/berita/byd-sales-outside-of-china-up-84-7-in-2026.webp",
       "video": "",
       "excerpt": "Following up on my reports on BYD's November passenger vehicle sales and BYD's November electric bus and commercial vehicle sales compared to November of last year, as well as comparisons across the f",
       "featured": false,
@@ -12222,6 +12197,108 @@
       "publishAt": "2026-11-27T00:00:00+07:00",
       "updatedAt": "2026-11-27T21:30:00+07:00",
       "updatedBy": "Redaksi"
+    },
+    {
+      "id": "berita-id-2026-12-25-subaru-uncharted-wilderness",
+      "title": "Awal 2027, Subaru Bakal Luncurkan Mobil Listrik yang Jago Blusukan",
+      "source": "detikOto",
+      "url": "https://oto.detik.com/mobil-listrik/d-8812973/awal-2027-subaru-bakal-luncurkan-mobil-listrik-yang-jago-blusukan",
+      "date": "2026-12-25",
+      "image": "/gambar/berita/berita-id-2026-12-25-subaru-uncharted-wilderness.webp",
+      "video": "",
+      "excerpt": "Subaru memberi teaser mobil listrik bergaya off-road yang mengarah ke Uncharted Wilderness. Debut global direncanakan 5 Januari 2027, lalu tampil di Brussels Motor Show 8-17 Januari 2027.",
+      "featured": true,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-25T10:00:00+07:00",
+      "updatedAt": "2026-12-25T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-id-2026-12-25-toyota-solid-state",
+      "title": "Toyota Berencana Meluncurkan Mobil Listrik dengan Baterai Solid-State",
+      "source": "Sindonews",
+      "url": "https://otomotif.sindonews.com/read/1787127/120/toyota-berencana-meluncurkan-mobil-listrik-dengan-baterai-solid-state",
+      "date": "2026-12-25",
+      "image": "/gambar/berita/berita-id-2026-12-25-toyota-solid-state.webp",
+      "video": "",
+      "excerpt": "Toyota menargetkan baterai all-solid-state hadir antara 2027 dan 2028 dengan klaim jarak tempuh sekitar 1.000 km serta pengisian 10-80 persen dalam 10 menit. Persiapan lini produksi sudah dimulai.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-25T10:00:00+07:00",
+      "updatedAt": "2026-12-25T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-us-2026-12-25-hyundai-ioniq-p",
+      "title": "Hyundai IONIQ P Caught With Big Screen and High-Tech Cabin [Video]",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/24/hyundai-ioniq-p-ev-spotted-big-screen-high-tech-cabin/",
+      "date": "2026-12-25",
+      "image": "/gambar/berita/berita-us-2026-12-25-hyundai-ioniq-p.webp",
+      "video": "",
+      "excerpt": "Hyundai's upcoming IONIQ P compact EV rides on the dedicated E-GMP platform and has been spotted with the Pleos Connect infotainment system, a large screen, and Level 2 ADAS ahead of its January 16, 2027 debut in India.",
+      "featured": true,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-25T10:00:00+07:00",
+      "updatedAt": "2026-12-25T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-us-2026-12-25-tesla-cybercab",
+      "title": "Tesla Delivers 1st Customer Cybercab Just Before Christmas",
+      "source": "CleanTechnica",
+      "url": "https://cleantechnica.com/2026/12/24/tesla-delivers-1st-customer-cybercab-just-before-christmas/",
+      "date": "2026-12-25",
+      "image": "/gambar/berita/berita-us-2026-12-25-tesla-cybercab.webp",
+      "video": "",
+      "excerpt": "Tesla has delivered its first customer Cybercab in Austin, Texas, just before Christmas. The robotaxi costs $29,990 plus a $299 monthly fee and is still limited to designated operating areas.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-25T10:00:00+07:00",
+      "updatedAt": "2026-12-25T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-cn-2026-12-25-byd-3000-flash-station",
+      "title": "BYD to open 3,000th highway flash-charging station in northeast China, highlighting extreme-cold performance",
+      "source": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/25/byd-to-open-3000th-highway-flash-charging-station-china/",
+      "date": "2026-12-25",
+      "image": "/gambar/berita/berita-cn-2026-12-25-byd-3000-flash-station.webp",
+      "video": "",
+      "excerpt": "BYD will inaugurate its 3,000th highway flash-charging station at Chagan Lake in Jilin on December 26, exceeding its 2,000-station 2026 target by 50% and showcasing 1,500 kW charging in temperatures around -20°C.",
+      "featured": true,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-25T10:00:00+07:00",
+      "updatedAt": "2026-12-25T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-cn-2026-12-25-byd-intelligence-event",
+      "title": "BYD to hold vehicle intelligence event on December 27, teasing city-driving upgrade",
+      "source": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/25/byd-vehicle-intelligence-event-dec-27-2026/",
+      "date": "2026-12-25",
+      "image": "/gambar/berita/berita-cn-2026-12-25-byd-intelligence-event.webp",
+      "video": "",
+      "excerpt": "BYD will hold a vehicle intelligence event on December 27 at 7:00 pm Beijing time, with an official teaser hinting that its entry-level God's Eye C driver assistance system could gain city navigation capabilities.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-25T10:00:00+07:00",
+      "updatedAt": "2026-12-25T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
     }
   ],
   "komunitas": [
@@ -12522,32 +12599,6 @@
       "wilayah": "us",
       "publishAt": "",
       "updatedAt": "2026-10-11T00:00:00.000Z",
-      "updatedBy": ""
-    },
-    {
-      "id": "us-tesla-motors-club",
-      "name": "Tesla Motors Club",
-      "source": "Independent owner forum",
-      "url": "https://teslamotorsclub.com/",
-      "note": "One of the oldest Tesla owner forums: from Model S to Cybertruck, with service and modification tips.",
-      "featured": false,
-      "status": "published",
-      "wilayah": "us",
-      "publishAt": "",
-      "updatedAt": "2026-10-11T00:00:00.000Z",
-      "updatedBy": ""
-    },
-    {
-      "id": "cn-autohome",
-      "name": "Autohome",
-      "source": "汽车之家",
-      "url": "https://www.autohome.com.cn/",
-      "note": "Portal otomotif terbesar di China dengan forum NEV paling aktif: review, tips, dan komunitas pemilik.",
-      "featured": true,
-      "status": "published",
-      "wilayah": "cn",
-      "publishAt": "",
-      "updatedAt": "2026-10-12T00:00:00.000Z",
       "updatedBy": ""
     },
     {
@@ -14161,6 +14212,84 @@
       "publishAt": "",
       "updatedAt": "2026-12-22T23:25:52.337Z",
       "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-id-2026-12-25-volta-indonesia",
+      "name": "Volta Indonesia — Komunitas & Layanan Motor Listrik",
+      "source": "Volta Indonesia",
+      "url": "https://www.voltaindonesia.com/",
+      "note": "Situs resmi Volta Indonesia, merek motor listrik nasional. Menyediakan informasi produk, layanan purna jual, dan kanal dukungan bagi pemilik motor listrik Volta di Indonesia, termasuk bantuan terkait baterai dan pengisian daya.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-25T10:00:00+07:00",
+      "updatedAt": "2026-12-25T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-id-2026-12-25-viar",
+      "name": "Viar Motor Indonesia — Motor Listrik & Layanan Purna Jual",
+      "source": "Viar Motor Indonesia",
+      "url": "https://viar.co.id/",
+      "note": "Situs resmi Viar Motor Indonesia, produsen motor listrik dan kendaraan listrik komersial. Menyediakan informasi model, jaringan dealer, dan layanan purna jual yang berguna bagi pemilik serta calon pembeli kendaraan listrik Viar.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-25T10:00:00+07:00",
+      "updatedAt": "2026-12-25T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-us-2026-12-25-teslamodely",
+      "name": "r/TeslaModelY — Tesla Model Y Owners & Drivers Community",
+      "source": "Reddit",
+      "url": "https://www.reddit.com/r/TeslaModelY/",
+      "note": "Active Reddit community for Tesla Model Y owners and shoppers: real-world delivery experiences, charging costs, software updates, accessories, and troubleshooting. Useful for US buyers comparing trims and ownership costs.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-25T10:00:00+07:00",
+      "updatedAt": "2026-12-25T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-us-2026-12-25-f150lightning",
+      "name": "r/F150Lightning — Ford F-150 Lightning Owners Community",
+      "source": "Reddit",
+      "url": "https://www.reddit.com/r/F150Lightning/",
+      "note": "Owner-run Reddit community for the Ford F-150 Lightning electric pickup: towing and winter range reports, home and public charging, software updates, and work-truck use cases. Helpful for US buyers evaluating an electric truck.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-25T10:00:00+07:00",
+      "updatedAt": "2026-12-25T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-cn-2026-12-25-starcharge",
+      "name": "星星充电 — 充电服务与车主社区",
+      "source": "星星充电 Star Charge",
+      "url": "https://www.starcharge.com/",
+      "note": "星星充电（万帮数字能源）官方网站，提供充电桩查询、充电服务、光储充解决方案与车主资讯。适合中国新能源车主查找公共充电设施、了解家用充电和充电运营信息。",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-25T10:00:00+07:00",
+      "updatedAt": "2026-12-25T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-cn-2026-12-25-hyper",
+      "name": "昊铂 Hyptec 官方网站 — 车主服务与品牌社区",
+      "source": "广汽昊铂 Hyptec",
+      "url": "https://www.hyper.com.cn/",
+      "note": "广汽旗下高端新能源品牌昊铂（Hyptec）官方网站，提供车型资讯、试驾预约、车主服务与充电信息。适合关注中国高端智能电动车的用户了解产品与用车服务。",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-25T10:00:00+07:00",
+      "updatedAt": "2026-12-25T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
     }
   ],
   "halaman": [
@@ -15461,8 +15590,8 @@
           "url": "https://www.nio.cn/"
         },
         {
-          "label": "图片：NIO ET5 1X7A7324.jpg / Wikimedia Commons（CC BY-SA 4.0）— Alexander-93",
-          "url": "https://commons.wikimedia.org/wiki/File:NIO_ET5_1X7A7324.jpg"
+          "label": "图片：NIO_ET5_IMG_8291.jpg / Wikimedia Commons（CC BY-SA 4.0）— Alexander-93",
+          "url": "https://commons.wikimedia.org/wiki/File:NIO_ET5_IMG_8291.jpg"
         }
       ],
       "wilayah": "cn",
@@ -15732,14 +15861,10 @@
         {
           "label": "PLN - SPKLU",
           "url": "https://www.pln.co.id/"
-        },
-        {
-          "label": "Foto: Arief1802 / Wikimedia Commons (CC BY-SA 4.0)",
-          "url": "https://commons.wikimedia.org/wiki/File:Stasiun_Pengisian_Bahan_Bakar_Listrik_Kendaraan.jpg"
         }
       ],
       "wilayah": "id",
-      "image": "/gambar/artikel/id-spklu-jarak-jauh.jpg",
+      "image": "/gambar/artikel/id-spklu-jarak-jauh.webp",
       "seoTitle": "",
       "keywords": "",
       "noindex": false,
@@ -15776,12 +15901,12 @@
           "url": "https://www.pln.co.id/"
         },
         {
-          "label": "Foto: MRWikiTankenTai / Wikimedia Commons (CC0)",
-          "url": "https://commons.wikimedia.org/wiki/File:Wuling_Airev_Charging_20250730063332.jpg"
+          "label": "Foto: Wuling_Air_EV_IMG002.jpg / Wikimedia Commons (CC BY-SA 4.0) — Zotyefan",
+          "url": "https://commons.wikimedia.org/wiki/File:Wuling_Air_EV_IMG002.jpg"
         }
       ],
       "wilayah": "id",
-      "image": "/gambar/artikel/id-baterai-tropis.jpg",
+      "image": "/gambar/artikel/id-baterai-tropis.webp",
       "seoTitle": "",
       "keywords": "",
       "noindex": false,
@@ -15942,14 +16067,10 @@
         {
           "label": "XPeng - 超快充",
           "url": "https://www.xpeng.com/"
-        },
-        {
-          "label": "图片：iMoD Official / 维基共享资源（CC BY 3.0）",
-          "url": "https://commons.wikimedia.org/wiki/File:BYD_1000_kW_charging_station.png"
         }
       ],
       "wilayah": "cn",
-      "image": "/gambar/artikel/cn-flash-charging.png",
+      "image": "/gambar/artikel/cn-ultra-fast-charging.webp",
       "seoTitle": "",
       "keywords": "",
       "noindex": false,
@@ -16628,6 +16749,10 @@
         {
           "label": "比亚迪 汉L EV 用户手册（PDF）",
           "url": "https://www.byd.com/material/domestic-official/user-manual/dynasty/%E6%B1%89L%20EV%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C260605.pdf"
+        },
+        {
+          "label": "图片：NIO_ES8_(1st_generation)_KIRA_IAA_2025_DSC_2294.jpg / Wikimedia Commons（CC BY-SA 4.0）— Alexander Migl",
+          "url": "https://commons.wikimedia.org/wiki/File:NIO_ES8_(1st_generation)_KIRA_IAA_2025_DSC_2294.jpg"
         }
       ],
       "wilayah": "cn",
@@ -22147,10 +22272,6 @@
         {
           "label": "InsideEVs — Ford's Next-Generation Hands-Free System Could Take On Tesla FSD. It Starts With The Fathom",
           "url": "https://insideevs.com/news/817587/ford-fathom-next-generation-hands-free-blue-cruise/"
-        },
-        {
-          "label": "Photo: Ford Mustang Mach-E IAA 2021 / Wikimedia Commons (CC BY-SA 4.0) — Alexander Migl",
-          "url": "https://commons.wikimedia.org/wiki/File:Ford_Mustang_Mach-E_IAA_2021_1X7A0236.jpg"
         }
       ],
       "wilayah": "us",
@@ -22275,7 +22396,7 @@
         }
       ],
       "wilayah": "id",
-      "image": "/gambar/artikel/id-pajak-listrik-2029.webp",
+      "image": "/gambar/artikel/id-pajak-mobil-listrik-2029.webp",
       "seoTitle": "",
       "keywords": "",
       "noindex": false,
@@ -22440,10 +22561,6 @@
         {
           "label": "乘用车市场信息联席分会（CPCA）— 官方站点",
           "url": "http://www.cpcaauto.com/"
-        },
-        {
-          "label": "图片：BYD 1000 kW charging station / Wikimedia Commons（CC BY 3.0）— iMoD Official",
-          "url": "https://commons.wikimedia.org/wiki/File:BYD_1000_kW_charging_station.png"
         }
       ],
       "wilayah": "cn",
@@ -22655,10 +22772,6 @@
         {
           "label": "Electrify America — rencana charger 800 kW",
           "url": "https://media.electrifyamerica.com/releases/297"
-        },
-        {
-          "label": "Foto: Electrify America Fast Charging Station.jpg / Wikimedia Commons (CC BY-SA 4.0) — Mliu92",
-          "url": "https://commons.wikimedia.org/wiki/File:Electrify_America_Fast_Charging_Station.jpg"
         }
       ],
       "wilayah": "us",
@@ -22701,10 +22814,6 @@
         {
           "label": "公安部 — Kementerian Keamanan Publik Tiongkok",
           "url": "https://www.mps.gov.cn/"
-        },
-        {
-          "label": "Foto: BYD 1000 kW charging station.png / Wikimedia Commons (CC BY-SA 4.0) — JustAnotherPersonOnTheInternet",
-          "url": "https://commons.wikimedia.org/wiki/File:BYD_1000_kW_charging_station.png"
         }
       ],
       "wilayah": "cn",
@@ -23134,8 +23243,8 @@
           "url": "https://www.energy.gov/eere/electricvehicles"
         },
         {
-          "label": "Foto: Car showroom, Lee Way, Newport / Wikimedia Commons (CC BY-SA 2.0) — M J Roscoe",
-          "url": "https://commons.wikimedia.org/wiki/File:Car_showroom,_Lee_Way,_Newport_-_geograph.org.uk_-_6206559.jpg"
+          "label": "Photo: Palmyra_back_from_Broad_-_used_car_lot,_Mid-City_New_Orleans_1.jpg / Wikimedia Commons (CC BY 2.0) — Infrogmation of New Orleans",
+          "url": "https://commons.wikimedia.org/wiki/File:Palmyra_back_from_Broad_-_used_car_lot,_Mid-City_New_Orleans_1.jpg"
         }
       ],
       "wilayah": "us",
@@ -24715,6 +24824,10 @@
         {
           "label": "蔚来 NIO Power",
           "url": "https://www.nio.com/nio-power"
+        },
+        {
+          "label": "图片：NIO_ET5_Touring_Motorworld_Munich_1X7A0042.jpg / Wikimedia Commons（CC BY-SA 4.0）— Alexander-93",
+          "url": "https://commons.wikimedia.org/wiki/File:NIO_ET5_Touring_Motorworld_Munich_1X7A0042.jpg"
         }
       ],
       "wilayah": "cn",
@@ -25285,6 +25398,10 @@
         {
           "label": "GAIKINDO",
           "url": "https://gaikindo.or.id/"
+        },
+        {
+          "label": "Foto: Wuling_Airev_Charging_20250730063332.jpg / Wikimedia Commons (CC0) — MRWikiTankenTai",
+          "url": "https://commons.wikimedia.org/wiki/File:Wuling_Airev_Charging_20250730063332.jpg"
         }
       ],
       "wilayah": "id",
@@ -25414,6 +25531,10 @@
         {
           "label": "行业协会数据",
           "url": "https://sia.org.cn/"
+        },
+        {
+          "label": "图片：BYD_Flash_Charging_in_Guilin_3.jpg / Wikimedia Commons（CC0）— Renek78",
+          "url": "https://commons.wikimedia.org/wiki/File:BYD_Flash_Charging_in_Guilin_3.jpg"
         }
       ],
       "wilayah": "cn",
@@ -26388,6 +26509,10 @@
         {
           "label": "Drive Tesla Canada — Tesla Expands Bloomington Megacharger to 18 Stalls",
           "url": "https://driveteslacanada.ca/news/tesla-bloomington-megacharger-expansion-18-stalls/"
+        },
+        {
+          "label": "Photo: NACS_to_CCS1_adapter_1.jpg / Wikimedia Commons (CC BY 4.0) — 4300streetcar",
+          "url": "https://commons.wikimedia.org/wiki/File:NACS_to_CCS1_adapter_1.jpg"
         }
       ],
       "wilayah": "us",
@@ -26824,6 +26949,10 @@
         {
           "label": "InsideEVs",
           "url": "https://insideevs.com/news/819689/tesla-model-3-freezing-winter-battery-degradation/"
+        },
+        {
+          "label": "Photo: Chuncheon,_Gangwon_Province,_South_Korea_-_charging_stations_in_the_snow,_28_November_2024_-_1.jpg / Wikimedia Commons (CC BY 2.0) — Sharon Hahn Darlin",
+          "url": "https://commons.wikimedia.org/wiki/File:Chuncheon,_Gangwon_Province,_South_Korea_-_charging_stations_in_the_snow,_28_November_2024_-_1.jpg"
         }
       ],
       "wilayah": "us",
@@ -26972,6 +27101,10 @@
         {
           "label": "Kementerian ESDM",
           "url": "https://www.esdm.go.id/"
+        },
+        {
+          "label": "Foto: Easee_Wallbox,_Walluf_(20250725-LRM_20250725_173937).jpg / Wikimedia Commons (CC BY-SA 4.0) — Matti Blume",
+          "url": "https://commons.wikimedia.org/wiki/File:Easee_Wallbox,_Walluf_(20250725-LRM_20250725_173937).jpg"
         }
       ],
       "wilayah": "id",
@@ -27010,6 +27143,10 @@
         {
           "label": "Kementerian ESDM",
           "url": "https://www.esdm.go.id/"
+        },
+        {
+          "label": "Foto: Wuling_Air_EV_IMG003.jpg / Wikimedia Commons (CC BY-SA 4.0) — Zotyefan",
+          "url": "https://commons.wikimedia.org/wiki/File:Wuling_Air_EV_IMG003.jpg"
         }
       ],
       "wilayah": "id",
@@ -27080,6 +27217,10 @@
         {
           "label": "U.S. DOE Fuel Economy",
           "url": "https://www.fueleconomy.gov/"
+        },
+        {
+          "label": "Photo: BMW_iX_and_BYD_S1_Pro_charging_CRI_03_2023_2505.jpg / Wikimedia Commons (CC BY-SA 4.0) — Mariordo (Mario Roberto Durán Ortiz)",
+          "url": "https://commons.wikimedia.org/wiki/File:BMW_iX_and_BYD_S1_Pro_charging_CRI_03_2023_2505.jpg"
         }
       ],
       "wilayah": "us",
@@ -27111,7 +27252,12 @@
         "低温",
         "2026"
       ],
-      "sources": [],
+      "sources": [
+        {
+          "label": "图片：Nio_ES8_III_001.jpg / Wikimedia Commons（CC0）— JustAnotherCarDesigner",
+          "url": "https://commons.wikimedia.org/wiki/File:Nio_ES8_III_001.jpg"
+        }
+      ],
       "wilayah": "cn",
       "image": "/gambar/artikel/cn-ev-winter-range-231226.webp",
       "seoTitle": "冬季电动车续航缩水：真因与避坑指南",
@@ -27141,7 +27287,12 @@
         "充电桩",
         "2026"
       ],
-      "sources": [],
+      "sources": [
+        {
+          "label": "图片：BYD_Flash_Charging_1500_kW_charging_gun_demo.png / Wikimedia Commons（CC BY 3.0）— 中国新闻社",
+          "url": "https://commons.wikimedia.org/wiki/File:BYD_Flash_Charging_1500_kW_charging_gun_demo.png"
+        }
+      ],
       "wilayah": "cn",
       "image": "/gambar/artikel/cn-fast-charging-etiquette-231226.webp",
       "seoTitle": "公共快充礼仪：电动车车主必读",
@@ -27154,6 +27305,252 @@
       "status": "published",
       "publishAt": "",
       "updatedAt": "2026-12-22T23:25:52.337Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-id-2026-12-25-subaru-uncharted-wilderness",
+      "title": "Subaru Uncharted Wilderness: Mobil Listrik Off-Road yang Debut Awal 2027",
+      "slug": "subaru-uncharted-wilderness-ev-offroad-2027",
+      "excerpt": "Subaru menyiapkan mobil listrik bergaya off-road yang disebut versi Wilderness dari Uncharted. Debut global 5 Januari 2027, tampil di Brussels Motor Show, dan mengandalkan AWD dengan X-Mode.",
+      "body": "## Ringkasan\n\nSubaru memberi sinyal kehadiran mobil listrik yang dirancang untuk medan berat. Model tersebut dijadwalkan debut global pada 5 Januari 2027 dan dipamerkan ke publik di Brussels Motor Show pada 8-17 Januari 2027.\n\n## Petunjuk dari teaser\n\nVideo teaser memperlihatkan siluet samping mobil listrik misterius dengan ban bergaya offroad, roof rack, dan aksen warna emas di bodi. Subaru berulang kali menonjolkan awalan \"UN\" serta frasa \"untamed, unbound, unstoppable, unveil\", yang mengarah pada Uncharted versi Wilderness. Siluetnya dibedakan dari dua model listrik Subaru lainnya, Solterra dan Trailseeker.\n\n## Basis dan kemampuan off-road\n\nJika mengikuti Uncharted, versi Wilderness memakai penggerak semua roda (AWD) dengan X-Mode, Grip Control, dan Hill Descent Control untuk membantu traksi di permukaan licin maupun turunan curam. Subaru juga berencana menghadirkan SUV listrik tiga baris bernama Getaway, sehingga jajaran EV-nya mencakup beberapa model yang berbagi basis dengan Toyota.\n\n## Catatan jarak tempuh\n\nSubaru Uncharted reguler diklaim menempuh hingga 308 mil (sekitar 496 km) untuk varian penggerak roda depan, 287 mil (sekitar 462 km) untuk Sport AWD, dan 273 mil (sekitar 439 km) untuk GT AWD. Perlengkapan offroad seperti ban segala medan, pelindung bawah bodi, suspensi lebih kokoh, dan aksesori atap berpotensi menambah bobot sehingga jarak tempuh versi Wilderness kemungkinan lebih rendah.\n\n## Yang perlu ditunggu\n\nHarga, tenaga, kapasitas baterai, dan pasar mana yang mendapatkannya lebih dulu belum diumumkan. Pengumuman resmi pada 5 Januari 2027 akan menjawab apakah mobil ini benar-benar Uncharted Wilderness atau model dengan nama lain.",
+      "author": "Redaksi EVKita",
+      "category": "Berita",
+      "tags": [
+        "Subaru",
+        "Uncharted Wilderness",
+        "mobil listrik",
+        "off-road",
+        "2026"
+      ],
+      "sources": [
+        {
+          "label": "detikOto — Awal 2027, Subaru Bakal Luncurkan Mobil Listrik yang Jago Blusukan",
+          "url": "https://oto.detik.com/mobil-listrik/d-8812973/awal-2027-subaru-bakal-luncurkan-mobil-listrik-yang-jago-blusukan"
+        },
+        {
+          "label": "Subaru Global",
+          "url": "https://www.subaru-global.com/"
+        },
+        {
+          "label": "Foto: 2025_Subaru_Solterra_ET-HS.jpg / Wikimedia Commons (CC0) — TTTNIS",
+          "url": "https://commons.wikimedia.org/wiki/File:2025_Subaru_Solterra_ET-HS.jpg"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/subaru-uncharted-wilderness-ev.webp",
+      "seoTitle": "Subaru Uncharted Wilderness: Mobil Listrik Off-Road yang Debut Awal 2027",
+      "keywords": "Subaru, Uncharted Wilderness, mobil listrik, off-road, 2026",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-25",
+      "status": "published",
+      "publishAt": "",
+      "updatedAt": "2026-12-25T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-id-2026-12-25-toyota-solid-state",
+      "title": "Baterai Solid-State Toyota: Target 2027-2028 dan Klaim 1.000 Km",
+      "slug": "baterai-solid-state-toyota-target-2027-2028",
+      "excerpt": "Toyota menargetkan baterai all-solid-state masuk produksi antara 2027 dan 2028, dengan klaim jarak tempuh sekitar 1.000 km dan pengisian 10-80 persen dalam 10 menit.",
+      "body": "## Ringkasan\n\nSetelah bertahun-tahun pengembangan, Toyota menyatakan teknologi baterai all-solid-state semakin dekat ke produksi. Target peluncurannya berada di rentang 2027-2028, dan persiapan lini produksi sudah dimulai. Rencana sebelumnya untuk memakai baterai solid-state pada model hibrida pada 2025 tidak terealisasi.\n\n## Kendala yang diklaim teratasi\n\nTantangan utama baterai solid-state adalah daya tahan: siklus pengisian dan pengosongan berulang menyebabkan ekspansi dan kontraksi internal yang dapat memicu keretakan serta menurunkan performa baterai. Toyota mengklaim masalah ini diatasi dengan material khusus dan struktur baterai unik hasil pengembangan internal.\n\n## Klaim performa\n\nPada 2023 Toyota mengumumkan teknologinya berpotensi memberikan jarak tempuh sekitar 1.000 km dalam sekali pengisian dan mampu diisi dari 10 persen ke 80 persen dalam waktu sekitar 10 menit. Angka tersebut adalah klaim pabrikan yang tetap harus dibuktikan pada kendaraan produksi massal.\n\n## Artinya bagi pengguna\n\nJika terealisasi, baterai solid-state menjanjikan pengisian lebih cepat, energi lebih padat, dan risiko termal lebih rendah dibanding baterai lithium-ion dengan elektrolit cair. Namun model mana yang memakainya lebih dulu, harga, dan ketersediaan pasar belum diumumkan.\n\n## Yang perlu dicermati\n\nPengumuman ini masih berupa target dan klaim, bukan spesifikasi kendaraan final. Konsumen sebaiknya menunggu data resmi seperti kapasitas baterai, daya pengisian, garansi, dan hasil uji independen sebelum menilai dampaknya bagi pasar Indonesia.",
+      "author": "Redaksi EVKita",
+      "category": "Baterai",
+      "tags": [
+        "Toyota",
+        "baterai solid-state",
+        "teknologi",
+        "mobil listrik",
+        "2026"
+      ],
+      "sources": [
+        {
+          "label": "SINDOnews — Toyota Berencana Meluncurkan Mobil Listrik dengan Baterai Solid-State",
+          "url": "https://otomotif.sindonews.com/read/1787127/120/toyota-berencana-meluncurkan-mobil-listrik-dengan-baterai-solid-state"
+        },
+        {
+          "label": "Toyota Global Newsroom",
+          "url": "https://global.toyota/en/"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/toyota-solid-state-battery.webp",
+      "seoTitle": "Baterai Solid-State Toyota: Target 2027-2028 dan Klaim 1.000 Km",
+      "keywords": "Toyota, baterai solid-state, teknologi, mobil listrik, 2026",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-25",
+      "status": "published",
+      "publishAt": "",
+      "updatedAt": "2026-12-25T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-us-2026-12-25-hyundai-ioniq-p",
+      "title": "Hyundai IONIQ P: Affordable E-GMP EV With Big Screen and High-Tech Cabin",
+      "slug": "hyundai-ioniq-p-e-gmp-us-buyers",
+      "excerpt": "Hyundai's new IONIQ P compact electric SUV has been spotted with the Pleos Connect infotainment system, a large screen, and Level 2 ADAS ahead of its January 16, 2027 debut in India.",
+      "body": "## The short version\n\nHyundai is preparing to reveal the IONIQ P, a compact electric SUV that will slot below the Creta Electric as a smaller, more affordable EV. The official debut is set for January 16, 2027 in India, with sales expected later in the year.\n\n## Dedicated E-GMP platform\n\nUnlike the Creta Electric, the IONIQ P is built on Hyundai's dedicated electric E-GMP platform, the same architecture used by global IONIQ models such as the IONIQ 5. It will be Hyundai's first locally produced EV in India.\n\nHyundai is investing $15.5 billion to expand its presence in India by 2032, including manufacturing capacity and a local supply chain, and says India will play a role as an export hub. The company has not confirmed which export markets will receive the IONIQ P.\n\n## Pleos Connect and ADAS\n\nSpy video of a test mule shows a large central display running Hyundai's next-generation Pleos Connect infotainment system. It is built on Android Automotive OS, splits the screen into driving, app, and shortcut sections, supports split-screen multitasking, and includes Gleo AI voice assistant. Hyundai says the IONIQ P will also get a Level 2 advanced driver assistance system.\n\n## Why it matters for US buyers\n\nHyundai plans to bring Pleos Connect to around 20 million Hyundai, Kia, and Genesis vehicles by 2030, so the software will spread across the global lineup even if the IONIQ P itself stays focused on India. For now, US shoppers should treat the IONIQ P as a signal of where Hyundai's affordable EV hardware and software are heading, not as a confirmed US model.",
+      "author": "Redaksi EVKita",
+      "category": "Explainer",
+      "tags": [
+        "Hyundai",
+        "IONIQ P",
+        "E-GMP",
+        "Pleos Connect",
+        "2026"
+      ],
+      "sources": [
+        {
+          "label": "Electrek — Hyundai's new IONIQ P EV spotted with a big screen and a high-tech cabin",
+          "url": "https://electrek.co/2026/12/24/hyundai-ioniq-p-ev-spotted-big-screen-high-tech-cabin/"
+        },
+        {
+          "label": "Hyundai Worldwide",
+          "url": "https://www.hyundai.com/worldwide/en"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/hyundai-ioniq-p-e-gmp.webp",
+      "seoTitle": "Hyundai IONIQ P: Affordable E-GMP EV With Big Screen and High-Tech Cabin",
+      "keywords": "Hyundai, IONIQ P, E-GMP, Pleos Connect, 2026",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-25",
+      "status": "published",
+      "publishAt": "",
+      "updatedAt": "2026-12-25T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-us-2026-12-25-tesla-cybercab",
+      "title": "Tesla Cybercab's First Customer Delivery: What $29,990 Plus $299 a Month Buys",
+      "slug": "tesla-cybercab-29990-robotaxi-economics",
+      "excerpt": "Tesla delivered its first customer Cybercab in Austin just before Christmas for $29,990 plus $299 a month. Here is what the robotaxi economics look like today and what is still unproven.",
+      "body": "## The short version\n\nTesla delivered its first customer Cybercab in Austin, Texas, just before Christmas 2026, and the car reportedly drove itself to the buyer's home. The buyer was Matt Holm, head of the Tesla Owners Club of Austin, according to CleanTechnica. The vehicle is now in private hands, but its ability to operate without a driver remains limited to designated areas.\n\n## The price structure\n\nFor buyers who live in a designated area and are able to purchase a Cybercab, Tesla lists the vehicle at $29,990 plus a monthly fee of $299, which CleanTechnica notes is current and subject to change. That is a different ownership model from a conventional car: a lower upfront price paired with ongoing software and service payments.\n\n## Why the monthly fee matters\n\nA $299 monthly payment works out to roughly $3,588 a year before insurance, charging, and maintenance. For a robotaxi operator, the math only works if the vehicle can run enough paid trips or replace enough personal driving to justify the subscription. For an individual owner, the value depends on how much the car can actually drive autonomously in daily use.\n\n## What is still unproven\n\nThe first delivery is a milestone, but it is not proof of a nationwide robotaxi network. The car cannot yet drive itself from Austin to Los Angeles, and regulatory approval, service territory, and reliability at scale remain open questions. Tesla has also limited the early Cybercab to a single color, which hints at how constrained early production is. Treat the delivery as a first step, not the finished economics.",
+      "author": "Redaksi EVKita",
+      "category": "Explainer",
+      "tags": [
+        "Tesla",
+        "Cybercab",
+        "robotaxi",
+        "EV economics",
+        "2026"
+      ],
+      "sources": [
+        {
+          "label": "CleanTechnica — Tesla Delivers 1st Customer Cybercab Just Before Christmas",
+          "url": "https://cleantechnica.com/2026/12/24/tesla-delivers-1st-customer-cybercab-just-before-christmas/"
+        },
+        {
+          "label": "Tesla — Cybercab",
+          "url": "https://www.tesla.com/cybercab"
+        },
+        {
+          "label": "Photo: Tesla_Cybercab_at_Santana_Row_oblique_view_dllu.jpg / Wikimedia Commons (CC BY-SA 4.0) — Dllu",
+          "url": "https://commons.wikimedia.org/wiki/File:Tesla_Cybercab_at_Santana_Row_oblique_view_dllu.jpg"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/tesla-cybercab-economics.webp",
+      "seoTitle": "Tesla Cybercab's First Customer Delivery: What $29,990 Plus $299 a Month Buys",
+      "keywords": "Tesla, Cybercab, robotaxi, EV economics, 2026",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-25",
+      "status": "published",
+      "publishAt": "",
+      "updatedAt": "2026-12-25T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-cn-2026-12-25-byd-3000-flash",
+      "title": "比亚迪第3000座高速闪充站落地吉林查干湖，展示极寒补能能力",
+      "slug": "byd-3000-zuichongzhan-gaosu-buneng",
+      "excerpt": "比亚迪将于12月26日在吉林松原查干湖服务区启用第3000座高速闪充站，超过原定2000座的年度目标50%，并展示零下20摄氏度环境下的闪充表现。",
+      "body": "## 核心信息\n\n比亚迪将于2026年12月26日（周六）在吉林省松原市查干湖服务区举行第3000座高速闪充站的启用仪式。当地当时气温约为零下20摄氏度，比亚迪借此展示闪充技术在极寒环境下的表现。\n\n## 目标提前完成并超额50%\n\n比亚迪在2026年3月5日发布\"闪充中国\"战略，计划到2026年底建成20000座闪充站，其中高速站2000座。公司已于9月24日提前约三个月完成2000座高速站目标，随后三个月又新增1000座，使第3000座高速站比原年度目标高出50%。\n\n## 网络规模\n\n比亚迪未公布闪充站最新总数，但官方数据可供参考：截至10月7日，公司已建成12165座闪充站，其中高速站2111座，覆盖341座城市；截至11月20日，闪充网络覆盖345座城市，共有31014个充电枪，其中5572个位于高速公路，服务用户超过357万。\n\n## 技术与极寒表现\n\n比亚迪3月发布的新一代闪充桩单枪最大输出功率1500千瓦。搭配第二代刀片电池，车辆在常温下可从10%充至70%用时5分钟、充至97%用时9分钟；在零下30摄氏度环境下，可从20%充至97%用时12分钟。12月6日，比亚迪在黑龙江漠河投运了中国最北端的闪充站。\n\n## 海外与商用车拓展\n\n除国内乘用车网络外，比亚迪也在拓展闪充技术的应用场景：12月24日推出搭载闪充技术的T5纯电轻卡，12月中旬签署协议将1500千瓦闪充桩引入英国。",
+      "author": "Redaksi EVKita",
+      "category": "行业",
+      "tags": [
+        "比亚迪",
+        "闪充",
+        "高速服务区",
+        "充电基础设施",
+        "2026"
+      ],
+      "sources": [
+        {
+          "label": "CnEVPost — BYD to open 3,000th highway flash-charging station in northeast China",
+          "url": "https://cnevpost.com/2026/12/25/byd-to-open-3000th-highway-flash-charging-station-china/"
+        },
+        {
+          "label": "比亚迪官方网站",
+          "url": "https://www.byd.com/cn"
+        },
+        {
+          "label": "图片：BYD_Flash_Charging_in_Guilin_2.jpg / Wikimedia Commons（CC0）— Renek78",
+          "url": "https://commons.wikimedia.org/wiki/File:BYD_Flash_Charging_in_Guilin_2.jpg"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/byd-3000-flash-station-guide.webp",
+      "seoTitle": "比亚迪第3000座高速闪充站落地吉林查干湖，展示极寒补能能力",
+      "keywords": "比亚迪, 闪充, 高速服务区, 充电基础设施, 2026",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-25",
+      "status": "published",
+      "publishAt": "",
+      "updatedAt": "2026-12-25T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-cn-2026-12-25-byd-gods-eye",
+      "title": "比亚迪12月27日举行智能化发布会，天神之眼C或迎城市领航升级",
+      "slug": "byd-tianshenzhiyan-c-chengshi-linghang-2026",
+      "excerpt": "比亚迪宣布12月27日晚7点举行车辆智能化发布会，官方海报暗示入门级天神之眼C辅助驾驶系统将获得城市领航能力。",
+      "body": "## 核心信息\n\n比亚迪12月25日在微博宣布，将于12月27日晚7点（北京时间）举行车辆智能化发布会，预告智能技术将迎来\"超出预期\"的升级与进化。公司未公布具体技术细节，但官方预告海报暗示入门级天神之眼C辅助驾驶系统可能获得城市领航能力。\n\n## 海报暗示\n\n海报底部写有\"宜成好事\"，其中\"成\"\"事\"的拼音以红色标出，与\"城市\"谐音，指向城市领航功能。\n\n## 天神之眼C的升级路径\n\n在5月28日的智能化战略发布会上，比亚迪宣布天神之眼C将升级至4.0版本，基于无图端到端架构实现\"准城市领航\"能力。按当时公布的时间表，该功能9月开启首批推送，12月全面推送，因此本次发布会正处在交付窗口内。\n\n## 天神之眼的三条产品线\n\n比亚迪于2025年2月10日正式发布天神之眼智能驾驶系统，分为三个主要分支：天神之眼C（DiPilot 100）采用纯视觉摄像头方案，不使用激光雷达，主要搭载于较亲民的车型；天神之眼B（DiPilot 300）配备1至2颗激光雷达，主要用于中高端车型以及腾势、方程豹品牌；天神之眼A（DiPilot 600）配备3颗激光雷达，主要用于超豪华品牌仰望。\n\n## 数据规模\n\n比亚迪12月15日公布的数据显示，截至11月30日，搭载天神之眼及华为乾崑ADS辅助驾驶系统的车型累计销量超过441万辆；仅11月，辅助驾驶车型销量就达到221683辆。目前搭载天神之眼的车辆每天产生超过2.7亿公里（1.68亿英里）的辅助驾驶数据，为算法迭代提供规模支撑。",
+      "author": "Redaksi EVKita",
+      "category": "产品",
+      "tags": [
+        "比亚迪",
+        "天神之眼",
+        "城市领航",
+        "智能驾驶",
+        "2026"
+      ],
+      "sources": [
+        {
+          "label": "CnEVPost — BYD to hold vehicle intelligence event on December 27",
+          "url": "https://cnevpost.com/2026/12/25/byd-vehicle-intelligence-event-dec-27-2026/"
+        },
+        {
+          "label": "比亚迪官方网站",
+          "url": "https://www.byd.com/cn"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/byd-gods-eye-city-navigation.webp",
+      "seoTitle": "比亚迪12月27日举行智能化发布会，天神之眼C或迎城市领航升级",
+      "keywords": "比亚迪, 天神之眼, 城市领航, 智能驾驶, 2026",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-25",
+      "status": "published",
+      "publishAt": "",
+      "updatedAt": "2026-12-25T03:00:00.000Z",
       "updatedBy": "Redaksi EVKita"
     }
   ],
