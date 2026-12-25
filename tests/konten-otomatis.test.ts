@@ -11,6 +11,7 @@ import {
   usulanKeEntri,
   idUnik,
 } from "../src/lib/konten-otomatis-aturan.js";
+import { ringkasArtikelOtomatis } from "../src/lib/konten-otomatis";
 
 /**
  * Aturan konten otomatis dipakai dua tempat: mesin server dan panel admin.
@@ -316,5 +317,86 @@ describe("idUnik", () => {
     const terpakai = new Set<string>();
     assert.equal(idUnik("!!!", terpakai), "entri");
     assert.equal(idUnik("", terpakai), "entri-2");
+  });
+});
+
+describe("ringkasArtikelOtomatis", () => {
+  const edisiSukses = (judul: string) => ({
+    ok: true,
+    tanggal: "2026-12-25",
+    strategi: "panduan",
+    judul,
+    id: `auto-${judul}`,
+    drafTunggu: 0,
+    dipangkas: 0,
+    biayaRupiah: 100,
+    errorKey: "",
+  });
+
+  it("menghitung ketiga edisi yang berhasil ditulis", () => {
+    const hasil = ringkasArtikelOtomatis({
+      ...edisiSukses("ID"),
+      hasilUs: edisiSukses("US"),
+      hasilCn: edisiSukses("CN"),
+    });
+    assert.equal(hasil.ditulis, 3);
+    assert.equal(hasil.gagal, 0);
+    assert.deepEqual(hasil.rincian.map((r) => r.tahap), ["artikel.id", "artikel.us", "artikel.cn"]);
+    assert.ok(hasil.rincian.every((r) => r.ok && !r.errorKey));
+  });
+
+  it("satu edisi gagal tidak menghapus hitungan edisi lain", () => {
+    const hasil = ringkasArtikelOtomatis({
+      ...edisiSukses("ID"),
+      hasilUs: { ...edisiSukses(""), ok: false, judul: "", errorKey: "err.ai.tidakTerhubung" },
+      hasilCn: edisiSukses("CN"),
+    });
+    assert.equal(hasil.ditulis, 2);
+    assert.equal(hasil.gagal, 1);
+    const us = hasil.rincian.find((r) => r.tahap === "artikel.us");
+    assert.equal(us?.ok, false);
+    assert.equal(us?.errorKey, "err.ai.tidakTerhubung");
+  });
+
+  it("putaran yang dilewati bukan kegagalan", () => {
+    const hasil = ringkasArtikelOtomatis({ dilewati: true, alasan: "sudahHariIni" });
+    assert.equal(hasil.ditulis, 0);
+    assert.equal(hasil.gagal, 0);
+    assert.equal(hasil.rincian.length, 1);
+    assert.equal(hasil.rincian[0].ok, true);
+    assert.equal(hasil.rincian[0].detail, "sudahHariIni");
+  });
+
+  it("antrean penuh dan topik habis memakai kunci terjemahan panel", () => {
+    const hasil = ringkasArtikelOtomatis({
+      ...edisiSukses(""),
+      ok: true,
+      judul: "",
+      errorKey: "penuh",
+      hasilUs: { ...edisiSukses(""), ok: false, judul: "", errorKey: "topikHabis" },
+      hasilCn: edisiSukses("CN"),
+    });
+    assert.equal(hasil.ditulis, 1);
+    assert.equal(hasil.gagal, 0);
+    assert.equal(hasil.rincian[0].ok, true);
+    assert.equal(hasil.rincian[0].errorKey, "drafauto.alasan.penuh");
+    assert.equal(hasil.rincian[1].ok, false);
+    assert.equal(hasil.rincian[1].errorKey, "drafauto.alasan.topikHabis");
+  });
+
+  it("pesan galat mentah ditampilkan sebagai detail, bukan kunci terjemahan", () => {
+    const hasil = ringkasArtikelOtomatis({
+      ...edisiSukses(""),
+      ok: false,
+      judul: "",
+      errorKey: "fetch failed",
+      hasilUs: undefined,
+      hasilCn: undefined,
+    });
+    assert.equal(hasil.ditulis, 0);
+    assert.equal(hasil.gagal, 1);
+    assert.equal(hasil.rincian.length, 1);
+    assert.equal(hasil.rincian[0].detail, "fetch failed");
+    assert.equal(hasil.rincian[0].errorKey, "");
   });
 });

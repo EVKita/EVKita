@@ -394,6 +394,69 @@ function idUsulan(col: string, wilayah: string): string {
 }
 
 /**
+ * Menerjemahkan hasil `jalankanArtikel()` — tiga edisi sekaligus — menjadi
+ * baris rincian panel dan jumlah artikel yang benar-benar tertulis.
+ *
+ * Satu edisi gagal tidak boleh membatalkan edisi lain, dan `dilewati` bukan
+ * kegagalan. Kunci yang sudah punya terjemahan panel dipetakan ke kamusnya,
+ * bukan ditampilkan mentah.
+ */
+export function ringkasArtikelOtomatis(hasil: any): {
+  ditulis: number;
+  gagal: number;
+  rincian: RincianKonten[];
+} {
+  if (!hasil || hasil.dilewati) {
+    return {
+      ditulis: 0,
+      gagal: 0,
+      rincian: [{ tahap: "artikel", ok: true, detail: String(hasil?.alasan || "dilewati"), errorKey: "" }],
+    };
+  }
+
+  const rincian: RincianKonten[] = [];
+  let ditulis = 0;
+  let gagal = 0;
+  const peta: Record<string, string> = {
+    penuh: "drafauto.alasan.penuh",
+    topikHabis: "drafauto.alasan.topikHabis",
+  };
+  const edisi: [string, any][] = [
+    ["id", hasil],
+    ["us", hasil.hasilUs],
+    ["cn", hasil.hasilCn],
+  ];
+  for (const [kode, data] of edisi) {
+    if (!data || typeof data !== "object") continue;
+    const kunci = String(data.errorKey || "");
+    if (data.ok && !kunci) {
+      ditulis++;
+      rincian.push({ tahap: `artikel.${kode}`, ok: true, detail: String(data.judul || ""), errorKey: "" });
+      continue;
+    }
+    if (peta[kunci]) {
+      rincian.push({
+        tahap: `artikel.${kode}`,
+        ok: kunci === "penuh",
+        detail: "",
+        errorKey: peta[kunci],
+      });
+      continue;
+    }
+    gagal++;
+    const resmi = kunci.startsWith("err.") ? kunci : "";
+    const detail = resmi ? "" : kunci || "";
+    rincian.push({
+      tahap: `artikel.${kode}`,
+      ok: false,
+      detail,
+      errorKey: resmi || (detail ? "" : "drafauto.alasan.lain"),
+    });
+  }
+  return { ditulis, gagal, rincian };
+}
+
+/**
  * Satu putaran penuh. `paksa` melewati saklar dan penjaga "sekali sehari"
  * (dipakai tombol "Jalankan sekarang").
  */
@@ -425,9 +488,17 @@ export async function jalankanKontenOtomatis({ paksa = false }: { paksa?: boolea
     if (status.pengaturan.berita) {
       try {
         const hasil: any = await perbaruiBerita({ paksa });
-        const n = Number(hasil?.ditambah || hasil?.baru || 0) || 0;
-        status.terakhir.berita = n;
-        rincian.push({ tahap: "berita", ok: true, detail: String(hasil?.alasan || ""), errorKey: "" });
+        if (hasil?.dilewati) {
+          status.terakhir.berita = 0;
+          rincian.push({ tahap: "berita", ok: true, detail: String(hasil?.alasan || "dilewati"), errorKey: "" });
+        } else if (hasil?.ok === false || hasil?.error) {
+          status.terakhir.berita = 0;
+          status.terakhir.gagal++;
+          rincian.push({ tahap: "berita", ok: false, detail: String(hasil?.error || ""), errorKey: "" });
+        } else {
+          status.terakhir.berita = Number(hasil?.ditambah || hasil?.baru || 0) || 0;
+          rincian.push({ tahap: "berita", ok: true, detail: String(hasil?.alasan || ""), errorKey: "" });
+        }
       } catch (e: any) {
         status.terakhir.gagal++;
         rincian.push({ tahap: "berita", ok: false, detail: String(e?.message || e), errorKey: "" });
@@ -443,13 +514,10 @@ export async function jalankanKontenOtomatis({ paksa = false }: { paksa?: boolea
       } else {
         try {
           const hasil: any = await jalankanArtikel({ paksa });
-          status.terakhir.artikel = hasil?.ok ? 1 : 0;
-          rincian.push({
-            tahap: "artikel",
-            ok: !!hasil?.ok,
-            detail: String(hasil?.judul || hasil?.alasan || hasil?.errorKey || ""),
-            errorKey: String(hasil?.errorKey || ""),
-          });
+          const ringkas = ringkasArtikelOtomatis(hasil);
+          status.terakhir.artikel = ringkas.ditulis;
+          status.terakhir.gagal += ringkas.gagal;
+          rincian.push(...ringkas.rincian);
         } catch (e: any) {
           status.terakhir.gagal++;
           rincian.push({ tahap: "artikel", ok: false, detail: String(e?.message || e), errorKey: "" });

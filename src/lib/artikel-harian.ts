@@ -179,12 +179,18 @@ export function normalkanPengaturanArtikel(s: any): { aktif: boolean } {
 export function bacaArtikelHarian(): StatusArtikelHarian {
   const res = readJson<any>(BERKAS());
   const data = res.status === "ok" ? res.data : {};
+  const bacaHasil = (h: any): StatusArtikelHarian["hasil"] =>
+    h && typeof h === "object" ? { ...hasilKosong(), ...h } : null;
+  const hasilUs = bacaHasil(data?.hasilUs);
+  const hasilCn = bacaHasil(data?.hasilCn);
   return {
     pengaturan: normalkanPengaturanArtikel(data?.pengaturan),
     // `jalan` di disk bisa sisa putaran yang mati saat aplikasi dimulai ulang.
     jalan: !!data?.jalan && sedangJalan("artikel-harian", BATAS_MS_PUTARAN),
     tanggal: String(data?.tanggal || ""),
-    hasil: data?.hasil && typeof data.hasil === "object" ? { ...hasilKosong(), ...data.hasil } : null,
+    hasil: bacaHasil(data?.hasil),
+    ...(hasilUs ? { hasilUs } : {}),
+    ...(hasilCn ? { hasilCn } : {}),
     riwayat: Array.isArray(data?.riwayat) ? data.riwayat.filter((r: any) => r && r.kunci).slice(-90) : [],
   };
 }
@@ -722,15 +728,15 @@ export async function jalankanArtikel({ paksa = false }: { paksa?: boolean } = {
     status.tanggal = hasil.tanggal;
     status.hasil = hasil;
     status.hasilUs = hasilUs;
-    (status as any).hasilCn = hasilCn;
-    return { dilewati: false, ...hasil };
+    status.hasilCn = hasilCn;
+    return { dilewati: false, ...hasil, hasilUs, hasilCn };
   } catch (e: any) {
     hasil.errorKey = String((e && e.message) || e);
     status.tanggal = hasil.tanggal;
     status.hasil = hasil;
     status.hasilUs = hasilUs;
-    (status as any).hasilCn = hasilCn;
-    return { dilewati: false, ...hasil };
+    status.hasilCn = hasilCn;
+    return { dilewati: false, ...hasil, hasilUs, hasilCn };
   } finally {
     status.jalan = false;
     selesaiJalan("artikel-harian");
