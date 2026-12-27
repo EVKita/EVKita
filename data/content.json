@@ -1,5 +1,5 @@
 {
-  "revision": "my3qe67e-2d90720f",
+  "revision": "my5hfpxm-c90e610a",
   "site": {
     "brandText": "EVKita",
     "brandSuffix": ".com",
@@ -8125,6 +8125,81 @@
       "publishAt": "2026-12-26T10:00:00+07:00",
       "updatedAt": "2026-12-26T03:00:00.000Z",
       "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "spklu-us-2026-12-27-evolve-ny-ancram",
+      "name": "EVolve NY Fast Chargers — Doves Diner, Ancram",
+      "operator": "New York Power Authority (EVolve NY)",
+      "jenis": "Mobil",
+      "area": "Ancram, New York (Hudson Valley / Taconic State Parkway)",
+      "address": "Doves Diner, 1016 NY-82, Ancram, NY (just off the Taconic State Parkway)",
+      "power": "4 ports, up to 350 kW",
+      "connector": "CCS1",
+      "arus": "DC",
+      "baruSampai": "2027-01-26",
+      "count": 4,
+      "hours": "24/7",
+      "price": "Credit card accepted; no subscription or membership required",
+      "website": "https://evolveny.nypa.gov/",
+      "mapUrl": "https://maps.google.com/?q=Doves+Diner+1016+NY-82+Ancram+NY",
+      "note": "Opened in December 2026 and announced by NYPA on Dec 22. Four high-speed CCS charging ports up to 350 kW at Doves Diner just off the Taconic State Parkway, filling a charging gap along the Taconic corridor. The site brings the EVolve NY network to 352 chargers at 76 sites, with a 400-charger goal expected in early 2027. EVolve NY chargers operate on the Electrify America network; compatible EVs can charge in as little as 30 minutes. Credit cards are accepted with no membership required. The first 400 diner customers received free EVolve-branded coffee during the opening.",
+      "image": "/gambar/spklu/spklu-us-2026-12-27-evolve-ny-ancram.webp",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-27T10:00:00+07:00",
+      "updatedAt": "2026-12-27T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "spklu-cn-2026-12-27-majiaqiao-heavy-truck",
+      "name": "京沪高速马驹桥服务区重卡充电站",
+      "operator": "首发集团",
+      "jenis": "Mobil",
+      "area": "北京 通州（京沪高速马驹桥服务区）",
+      "address": "京沪高速（G2）马驹桥服务区（进京、出京双向各1座站）",
+      "power": "兆瓦级超充桩，双向合计12个重卡专用充电车位",
+      "connector": "重卡充电枪（以现场为准）",
+      "arus": "DC",
+      "baruSampai": "2027-01-26",
+      "count": 12,
+      "hours": "以服务区现场及官方公示为准",
+      "price": "按电量计费（以现场公示为准）",
+      "website": "http://bj.people.com.cn/n2/2026/1227/c14540-41791022.html",
+      "mapUrl": "https://maps.google.com/?q=马驹桥服务区+京沪高速",
+      "note": "人民网12月27日报道，京沪高速马驹桥服务区重卡充电站建成投运，面向京津方向物流枢纽节点，双向各建设1座重卡充电站，合计设置12个重卡专用充电车位。场站配套建设充电安全岛，实现充电设备、通行通道、作业区域物理隔离；配备兆瓦级超充桩，可将重卡充电至80%的时间由常规约40分钟压缩至30分钟以内。主要服务京津跨省干线货运，以及通州、亦庄周边产业园区和快递集散中心运输车辆。项目由首发集团实施，是北京零碳公路运输通道示范项目之一。",
+      "image": "/gambar/spklu/spklu-cn-2026-12-27-majiaqiao-heavy-truck.webp",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-27T10:00:00+07:00",
+      "updatedAt": "2026-12-27T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "spklu-cn-2026-12-27-doudian-heavy-truck",
+      "name": "京港澳高速窦店服务区重卡充电站",
+      "operator": "首发集团",
+      "jenis": "Mobil",
+      "area": "北京 房山（京港澳高速窦店服务区）",
+      "address": "京港澳高速（G4）窦店服务区（进京、出京双向各1座站）",
+      "power": "兆瓦级超充桩，双向合计10个重卡专用充电车位",
+      "connector": "重卡充电枪（以现场为准）",
+      "arus": "DC",
+      "baruSampai": "2027-01-26",
+      "count": 10,
+      "hours": "以服务区现场及官方公示为准",
+      "price": "按电量计费（以现场公示为准）",
+      "website": "https://xinwen.bjd.com.cn/content/s6b2e58e1e4b0e42f8f049c77.html",
+      "mapUrl": "https://maps.google.com/?q=窦店服务区+京港澳高速",
+      "note": "人民网12月27日报道，京港澳高速窦店服务区重卡充电站建成投运，立足北京西南门户、衔接河北及中原方向货运通道。进京、出京双向各设1座站，合计10个重卡专用车位；出京方向为45°斜列式车位，便于顺向驶入、直接驶离，进京方向为垂直式车位，便于有序排队。场站配套充电安全岛实现物理隔离，配备兆瓦级超充桩，可将重卡充至80%的时间由约40分钟缩短至30分钟以内。主要服务农副产品保供、快递快运、产业物资集散和建材运输车流，覆盖新发地、房山物流园区、邮政快件转运中心及丰台建材企业车队。",
+      "image": "/gambar/spklu/spklu-cn-2026-12-27-doudian-heavy-truck.webp",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-27T10:00:00+07:00",
+      "updatedAt": "2026-12-27T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
     }
   ],
   "bengkel": [
@@ -12553,6 +12628,108 @@
       "publishAt": "2026-12-26T10:00:00+07:00",
       "updatedAt": "2026-12-26T03:00:00.000Z",
       "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-id-2026-12-27-nataru-pln-5550-spklu",
+      "title": "PLN Siagakan 5.550 SPKLU dan 69 Ribu Personel Sepanjang Libur Nataru 2026/2027",
+      "source": "JournalArta",
+      "url": "https://journalarta.com/news/2026/12/27/pln-siagakan-5550-spklu-nataru-2026-2027",
+      "date": "2026-12-27",
+      "image": "/gambar/berita/berita-id-2026-12-27-nataru-pln-5550-spklu.webp",
+      "video": "",
+      "excerpt": "PLN bersama mitra menyiagakan 5.550 SPKLU di 3.413 lokasi dan lebih dari 69 ribu personel selama libur Natal 2026 dan Tahun Baru 2027. ESDM memperkirakan sekitar 34 ribu kendaraan listrik bergerak, naik sekitar 1,72 kali dari periode yang sama tahun lalu.",
+      "featured": true,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-27T10:00:00+07:00",
+      "updatedAt": "2026-12-27T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-id-2026-12-27-gaikindo-penjualan-bev-2026",
+      "title": "Gaikindo: Penjualan BEV Indonesia Januari–November 2026 Capai 150.666 Unit, Naik 83,49%",
+      "source": "JournalArta",
+      "url": "https://journalarta.com/news/2026/12/26/penjualan-mobil-listrik-2026-naik-lcgc-tertekan",
+      "date": "2026-12-27",
+      "image": "/gambar/berita/berita-id-2026-12-27-gaikindo-penjualan-bev-2026.webp",
+      "video": "",
+      "excerpt": "Gaikindo mencatat wholesales BEV Januari–November 2026 mencapai 150.666 unit, naik 83,49% dari 82.110 unit, dengan pangsa pasar naik dari 11,6% ke 17,8%. Penjualan hybrid juga tumbuh 41,9% menjadi 81.315 unit, sementara total pasar mobil nasional naik 19,2% menjadi 845.539 unit.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-27T10:00:00+07:00",
+      "updatedAt": "2026-12-27T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-us-2026-12-27-evolve-ny-ancram",
+      "title": "EVolve NY Opens Four Fast Chargers at Doves Diner in Ancram",
+      "source": "New York Power Authority",
+      "url": "https://www.nypa.gov/News/Press-Releases/2026/20261222-ev",
+      "date": "2026-12-27",
+      "image": "/gambar/berita/berita-us-2026-12-27-evolve-ny-ancram.webp",
+      "video": "",
+      "excerpt": "The New York Power Authority has opened four new EV fast chargers at Doves Diner on Route 82 in Ancram, just off the Taconic State Parkway. The addition brings the EVolve NY network to 352 chargers at 76 sites, with a 400-charger goal set for early 2027.",
+      "featured": true,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-27T10:00:00+07:00",
+      "updatedAt": "2026-12-27T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-us-2026-12-27-electrify-america-2027",
+      "title": "Electrify America Plans to Keep Expanding in 2027 After VW Settlement Funding Ends",
+      "source": "Electrify America / CarScoops",
+      "url": "https://media.electrifyamerica.com/releases/297",
+      "date": "2026-12-27",
+      "image": "/gambar/berita/berita-us-2026-12-27-electrify-america-2027.webp",
+      "video": "",
+      "excerpt": "Electrify America says its buildout will continue after Volkswagen's Dieselgate consent-decree funding ends in early 2027, keeping the pace of about 700 chargers and 140 stations a year while adding larger hubs, NACS retrofits, and pilots of 800 kW chargers.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-27T10:00:00+07:00",
+      "updatedAt": "2026-12-27T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-cn-2026-12-27-beijing-heavy-truck-charging",
+      "title": "北京京沪高速马驹桥、京港澳高速窦店两座重卡充电站建成投运",
+      "source": "人民网北京频道",
+      "url": "http://bj.people.com.cn/n2/2026/1227/c14540-41791022.html",
+      "date": "2026-12-27",
+      "image": "/gambar/berita/berita-cn-2026-12-27-beijing-heavy-truck-charging.webp",
+      "video": "",
+      "excerpt": "近日，京沪高速马驹桥服务区、京港澳高速窦店服务区两座重卡充电站建成投运，双向合计设置22个重卡专用充电车位。两处场站均配备兆瓦级超充桩和充电安全岛，可将重卡充电至80%的时间由常规约40分钟压缩至30分钟以内。",
+      "featured": true,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-27T10:00:00+07:00",
+      "updatedAt": "2026-12-27T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-cn-2026-12-27-guangzhou-v2g-355",
+      "title": "广州车网互动累计放电量超355万千瓦时，居全国第一",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754963.shtml",
+      "date": "2026-12-27",
+      "image": "/gambar/berita/berita-cn-2026-12-27-guangzhou-v2g-355.webp",
+      "video": "",
+      "excerpt": "南方电网广东广州供电局12月25日消息，自2025年3月成为全国车网互动试点城市以来，广州车网互动累计放电量超过355万千瓦时，参与双向充放电的车辆超过1.6万辆。截至10月底，全市已投运双向充电桩2094个，聚合可调资源84万千瓦。",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-27T10:00:00+07:00",
+      "updatedAt": "2026-12-27T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
     }
   ],
   "komunitas": [
@@ -14621,6 +14798,84 @@
       "wilayah": "cn",
       "publishAt": "2026-12-26T10:00:00+07:00",
       "updatedAt": "2026-12-26T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-id-2026-12-27-motor-listrik-bali",
+      "name": "Komunitas Sepeda & Motor Listrik Bali — Jual Beli, Service & Solusi",
+      "source": "Grup Facebook Komunitas Sepeda & Motor Listrik Bali",
+      "url": "https://www.facebook.com/groups/2019659968387033",
+      "note": "Grup Facebook khusus pengguna sepeda dan motor listrik di Bali yang beranggotakan lebih dari 6.000 orang. Isinya seputar tanya jawab perawatan baterai, rekomendasi bengkel dan suku cadang, jual beli unit, serta berbagi pengalaman harian di jalan Bali. Cocok bagi pemilik atau calon pengguna yang ingin mendapat informasi praktis dari pengguna lain di regional yang sama.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-27T10:00:00+07:00",
+      "updatedAt": "2026-12-27T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-id-2026-12-27-ebike-motor-listrik-indonesia",
+      "name": "Sepeda/Motor Listrik (eBike/eBicycle) Indonesia",
+      "source": "Grup Facebook Sepeda/Motor Listrik Indonesia",
+      "url": "https://www.facebook.com/groups/125970821404240",
+      "note": "Komunitas nasional pengguna sepeda listrik dan motor listrik dengan lebih dari 11.000 anggota. Anggota aktif berbagi pengalaman modifikasi, perawatan baterai, tips menghemat daya, informasi bengkel, serta diskusi sebelum membeli unit. Berguna bagi pemilik kendaraan listrik ringan yang mencari jawaban praktis dari sesama pengguna.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-27T10:00:00+07:00",
+      "updatedAt": "2026-12-27T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-us-2026-12-27-electric-motorcycles",
+      "name": "r/ElectricMotorcycles — Reddit Community for Electric Motorcycle Riders",
+      "source": "Reddit",
+      "url": "https://www.reddit.com/r/Electricmotorcycles/",
+      "note": "Active Reddit community of about 11,000 members focused on road-legal electric motorcycles and electric dirt bikes. Threads cover models from Zero, LiveWire, Energica, Ryvid, Surron and others, real-world range, charging, maintenance, repairs, buying advice and owner experiences. Useful for US riders seeking candid troubleshooting help and shopping feedback.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-27T10:00:00+07:00",
+      "updatedAt": "2026-12-27T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-us-2026-12-27-zero-forum",
+      "name": "Zero Electric Motorcycle Forums — Independent Owners Community",
+      "source": "Zero Forum",
+      "url": "https://zero-forum.com/",
+      "note": "Independent forum for Zero Motorcycles owners and riders, running since December 2011. Discussions cover models, real-world range, charging, accessories, maintenance and troubleshooting, with owners sharing fixes, modifications and buying advice. A practical long-term resource for US electric motorcycle riders.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-27T10:00:00+07:00",
+      "updatedAt": "2026-12-27T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-cn-2026-12-27-chery-xiaoqi",
+      "name": "奇瑞小奇同学汇 — 奇瑞汽车官方车主社区",
+      "source": "奇瑞汽车",
+      "url": "https://cheryclub.chery.cn/home",
+      "note": "奇瑞汽车官方车主社区，可在网页端或奇瑞汽车App内使用。社区包含小奇社团、小奇同学会、车友活动、用车分享与维保救援等内容，官方账号会发布商城权益、试驾及车主活动信息。适合奇瑞新能源与燃油车主交流用车经验、寻找车友并获取官方服务入口。",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-27T10:00:00+07:00",
+      "updatedAt": "2026-12-27T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-cn-2026-12-27-gac-trumpchi",
+      "name": "广汽传祺 祺友圈 — 广汽传祺官方车主社区",
+      "source": "广汽传祺",
+      "url": "https://gacmotor.com/blessing/tacu",
+      "note": "广汽传祺官方网站内的车主社区入口，并集成于广汽传祺App。提供车友会活动、用车分享、维保预约、道路救援与透明车间等服务，覆盖传祺E8、E9、ES9等新能源车型车主。适合车主获取官方活动与保养信息，并与其他车主交流用车经验。",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-27T10:00:00+07:00",
+      "updatedAt": "2026-12-27T03:00:00.000Z",
       "updatedBy": "Redaksi EVKita"
     }
   ],
@@ -28153,6 +28408,264 @@
       "status": "published",
       "publishAt": "",
       "updatedAt": "2026-12-26T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-id-2026-12-27-penjualan-bev-hybrid-2026",
+      "title": "Membaca Lonjakan BEV dan Hybrid Indonesia 2026: Apa Artinya bagi Calon Pembeli?",
+      "slug": "lonjakan-bev-hybrid-2026-analisis-gaikindo",
+      "excerpt": "Penjualan BEV Januari–November 2026 naik 83,49% dan hybrid 41,9%. Di balik angka Gaikindo ada pergeseran pilihan konsumen, tekanan pada LCGC, serta pelajaran penting bagi calon pembeli EV.",
+      "body": "## Ringkasan\n\nPasar mobil listrik Indonesia mencatat tahun yang kuat. Gabungan Industri Kendaraan Bermotor Indonesia (Gaikindo) mencatat wholesales battery electric vehicle (BEV) sepanjang Januari–November 2026 mencapai 150.666 unit, melonjak 83,49 persen dari 82.110 unit pada periode yang sama 2025. Pangsa BEV terhadap total wholesales nasional naik dari 11,6 persen menjadi 17,8 persen.\n\nSecara keseluruhan, wholesales kendaraan bermotor naik 19,2 persen menjadi 845.539 unit dari 709.587 unit, sementara penjualan ritel naik 14,2 persen menjadi 844.739 unit. Angka itu masih di bawah target tahunan Gaikindo sebesar 850.000 unit dan belum melewati batas satu juta unit yang oleh industri disebut sebagai one million trap.\n\n## Hybrid ikut tumbuh cepat\n\nKendaraan hybrid juga mencatat pertumbuhan. Wholesales hybrid Januari–November 2026 mencapai 81.315 unit, naik 41,9 persen dari 57.312 unit pada 2025, atau sekitar 37,7 persen dari total penjualan kendaraan elektrifikasi. Toyota Kijang Innova Zenix HEV memimpin dengan 25.116 unit, diikuti Toyota Veloz HEV 23.075 unit, Suzuki XL-7 Hybrid 7.156 unit, Fronx Hybrid 5.087 unit, dan Honda HR-V e:HEV 3.862 unit.\n\nKombinasi BEV dan hybrid menunjukkan bahwa konsumen Indonesia tidak lagi memandang elektrifikasi sebagai satu pilihan tunggal. BEV menawarkan biaya operasional rendah dan pengalaman berkendara listrik penuh, sedangkan hybrid menjadi jembatan bagi pengguna yang belum siap bergantung pada pengisi daya publik.\n\n## Mengapa BEV melonjak?\n\nBeberapa faktor saling menguatkan. Pertama, pilihan model jauh lebih banyak dan hadir di berbagai rentang harga, dengan kontribusi merek seperti BYD, Jaecoo, Geely, Wuling, dan VinFast. Kedua, perakitan lokal mulai berjalan: VinFast memproduksi mobil di Subang, Jawa Barat, sejak Januari 2026, dan BYD meresmikan fasilitas pabriknya di Subang pada 3 September 2026. Perakitan lokal membantu menekan biaya, mempercepat ketersediaan unit, dan memperkuat layanan purna jual.\n\nKetiga, jaringan pengisian daya terus bertambah dan edukasi konsumen meningkat. Meski begitu, pertumbuhan BEV belum sepenuhnya mengangkat segmen mobil murah. Gaikindo menyebut daya beli yang lemah masih menekan penjualan LCGC, sementara pasar kendaraan niaga menghadapi tekanan dari peningkatan impor truk.\n\n## Apa artinya bagi calon pembeli?\n\nBagi calon pembeli, tahun 2026 memberi posisi tawar yang lebih baik: pilihan lebih banyak, kompetisi harga lebih ketat, dan ketersediaan suku cadang yang membaik seiring lokalnya produksi. Namun beberapa hal tetap perlu diperiksa sebelum memutuskan:\n\n- **Kesesuaian dengan pola perjalanan.** Jika mayoritas pemakaian harian di kota dan ada akses pengisian rumah, BEV bisa sangat hemat. Jika sering menempuh rute jauh tanpa kepastian pengisi daya, hybrid atau BEV dengan jangkauan lebih besar patut dipertimbangkan.\n- **Biaya kepemilikan total.** Bandingkan harga beli, asuransi, pajak, biaya listrik atau bahan bakar, servis berkala, dan nilai jual kembali. Diskon awal tidak selalu berarti kepemilikan lebih murah.\n- **Kesiapan purna jual.** Pastikan bengkel resmi dan jaringan pengisian daya tersedia di kota tempat tinggal, serta cek masa garansi baterai dan syaratnya.\n- **Kebutuhan pengisian daya.** Untuk pemakaian harian, pengisian di rumah semalam sudah mencukupi bagi banyak pengguna. Untuk perjalanan antarkota, pelajari lokasi SPKLU, jenis konektor, dan waktu pengisian sebelum berangkat.\n\n## Catatan penutup\n\nLonjakan 83,49 persen adalah sinyal bahwa transisi elektrifikasi di Indonesia mulai menemukan bentuknya. Tantangannya kini bukan lagi sekadar menghadirkan mobil listrik, melainkan menjaga pertumbuhan tetap sehat: harga yang masuk akal, layanan purna jual yang merata, pengisian daya yang andal, dan perhitungan biaya yang jujur bagi konsumen. Bagi calon pembeli, data Gaikindo sebaiknya menjadi titik awal riset, bukan satu-satunya dasar keputusan.",
+      "author": "Redaksi EVKita",
+      "category": "Analisis",
+      "tags": [
+        "BEV",
+        "hybrid",
+        "Gaikindo",
+        "penjualan 2026",
+        "panduan pembeli"
+      ],
+      "sources": [
+        {
+          "label": "JournalArta — Penjualan Mobil Listrik Naik 83,49%, LCGC Tertekan Daya Beli",
+          "url": "https://journalarta.com/news/2026/12/26/penjualan-mobil-listrik-2026-naik-lcgc-tertekan"
+        },
+        {
+          "label": "Asean Coverage — Indonesia hybrid vehicle sales rise 41.9% in January-November 2026",
+          "url": "https://tech.aseancoverage.com/news/indonesia-hybrid-vehicle-sales-rise-41-9-percent-in-january-november-2026/n10696"
+        },
+        {
+          "label": "Gaikindo — Gabungan Industri Kendaraan Bermotor Indonesia",
+          "url": "https://www.gaikindo.or.id/"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/artikel-id-2026-12-27-penjualan-bev-hybrid-2026.webp",
+      "seoTitle": "Membaca Lonjakan BEV dan Hybrid Indonesia 2026: Apa Artinya bagi Calon Pembeli?",
+      "keywords": "BEV, hybrid, Gaikindo, penjualan 2026, panduan pembeli",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-27",
+      "status": "published",
+      "publishAt": "",
+      "updatedAt": "2026-12-27T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-id-2026-12-27-pln-mobile-trip-planner-antreev",
+      "title": "Panduan Memakai Trip Planner dan AntreEV di PLN Mobile saat Libur Nataru",
+      "slug": "panduan-pln-mobile-trip-planner-antreev-nataru",
+      "excerpt": "Sebelum berangkat mudik atau liburan Nataru, pahami cara memakai Trip Planner untuk mencari SPKLU dan AntreEV untuk memantau antrean pengisian langsung dari aplikasi PLN Mobile.",
+      "body": "## Ringkasan\n\nLibur Natal dan Tahun Baru (Nataru) 2026/2027 menjadi ujian bagi infrastruktur pengisian kendaraan listrik. PLN bersama mitra menyiagakan 5.550 SPKLU di 3.413 lokasi, termasuk 1.945 unit di jalur mudik Trans Sumatra–Jawa–Bali, 384 SPKLU di 172 rest area, dan 18 SPKLU Mobile. Untuk membantu pengguna merencanakan perjalanan, PLN menyediakan fitur Trip Planner dan AntreEV di aplikasi PLN Mobile.\n\nBerikut panduan praktis memakai kedua fitur tersebut sebelum dan saat di perjalanan.\n\n## 1. Pastikan aplikasi dan akun siap\n\nUnduh atau perbarui aplikasi PLN Mobile dari toko aplikasi resmi, lalu masuk dengan akun Anda. Fitur kendaraan listrik berada di menu EV Digital Services atau Electric Vehicle.\n\n## 2. Merencanakan rute dengan Trip Planner\n\nTrip Planner membantu pengguna merencanakan rute, menemukan SPKLU di sepanjang jalur, dan memperkirakan kebutuhan pengisian daya.\n\n1. Buka menu EV Digital Services di PLN Mobile.\n2. Pilih Trip Planner.\n3. Masukkan titik keberangkatan dan tujuan.\n4. Periksa daftar SPKLU di sepanjang rute, termasuk lokasi, jenis konektor, jumlah unit, status ketersediaan, dan fasilitas di sekitarnya.\n5. Perkirakan kebutuhan pengisian daya dan pilih beberapa titik cadangan, terutama pada jam ramai.\n6. Gunakan navigasi ke SPKLU yang dipilih atau catat alamatnya untuk perjalanan.\n\nJangan hanya mengandalkan satu SPKLU. Untuk rute lintas provinsi, siapkan minimal satu titik cadangan dan pilih waktu istirahat di rest area yang memiliki lebih dari satu unit pengisian.\n\n## 3. Memantau antrean dengan AntreEV\n\nAntreEV membantu pengguna melihat kondisi antrean SPKLU sebelum tiba. Fitur ini diperkenalkan PLN pada September 2026 dan menampilkan posisi antrean serta estimasi waktu tunggu secara real time.\n\n1. Buka menu Electric Vehicle atau EV Digital Services di PLN Mobile.\n2. Pilih AntreEV untuk melihat kondisi antrean SPKLU.\n3. Pilih SPKLU tujuan dan periksa posisi antrean serta estimasi waktu tunggu.\n4. Setelah tiba di lokasi, pindai kode QR pada mesin pengisian untuk mengambil nomor antrean.\n5. Pantau notifikasi. Saat giliran tiba, lakukan konfirmasi dalam waktu maksimal dua menit. Jika tidak dikonfirmasi, antrean dibatalkan otomatis.\n6. Parkir di area yang tersedia dan segera pindahkan kendaraan setelah pengisian selesai agar pengguna lain bisa memakai fasilitas.\n\n## 4. Contoh kesiapan di Banten\n\nPLN UID Banten menyiapkan 309 mesin pengisian daya di 160 lokasi SPKLU yang tersebar di wilayah Banten, dengan SPKLU di jalur siaga beroperasi 24 jam. Dua unit SPKLU Mobile ditempatkan di Exit Tol Cikande dan ULP Anyer untuk mengantisipasi kendala pengisian daya. General Manager PLN UID Banten Tonny Bellamy mengimbau masyarakat memanfaatkan PLN Mobile sebelum perjalanan agar kebutuhan pengisian daya dapat direncanakan dengan baik.\n\n## 5. Daftar periksa sebelum berangkat\n\n- Periksa kembali rute dan daftar SPKLU di Trip Planner.\n- Siapkan kartu atau saldo pembayaran yang berlaku di PLN Mobile.\n- Pastikan konektor kendaraan sesuai dengan konektor SPKLU.\n- Isi daya di rumah atau di SPKLU awal sebelum masuk jalur padat.\n- Simpan nomor darurat dan ikuti arahan petugas di rest area.\n- Jangan memarkir kendaraan di slot pengisian setelah selesai mengisi daya.\n\nDengan perencanaan yang baik, perjalanan jauh dengan mobil listrik bukan lagi soal keberuntungan menemukan SPKLU, melainkan soal informasi yang cukup sebelum berangkat.",
+      "author": "Redaksi EVKita",
+      "category": "Panduan",
+      "tags": [
+        "PLN Mobile",
+        "Trip Planner",
+        "AntreEV",
+        "SPKLU",
+        "Nataru"
+      ],
+      "sources": [
+        {
+          "label": "Tribun Tangerang — Pakai Aplikasi PLN Mobile, Pengguna Mobil Listrik Bisa Pantau Antrean SPKLU Saat Liburan Nataru",
+          "url": "https://tangerang.tribunnews.com/pln-uid-banten/63466/pakai-aplikasi-pln-mobile-pengguna-mobil-listrik-bisa-pantau-antrean-spklu-saat-liburan-nataru"
+        },
+        {
+          "label": "RRI — Mudahkan Pengguna Pantau Antrean SPKLU, PLN Hadirkan Fitur AntreEV",
+          "url": "https://rri.co.id/jakarta/ekonomi/bisnis/2756279/mudahkan-pengguna-pantau-antrean-spklu-pln-hadirkan-fitur-antreev"
+        },
+        {
+          "label": "PLN — Informasi Kendaraan Listrik",
+          "url": "https://www.pln.co.id/informasi-kendaraan-listrik-id"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/artikel-id-2026-12-27-pln-mobile-trip-planner-antreev.webp",
+      "seoTitle": "Panduan Memakai Trip Planner dan AntreEV di PLN Mobile saat Libur Nataru",
+      "keywords": "PLN Mobile, Trip Planner, AntreEV, SPKLU, Nataru",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-27",
+      "status": "published",
+      "publishAt": "",
+      "updatedAt": "2026-12-27T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-us-2026-12-27-evolve-ny-guide",
+      "title": "How EVolve NY Works: 352 Fast Chargers, a 400 Goal, and What Drivers Need to Know",
+      "slug": "evolve-ny-fast-charging-network-guide-2026",
+      "excerpt": "EVolve NY now runs 352 fast chargers at 76 sites, with a 400-charger goal set for early 2027. Here is what drivers should know about finding sites, connectors, payment, and charging speeds.",
+      "body": "## The short version\n\nEVolve NY is the New York Power Authority's public fast-charging network and bills itself as the largest public power-owned fast-charging network in the country. With the opening of four new chargers at Doves Diner in Ancram, the network now has 352 chargers at 76 sites statewide. NYPA expects to reach 400 chargers in early 2027.\n\nNYPA places chargers at roughly 50-mile intervals along major travel corridors, making the network a practical backbone for road trips across New York State.\n\n## Where the new Ancram site fits\n\nThe Ancram station is at Doves Diner, 1016 NY-82, just off the Taconic State Parkway in Columbia County. It adds four high-speed charging ports to a corridor that previously had fewer options. NYPA President and CEO Justin E. Driscoll said the site fills an important gap along the Taconic corridor and gives travelers a convenient place to stop and support a local business.\n\nTo celebrate the opening, the first 400 diner customers received a complimentary EVolve-branded cup of take-out coffee. Other EVolve NY sites in the Hudson Valley are in Middletown, LaGrangeville, Kingston, Saugerties, Stony Point, Katonah, Goldens Bridge, and White Plains, with Mamaroneck expected in 2027.\n\n## How to charge on EVolve NY\n\n- **Find a site:** Use the EVolve NY map, the Electrify America app (EVolve NY chargers operate on the Electrify America network), PlugShare, A Better Route Planner, Apple Maps, Google Maps, or your vehicle's built-in navigation.\n- **Connectors and speed:** EVolve NY uses CCS fast-charging equipment, with speeds up to 350 kW depending on the site and the vehicle. A vehicle's own charging curve, battery temperature, and state of charge determine the actual rate.\n- **Payment:** Credit cards are accepted. No subscription or membership is required.\n- **How long it takes:** NYPA says compatible EVs can charge in as little as 30 minutes. Cold weather and charging above 80% will take longer.\n- **Plan around the stop:** Charging is fastest at a low state of charge. Arrive with roughly 10 to 20 percent remaining, charge only as much as you need for the next leg, and move the car when finished.\n\n## The bigger picture\n\nIn 2026, EVolve NY delivered enough electricity to support roughly 5 million miles of driving each month for nearly 50,000 customers. Earlier this year, NYPA opened 12 new fast chargers at LaGuardia International Airport, its largest single charging hub, and added sites in Flushing, Bayside, and Rosedale in Queens plus its first Brooklyn location in Canarsie. Six more sites are planned in municipal parking lots across New York City's outer boroughs by early next year.\n\nNew York State currently hosts 3,744 public fast chargers at 735 sites, according to the U.S. Department of Energy Alternative Fuels Data Center, with speeds ranging from 25 kW to 350 kW. For drivers, the practical takeaway is simple: check the app before leaving, confirm the connector, and keep a backup site in mind.",
+      "author": "Redaksi EVKita",
+      "category": "Charging",
+      "tags": [
+        "EVolve NY",
+        "NYPA",
+        "fast charging",
+        "New York",
+        "road trip"
+      ],
+      "sources": [
+        {
+          "label": "New York Power Authority — New York Power Authority Announces Opening of New Fast EV Chargers in Hudson Valley's Ancram",
+          "url": "https://www.nypa.gov/News/Press-Releases/2026/20261222-ev"
+        },
+        {
+          "label": "EVolve NY — Official network site",
+          "url": "https://evolveny.nypa.gov/"
+        },
+        {
+          "label": "Electric Drive Club — EVolve NY Ancram four CCS chargers, network reaches 352 points",
+          "url": "https://electricdriveclub.com/news/evolve-ny-ancram-four-ccs-chargers-network-350-points"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/artikel-us-2026-12-27-evolve-ny-guide.webp",
+      "seoTitle": "How EVolve NY Works: 352 Fast Chargers, a 400 Goal, and What Drivers Need to Know",
+      "keywords": "EVolve NY, NYPA, fast charging, New York, road trip",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-27",
+      "status": "published",
+      "publishAt": "",
+      "updatedAt": "2026-12-27T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-us-2026-12-27-electrify-america-800kw",
+      "title": "Electrify America in 2027: What Losing the VW Backstop Means for Drivers",
+      "slug": "electrify-america-2027-800kw-nacs-expansion",
+      "excerpt": "Volkswagen's Dieselgate funding commitment ends in early 2027, but Electrify America says expansion continues. Here is what is changing, from 800 kW charger pilots to NACS retrofits and larger charging hubs.",
+      "body": "## The short version\n\nElectrify America was created as part of Volkswagen's Dieselgate settlement, which required the automaker to invest $2 billion in zero-emission vehicle charging infrastructure over ten years. That obligation ends at the start of 2027, when Electrify America will be free to decide where it allocates its own funds. The company says it will keep expanding anyway.\n\n## What stays the same\n\n- **Network size:** Electrify America currently operates more than 6,200 chargers at over 1,200 stations in the United States and Canada.\n- **Build pace:** The company plans to keep adding roughly 700 chargers and 140 stations per year.\n- **Bigger sites:** The focus is shifting toward larger stations with 10 or more chargers, including a 24-charger site that opened in Orlando in 2026 and an indoor 20-charger flagship planned for Brooklyn in early 2027.\n- **Reliability:** CEO Robert Barrosa has said the company is working to make the network more reliable and convenient. Drivers should still check apps and recent reviews before relying on a single stop.\n\n## What is changing in 2027\n\n**Faster chargers.** Electrify America plans to begin pilot deployments of 800 kW chargers in 2027, with both CCS and NACS connectors. For context, Electrify America's current DC fast chargers top out around 350 kW, and many EVs on U.S. roads cannot accept 800 kW anyway. The top charging rate is set by the vehicle, battery temperature, state of charge, and charger, so a bigger number on the cabinet does not automatically mean a faster stop for every car.\n\n**More NACS.** Electrify America plans to retrofit more existing chargers with NACS connectors through 2027 while keeping CCS available. Drivers of NACS-equipped vehicles may not need an adapter at upgraded sites, but it is still worth checking the app or PlugShare for the specific station's connector types before arrival.\n\n**Energy storage.** Electrify America has deployed more than 170 battery storage systems with over 65,000 kWh of capacity. These systems can help manage demand charges and support sites where grid capacity is limited.\n\n## What this means for drivers\n\nThe end of the consent-decree funding does not mean the network is disappearing. It does mean Electrify America will make investment decisions like a standalone business, which could lead to more focus on busy corridors and large, profitable hubs rather than scattered single-charger sites.\n\nFor drivers, the practical advice is unchanged: check station status in the app, have a backup charger planned, confirm whether the station offers the connector your car uses, and do not assume a new 800 kW label means every vehicle will charge at that speed. The network is growing and getting faster, but planning the stop still matters more than the headline kilowatt rating.",
+      "author": "Redaksi EVKita",
+      "category": "Explainer",
+      "tags": [
+        "Electrify America",
+        "EV charging",
+        "800 kW",
+        "NACS",
+        "2027"
+      ],
+      "sources": [
+        {
+          "label": "Electrify America — Media release",
+          "url": "https://media.electrifyamerica.com/releases/297"
+        },
+        {
+          "label": "CarScoops — Electrify America To Continue Expanding Network After Dieselgate Commitment Ends",
+          "url": "https://www.carscoops.com/2345098/electrify-america-continue-dieselgate-commitment-ends"
+        },
+        {
+          "label": "Kelley Blue Book — Electrify America will keep growing without VW backstop",
+          "url": "https://www.kbb.com/car-news/electrify-america-well-keep-growing-without-vw-backstop"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/artikel-us-2026-12-27-electrify-america-800kw.webp",
+      "seoTitle": "Electrify America in 2027: What Losing the VW Backstop Means for Drivers",
+      "keywords": "Electrify America, EV charging, 800 kW, NACS, 2027",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-27",
+      "status": "published",
+      "publishAt": "",
+      "updatedAt": "2026-12-27T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-cn-2026-12-27-heavy-truck-megawatt-charging",
+      "title": "重卡超充站落地北京高速服务区：为什么重卡需要专属车位和兆瓦级补能？",
+      "slug": "beijing-zhongka-chaochongzhan-jiedu",
+      "excerpt": "京沪高速马驹桥服务区与京港澳高速窦店服务区重卡充电站建成投运，分别设置12个和10个专用车位。重卡充电站为何要独立布局、配安全岛，并采用兆瓦级超充？本文梳理车型需求、站点布局与对货运电动化的意义。",
+      "body": "## 背景\n\n人民网北京12月27日报道，京沪高速马驹桥服务区、京港澳高速窦店服务区两座重卡充电站已建成投运。两座场站均配备兆瓦级超充桩，并设置重卡专用充电车位：马驹桥服务区双向各1座站、合计12个专用车位；窦店服务区双向各1座站、合计10个专用车位。\n\n这两处站点分布在进出京货运的东南、西南两条干线上，是北京落实国家零碳公路运输通道布局、补齐干线重卡大功率补能短板的示范项目，由首发集团实施，北京市交通委、市发展改革委、市城市管理委统筹推进。\n\n## 为什么重卡需要专属充电站\n\n重卡尺寸大、车身长、停靠难，普通乘用车充电车位难以适配。马驹桥与窦店两处场站都采用了重卡专属场站布局：\n\n- **窦店服务区：** 出京方向设置45°斜列式车位，车辆可顺向驶入、直接驶离；进京方向采用垂直式车位，便于有序排队停靠。\n- **马驹桥服务区：** 结合服务区场地条件，重新规划重卡行车流线与充电泊位。\n- **安全岛：** 两处场站均建设充电安全岛，将充电设备、通行通道和作业区域物理隔离，降低作业和运维风险。\n\n## 兆瓦级超充解决什么问题\n\n补能效率直接影响新能源重卡的运营时间。常规情况下，重卡充电至80%电量约需40分钟；使用兆瓦级超充设备后，充电时间可压缩到30分钟以内。对于长途干线物流，缩短的等待时间可以直接转化为车辆周转效率。\n\n需要说明的是，实际充电速度仍取决于车辆电池状态、环境温度、电量区间以及充电桩与车辆的匹配程度，30分钟以内是启用兆瓦级超充设备后的典型目标。\n\n## 服务哪些货运场景\n\n- **窦店服务区**位于北京西南门户，向南衔接河北及中原方向货运通道，主要服务农副产品保供、快递快运、产业物资集散、建材运输类车流，覆盖新发地农产品批发市场、房山等区域物流园区、邮政快件转运中心及丰台建材企业运输车队。\n- **马驹桥服务区**面向京津方向，重点服务京津跨省干线货运、通州、亦庄周边产业园区及快递集散中心运输车辆。\n\n## 下一步布局\n\n首发集团表示，将总结窦店、马驹桥两处场站的建设和试运行经验，依托高速路网推进京哈、京昆、京津等线路的重卡补能设施布局，并探索光伏、储能、充电一体化建设模式，以优化用能结构、缓解电网高峰负荷压力。\n\n## 对行业与车队的意义\n\n对于电动重卡车队来说，高速服务区重卡充电站的价值不只是一根更快的充电枪，而是把“高速干线—城市物流节点”的补能链条接了起来。过去电动重卡更多在固定线路、短途倒运或园区场景中使用，长途干线补能设施不足是推广难点之一。随着专用车位、兆瓦级超充和安全岛进入高速服务区，跨省干线电动重卡的可运营范围有望扩大。\n\n对普通新能源车主而言，这类重卡专用场站与乘用车充电网络分工明确，短期内不会替代乘用车超充站，但它释放的信号很清晰：补能基础设施正在从“有没有”走向“分场景、按车型”建设。",
+      "author": "Redaksi EVKita",
+      "category": "基础设施",
+      "tags": [
+        "重卡超充",
+        "北京",
+        "高速公路",
+        "兆瓦充电",
+        "绿色货运"
+      ],
+      "sources": [
+        {
+          "label": "人民网北京频道 — 北京两大高速服务区重卡充电站投运 打通干线货运绿色补能关键节点",
+          "url": "http://bj.people.com.cn/n2/2026/1227/c14540-41791022.html"
+        },
+        {
+          "label": "北京日报客户端 — 北京两处高速路重卡充电站投运，兆瓦超充半小时能充好电",
+          "url": "https://xinwen.bjd.com.cn/content/s6b2e58e1e4b0e42f8f049c77.html"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/artikel-cn-2026-12-27-heavy-truck-megawatt-charging.webp",
+      "seoTitle": "重卡超充站落地北京高速服务区：为什么重卡需要专属车位和兆瓦级补能？",
+      "keywords": "重卡超充, 北京, 高速公路, 兆瓦充电, 绿色货运",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-27",
+      "status": "published",
+      "publishAt": "",
+      "updatedAt": "2026-12-27T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-cn-2026-12-27-guangzhou-v2g-guide",
+      "title": "广州V2G车网互动实用指南：车主如何靠反向放电获得收益？",
+      "slug": "guangzhou-chewang-hudong-v2g-zhinan",
+      "excerpt": "广州车网互动累计放电量已超355万千瓦时，居全国第一。对新能源车主来说，V2G如何参与、收益从哪里来、每月28日至29日示范日有什么不同、电池质保怎么保障？本文根据广州供电局与广州日报披露信息整理。",
+      "body": "## 广州车网互动交出的成绩单\n\n据中国新闻网、广州日报和经济观察网报道，自2025年3月广州成为全国车网互动规模化应用试点城市以来，截至2026年12月，广州车网互动累计放电量超过355万千瓦时，居全国第一；参与双向充放电的车辆超过1.6万辆，是国家试点目标的十余倍。\n\n截至2026年10月底，广州新能源汽车保有量183.11万辆，渗透率超过84%；建成充电桩33.77万台，车桩比达到5.4∶1；已投运双向充电桩2094个，聚合可调资源84万千瓦，具备30万千瓦分钟级调节能力，相当于可随时“唤醒”一座中型电厂。\n\n## V2G到底怎么赚钱\n\n车网互动（V2G，Vehicle to Grid）的原理很朴素：电动车连接双向充电桩后，电既能充进来，也能送回去。深夜电价便宜、电网富余时把电充满；白天用电紧张、电价较高时，把电池里富余的电送回电网。车主在手机或小程序上设置好，充、放电可以自动完成。\n\n收益主要来自峰谷电价差，以及广州对车网互动示范活动的支持。每月28日、29日是广州的“车网互动放电示范日”，当天放电量达到平日的2.6倍，说明在明确的收益信号下，车主参与意愿会明显提高。\n\n## 三类典型场景的真实账本\n\n- **居民小区车主：** 广州已有194位居民小区车主完成并网，累计放电超过43万千瓦时，人均收益过万元，有人月均能拿到2000多元。花都居民刘先生表示，双向桩在活动期间免费安装，线路基本没动，手机上设置托管后，晚上该充就充、白天该放就放。\n- **产业园区：** 全国最大车网互动园区——广汽埃安园区有149台双向桩，车辆集中停放、高峰集中送电，累计放电180万千瓦时，累计收益超千万元，单次参与者平均拿到120多元。台区虚拟电厂启动后，部分台区负载率下降两成多。\n- **公交场站、公共停车场等：** 广州已跑通居民小区、产业园区、公交场站等八大场景，逐步把分散的车辆电池汇成可调度资源。\n\n## 成本、标准与电池质保\n\n过去卡住V2G规模化应用的主要是“桩贵、车少”。广州的解法包括：\n\n- 研发千元级交流双向桩，降低设备门槛；\n- 对存量普通充电桩做柔性化改造，实现远程启停、动态调功率；\n- 30多家头部企业共同编制6项团体标准，统一车、桩、网的技术语言；\n- 成立全国首个车网互动行业分会；\n- 推出全国首个V2G专属电池质保，回应车主对“伤不伤电池”的担忧；\n- 广州市财政连续三年每年拿出2000万元补贴充放电设施，带动社会资本进入，相关设施建设成本下降四成多。\n\n## 普通车主参与前要弄清的几件事\n\n1. **车辆是否支持双向充放电。** 并非所有纯电或插混车型都支持V2G，部分车型需要硬件预埋或软件开通。购车前应确认具体配置，而不是只看宣传口径。\n2. **是否有固定车位和安装条件。** 居民小区目前是重点推广场景，但老旧小区电力增容和物业协调仍是难点。\n3. **电池质保条款。** 优先选择明确覆盖V2G使用场景的电池质保，了解充放电深度、循环次数与里程限制。\n4. **不要把它当成稳定高收益理财。** 收益受电价、调度频率、车型电池容量和参与时长影响。合理做法是让车辆在闲置时段参与，保留次日出行所需电量，避免深度放电。\n5. **通过官方渠道办理。** 关注广州供电局及正规车网互动运营商的并网、安装和结算流程，不轻信非官方“高额返利”宣传。\n\n## 接下来会发生什么\n\n广州供电局表示，下一步将继续在社区、楼宇、场站推广双向充电桩，重点推进老旧小区改造，并把分散的车网资源接入更大范围的互济调度，与周边城市连成一张网。对于车主，V2G仍处于从试点走向规模化的阶段：先弄清自身用车场景和电池保障，再决定是否参与，比追逐短期补贴更重要。",
+      "author": "Redaksi EVKita",
+      "category": "补能",
+      "tags": [
+        "V2G",
+        "车网互动",
+        "广州",
+        "双向充电",
+        "车主收益"
+      ],
+      "sources": [
+        {
+          "label": "中国新闻网 — 广州车网互动累计超355万度电“回流”电网",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754963.shtml"
+        },
+        {
+          "label": "经济观察网 — 超355万度电“回流”电网 广州车网互动放电量全国第一",
+          "url": "https://www.eeo.com.cn/2026/1226/1140660.shtml"
+        },
+        {
+          "label": "广州市人民政府门户网站 — 全国首个居民小区交流V2G充电桩落地广州",
+          "url": "https://www.gz.gov.cn/zwfw/zxfw/ggfw/content/post_11078084.html"
+        },
+        {
+          "label": "广州日报 — 广州车网互动放电量全国第一",
+          "url": "https://news.dayoo.com/guangzhou/202612/26/139995_55037194.htm"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/artikel-cn-2026-12-27-guangzhou-v2g-guide.webp",
+      "seoTitle": "广州V2G车网互动实用指南：车主如何靠反向放电获得收益？",
+      "keywords": "V2G, 车网互动, 广州, 双向充电, 车主收益",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-27",
+      "status": "published",
+      "publishAt": "",
+      "updatedAt": "2026-12-27T03:00:00.000Z",
       "updatedBy": "Redaksi EVKita"
     }
   ],

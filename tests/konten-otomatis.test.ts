@@ -132,6 +132,24 @@ describe("bersihkanEntri", () => {
     assert.equal(bersihkanEntri("komunitas", { name: "Komunitas", url: "http://10.0.0.1" }), null);
   });
 
+  it("membuang komunitas tanpa sumber yang jelas atau keterangan yang berguna", () => {
+    const dasar = { name: "Komunitas EV", url: "https://example.com/komunitas", source: "Forum Resmi" };
+    assert.equal(
+      bersihkanEntri("komunitas", { ...dasar, note: "Komunitas EV Indonesia." }),
+      null
+    );
+    assert.equal(
+      bersihkanEntri("komunitas", { ...dasar, source: "", note: "Komunitas pengguna EV di Indonesia yang aktif berbagi tips perawatan baterai." }),
+      null
+    );
+    const sah = bersihkanEntri("komunitas", {
+      ...dasar,
+      note: "Forum pengguna mobil listrik yang aktif berbagi tips perawatan baterai dan pengalaman pengisian harian.",
+    });
+    assert.equal(sah.source, "Forum Resmi");
+    assert.ok(sah.note.length >= 30);
+  });
+
   it("membakukan jenis dan arus ke daftar kita sendiri", () => {
     const spklu = bersihkanEntri("spklu", {
       name: "Stasiun",
@@ -211,15 +229,19 @@ describe("saringUsulan", () => {
     const terpakai = new Set([
       kunciUsulan("komunitas", "id", { url: "https://example.com/lama" }),
     ]);
+    const sumber = "Forum Resmi";
+    const catatan = "Komunitas pengguna EV yang aktif berbagi pengalaman perawatan baterai dan tips pengisian.";
     const hasil = saringUsulan(
       "komunitas",
       "id",
       [
-        { name: "Lama", url: "https://example.com/lama" },
-        { name: "Baru", url: "https://example.com/baru" },
-        { name: "Baru Lagi", url: "https://example.com/baru" },
-        { name: "", url: "https://example.com/tanpa-nama" },
-        { name: "Tanpa Alamat" },
+        { name: "Lama", url: "https://example.com/lama", source: sumber, note: catatan },
+        { name: "Baru", url: "https://example.com/baru", source: sumber, note: catatan },
+        { name: "Baru Lagi", url: "https://example.com/baru", source: sumber, note: catatan },
+        { name: "", url: "https://example.com/tanpa-nama", source: sumber, note: catatan },
+        { name: "Tanpa Alamat", source: sumber, note: catatan },
+        { name: "Tanpa Sumber", url: "https://example.com/tanpa-sumber", note: catatan },
+        { name: "Catatan Pendek", url: "https://example.com/pendek", source: sumber, note: "Kosong." },
       ],
       terpakai
     );
@@ -229,8 +251,12 @@ describe("saringUsulan", () => {
 
   it("menambahkan kunci baru ke himpunan supaya putaran berikutnya tidak mengulang", () => {
     const terpakai = new Set();
-    saringUsulan("komunitas", "us", [{ name: "A", url: "https://example.com/a" }], terpakai);
-    const kedua = saringUsulan("komunitas", "us", [{ name: "A lagi", url: "https://example.com/a" }], terpakai);
+    const dasar = {
+      source: "Forum Resmi",
+      note: "Komunitas pengguna EV yang aktif berbagi pengalaman perawatan baterai dan tips pengisian.",
+    };
+    saringUsulan("komunitas", "us", [{ name: "A", url: "https://example.com/a", ...dasar }], terpakai);
+    const kedua = saringUsulan("komunitas", "us", [{ name: "A lagi", url: "https://example.com/a", ...dasar }], terpakai);
     assert.equal(kedua.length, 0);
   });
 

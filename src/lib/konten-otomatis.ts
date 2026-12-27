@@ -240,7 +240,8 @@ function instruksi(col: "komunitas" | "direktori", wilayah: string, hari: string
     return [
       "Kamu mencari komunitas pengguna kendaraan listrik yang NYATA dan aktif.",
       `Pasar: ${pasar}. Tanggal hari ini: ${hari}.`,
-      "Keluarkan maksimal 2 komunitas yang punya kanal resmi yang bisa dibuka (situs pabrikan, forum resmi, atau halaman komunitas resmi).",
+      "Keluarkan maksimal 2 komunitas yang punya kanal resmi yang bisa dibuka (situs pabrikan, forum resmi, atau halaman komunitas resmi) dan benar-benar berguna bagi pengguna di pasar itu.",
+      "Isi url dengan alamat kanal komunitas, source dengan nama pengelola atau platform resminya, dan note berisi penjelasan konkret minimal satu kalimat (minimal 30 karakter) tentang siapa anggotanya dan apa yang bisa didapat pengguna di dalamnya.",
       "Jangan mengarang nama, alamat, atau komunitas yang tidak kamu yakini ada. Ragu-ragu berarti jangan keluarkan.",
       "Jangan mengulang komunitas yang sudah ada di daftar yang diberikan.",
       bahasa,

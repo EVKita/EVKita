@@ -28,6 +28,9 @@ export const KONTEN_DEFAULTS = {
 export const JAM_MIN = 0;
 export const JAM_MAKS = 23;
 
+/** Keterangan komunitas minimal sepanjang ini supaya benar-benar menjelaskan. */
+export const KOMUNITAS_NOTE_MIN = 30;
+
 function bool(v, fallback) {
   if (v === undefined || v === null || v === "") return fallback;
   if (typeof v === "string") return v !== "false" && v !== "0";
@@ -171,12 +174,14 @@ export function bersihkanEntri(col, raw) {
   if (col === "komunitas") {
     const url = alamatSah(raw?.url);
     if (!url) return null;
-    return {
-      name,
-      source: teks(raw?.source, 80),
-      url,
-      note: teks(raw?.note, 240),
-    };
+    /* Komunitas hanya berguna kalau jelas siapa pengelolanya dan apa isinya.
+       Tanpa sumber yang bisa ditelusuri atau keterangan yang menjelaskan
+       manfaatnya, usulan dibuang — tautan mentah tanpa konteks bukan isi. */
+    const source = teks(raw?.source, 80);
+    if (!source) return null;
+    const note = teks(raw?.note, 240);
+    if (note.length < KOMUNITAS_NOTE_MIN) return null;
+    return { name, source, url, note };
   }
 
   if (col === "spklu") {
