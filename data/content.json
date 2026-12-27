@@ -12819,7 +12819,7 @@
       "autoFeatured": false,
       "status": "published",
       "wilayah": "id",
-      "publishAt": "2026-12-28T10:00:00+07:00",
+      "publishAt": "",
       "updatedAt": "2026-12-28T04:00:00.000Z",
       "updatedBy": "Redaksi EVKita"
     },
@@ -12836,7 +12836,7 @@
       "autoFeatured": false,
       "status": "published",
       "wilayah": "id",
-      "publishAt": "2026-12-28T11:00:00+07:00",
+      "publishAt": "",
       "updatedAt": "2026-12-28T04:00:00.000Z",
       "updatedBy": "Redaksi EVKita"
     },
@@ -12853,7 +12853,7 @@
       "autoFeatured": false,
       "status": "published",
       "wilayah": "us",
-      "publishAt": "2026-12-28T10:00:00+07:00",
+      "publishAt": "",
       "updatedAt": "2026-12-28T04:00:00.000Z",
       "updatedBy": "Redaksi EVKita"
     },
@@ -12870,7 +12870,7 @@
       "autoFeatured": false,
       "status": "published",
       "wilayah": "us",
-      "publishAt": "2026-12-28T11:30:00+07:00",
+      "publishAt": "",
       "updatedAt": "2026-12-28T04:00:00.000Z",
       "updatedBy": "Redaksi EVKita"
     },
@@ -12887,7 +12887,7 @@
       "autoFeatured": false,
       "status": "published",
       "wilayah": "cn",
-      "publishAt": "2026-12-28T10:00:00+07:00",
+      "publishAt": "",
       "updatedAt": "2026-12-28T04:00:00.000Z",
       "updatedBy": "Redaksi EVKita"
     },
@@ -12904,7 +12904,7 @@
       "autoFeatured": false,
       "status": "published",
       "wilayah": "cn",
-      "publishAt": "2026-12-28T11:00:00+07:00",
+      "publishAt": "",
       "updatedAt": "2026-12-28T04:00:00.000Z",
       "updatedBy": "Redaksi EVKita"
     }
@@ -15064,7 +15064,7 @@
       "featured": false,
       "status": "published",
       "wilayah": "id",
-      "publishAt": "2026-12-28T08:00:00+07:00",
+      "publishAt": "",
       "updatedAt": "2026-12-28T04:00:00.000Z",
       "updatedBy": "Redaksi EVKita"
     },
@@ -15077,7 +15077,7 @@
       "featured": false,
       "status": "published",
       "wilayah": "id",
-      "publishAt": "2026-12-28T08:30:00+07:00",
+      "publishAt": "",
       "updatedAt": "2026-12-28T04:00:00.000Z",
       "updatedBy": "Redaksi EVKita"
     },
@@ -15090,7 +15090,7 @@
       "featured": false,
       "status": "published",
       "wilayah": "us",
-      "publishAt": "2026-12-28T08:00:00+07:00",
+      "publishAt": "",
       "updatedAt": "2026-12-28T04:00:00.000Z",
       "updatedBy": "Redaksi EVKita"
     },
@@ -15103,7 +15103,7 @@
       "featured": false,
       "status": "published",
       "wilayah": "us",
-      "publishAt": "2026-12-28T08:30:00+07:00",
+      "publishAt": "",
       "updatedAt": "2026-12-28T04:00:00.000Z",
       "updatedBy": "Redaksi EVKita"
     },
@@ -15116,7 +15116,7 @@
       "featured": false,
       "status": "published",
       "wilayah": "cn",
-      "publishAt": "2026-12-28T08:00:00+07:00",
+      "publishAt": "",
       "updatedAt": "2026-12-28T04:00:00.000Z",
       "updatedBy": "Redaksi EVKita"
     },
@@ -15129,7 +15129,7 @@
       "featured": false,
       "status": "published",
       "wilayah": "cn",
-      "publishAt": "2026-12-28T08:30:00+07:00",
+      "publishAt": "",
       "updatedAt": "2026-12-28T04:00:00.000Z",
       "updatedBy": "Redaksi EVKita"
     }
@@ -28959,7 +28959,7 @@
       "auto": false,
       "date": "2026-12-28",
       "status": "published",
-      "publishAt": "2026-12-28T09:00:00+07:00",
+      "publishAt": "",
       "updatedAt": "2026-12-28T04:00:00.000Z",
       "updatedBy": "Redaksi EVKita"
     },
@@ -28999,7 +28999,7 @@
       "auto": false,
       "date": "2026-12-28",
       "status": "published",
-      "publishAt": "2026-12-28T09:30:00+07:00",
+      "publishAt": "",
       "updatedAt": "2026-12-28T04:00:00.000Z",
       "updatedBy": "Redaksi EVKita"
     },
@@ -29039,7 +29039,7 @@
       "auto": false,
       "date": "2026-12-28",
       "status": "published",
-      "publishAt": "2026-12-28T09:00:00+07:00",
+      "publishAt": "",
       "updatedAt": "2026-12-28T04:00:00.000Z",
       "updatedBy": "Redaksi EVKita"
     },
@@ -29079,7 +29079,7 @@
       "auto": false,
       "date": "2026-12-28",
       "status": "published",
-      "publishAt": "2026-12-28T09:30:00+07:00",
+      "publishAt": "",
       "updatedAt": "2026-12-28T04:00:00.000Z",
       "updatedBy": "Redaksi EVKita"
     },
@@ -29119,7 +29119,7 @@
       "auto": false,
       "date": "2026-12-28",
       "status": "published",
-      "publishAt": "2026-12-28T09:00:00+07:00",
+      "publishAt": "",
       "updatedAt": "2026-12-28T04:00:00.000Z",
       "updatedBy": "Redaksi EVKita"
     },
@@ -29159,7 +29159,7 @@
       "auto": false,
       "date": "2026-12-28",
       "status": "published",
-      "publishAt": "2026-12-28T09:30:00+07:00",
+      "publishAt": "",
       "updatedAt": "2026-12-28T04:00:00.000Z",
       "updatedBy": "Redaksi EVKita"
     }
