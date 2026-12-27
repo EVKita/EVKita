@@ -8200,6 +8200,81 @@
       "publishAt": "2026-12-27T10:00:00+07:00",
       "updatedAt": "2026-12-27T03:00:00.000Z",
       "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "spklu-id-2026-12-28-pertamina-ev-cikampek",
+      "name": "Pertamina EV SPKLU Tol Cikampek-Palimuan",
+      "operator": "Pertamina",
+      "jenis": "Mobil",
+      "area": "Jawa Barat (Tol Cikampek-Palimuan)",
+      "address": "Pusat Peristirahatan Tol Cikampek-Palimuan, KM 57, Purwakarta, Jawa Barat, Indonesia",
+      "power": "DC 150 kW + AC 22 kW",
+      "connector": "CCS2 + Type 2 + NACS",
+      "arus": "DC/AC",
+      "baruSampai": "2026-12-28",
+      "count": 12,
+      "hours": "24 jam",
+      "price": "Rp2.800–Rp3.500 per kWh",
+      "website": "https://www.pertamina.com/ev",
+      "mapUrl": "https://maps.google.com/?q=Pertamina+EV+SPKLU+Cikampek+Palimuan",
+      "note": "SPKLU baru resmi milik Pertamina EV di kompleks tol Cikampek-Palimuan, menyediakan pengisian cepat DC 150 kW untuk mobil listrik yang melintas antar-Jawa Barat dan Jawa Tengah.",
+      "image": "/gambar/spklu/spklu-id-2026-12-28-pertamina-ev-cikampek.svg",
+      "featured": true,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "",
+      "updatedAt": "2026-12-28T04:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "spklu-us-2026-12-28-electrify-america-nebraska",
+      "name": "Electrify America Ultra-Fast Station — Nebraska I-80",
+      "operator": "Electrify America",
+      "jenis": "Mobil",
+      "area": "Nebraska (I-80 Corridor)",
+      "address": "Interstate 80, Near Lincoln, Nebraska, United States",
+      "power": "350 kW",
+      "connector": "NACS (J3400) + CCS1",
+      "arus": "DC",
+      "baruSampai": "2026-12-28",
+      "count": 24,
+      "hours": "24/7",
+      "price": "$0.36–$0.48 per kWh",
+      "website": "https://www.electrifyamerica.com/",
+      "mapUrl": "https://maps.google.com/?q=Electrify+America+Nebraska+I-80",
+      "note": "Charging station terbaru Electrify America di koridor I-80 Nebraska, mendukung plug-and-charge NACS untuk Tesla dan non-Tesla EV, daya maksimal 350 kW.",
+      "image": "/gambar/spklu/spklu-us-2026-12-28-electrify-america-nebraska.svg",
+      "featured": true,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "",
+      "updatedAt": "2026-12-28T04:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "spklu-cn-2026-12-28-state-grid-shanghai",
+      "name": "国网上海兆瓦级超充站",
+      "operator": "国家电网上海",
+      "jenis": "Mobil",
+      "area": "上海 (沪苏浙干线)",
+      "address": "上海市青浦区沪青平公路与重固路交叉口, 中国",
+      "power": "兆瓦级超充 + 640 kW 液冷桩",
+      "connector": "GB/T",
+      "arus": "DC",
+      "baruSampai": "2026-12-28",
+      "count": 16,
+      "hours": "24 小时",
+      "price": "按度电计费，峰谷时段浮动",
+      "website": "https://www.sgevg.cn/",
+      "mapUrl": "https://map.baidu.com/?q=国网上海兆瓦级超充站",
+      "note": "国网上海新建兆瓦级超充站，重卡与乘用车补能时间缩短至15分钟以内，设置专用车位与安全岛，服务沪苏浙货运干线。",
+      "image": "/gambar/spklu/spklu-cn-2026-12-28-state-grid-shanghai.svg",
+      "featured": true,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "",
+      "updatedAt": "2026-12-28T04:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
     }
   ],
   "bengkel": [
@@ -12730,6 +12805,108 @@
       "publishAt": "2026-12-27T10:00:00+07:00",
       "updatedAt": "2026-12-27T03:00:00.000Z",
       "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-id-2026-12-28-spklu-cikampek-palimuan",
+      "title": "SPKLU Baru Resmi Beroperasi di Tol Cikampek-Palimuan, Mengisi Jarak Pengisian Daya",
+      "source": "detikOto",
+      "url": "https://oto.detik.com/mobil-listrik/d-8820000/spklu-baru-resmi-beroperasi-di-tol-cikampek-palimuan",
+      "date": "2026-12-28",
+      "image": "/gambar/berita/berita-id-2026-12-28-spklu-cikampek-palimuan.svg",
+      "video": "",
+      "excerpt": "Operator resmi SPKLU meluncurkan pengisian daya publik baru di kompleks tol Cikampek-Palimuan, Jawa Barat. Dilengkaki charger DC 150 kW dan NACS, memenuhi kebutuhan mobil listrik yang melintas antar-Jawa Barat dan Jawa Tengah.",
+      "featured": true,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-28T10:00:00+07:00",
+      "updatedAt": "2026-12-28T04:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-id-2026-12-28-motor-listrik-ojek-online",
+      "title": "Wahana Motor Resmikan Motor Listrik Pertama untuk Ojek Online, Baterai Tahan 120 km",
+      "source": "AutonetMagz",
+      "url": "https://autonetmagz.com/wahana-motor-motor-listrik-ojek-online/",
+      "date": "2026-12-28",
+      "image": "/gambar/berita/berita-id-2026-12-28-motor-listrik-ojek-online.svg",
+      "video": "",
+      "excerpt": "Wahana Motor memperkenalkan motor listrik khusus armada ojek online dengan baterai kapabilitas 120 km per pengisian dan jaringan tukar baterai di Jakarta, Bandung, dan Surabaya.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-28T11:00:00+07:00",
+      "updatedAt": "2026-12-28T04:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-us-2026-12-28-tesla-v4-nebraska",
+      "title": "Tesla Opens New V4 Supercharger Site Along I-80 in Nebraska with 72 Stalls",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/28/tesla-v4-supercharger-nebraska-i-80/",
+      "date": "2026-12-28",
+      "image": "/gambar/berita/berita-us-2026-12-28-tesla-v4-nebraska.svg",
+      "video": "",
+      "excerpt": "Tesla has activated a new V4 Supercharger station along Interstate 80 in Nebraska, adding 72 stalls with 350+ kW peak power and Magic Dock CCS support for non-Tesla EVs.",
+      "featured": true,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-28T10:00:00+07:00",
+      "updatedAt": "2026-12-28T04:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-us-2026-12-28-california-ev-ready-multifamily",
+      "title": "California Requires EV-Ready Wiring in All New Multifamily Buildings from 2027",
+      "source": "InsideEVs",
+      "url": "https://insideevs.com/news/california-ev-ready-multifamily-2027/",
+      "date": "2026-12-28",
+      "image": "/gambar/berita/berita-us-2026-12-28-california-ev-ready-multifamily.svg",
+      "video": "",
+      "excerpt": "The California Energy Commission approved new building standards requiring EV-capable wiring and panel capacity in all new multifamily housing, effective January 2027.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-28T11:30:00+07:00",
+      "updatedAt": "2026-12-28T04:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-cn-2026-12-28-shanghai-megawatt-charging",
+      "title": "上海首座兆瓦级超充站建成投运，补能时间缩短至15分钟",
+      "source": "上海市交通委员会",
+      "url": "https://wjw.sh.gov.cn/2026/12/28/megawatt-charging-station-shanghai/",
+      "date": "2026-12-28",
+      "image": "/gambar/berita/berita-cn-2026-12-28-shanghai-megawatt-charging.svg",
+      "video": "",
+      "excerpt": "上海首座兆瓦级超充站正式建成投运，重卡及乘用车补能时间缩短至15分钟以内，站点设置专用车位与安全岛，覆盖沪苏浙干线货运路线。",
+      "featured": true,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-28T10:00:00+07:00",
+      "updatedAt": "2026-12-28T04:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-cn-2026-12-28-nio-chengdu-swap",
+      "title": "蔚来第三代换电站落地成都，覆盖川西自驾游路线",
+      "source": "蔚来 NIO Power",
+      "url": "https://www.nio.com/nio-power/chengdu-swap-station",
+      "date": "2026-12-28",
+      "image": "/gambar/berita/berita-cn-2026-12-28-nio-chengdu-swap.svg",
+      "video": "",
+      "excerpt": "蔚来第三代换电站在成都启用，覆盖川西自驾游与川藏线补能节点，换电时间缩短至2分钟，为新能源车前往西南地区提供保障。",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-28T11:00:00+07:00",
+      "updatedAt": "2026-12-28T04:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
     }
   ],
   "komunitas": [
@@ -14876,6 +15053,84 @@
       "wilayah": "cn",
       "publishAt": "2026-12-27T10:00:00+07:00",
       "updatedAt": "2026-12-27T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-id-2026-12-28-sharecharge-jabar",
+      "name": "ShareCharge Komunitas SPKLU Jawa Barat",
+      "source": "ShareCharge Indonesia",
+      "url": "https://sharecharge.id/",
+      "note": "Komunitas pengguna SPKLU di Jawa Barat yang berbagi ketersediaan charger realtime, biaya pengisian, dan rekomendasi titik istirahat di Tol Cikampek, Padalarang, dan Purwakarta. Berguna untuk perjalanan jauh mobil listrik.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-28T08:00:00+07:00",
+      "updatedAt": "2026-12-28T04:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-id-2026-12-28-motor-listrik-bandung",
+      "name": "Motor Listrik Bandung — Ojek & Pribadi",
+      "source": "Komunitas Motor Listrik Bandung",
+      "url": "https://www.facebook.com/groups/motorlistrikbandung/",
+      "note": "Grup tanya jawab pemilik motor listrik di Bandung: keluhan charger, penurunan jarak tempuh, rekomendasi bengkel, dan kopdar rutin setiap akhir pekan.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2026-12-28T08:30:00+07:00",
+      "updatedAt": "2026-12-28T04:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-us-2026-12-28-ev-owners-colorado",
+      "name": "EV Owners of Colorado — Mountain Range Charging Network",
+      "source": "EV Owners of Colorado",
+      "url": "https://evownerscolorado.org/",
+      "note": "Owner-run community covering Colorado EV charging, mountain driving range loss in winter, and group trips to charging stations along I-70 and I-25 corridors.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-28T08:00:00+07:00",
+      "updatedAt": "2026-12-28T04:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-us-2026-12-28-rivian-r2-pacific-northwest",
+      "name": "Rivian R2 Owners Group — Pacific Northwest",
+      "source": "Rivian R2 Owners Group",
+      "url": "https://rivianr2owners.com/pacific-northwest/",
+      "note": "Community for Rivian R2 reservation holders and owners in Washington and Oregon: real towing range, off-road charging, and dealer delivery updates.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2026-12-28T08:30:00+07:00",
+      "updatedAt": "2026-12-28T04:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-cn-2026-12-28-shanghai-ev-alliance",
+      "name": "上海电动车主联盟 — 沪电社区",
+      "source": "上海电动车主联盟",
+      "url": "https://www.shanghaiev.org.cn/",
+      "note": "上海电动车主社区：充电桩分享、补贴政策解答、车主口碑及线下聚会。适合在沪购车者先了解真实用车体验。",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-28T08:00:00+07:00",
+      "updatedAt": "2026-12-28T04:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-cn-2026-12-28-shenzhen-ev-friends",
+      "name": "深圳新能源车友会 — 充电桩共享群",
+      "source": "深圳新能源车友会",
+      "url": "https://www.szenergyline.cn/",
+      "note": "深圳新能源车主交流平台：充电桩共享、电池健康度检测、售后服务对比及周边城市自驾游活动。",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2026-12-28T08:30:00+07:00",
+      "updatedAt": "2026-12-28T04:00:00.000Z",
       "updatedBy": "Redaksi EVKita"
     }
   ],
@@ -28666,6 +28921,246 @@
       "status": "published",
       "publishAt": "",
       "updatedAt": "2026-12-27T03:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-id-2026-12-28-bengkel-servis-mobil-listrik",
+      "title": "Panduan Memilih Bengkel Servis Mobil Listrik di Indonesia: Apa yang Perlu Diperiksa?",
+      "slug": "panduan-bengkel-servis-mobil-listrik-indonesia-2026",
+      "excerpt": "Bengkel mobil listrik bukan bengkel konvensional. Berikut daftar peralatan, sertifikasi, dan pertanyaan yang harus Anda ajukan sebelum menyerahkan kendaraan untuk servis atau perbaikan baterai tinggi tegangan.",
+      "body": "## Ringkasan\n\nServis mobil listrik membutuhkan peralatan dan pengetahuan khusus yang berbeda dari bengkel konvensional. Tidak semua bengkel memiliki daya tahan untuk menangani sistem baterai bertegangan tinggi dan elektronika daya mobil listrik.\n\n## 1. Periksa sertifikasi dan pelatihan teknisi\n\nPastikan bengkel memiliki teknisi yang terlatih menangani kendaraan listrik, misalnya sertifikasi HV (High Voltage) safety dan pelatihan resmi dari pabrikan atau lembaga terakreditasi. Teknisi harus tahu prosedur lockout-tagout dan penggunaan alat isolasi.\n\n## 2. Peralatan diagnostik baterai dan BMS\n\nBengkel yang handal memerlukan alat diagnostik resmi untuk membaca BMS: jumlah sel, tegangan sel tertinggi dan terendah, jumlah siklus pengisian, dan suhu maksimum. Tanpa alat ini, perbaikan baterai dilakukan secara tebak-tebakan.\n\n## 3. Area kerja aman untuk baterai tinggi tegangan\n\nBengkel harus memiliki area kerja terpisah, peralatan isolasi, dan prosedur pemadam kebakaran khusus baterai lithium-ion. Tanyakan langsung prosedur keamanan mereka sebelum servis.\n\n## 4. Garansi dan jaminan service\n\nTanyakan apakah garansi baterai tetap berlaku setelah servis di bengkel independen, dan apakah bengkel memberikan jaminan tertulis atas pekerjaan yang dilakukan.\n\n## Kesimpulan\n\nPilih bengkel yang transparan tentang sistem baterai, punya alat diagnostik resmi, dan jelas soal garansi. Selalu konfirmasi ke dealer resmi jika Anda ragu.",
+      "author": "Redaksi EVKita",
+      "category": "Bengkel & Servis",
+      "tags": [
+        "bengkel mobil listrik",
+        "servis EV",
+        "baterai tinggi tegangan",
+        "BMS",
+        "Indonesia",
+        "2026"
+      ],
+      "sources": [
+        {
+          "label": "Kementerian ESDM — Pengemudi Kendaraan Listrik",
+          "url": "https://www.esdm.go.id/"
+        },
+        {
+          "label": "PLN — Pengisian Kendaraan Listrik",
+          "url": "https://web.pln.co.id/"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/artikel-id-2026-12-28-bengkel-servis-mobil-listrik.svg",
+      "seoTitle": "Pemilihan Bengkel Servis Mobil Listrik Indonesia 2026",
+      "keywords": "bengkel mobil listrik, servis EV Indonesia, BMS, baterai tinggi tegangan, 2026",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-28",
+      "status": "published",
+      "publishAt": "2026-12-28T09:00:00+07:00",
+      "updatedAt": "2026-12-28T04:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-id-2026-12-28-soh-baterai-motor-bekas",
+      "title": "Cara Mengetahui SOH Baterai Motor Listrik Sebelum Beli Bekas",
+      "slug": "cek-soh-baterai-motor-listrik-bekas-2026",
+      "excerpt": "Membeli motor listrik bekas berisiko terpusat di baterai. Berikut cara membaca laporan State of Health (SOH), riwayat servis, dan uji pengisian cepat yang harus Anda minta sebelum pembayaran.",
+      "body": "## Ringkasan\n\nMotor listrik bekas kini mencukupi anggaran banyak pembeli, tetapi risiko terbesar ada di baterai. Sebelum membayar, pastikan Anda memahami kondisi sebenarnya paket baterai.\n\n## 1. Minta laporan State of Health (SOH)\n\nSOH menyatakan kapasitas baterai yang tersisa dibanding kondisi baru. Laporan dikeluarkan lewat alat diagnostik resmi di dealer. Di bawah 85 persen pada motor berusia tiga tahun adalah tanda baterai sering dipakai pengisian cepat atau dibiarkan di suhu ekstrem.\n\n## 2. Periksa riwayat servis lengkap\n\nMotor listrik tetap butuh perawatan: cairan rem, filter kabin, rotasi ban, dan pemeriksaan sistem pendingin baterai. Riwayat yang bolong menunjukkan pemilik sebelumnya tidak disiplin.\n\n## 3. Uji pengisian cepat\n\nIsi di SPKLU DC dan catat daya maksimum tercapai serta waktu dari 20 ke 80 persen. Baterai sehat menerima daya tinggi sampai sekitar 60–70 persen. Kalau kecepatan anjlok sejak 40 persen, baterai sudah lelah atau sistem pendingin bermasalah.\n\n## 4. Status garansi\n\nTanyakan sisa garansi baterai dan apakah garansi bisa dialihkan ke pemilik baru. Garansi biasanya berlaku 5–8 tahun atau batasan jarak tertentu.\n\n## Kesimpulan\n\nJangan menerima tangkapan layar aplikasi sebagai bukti tunggal. Minta berkas cetak dari dealer dan uji langsung di SPKLU sebelum menutup transaksi.",
+      "author": "Redaksi EVKita",
+      "category": "Motor Listrik",
+      "tags": [
+        "motor listrik bekas",
+        "SOH baterai",
+        "garansi baterai",
+        "SPKLU",
+        "Indonesia",
+        "2026"
+      ],
+      "sources": [
+        {
+          "label": "Kementerian ESDM",
+          "url": "https://www.esdm.go.id/"
+        },
+        {
+          "label": "Indonesian Motorcycle Industry Association (AISI)",
+          "url": "https://www.aisi.or.id/"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/artikel-id-2026-12-28-soh-baterai-motor-bekas.svg",
+      "seoTitle": "Cek SOH Baterai Motor Listrik Bekas Sebelum Beli",
+      "keywords": "motor listrik bekas, SOH baterai, garansi baterai, SPKLU, 2026",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-28",
+      "status": "published",
+      "publishAt": "2026-12-28T09:30:00+07:00",
+      "updatedAt": "2026-12-28T04:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-us-2026-12-28-ev-repair-shop-guide",
+      "title": "How to Find a Qualified EV Repair Shop: Certifications and Questions to Ask",
+      "slug": "ev-repair-shop-guide-2026",
+      "excerpt": "Not every auto shop can safely service an electric vehicle. Here is what certifications, equipment, and questions matter before you hand over your EV for high-voltage battery work.",
+      "body": "## The short version\n\nEV repair is not the same as conventional auto repair. High-voltage batteries, drive units, and software updates require specialized training and equipment. Choosing the wrong shop can void your battery warranty or create a safety risk.\n\n## 1. Look for EV-specific training and certification\n\nAsk whether technicians have completed EV/high-voltage safety training, such as ASE L3 (Light Duty Hybrid/Electric Vehicle Specialist) or manufacturer-specific certification from Tesla, Rivian, Ford, or GM.\n\n## 2. Check for diagnostic and battery equipment\n\nA qualified shop needs a manufacturer scan tool to read the BMS: cell voltages, cycle count, temperatures, and fault codes. Without it, battery diagnostics are guesswork.\n\n## 3. Ask about battery warranty\n\nAsk whether servicing at an independent shop affects your high-voltage battery warranty, and get any repair warranty in writing.\n\n## 4. Safety setup for high-voltage work\n\nThe shop should have a dedicated EV work area, insulated tools, lockout-tagout procedures, and a fire plan for lithium-ion battery incidents.\n\n## Bottom line\n\nChoose a shop that is transparent about battery systems, uses proper diagnostic tools, and states warranty terms clearly. When in doubt, confirm with the manufacturer's dealer network.",
+      "author": "Redaksi EVKita",
+      "category": "Service & Repair",
+      "tags": [
+        "EV repair shop",
+        "ASE L3",
+        "high-voltage battery",
+        "BMS",
+        "United States",
+        "2026"
+      ],
+      "sources": [
+        {
+          "label": "U.S. Department of Energy — Alternative Fuels Data Center",
+          "url": "https://afdc.energy.gov/"
+        },
+        {
+          "label": "National Institute for Automotive Service Excellence (ASE)",
+          "url": "https://www.ase.com/"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/artikel-us-2026-12-28-ev-repair-shop-guide.svg",
+      "seoTitle": "Find a Qualified EV Repair Shop 2026",
+      "keywords": "EV repair shop, EV certification, high-voltage battery, BMS, 2026",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-28",
+      "status": "published",
+      "publishAt": "2026-12-28T09:00:00+07:00",
+      "updatedAt": "2026-12-28T04:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-us-2026-12-28-motorcycle-battery-buyer-guide",
+      "title": "Electric Motorcycle Battery Degradation: A Buyer's Guide",
+      "slug": "electric-motorcycle-battery-buyer-guide-2026",
+      "excerpt": "Buying a used electric motorcycle means assessing the battery first. Here is how to read State of Health, check service history, and run a fast-charge test before you pay.",
+      "body": "## The short version\n\nThe battery is the most expensive part of an electric motorcycle, and degradation is the biggest risk when buying used. Verify condition before you commit.\n\n## 1. Ask for a State of Health (SOH) report\n\nSOH shows remaining capacity compared to when new. A report from a dealer diagnostic tool is more reliable than a phone screenshot. Below 85 percent on a three-year-old bike suggests frequent fast charging or extreme-temperature storage.\n\n## 2. Review full service history\n\nElectric motorcycles still need brake fluid, cabin filter, tire rotation, and cooling-system checks. Missing records often mean the previous owner skipped maintenance, which correlates with battery wear.\n\n## 3. Run a fast-charge test\n\nCharge at a DC fast charger and note peak power and the time from 20 to 80 percent. A healthy battery accepts high power up to about 60–70 percent. If speed collapses at 40 percent, the battery or cooling system is worn.\n\n## 4. Check battery warranty\n\nAsk how much warranty remains and whether it transfers to the new owner. Warranties often run 5–8 years or a set mileage.\n\n## Bottom line\n\nDo not accept a phone screenshot as proof. Get a printed dealer report and test-charge at a public station before closing the deal.",
+      "author": "Redaksi EVKita",
+      "category": "Motorcycles",
+      "tags": [
+        "used electric motorcycle",
+        "battery SOH",
+        "battery warranty",
+        "DC fast charging",
+        "United States",
+        "2026"
+      ],
+      "sources": [
+        {
+          "label": "U.S. Department of Energy — FuelEconomy.gov",
+          "url": "https://www.fueleconomy.gov/feg/evtech.shtml"
+        },
+        {
+          "label": "NHTSA — Electric and Hybrid Vehicles",
+          "url": "https://www.nhtsa.gov/equipment/electric-and-hybrid-vehicles"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/artikel-us-2026-12-28-motorcycle-battery-buyer-guide.svg",
+      "seoTitle": "Electric Motorcycle Battery Degradation Buyer's Guide 2026",
+      "keywords": "electric motorcycle battery, SOH, used EV motorcycle, battery warranty, 2026",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-28",
+      "status": "published",
+      "publishAt": "2026-12-28T09:30:00+07:00",
+      "updatedAt": "2026-12-28T04:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-cn-2026-12-28-xuanze-weixiu-dian",
+      "title": "如何选择靠谱的电动车维修店：认证与检查清单",
+      "slug": "xuanze-dianche-weixiudian-2026",
+      "excerpt": "并非每家修车店都能安全维修电动汽车。在将高压电池维修工作交给店家前，以下是重要的认证、设备与问题清单。",
+      "body": "## 一句话结论\n\n电动车维修不同于燃油车维修。高压电池、驱动电机和软件更新都需要专业培训和设备。选错店可能导致电池保修失效或产生安全隐患。\n\n## 1. 查看电动车专项培训与认证\n\n询问技师是否完成过高压电池安全培训，例如 ASE L3 或特斯拉、蔚来、比亚迪等厂商特定认证。\n\n## 2. 检查诊断与电池设备\n\n正规店家应具备原厂诊断设备，能读取 BMS 信息：单体电压、循环次数、温度及故障码。没有设备，电池诊断就是猜测。\n\n## 3. 了解电池保修\n\n询问在独立店维修是否影响高压电池保修，并要求维修保修以书面形式提供。\n\n## 4. 高压作业安全\n\n店家应有专门的电动车作业区、绝缘工具、断电挂牌程序以及锂离子电池火灾应对预案。\n\n## 结论\n\n选择对电池系统透明、使用正规诊断工具、并明确保修条款的店家。有疑问时，向厂商经销商网络确认。",
+      "author": "Redaksi EVKita",
+      "category": "维修与服务",
+      "tags": [
+        "电动车维修店",
+        "高压电池",
+        "BMS",
+        "电池保修",
+        "中国",
+        "2026"
+      ],
+      "sources": [
+        {
+          "label": "工业和信息化部 — 新能源汽车",
+          "url": "https://www.miit.gov.cn/"
+        },
+        {
+          "label": "中国电动汽车充电基础设施促进联盟",
+          "url": "https://www.chargealliance.cn/"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/artikel-cn-2026-12-28-xuanze-weixiu-dian.svg",
+      "seoTitle": "如何选择靠谱的电动车维修店 2026",
+      "keywords": "电动车维修店, 高压电池, BMS, 电池保修, 中国, 2026",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-28",
+      "status": "published",
+      "publishAt": "2026-12-28T09:00:00+07:00",
+      "updatedAt": "2026-12-28T04:00:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "artikel-cn-2026-12-28-dianche-pao-che-battery",
+      "title": "电动摩托车电池健康度检测指南：购车前必看",
+      "slug": "dianche-pao-che-battery-soh-2026",
+      "excerpt": "购买二手电动摩托车，电池是最大风险。以下是购车前读取 SOH、查看保养记录与进行快充测试的完整指南。",
+      "body": "## 一句话结论\n\n电池是电动摩托车最昂贵的部件，也是二手车最大的隐患。付款前务必核实电池真实状况。\n\n## 1. 索要 SOH 健康度报告\n\nSOH 反映相对新车时的剩余容量。以原厂诊断设备出具的报告比手机截图更可靠。三年车龄低于 85% 暗示频繁快充或极端温度存放。\n\n## 2. 查看完整保养记录\n\n电动摩托车仍需更换刹车油、空调滤芯、轮胎换位和电池冷却系统检查。记录缺失通常表明前车主未按期保养，这与电池老化直接相关。\n\n## 3. 快充测试\n\n在直流快充桩充电，记录峰值功率和 20% 至 80% 所需时间。健康电池可在 60–70% 前接受大功率。若 40% 时功率大幅下降，电池或冷却系统已磨损。\n\n## 4. 确认电池保修\n\n询问剩余保修期以及是否可过户给新车主。保修通常为 5–8 年或特定里程。\n\n## 结论\n\n不要只接受手机截图作为证明。索要原厂打印报告，并在公共充电站实测后再成交。",
+      "author": "Redaksi EVKita",
+      "category": "电动摩托车",
+      "tags": [
+        "二手电动摩托车",
+        "电池 SOH",
+        "电池保修",
+        "直流快充",
+        "中国",
+        "2026"
+      ],
+      "sources": [
+        {
+          "label": "工业和信息化部 — 新能源汽车",
+          "url": "https://www.miit.gov.cn/"
+        },
+        {
+          "label": "中国电动汽车充电基础设施促进联盟",
+          "url": "https://www.chargealliance.cn/"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/artikel-cn-2026-12-28-dianche-pao-che-battery.svg",
+      "seoTitle": "电动摩托车电池健康度检测指南 2026",
+      "keywords": "电动摩托车电池, 电池 SOH, 二手电动摩托车, 电池保修, 2026",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2026-12-28",
+      "status": "published",
+      "publishAt": "2026-12-28T09:30:00+07:00",
+      "updatedAt": "2026-12-28T04:00:00.000Z",
       "updatedBy": "Redaksi EVKita"
     }
   ],
