@@ -1,7 +1,7 @@
 {
   "name": "evkita",
   "type": "module",
-  "version": "1.0.304",
+  "version": "1.0.305",
   "private": true,
   "scripts": {
     "dev": "astro dev",
