@@ -88,9 +88,9 @@ async function ambilSumber(sumber: { id: string; nama: string; feed: string; str
         source: sumber.nama,
         url: it.link,
         date: it.date || tanggalWib(),
-        /* Foto bawaan feed (enclosure/media:content) dipakai langsung kalau
-           berupa http(s) — kalau feed tidak membawanya, thumbnail dilengkapi
-           saat render lewat cache og:image di `berita-gambar.ts`. */
+        /* Foto bawaan feed (enclosure/media:content) ditampung dulu sebagai
+           alamat sumber; sebelum disimpan, `perbaruiBerita()` mengunduhnya
+           ke `data/berita-gambar/` supaya tidak ada hotlink di content. */
         image: /^https?:\/\//i.test(String(it.image || "").trim()) ? String(it.image).trim() : "",
         video: /^https?:\/\//i.test(String(it.video || "").trim()) ? String(it.video).trim() : "",
         excerpt: it.excerpt,
@@ -233,42 +233,80 @@ export async function perbaruiBerita({ paksa = false }: { paksa?: boolean } = {}
         }
       }
     }
-    /* Simpan foto penerbit ke konten agar tampilan konsisten di semua
-       lingkungan (localhost dan produksi) tanpa bergantung cache lokal. */
-    const kurangGambar = daftar
-      .filter((b: any) => !b.image && b.url)
-      .map((b: any) => String(b.url));
-    if (kurangGambar.length) {
-      try {
-        const nodeFs = await import("node:fs");
-        const nodePath = await import("node:path");
-        const cacheFile = nodePath.join(nodePath.resolve(process.cwd(), "data"), "berita-gambar.json");
-        const cache = JSON.parse(nodeFs.readFileSync(cacheFile, "utf8") || "{}");
-        const { kunciKanonik } = await import("./berita-gambar.js");
-        let del = 0;
-        for (const u of kurangGambar) {
-          const k = kunciKanonik(u);
-          if (k && cache[k] && !cache[k].image) { delete cache[k]; del++; }
+    /* Foto berita tidak boleh di-hotlink. Foto dari feed dan hasil og:image
+       diunduh ke `data/berita-gambar/` lalu dirujuk lewat
+       `/api/berita-gambar/<hash>.<ext>`; gambar dengan isi yang sama tidak
+       dipakai dua entri. Foto yang ditetapkan redaksi (`updatedBy` terisi)
+       tidak disentuh. */
+    const sebelumGambar = new Map<any, string>();
+    for (const b of daftar) sebelumGambar.set(b, String((b && b.image) || ""));
+    try {
+      const { kumpulkanHashGambarDipakai, lokalkanGambarBerita } = await import("./berita-media");
+      const { petaGambarBerita, kunciKanonik } = await import("./berita-gambar.js");
+      const dipakai = kumpulkanHashGambarDipakai({ ...content, berita: daftar });
+      const antrean: Array<{ b: any; url: string }> = [];
+      const perluGambar = daftar.filter(
+        (b: any) => b && !b.updatedBy && !String(b.image || "").trim() && b.url
+      );
+      for (const b of daftar) {
+        if (!b || b.updatedBy) continue;
+        const img = String(b.image || "").trim();
+        if (/^https?:\/\//i.test(img)) {
+          /* Dibuang dulu supaya kegagalan mengunduh tidak meninggalkan URL
+             luar di content.json. */
+          b.image = "";
+          antrean.push({ b, url: img });
         }
-        nodeFs.writeFileSync(cacheFile, JSON.stringify(cache));
-      } catch (e) {
-        /* abaikan */
       }
-      try {
-        const { petaGambarBerita, kunciKanonik } = await import("./berita-gambar.js");
-        const peta = await petaGambarBerita(kurangGambar, 24);
-        for (const b of daftar) {
-          if (!b.image && b.url) {
-            const img = peta[kunciKanonik(String(b.url))];
-            if (img) b.image = img;
+      if (perluGambar.length) {
+        const kurangGambar = perluGambar.map((b: any) => String(b.url));
+        try {
+          const nodeFs = await import("node:fs");
+          const nodePath = await import("node:path");
+          const cacheFile = nodePath.join(nodePath.resolve(process.cwd(), "data"), "berita-gambar.json");
+          const cache = JSON.parse(nodeFs.readFileSync(cacheFile, "utf8") || "{}");
+          let del = 0;
+          for (const u of kurangGambar) {
+            const k = kunciKanonik(u);
+            if (k && cache[k] && !cache[k].image) { delete cache[k]; del++; }
           }
+          if (del) nodeFs.writeFileSync(cacheFile, JSON.stringify(cache));
+        } catch {
+          /* cache tidak ada atau rusak — abaikan */
         }
-      } catch {
-        /* pengayaan foto best-effort */
+        try {
+          const peta = await petaGambarBerita(kurangGambar, 24);
+          for (const b of perluGambar) {
+            const img = peta[kunciKanonik(String(b.url))];
+            if (img && /^https?:\/\//i.test(img)) antrean.push({ b, url: img });
+          }
+        } catch {
+          /* pengayaan foto best-effort */
+        }
       }
+      /* Batasi jumlah unduhan per putaran supaya satu tarikan penuh tidak
+         menahan proses terlalu lama; sisanya dicoba lagi besok. */
+      const kandidat = antrean.slice(0, 48);
+      let posisi = 0;
+      await Promise.all(
+        Array.from({ length: Math.min(6, kandidat.length) }, async () => {
+          for (;;) {
+            const i = posisi++;
+            if (i >= kandidat.length) return;
+            const { b, url } = kandidat[i];
+            const lokal = await lokalkanGambarBerita(url, dipakai);
+            if (lokal) b.image = lokal;
+          }
+        })
+      );
+    } catch {
+      /* pengayaan foto best-effort — berita tetap tersimpan tanpa foto */
     }
+    const gambarBerubah = daftar.some(
+      (b: any) => sebelumGambar.get(b) !== String((b && b.image) || "")
+    );
 
-    if (ditambah > 0 || dipangkas > 0 || featuredBerubah) {
+    if (ditambah > 0 || dipangkas > 0 || featuredBerubah || gambarBerubah) {
       const segar = { ...content, berita: daftar };
       writeContent(segar);
       /* Sama seperti auto-update kendaraan: siapkan terjemahan EN/ZH sekarang

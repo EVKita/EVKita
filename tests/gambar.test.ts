@@ -149,4 +149,29 @@ describe("foto artikel", () => {
     }
     assert.deepEqual(bentrok, [], `foto berita kembar: ${bentrok.join(" | ")}`);
   });
+
+  it("tidak ada gambar berita atau artikel yang di-hotlink", () => {
+    const luar: string[] = [];
+    for (const kolom of ["berita", "artikel"] as const) {
+      for (const it of content[kolom] || []) {
+        const nilai = String((it as any)?.image || "").trim();
+        if (/^https?:\/\//i.test(nilai)) luar.push(`${kolom}:${(it as any).id} -> ${nilai}`);
+      }
+    }
+    assert.deepEqual(luar, [], `gambar di-hotlink: ${luar.join(" | ")}`);
+  });
+
+  it("setiap alamat /gambar/ di berita dan artikel menunjuk berkas yang ada", () => {
+    const hilang: string[] = [];
+    for (const kolom of ["berita", "artikel"] as const) {
+      for (const it of content[kolom] || []) {
+        const nilai = String((it as any)?.image || "").trim();
+        if (!nilai.startsWith("/gambar/")) continue;
+        if (!fs.existsSync(path.join(ROOT, "public", nilai.replace(/^\/+/, "")))) {
+          hilang.push(`${kolom}:${(it as any).id} -> ${nilai}`);
+        }
+      }
+    }
+    assert.deepEqual(hilang, [], `gambar berita/artikel tanpa berkas: ${hilang.join(" | ")}`);
+  });
 });

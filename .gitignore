@@ -19,6 +19,7 @@ data/trafik/
 data/geo/
 data/berita-jadwal.json
 data/berita-gambar.json
+data/berita-gambar/
 data/pantauan.json
 data/peluncuran.json
 data/penjualan-*.json
