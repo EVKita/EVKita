@@ -249,7 +249,7 @@
       ],
       "image": "/gambar/mobil/us-tesla-model-s-plaid.webp",
       "gallery": [],
-      "video": "https://www.youtube.com/watch?v=qt5p-_tE8d0",
+      "video": "https://www.youtube.com/watch?v=kUmkbzQ-BS0",
       "sumberUrl": "https://www.tesla.com/models",
       "updatedAt": "2026-12-16T00:00:00.000Z",
       "updatedBy": "Agent AI"
@@ -13254,6 +13254,108 @@
       "publishAt": "2026-12-31T12:30:00+07:00",
       "updatedAt": "2026-12-31T12:05:00.000Z",
       "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-id-2027-01-01-insentif-ppn-tkdn",
+      "title": "Kendaraan Listrik Baterai 2027: Insentif PPN DTP Masih Dibahas, TKDN 60 Persen Sudah Menanti",
+      "source": "JournalArta",
+      "url": "https://journalarta.com/news/2026/12/31/kendaraan-listrik-baterai-insentif",
+      "date": "2027-01-01",
+      "image": "/gambar/berita/berita-id-2027-01-01-insentif-ppn-tkdn.jpg",
+      "video": "",
+      "excerpt": "Pemerintah membahas PPN DTP 40–100% untuk mobil listrik baterai 2027, sementara syarat TKDN minimum naik dari 40% menjadi 60% mulai 1 Januari 2027.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2027-01-01T06:00:00+07:00",
+      "updatedAt": "2027-01-01T01:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-id-2027-01-01-litium-panas-bumi-dieng",
+      "title": "BRIN Uji Ekstraksi Litium dari Air Panas Bumi Dieng untuk Baterai EV",
+      "source": "Ototaiment",
+      "url": "https://www.ototaiment.com/2027/01/01/95422/harta-karun-di-balik-asap-panas-bumi-cara-ri-siap-mandiri-baterai-kendaraan-listrik-tanpa-impor",
+      "date": "2027-01-01",
+      "image": "/gambar/berita/berita-id-2027-01-01-litium-panas-bumi-dieng.jpg",
+      "video": "",
+      "excerpt": "BRIN menguji teknologi Direct Lithium Extraction dari sampel air garam panas bumi Lapangan Dieng, menargetkan litium karbonat berkemurnian 99,5% untuk baterai EV.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2027-01-01T06:30:00+07:00",
+      "updatedAt": "2027-01-01T01:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-us-2027-01-01-pengisian-cepat",
+      "title": "EV Charging Set to Improve in 2027 with Faster Stations and More Retail Sites",
+      "source": "InsideEVs",
+      "url": "https://insideevs.com/news/820589/ev-charging-improves-in-2027",
+      "date": "2027-01-01",
+      "image": "/gambar/berita/berita-us-2027-01-01-pengisian-cepat.jpg",
+      "video": "",
+      "excerpt": "Electrify America plans an 800 kW pilot and an indoor Brooklyn station, while EVgo, Ionna, Walmart and Tesla expand faster charging and retail locations in 2027.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2027-01-01T07:00:00+07:00",
+      "updatedAt": "2027-01-01T01:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-us-2027-01-01-tarif-registrasi",
+      "title": "EV Registration Fees Rise in 8 States on January 1, 2027; Utah Rises to $280",
+      "source": "EV HQ",
+      "url": "https://www.electricvehicleshq.com/blog/ev-registration-fees-2027-by-state",
+      "date": "2027-01-01",
+      "image": "/gambar/berita/berita-us-2027-01-01-tarif-registrasi.jpg",
+      "video": "",
+      "excerpt": "Eight states raise EV registration fees on January 1, 2027, with Utah jumping from $180 to $280 and New Mexico introducing its first $70 EV fee.",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2027-01-01T07:30:00+07:00",
+      "updatedAt": "2027-01-01T01:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-cn-2027-01-01-onvo-l60-85kwh",
+      "title": "蔚来乐道L60取消60kWh电池选项，全系标配85kWh",
+      "source": "CnEVPost",
+      "url": "https://cnevpost.com/2027/01/01/nio-onvo-drops-60-kwh-option-l60-85-kwh-standard",
+      "date": "2027-01-01",
+      "image": "/gambar/berita/berita-cn-2027-01-01-onvo-l60-85kwh.jpg",
+      "video": "",
+      "excerpt": "乐道L60自2027年1月1日起全系标配85kWh电池，整车起售价调整为22.18万元，BaaS方案起售价13.58万元，CLTC续航最高740公里。",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2027-01-01T07:00:00+07:00",
+      "updatedAt": "2027-01-01T01:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "berita-cn-2027-01-01-shanghai-pailiang",
+      "title": "上海2027年继续发放新能源汽车免费专用牌照，单位用户不再免费申领",
+      "source": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/31/shanghai-extends-free-ev-plate-2027-ends-corporate-buyers",
+      "date": "2027-01-01",
+      "image": "/gambar/berita/berita-cn-2027-01-01-shanghai-pailiang.jpg",
+      "video": "",
+      "excerpt": "上海2027年继续向符合条件的个人用户发放纯电动及燃料电池汽车免费专用牌照，企业与单位用户不再享受免费额度，需参加牌照拍卖。",
+      "featured": false,
+      "autoFeatured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2027-01-01T08:00:00+07:00",
+      "updatedAt": "2027-01-01T01:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
     }
   ],
   "komunitas": [
@@ -15790,6 +15892,84 @@
       "wilayah": "cn",
       "publishAt": "2026-12-31T11:30:00+07:00",
       "updatedAt": "2026-12-31T12:05:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-id-2027-01-01-wevic",
+      "name": "WEVIC — Komunitas Resmi Pemilik Wuling Cloud EV Indonesia",
+      "source": "WEVIC / Wuling Motors",
+      "url": "https://wevic.id/",
+      "note": "Komunitas resmi pemilik Wuling Cloud EV di Indonesia yang dikelola bersama PT SGMW Motor Indonesia, aktif berbagi tips berkendara listrik, kartu anggota digital, benefit mitra, dan agenda kegiatan.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2027-01-01T06:15:00+07:00",
+      "updatedAt": "2027-01-01T01:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-id-2027-01-01-bee-bekasi",
+      "name": "BEE — Bekasi EV Enthusiast",
+      "source": "Indonesia EV Community",
+      "url": "http://evindonesia.club/bee",
+      "note": "Subgrup resmi Bekasi EV Enthusiast di portal Indonesia EV Community untuk pengguna mobil dan motor listrik campuran di Bekasi dan sekitarnya, lengkap dengan pendaftaran dan agenda kegiatan.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "id",
+      "publishAt": "2027-01-01T06:45:00+07:00",
+      "updatedAt": "2027-01-01T01:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-us-2027-01-01-ev-club-connecticut",
+      "name": "EV Club of Connecticut",
+      "source": "EV Club of CT",
+      "url": "https://evclubct.com/",
+      "note": "Connecticut-based nonprofit group for EV owners and enthusiasts, offering events, charging and incentive guides, policy updates, and owner advocacy across the state.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2027-01-01T07:15:00+07:00",
+      "updatedAt": "2027-01-01T01:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-us-2027-01-01-tesla-owners-ny",
+      "name": "Tesla Owners Club New York State",
+      "source": "TOCNYS",
+      "url": "https://www.tocnys.org/",
+      "note": "Statewide Tesla owners club with local meetups, drive events, charging tips, and owner support for Tesla drivers across New York.",
+      "featured": false,
+      "status": "published",
+      "wilayah": "us",
+      "publishAt": "2027-01-01T07:45:00+07:00",
+      "updatedAt": "2027-01-01T01:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-cn-2027-01-01-jiyouquan",
+      "name": "吉利汽车 吉友圈 — 官方车主社区",
+      "source": "吉利汽车",
+      "url": "https://www.geely.com/",
+      "note": "吉利汽车官方 App 内的车主社区，可交流用车心得、参与线上线下活动，并获取车辆远程控制、车况查询与官方资讯等服务。",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2027-01-01T07:15:00+07:00",
+      "updatedAt": "2027-01-01T01:10:00.000Z",
+      "updatedBy": "Redaksi EVKita"
+    },
+    {
+      "id": "komunitas-cn-2027-01-01-42how",
+      "name": "42号车库 — 新能源电动汽车社区平台",
+      "source": "42号车库",
+      "url": "https://www.42how.com/",
+      "note": "专注新能源汽车与智能驾驶的社区平台，提供车型体验分享、专业评测及线上线下车友活动，适合关注电动车技术与选购的用户。",
+      "featured": false,
+      "status": "published",
+      "wilayah": "cn",
+      "publishAt": "2027-01-01T07:45:00+07:00",
+      "updatedAt": "2027-01-01T01:10:00.000Z",
       "updatedBy": "Redaksi EVKita"
     }
   ],
@@ -30789,6 +30969,289 @@
       "seoTitle": "换电还是快充？长途出行补能方式全对比",
       "keywords": "换电, 快充, 长途出行, 蔚来换电站, 电动车补能, 2027",
       "publishAt": "2026-12-31T17:30:00+07:00"
+    },
+    {
+      "author": "Redaksi EVKita",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2027-01-01",
+      "status": "published",
+      "updatedAt": "2027-01-01T01:10:00.000Z",
+      "updatedBy": "Redaksi EVKita",
+      "id": "artikel-id-2027-01-01-insentif-pajak-mobil-listrik",
+      "title": "Insentif dan Pajak Mobil Listrik 2027: Mana yang Sudah Pasti, Mana yang Masih Dibahas",
+      "slug": "insentif-pajak-mobil-listrik-2027-pasti-dibahas",
+      "excerpt": "Memilah insentif mobil listrik 2027 yang sudah berlaku dari yang masih berupa rencana: TKDN 60%, PPN DTP, PPnBM, PKB, dan BBNKB.",
+      "body": "## Ringkasan singkat\n\nMemasuki 2027, calon pembeli mobil listrik di Indonesia menghadapi dua lapis aturan yang berbeda: kebijakan pusat dan kebijakan daerah. Ada yang sudah pasti berlaku mulai 1 Januari 2027, ada pula yang masih berupa rencana dan belum punya dasar aturan pelaksana.\n\nYang sudah pasti adalah kenaikan batas minimum Tingkat Komponen Dalam Negeri (TKDN) menjadi 60 persen. Sementara itu, insentif PPN Ditanggung Pemerintah (PPN DTP) 2027 masih dalam tahap pembahasan; per 31 Desember 2026 belum ada Peraturan Menteri Keuangan (PMK) baru yang menetapkannya.\n\n## Yang sudah pasti: TKDN minimum 60 persen\n\nPerpres 79/2023 menaikkan syarat TKDN mobil listrik dari 40 persen menjadi 60 persen mulai 1 Januari 2027. Aturan itu berlaku untuk periode 2027–2029, lalu naik lagi menjadi 80 persen mulai 2030.\n\nKenaikan ini penting karena skema insentif sebelumnya bergantung pada pemenuhan TKDN. Bagi konsumen, artinya model yang belum mencapai TKDN 60 persen berisiko tidak memenuhi syarat jika pemerintah kembali memberlakukan insentif berbasis TKDN. Bagi produsen, target ini menuntut perluasan produksi lokal, termasuk baterai dan komponen utama.\n\nKebijakan TKDN ini hanya menyasar kendaraan listrik murni berbasis baterai (KBLBB). Mobil hybrid dan plug-in hybrid tidak masuk dalam skema yang sama; usulan insentif untuk segmen itu masih dibahas terpisah oleh Kementerian Perindustrian.\n\n## Yang masih dibahas: PPN DTP 40–100 persen\n\nMenteri Keuangan Purbaya Yudhi Sadewa menyebut pemerintah menyiapkan PPN DTP antara 40 persen dan 100 persen untuk kendaraan listrik baterai pada 2027. Rancangannya membedakan jenis baterai: mobil berbaterai nikel atau nikel-mangan-kobalt (NMC) diarahkan mendapat PPN DTP 100 persen, sedangkan baterai nonnikel seperti LFP mendapat 40 persen. Pemerintah juga menyiapkan pembebasan PPnBM bagi model yang memenuhi kriteria.\n\nNamun, sampai 31 Desember 2026 belum ada PMK yang mengunci skema itu. PPN DTP terakhir, yaitu PMK 12/2025, hanya berlaku sampai Desember 2025. Karena itu, calon pembeli belum bisa menganggap angka 40–100 persen sebagai hak yang pasti. Target awal program disebut mencakup 200.000 unit (100.000 mobil dan 100.000 motor listrik), dengan kemungkinan perluasan hingga 500.000 unit pada semester II. Semua itu masih bergantung pada terbitnya aturan pelaksana.\n\n## PPnBM dan pajak daerah\n\nUntuk PPnBM, aturan yang sudah ada (PP 74/2021) menempatkan mobil listrik baterai dengan tarif 15 persen tetapi dasar pengenaan 0 persen dari harga jual, sehingga praktis nol. Pemerintah juga menyiapkan pembebasan PPnBM sampai 100 persen bagi model yang memenuhi kriteria dalam skema 2027.\n\nYang berubah nyata di daerah adalah perlakuan PKB dan BBNKB. Permendagri 11/2026 mengubah pembebasan otomatis menjadi insentif yang ditetapkan gubernur, baik berupa pembebasan maupun pengurangan. Artinya, besaran pajak daerah untuk mobil listrik pada 2027 bisa berbeda antarprovinsi, bahkan antarkabupaten/kota. Pembeli perlu mengecek peraturan daerah di lokasi pendaftaran sebelum menghitung total biaya kepemilikan.\n\n## Daftar cek sebelum membeli\n\n1. **Jenis baterai.** Jika skema PPN DTP benar-benar terbit, baterai nikel/NMC dan nonnikel/LFP dapat mendapat perlakuan berbeda.\n2. **TKDN model.** Pastikan model yang dipilih memenuhi target 60 persen untuk 2027.\n3. **Aturan daerah.** Cek pembebasan atau pengurangan PKB dan BBNKB di provinsi/kota tempat kendaraan didaftarkan.\n4. **Status PMK.** Jangan mengunci anggaran hanya berdasarkan kabar PPN DTP; tunggu aturan resmi.\n5. **Jenis kendaraan.** Skema insentif baterai 2027 tidak otomatis berlaku untuk hybrid atau PHEV.\n\n## Kesimpulan\n\nPada 1 Januari 2027, kepastian utama adalah batas minimum TKDN 60 persen dan pergeseran kewenangan pajak daerah. Insentif PPN DTP 40–100 persen masih berupa rencana yang menunggu PMK. Sikap paling aman bagi pembeli adalah memakai skenario tanpa insentif pusat, lalu mengecek apakah aturan resmi terbit sebelum transaksi.",
+      "category": "Kebijakan",
+      "tags": [
+        "mobil listrik",
+        "insentif 2027",
+        "PPN DTP",
+        "TKDN",
+        "pajak kendaraan"
+      ],
+      "sources": [
+        {
+          "label": "JournalArta — Kendaraan Listrik Baterai 2027",
+          "url": "https://journalarta.com/news/2026/12/31/kendaraan-listrik-baterai-insentif"
+        },
+        {
+          "label": "KawanPajak — Pajak Kendaraan Listrik 2027",
+          "url": "https://www.kawanpajak.com/artikel/pajak-kendaraan-listrik-2027-mobil-motor-pkb-ppn-dtp"
+        },
+        {
+          "label": "CNBC Indonesia — DEN Ungkap Wajib TKDN 60%",
+          "url": "https://www.cnbcindonesia.com/news/20261103143012-4-781909/den-ungkap-wajib-tkdn-60-untuk-mobil-listrik-jalan-tahun-depan"
+        },
+        {
+          "label": "CNN Indonesia — Mobil Listrik Diusulkan Kena Pajak Kendaraan Mulai 2027",
+          "url": "https://www.cnnindonesia.com/otomotif/20261214105809-603-1438514/mobil-listrik-diusulkan-kena-pajak-kendaraan-mulai-2027"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/artikel-id-2027-01-01-insentif-pajak-mobil-listrik.jpg",
+      "seoTitle": "Insentif dan Pajak Mobil Listrik 2027: Mana yang Pasti dan Masih Dibahas",
+      "keywords": "insentif mobil listrik 2027, PPN DTP, TKDN 60 persen, PPnBM, PKB BBNKB",
+      "publishAt": "2027-01-01T06:00:00+07:00"
+    },
+    {
+      "author": "Redaksi EVKita",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2027-01-01",
+      "status": "published",
+      "updatedAt": "2027-01-01T01:10:00.000Z",
+      "updatedBy": "Redaksi EVKita",
+      "id": "artikel-id-2027-01-01-litium-panas-bumi-dieng",
+      "title": "Litium dari Panas Bumi Dieng: Cara BRIN Menguji Ekstraksi DLE untuk Baterai EV",
+      "slug": "litium-panas-bumi-dieng-brin-dle-baterai-ev",
+      "excerpt": "BRIN menguji Direct Lithium Extraction dari air garam panas bumi Dieng. Begini cara kerjanya, target kemurnian 99,5%, dan tantangan sebelum skala industri.",
+      "body": "## Mengapa litium dari panas bumi?\n\nLitium adalah bahan inti baterai kendaraan listrik. Selama ini pasokan dunia banyak bergantung pada tambang batuan keras dan penguapan air garam di danau garam. Kedua cara itu membutuhkan lahan dan waktu luas, dan belum tentu cocok dengan kondisi Indonesia yang beriklim tropis, curah hujannya tinggi, serta lahannya terbatas.\n\nBRIN melihat peluang lain: air garam panas bumi (geothermal brine) yang sudah keluar bersama uap saat pembangkit listrik panas bumi beroperasi. Jika litium bisa dipisahkan dari larutan itu, panas bumi tidak hanya menghasilkan listrik, tetapi juga mineral untuk rantai pasok baterai.\n\n## Apa itu Direct Lithium Extraction (DLE)?\n\nDLE adalah pendekatan untuk mengambil litium yang terlarut dalam air garam secara langsung, tanpa mengalirkannya ke kolam evaporasi besar. Menurut BRIN, metode ini menawarkan efisiensi waktu dan ruang yang lebih baik dibandingkan cara konvensional.\n\nBRIN sedang mengembangkan beberapa pendekatan DLE: adsorpsi, pertukaran ion, ekstraksi pelarut, presipitasi selektif, dan elektrokimia. Pemilihan metode tidak bisa diseragamkan karena karakteristik kimia air garam panas bumi berbeda di setiap lapangan. Air garam Dieng punya komposisi yang harus dipahami sebelum proses dipilih.\n\n## Alur uji di Lapangan Dieng\n\nPeneliti Ahli Madya Pusat Riset Metalurgi BRIN, Ariyo Suharyanto, menjelaskan bahwa fluida dari reservoir panas bumi dipisahkan menjadi uap dan air. Uap dipakai untuk memutar turbin pembangkit, sedangkan air garamnya masih mengandung mineral terlarut.\n\nPengujian BRIN memakai sampel air garam aktual dari Lapangan Panas Bumi Dieng, Jawa Tengah. Sampel dialirkan dalam sistem aliran kontinu (continuous flow) pada temperatur yang merepresentasikan kondisi lapangan. Tahapannya:\n\n1. Karakterisasi mineral untuk mengetahui kandungan air garam.\n2. Desilikasi, yaitu penghilangan silika yang bisa mengganggu proses.\n3. Pemisahan litium secara selektif.\n4. Pemurnian larutan hasil ekstraksi sebelum diolah menjadi litium karbonat (Li₂CO₃).\n\nTarget kemurniannya adalah 99,5 persen, level yang dibutuhkan industri baterai. Angka itu belum otomatis terpenuhi; ia adalah target yang masih harus divalidasi melalui pengujian lanjutan.\n\n## Tantangan sebelum skala industri\n\nBRIN sendiri menegaskan riset ini masih perlu dilanjutkan. Setidaknya ada tiga pekerjaan besar: peningkatan dan validasi proses, pembuatan prototipe berkapasitas lebih besar, dan demonstrasi teknologi di lingkungan operasi yang makin mendekati kondisi industri.\n\nSelain itu, ada tantangan teknis yang melekat pada DLE: kandungan silika dan mineral pengganggu lain harus dikelola, pemilihan media atau pelarut harus cocok dengan kimia air garam setempat, serta konsumsi energi dan bahan kimia perlu ditekan agar ekonomis. Regulasi dan kolaborasi dengan pengelola panas bumi, industri baterai, perguruan tinggi, serta kementerian/lembaga terkait juga dibutuhkan.\n\nKarena itu, hasil uji Dieng sebaiknya dibaca sebagai kemajuan riset, bukan pengumuman produksi komersial. Belum ada jaminan bahwa litium dari panas bumi akan segera masuk ke baterai mobil yang dijual di Indonesia.\n\n## Apa artinya bagi konsumen EV?\n\nDalam jangka pendek, litium dari Dieng belum akan mengubah harga mobil listrik. Produksi litium global tetap ditentukan tambang dan proyek lain yang sudah beroperasi. Namun, jika DLE bisa divalidasi dan diskalakan, Indonesia punya peluang mendiversifikasi pasokan litium, mengurangi ketergantungan impor, dan menambah nilai ekonomis dari operasi panas bumi.\n\nBagi pembeli, dampaknya lebih bersifat jangka panjang: rantai pasok baterai yang lebih beragam dan potensi lokal yang lebih kuat. Untuk saat ini, ukuran pentingnya adalah konsistensi target kemurnian, hasil uji continuous flow, dan kelanjutan riset menuju prototipe berskala lebih besar.",
+      "category": "Baterai",
+      "tags": [
+        "litium",
+        "panas bumi",
+        "BRIN",
+        "DLE",
+        "baterai EV"
+      ],
+      "sources": [
+        {
+          "label": "BRIN — Alternatif Bahan Baku Baterai: BRIN Uji Litium dari Panas Bumi",
+          "url": "https://brin.go.id/news/132362/alternatif-bahan-baku-baterai-brin-uji-litium-dari-panas-bumi"
+        },
+        {
+          "label": "Katadata — BRIN Uji Teknologi Ekstraksi Litium dari Air Panas Bumi",
+          "url": "https://katadata.co.id/ekonomi-hijau/energi-baru/6b34f5af3630d/brin-uji-teknologi-ekstraksi-litium-dari-air-panas-bumi-sokong-industri-baterai"
+        },
+        {
+          "label": "Ototaiment — Harta Karun di Balik Asap Panas Bumi",
+          "url": "https://www.ototaiment.com/2027/01/01/95422/harta-karun-di-balik-asap-panas-bumi-cara-ri-siap-mandiri-baterai-kendaraan-listrik-tanpa-impor"
+        }
+      ],
+      "wilayah": "id",
+      "image": "/gambar/artikel/artikel-id-2027-01-01-litium-panas-bumi-dieng.webp",
+      "seoTitle": "Litium dari Panas Bumi Dieng: Cara BRIN Menguji Ekstraksi DLE",
+      "keywords": "litium panas bumi, DLE, BRIN Dieng, baterai EV, litium karbonat",
+      "publishAt": "2027-01-01T07:00:00+07:00"
+    },
+    {
+      "author": "EVKita Editorial",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2027-01-01",
+      "status": "published",
+      "updatedAt": "2027-01-01T01:10:00.000Z",
+      "updatedBy": "Redaksi EVKita",
+      "id": "artikel-us-2027-01-01-tarif-registrasi-ev-negara-bagian",
+      "title": "EV Registration Fees Are Rising in 8 States on January 1, 2027: What Owners Will Pay",
+      "slug": "ev-registration-fees-rising-eight-states-2027",
+      "excerpt": "Eight states raise EV registration fees on January 1, 2027. Here is what Utah, Tennessee, Michigan, Pennsylvania, California, New Mexico, Vermont and New Hampshire will charge.",
+      "body": "## The short version\n\nDrivers in eight states will see higher or newly created EV registration fees on January 1, 2027: Utah, Tennessee, Michigan, Pennsylvania, California, New Mexico, Vermont and New Hampshire. The changes range from a $6 increase in California to a $100 jump in Utah, and they use very different methods: flat fees, per-mile charges, weight tiers, and formulas tied to the gasoline tax.\n\nThe figures below apply to typical passenger cars. Always check your own renewal notice or state DMV because vehicle weight, model year, registration length and local rules can change the amount.\n\n## State-by-state changes\n\n- **Utah:** The flat EV fee rises from $180 to $280. Drivers can instead join the Road Usage Charge program at 1.5 cents per mile, capped at $280. At 12,000 miles, that comes to $180, or $100 less than the flat fee; the cap is reached at 18,667 miles. Qualifying commercial EVs with a weight rating of 6,001 pounds or more face a $500 annual fee, up from $180.\n- **Tennessee:** EV renewals rise from $200 to $274 on or after January 1. Plug-in hybrids remain at $100. These fees are separate from Tennessee's standard $26.50 registration fee.\n- **Michigan:** The state formula sets a base of $100 for light EVs and $30 for light plug-in hybrids, then adds $5 for an EV and $2.50 for a PHEV for every cent the gas tax exceeds 19 cents. With the gas tax at 54.2 cents from January 1, EVHQ calculates $276 for an EV (up from $267) and $118 for a PHEV (up from $113).\n- **Pennsylvania:** The annual Road User Charge rises from $250 to $259 for EVs and from $63 to $65 for plug-in hybrids. A two-year registration costs $518 for an EV or $130 for a PHEV. PennDOT offers payment plans.\n- **California:** The zero-emission Road Improvement Fee rises from $121 to $127 for model-year 2020 or later zero-emission vehicles. The base registration fee rises from $73 to $76, the CHP fee from $34 to $35, and the Transportation Improvement Fee for vehicles valued at $35,000 to $59,999 from $198 to $208. For an EV in that value band, those four items add up to $20 more at renewal.\n- **New Mexico:** The state introduces its first annual EV fee: $70 in 2027, $80 in 2028 and $90 in 2029 and later. Plug-in hybrids pay $35, $40 and $45 over the same years. The fee applies to vehicles with a gross vehicle weight rating of 26,000 pounds or less.\n- **Vermont:** The flat $89 EV infrastructure fee is replaced by a mandatory mileage fee of 1.4 cents per mile, capped at $178. The fee matches the old $89 charge at about 6,357 miles and reaches the cap at about 12,714 miles. Owners prepay $89 for a one-year renewal or $178 for two years, with credit for mileage reported later. Without two valid odometer readings, Vermont charges the full $178. Plug-in hybrids keep their flat $44.50 annual fee.\n- **New Hampshire:** The flat $100 EV surcharge is replaced by four weight tiers: $0 for 1,000 pounds or less; $50 for 1,001–3,000 pounds; $100 for 3,001–8,000 pounds; and $150 above 8,000 pounds. Plug-in hybrids pay $50 at any weight.\n- **Arizona, for comparison:** The state still does not charge a separate annual EV registration fee, though owners pay a vehicle license tax based on the vehicle's value.\n\n## Why states are changing the fees\n\nThe common thread is road funding. Gasoline taxes shrink as more drivers switch to vehicles that never visit a pump, while maintenance and construction costs do not. States are experimenting with ways to shift some road costs onto EV owners: flat annual fees are simple to administer, per-mile programs tie the charge to actual road use, and weight-based tiers reflect the heavier vehicles' road impact. Michigan's formula is especially explicit, linking the EV fee directly to the state gas tax rate.\n\nThat does not mean every state is moving in the same direction. Arizona remains an outlier with no separate EV fee, and Utah gives owners a choice between a flat fee and a mileage program. Vermont's switch is mandatory but lowers the bill for low-mileage drivers and raises it for high-mileage drivers.\n\n## Read the fine print before renewal\n\nThe effective date can be less important than when your registration renews. Vermont says the new per-mile rate applies to reporting periods, and owners must report odometer readings or face the full cap. Utah's per-mile rate applies to quarterly reporting periods ending in 2027, but the state says the old $180 cap stays until your next registration period. Pennsylvania's two-year registrations and payment plans may affect the amount due at once.\n\nIn California, the Road Improvement Fee applies only to zero-emission vehicles of model year 2020 or later. New Mexico's fee phases in over three years. New Hampshire bases its tiers on gross vehicle weight rating, which the state determines from manufacturer specifications and registration records.\n\n## Does it wipe out fuel savings?\n\nNo — but it reduces the advantage. EVHQ's illustrative Utah calculation compares about $1,223 a year for gasoline with $460 for home charging, a $762 difference before the fee. After the new $280 flat fee, the difference is still about $482. Drivers who use the per-mile program and drive less can keep more of that gap.\n\nThe broader point is that the \"fuel savings\" comparison is becoming more complicated as fixed registration fees rise. When comparing an EV with a gasoline car, add the annual EV fee, insurance, charger installation and any time-of-use electricity costs — not just the sticker price and kWh rate.\n\n## What owners should do\n\nCheck your renewal date and the exact fee on your state's DMV or revenue website. If you live in Utah and drive fewer than about 18,667 miles a year, compare the Road Usage Charge option with the $280 flat fee. In Vermont, report your odometer on time, and remember to report it if you sell the car, end a lease or move out of state. In New Hampshire, find your vehicle's gross weight rating before budgeting. And if you own a plug-in hybrid, check the separate PHEV rate: in several states it is lower than the EV fee but still rising.",
+      "category": "Policy",
+      "tags": [
+        "EV registration fees",
+        "state policy",
+        "road user charge",
+        "2027",
+        "EV ownership"
+      ],
+      "sources": [
+        {
+          "label": "EV HQ — EV Registration Fees Rise January 1, 2027 in 8 States",
+          "url": "https://www.electricvehicleshq.com/blog/ev-registration-fees-2027-by-state"
+        },
+        {
+          "label": "Kuer — Utah 2027 Electric Vehicle Road Fees",
+          "url": "https://www.kuer.org/politics-government/2026-12-29/utah-2027-electric-vehicle-road-fees"
+        },
+        {
+          "label": "Newsweek — New Vehicle Registration Rules Coming Into Force for 10 States",
+          "url": "https://www.newsweek.com/new-vehicle-registration-rules-coming-into-force-for-10-states-12823952"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/artikel-us-2027-01-01-tarif-registrasi-ev-negara-bagian.webp",
+      "seoTitle": "EV Registration Fees Are Rising in 8 States on January 1, 2027",
+      "keywords": "EV registration fees 2027, Utah EV fee, Vermont mileage fee, New Hampshire EV fee, state EV fees",
+      "publishAt": "2027-01-01T07:30:00+07:00"
+    },
+    {
+      "author": "EVKita Editorial",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2027-01-01",
+      "status": "published",
+      "updatedAt": "2027-01-01T01:10:00.000Z",
+      "updatedBy": "Redaksi EVKita",
+      "id": "artikel-us-2027-01-01-pengisian-cepat-ev-2027",
+      "title": "EV Charging in 2027: Faster Stations, More Retail Locations and What It Means for Owners",
+      "slug": "ev-charging-2027-faster-stations-retail-locations",
+      "excerpt": "From Electrify America's 800 kW pilot to EVgo, Ionna, Walmart and Tesla expansions, here is what changes at U.S. charging stations in 2027 and what owners should expect.",
+      "body": "## More power, more places\n\nFor U.S. EV drivers, 2027 looks less like a single breakthrough and more like a buildout: higher-power chargers, more sites at retailers, and new equipment that can serve both Tesla's NACS connector and the CCS standard. The announcements come from several networks at once, which means the practical benefit for owners will depend on where they live and drive.\n\nThe caveat is simple: a 750 kW or 800 kW charger cannot make a car charge faster than the car allows. Most EVs on the road today have far lower peak charging rates, and the curve tapers as the battery fills. The hardware is partly preparing for next-generation vehicles.\n\n## Electrify America: 800 kW pilot and an indoor station\n\nElectrify America plans to pilot 800 kW chargers in 2027 equipped with both NACS and CCS cables. If the pilot works as planned, those posts would be among the highest-power public chargers in the country, though the number of sites and exact locations are not yet detailed.\n\nThe company also plans to open a 20-charger indoor station in Brooklyn, New York, in early 2027. Indoor charging matters in dense city neighborhoods where drivers cannot charge at home and where weather or street parking makes charging awkward.\n\nTo put 800 kW in perspective, the InsideEVs report notes that the Mercedes-AMG GT 4-Door Coupe can peak at 600 kW, while its SUV sibling is rated for 710 kW. That is rarefied territory; a typical mass-market EV charges much more slowly.\n\n## EVgo, Ionna and Circle K\n\nEVgo said in September that it expects to reveal the final design of its next-generation 750 kW charging system and begin deploying it in 2027. As with Electrify America, the near-term benefit will depend on how quickly the equipment reaches existing and new sites, not just on the peak number.\n\nIonna, the charging joint venture, entered a partnership with convenience store chain Circle K in 2026 to install its chargers at 350 sites. The first Ionna Rechargeries at Circle K locations have already opened in Arizona, Minnesota, Georgia and Texas, and Ionna says it expects to scale up in 2027. Convenience-store locations are significant because they put fast charging next to restrooms, food and drinks, which makes a 20- to 30-minute stop more useful.\n\n## Walmart and Tesla\n\nWalmart reached 100 locations with public DC fast chargers in August 2026, with hundreds more sites under construction. InsideEVs expects the retailer's charging expansion to continue in 2027. For drivers, retail sites can fill gaps between highway corridors and offer amenities, though charging speeds and reliability vary by location.\n\nTesla's 2027 story extends beyond its Supercharger network for passenger cars. The company is expanding its Megacharger network for the Tesla Semi, and it expects to begin deliveries of its 125 kW Basecharger in 2027. Basecharger is aimed at businesses that want overnight depot charging, not at retail fast charging. Tesla's Supercharger network remains the benchmark for reliability and ease of use in the U.S., and its opening to other brands via adapters and NACS ports is already changing road-trip patterns.\n\n## What it means for EV owners\n\nThe biggest practical gains in 2027 may come from three things: more locations, more reliable uptime, and more consistent connectors. Dual NACS/CCS cables on new equipment reduce the need to carry adapters at some sites, although older stations will still vary. More retail locations make charging stops more convenient, and indoor sites help urban drivers who rely on public charging.\n\nAt the same time, owners should not plan around peak kilowatts alone. A car's charging speed depends on its battery architecture, state of charge, battery temperature and the charger's power sharing. Preconditioning the battery before a fast-charge stop, arriving at a lower state of charge when appropriate, and checking an app for live availability can matter more than a headline kW number.\n\n## Road-trip checklist for 2027\n\n- Check the connector type and whether the site has an adapter or dual-cable stalls.\n- Compare multiple networks along the route rather than relying on one brand.\n- Use charging apps and the U.S. Department of Energy's Alternative Fuels Data Center station locator to see current station information and plan backups.\n- Read recent check-ins for uptime and pricing; new hardware can still have commissioning issues.\n- Remember that charging stops are getting faster, but not every car or every stall will deliver the maximum rate.\n\nThe direction is clear: 2027 should bring more charging capacity and more convenient locations. The experience will still vary by region, but the gap between a road trip planned around charging and one improvised on the fly should keep getting smaller.",
+      "category": "Charging",
+      "tags": [
+        "EV charging",
+        "fast charging",
+        "Electrify America",
+        "EVgo",
+        "Ionna",
+        "Tesla"
+      ],
+      "sources": [
+        {
+          "label": "InsideEVs — EV Charging Is Set To Improve In A Big Way In 2027",
+          "url": "https://insideevs.com/news/820589/ev-charging-improves-in-2027"
+        },
+        {
+          "label": "Electrify America",
+          "url": "https://electrifyamerica.com/"
+        },
+        {
+          "label": "Ionna",
+          "url": "https://www.ionna.com/"
+        },
+        {
+          "label": "U.S. Department of Energy — Alternative Fuels Data Center: Alternative Fueling Station Locator",
+          "url": "https://afdc.energy.gov/stations"
+        }
+      ],
+      "wilayah": "us",
+      "image": "/gambar/artikel/artikel-us-2027-01-01-pengisian-cepat-ev-2027.webp",
+      "seoTitle": "EV Charging in 2027: Faster Stations, More Retail Locations",
+      "keywords": "EV charging 2027, Electrify America 800 kW, EVgo 750 kW, Ionna Circle K, Tesla Megacharger",
+      "publishAt": "2027-01-01T08:00:00+07:00"
+    },
+    {
+      "author": "EVKita 编辑部",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2027-01-01",
+      "status": "published",
+      "updatedAt": "2027-01-01T01:10:00.000Z",
+      "updatedBy": "Redaksi EVKita",
+      "id": "artikel-cn-2027-01-01-buzhu-yijiuhuanxin",
+      "title": "2027年汽车以旧换新补贴解读：报废、置换、新购分别能领多少",
+      "slug": "2027-qiche-yijiuhuanxin-buzhu-jiedu",
+      "excerpt": "2027年汽车以旧换新政策明确三种新能源购车补贴：报废更新最高2万元、置换更新最高1.5万元、直接新购最高1.3万元，分别按新车价格的一定比例计算。",
+      "body": "## 政策要点：只补新能源，新增直接购新\n\n2026年12月29日，国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》（发改环资〔2026〕1897号）。汽车领域继续支持个人消费者报废或置换名下乘用车、皮卡车并购买新能源乘用车、新能源皮卡车，同时首次把“直接新购”纳入中央补贴范围。\n\n与2026年相比，2027年政策有三处明显变化：一是中央统一补贴不再覆盖燃油乘用车；二是支持车型扩展到新能源皮卡车；三是不报废、不置换旧车的首次购车和增购用户，也可以申领新购补贴。新能源乘用车的报废更新和置换更新补贴比例、上限保持不变。\n\n## 三种补贴怎么算\n\n根据通知附件《2027年消费品以旧换新支持内容和补助标准》，三种方式均按新车销售价格的一定比例计算，并设置单车上限：\n\n- **报废更新：**个人消费者报废本人名下乘用车、皮卡车，并购买新能源乘用车或新能源皮卡车，按车价的12%补贴，每辆最高2万元。\n- **置换更新：**个人消费者转让本人名下乘用车、皮卡车，并购买新能源乘用车或新能源皮卡车，按车价的8%补贴，每辆最高1.5万元。\n- **直接新购：**个人消费者直接购买新能源乘用车或新能源皮卡车，按车价的6%补贴，每辆最高1.3万元。\n\n以一辆销售价格10万元、符合条件的新能源新车为例：报废更新可补1.2万元，置换更新可补8000元，直接新购可补6000元。若想拿满上限，报废更新对应车价约16.67万元，置换更新约18.75万元，直接新购约21.67万元（在不考虑其他限制的前提下）。\n\n## 不能叠加：按实际购车情况选一档\n\n需要特别注意的是，同一辆新车不能重复领取补贴。消费者转让旧车后购买新能源新车，适用置换更新；没有报废或置换旧车、直接购买新能源新车，适用直接新购。两者不能同时申领。\n\n中央与地方按比例共同承担以旧换新资金，也不意味着消费者可以在中央补贴之外再领一份相同性质的地方配套补贴。若地方另有独立安排的购车补贴，能否叠加、是否继续实施，要看当地具体政策和资金管理办法。\n\n## 车企促销与地方细则\n\n国家补贴之外，部分车企还推出限时促销。例如，蔚来旗下乐道在2027年1月1日宣布，L60全系标配85kWh电池，整车起售价调整为22.18万元；1月1日至31日锁单的燃油车置换用户可享1万元现金补贴。这类厂家补贴与国家补贴是两笔不同的钱，具体能否同时享受应以品牌和门店规则为准。\n\n地方层面，各省会在国家通知基础上发布实施细则。以湖北省商务厅2026年12月31日发布的公告为例，申请补贴需要提供新车《机动车销售统一发票》《机动车登记证书》，报废更新还需《报废机动车回收证明》《机动车注销证明》，置换更新还需《二手车销售统一发票》等材料；新车还须纳入工业和信息化部相关车型目录，相关日期应在2027年1月1日之后。其他省份的材料和时限要求可能不同。\n\n## 申领前要核对什么\n\n1. **确认自己属于哪一档：**报废、置换、直接新购只能按实际情况选择一种，不能对同一辆新车重复申领。\n2. **确认车型：**必须是新能源乘用车或新能源皮卡车，并符合当地细则要求的车型目录。\n3. **保留材料：**购车发票、登记证书、报废或转让证明等要齐全，申请人、旧车所有人和新车所有人通常须为同一人。\n4. **关注时间和额度：**补贴有资金总额和时限，地方细则可能规定发票开具地、登记地、申请截止时间等要求。\n5. **区分厂家优惠：**车企现金补贴、置换礼包与国家以旧换新补贴不是同一项政策，签约前要问清计算方式和发放条件。\n\n2027年的政策把支持重点进一步转向新能源，并用直接新购补贴覆盖首次购车群体。对消费者来说，最关键的不是只记住“最高2万元”，而是根据自己的旧车情况、新车价格和当地细则，算清实际能拿到哪一档、需要准备哪些材料。",
+      "category": "政策",
+      "tags": [
+        "以旧换新",
+        "新能源汽车",
+        "补贴",
+        "2027",
+        "购车"
+      ],
+      "sources": [
+        {
+          "label": "国家发展改革委 — 关于2027年实施大规模设备更新和消费品以旧换新政策的通知",
+          "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261229_1410918.html"
+        },
+        {
+          "label": "国家发展改革委 — 2027年消费品以旧换新支持内容和补助标准（PDF）",
+          "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/P020261229649544948749.pdf"
+        },
+        {
+          "label": "湖北省商务厅 — 关于启动实施2027年汽车以旧换新政策的公告",
+          "url": "https://swt.hubei.gov.cn/zfxxgk/zc/qtzdgkwj/202612/t20261231_6157585.shtml"
+        },
+        {
+          "label": "每日经济新闻 — 2027年汽车国补详解",
+          "url": "https://www.nbd.com.cn/articles/2026-12-29/4690835.html"
+        },
+        {
+          "label": "CnEVPost — Onvo L60 drops 60-kWh option",
+          "url": "https://cnevpost.com/2027/01/01/nio-onvo-drops-60-kwh-option-l60-85-kwh-standard"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/artikel-cn-2027-01-01-buzhu-yijiuhuanxin.png",
+      "seoTitle": "2027年汽车以旧换新补贴解读：报废、置换、新购分别能领多少",
+      "keywords": "2027汽车以旧换新, 新能源汽车补贴, 报废更新, 置换更新, 直接购新",
+      "publishAt": "2027-01-01T07:30:00+07:00"
+    },
+    {
+      "author": "EVKita 编辑部",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2027-01-01",
+      "status": "published",
+      "updatedAt": "2027-01-01T01:10:00.000Z",
+      "updatedBy": "Redaksi EVKita",
+      "id": "artikel-cn-2027-01-01-standar-pintu-l2",
+      "title": "2027年1月1日起两项汽车强制国标实施：隐藏式门把手与L2辅助驾驶怎么变",
+      "slug": "2027-qiangzhi-guobiao-menbashou-l2-fuzhu-jiashi",
+      "excerpt": "GB 48001-2026与GB 47955-2026于2027年1月1日起实施：车门把手须有机械释放与操作空间，L2组合驾驶辅助须监测手部与视线并记录数据。",
+      "body": "## 两项新国标同一天落地\n\n2027年1月1日起，两项涉及汽车安全的强制性国家标准正式实施：《汽车车门把手安全技术要求》（GB 48001—2026）和《智能网联汽车 组合驾驶辅助系统安全要求》（GB 47955—2026）。\n\n市场监管总局表示，当天共有55项强制性国家标准和133项推荐性国家标准开始实施，这两项标准分别关系汽车门把手安全和智能网联汽车辅助驾驶安全。界面新闻报道称，GB 48001—2026是全球首个针对汽车门把手的安全技术标准；澎湃新闻则指出，GB 47955—2026是我国首个针对L2级组合驾驶辅助系统的强制性国家标准。\n\n## 门把手：必须有机械释放，还要留出手部空间\n\nGB 48001—2026适用于M类、N类汽车及多用途货车。标准的核心不是禁止电动化设计，而是要求车辆在断电、碰撞、起火等极端情况下，仍能通过机械方式打开车门。\n\n具体来看：\n\n- 每个车门（不含背门）必须配备可机械释放的外把手和内把手；内把手应能独立开启对应车门，不受其他系统影响。\n- 车外把手在任意状态下都应具备手部操作空间。工信部明确，外把手操作空间最小尺寸为60×25×20毫米，这也意味着全隐藏式门把手将退出市场。\n- 外把手强度要求不低于500牛，试验后仍能正常开启；内把手也有强度和解锁要求。\n- 内把手需有永久性图形标识，图形尺寸至少10毫米×7毫米，文字标识高度不小于6毫米，安装位置要直观可见、靠近车门边缘。\n- 车辆设计应保证在不可逆约束装置展开或动力电池热扩散等事件后，不借助工具即可通过机械释放外把手开门。\n\n过渡期方面，新申请型式批准的车型自2027年1月1日起执行除手部操作空间外的要求，手部操作空间要求自2028年1月1日起执行；已获型式批准的车型，全部要求自2029年1月1日起执行。\n\n## L2辅助驾驶：监测手部和视线，记录数据\n\nGB 47955—2026针对的是L2级组合驾驶辅助，而不是完全自动驾驶。标准覆盖领航组合驾驶、基础单车道组合驾驶、基础多车道组合驾驶三类产品，从功能要求、数据记录、车辆制造商安全保障等维度提出安全基线。\n\n标准还对人机交互、使用说明和用户培训提出要求，并明确系统应具备手部脱离检测和视线脱离检测能力。如果系统激活期间驾驶员手离开方向盘或视线离开道路，系统应发出提示和报警；如果驾驶员未及时响应，系统应可控地退出激活状态。这些要求的目的是减少驾驶员对辅助驾驶的误用，避免长时间脱离驾驶任务。\n\n此外，新国标要求车辆记录相关运行数据，并明确制造商的安全保障责任。对车企来说，新申请型式批准的车型自2027年1月1日起必须达标，不达标不能上市。\n\n## 对消费者意味着什么\n\n对准备买车的人来说，最直接的变化是：全隐藏式门把手将逐步消失，新车型会更多采用半隐藏式、带机械拨片或应急拉手的设计。看车时可以实际测试：外把手能否在断电时机械开启，内把手是否容易摸到、标识是否清楚，后排和儿童锁附近有没有可用的应急解锁方式。\n\n对L2辅助驾驶，消费者需要记住它仍然是“辅助”。新国标要求检测手部和视线，意味着长时间脱手或分心时系统会提醒甚至退出，而不是允许驾驶员放手不管。购车时应了解系统的激活条件、退出逻辑、警告方式，并完成交付时的使用说明和培训。\n\n## 对车企和行业的影响\n\n新国标抬高了设计与合规门槛。车门把手方面，车企需要重新调整门板、线束、机械结构和碰撞安全方案，并重新做相关测试。中国汽车流通协会专家委员会委员章弘在澎湃新闻的采访中表示，隐藏式把手本身成本高于传统把手，加上机械冗余和重新测试，成本影响不小；他提到，隐藏式把手对风阻的改善很小，四个把手大约只降低0.003—0.012 Cd，而侧面碰撞后电控把手弹出成功率约67%，机械式约98%。\n\nL2辅助驾驶方面，新标准要求场地试验、道路试验、数据记录和驾驶员监测等能力，单车硬件与合规成本会上升。澎湃新闻引述专家观点称，行业准入门槛将提高，部分10万元以下车型可能采用简化方案，行业整合可能加快。\n\n值得注意的是，2026年8月市场监管总局曾发布召回公告，9家车企因车内应急机械拉手与内饰颜色接近、不易识别和操作而召回多款车型。这说明门把手的隐患不只是“能不能电动弹出”，也包括标识、位置和紧急情况下的可操作性。新国标把这些要求写进强制标准，消费者在选车时也可以把它们当作实际的安全配置来检查。",
+      "category": "安全",
+      "tags": [
+        "强制性国标",
+        "车门把手",
+        "L2辅助驾驶",
+        "汽车安全",
+        "2027"
+      ],
+      "sources": [
+        {
+          "label": "市场监管总局 — 2027年1月1日起一批国家标准将实施",
+          "url": "https://www.samr.gov.cn/xw/zj/art/2026/art_58a71e1568d34417936a13ee4153e601.html"
+        },
+        {
+          "label": "澎湃新闻 — 汽车门把手、辅助驾驶两项强制国标今日实施",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34821929"
+        },
+        {
+          "label": "工业和信息化部 — 明年起，隐藏式车门把手将退出市场",
+          "url": "https://www.miit.gov.cn/xwfb/mtbd/twbd/art/2026/art_22fb0f56e167453c8fb42ea4085178b6.html"
+        },
+        {
+          "label": "全国标准信息公共服务平台 — GB 48001-2026",
+          "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=EB81F5A0707CB0422AF5FDB4CAA85174"
+        },
+        {
+          "label": "界面新闻 — 事关隐藏式汽车门把手，强制性国家标准将于明年1月起实施",
+          "url": "https://www.jiemian.com/article/13967761.html"
+        }
+      ],
+      "wilayah": "cn",
+      "image": "/gambar/artikel/artikel-cn-2027-01-01-standar-pintu-l2.jpg",
+      "seoTitle": "2027年两项汽车强制国标实施：隐藏式门把手与L2辅助驾驶",
+      "keywords": "GB 48001-2026, GB 47955-2026, 隐藏式门把手, L2辅助驾驶, 2027汽车新规",
+      "publishAt": "2027-01-01T08:00:00+07:00"
     }
   ],
   "media": {}
