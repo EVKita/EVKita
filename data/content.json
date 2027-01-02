@@ -28935,45 +28935,6 @@
       "updatedBy": "Redaksi EVKita"
     },
     {
-      "id": "artikel-id-2026-12-21-banjir-mobil-motor-listrik",
-      "title": "Panduan Mobil & Motor Listrik Terendah/Melampaui Banjir: Batas Aman Jakarta 40–70 cm",
-      "slug": "panduan-banjir-motor-listrik-2026-12-21",
-      "excerpt": "Batas aman se-roda; Jakarta banjir 40–70 cm; GAC Indonesia: jangan lewat > setengah ban/±30 cm; IP67 bukan izin menerobos. Isi praktis untuk pemilik EV di area banjir.",
-      "body": "## Batas Aman Mengisi Daya di Banjir\n\nUntuk mobil listrik, batas air yang aman adalah hingga setengah ban rem atau sekitar 30 cm. Air di atas 50 cm sudah berbahaya untuk komponen elektrikal. Untuk motor listrik, batasnya sekitar 40–70 cm tergantung model. IP67 menunjukkan ketahanan air tetapi bukan izin utuh menerobos banjir. Selalu berhenti dan evaluasi jika air melebihi batas.\n\n## Pra-preparasi Sebelum Berangkat\n\n1. Cek elevation kendaraan. Mitsubishi Outlander PHEV, Nissan Leaf, dan mobil listrik lainnya memiliki ground clearance berbeda.\n2. Jangan melampaui banjir jika air sudah mencapai setengah ketinggian ban. Air di luar batas ini bisa merusak baterai, inverter, dan sistem listrik utama.\n3. Gunakan aplikasi operator SPKLU. Aplikasi seperti PLN Mobile untuk menemukan titik pengisian di area yang masih layak.\n4. Jangan mencoba menyambungkan daya saat ban terendam. Ini dapat menyebabkan short circuit dan bahaya kebakaran.\n\n## Jika Sudah Terendam\n\n1. Jangan menyambungkan charger jika ban sudah terendam total.\n2. Hubungi jasa penolong jika kendaraan mengalami masalah setelah air menurun.\n3. Cek keputusan insurans untuk kerusakan air.\n\n### Sumber:\n- Kompas: ini-batas-aman-mobil-dan-motor-listrik-saat-menerjang-banjir\n- JPNN: jangan-paksakan-mobil-listrik-menerobos-banjir-kenali-batas-amannya",
-      "author": "Redaksi EVKita",
-      "category": "Practical Info",
-      "tags": [
-        "Banjir",
-        "Mobil Listrik",
-        "Motor Listrik",
-        "Aman",
-        "Jakarta"
-      ],
-      "sources": [
-        {
-          "label": "Kompas",
-          "url": "https://otomotif.kompas.com/read/2026/12/19/192340815/ini-batas-aman-mobil-dan-motor-listrik-saat-menerjang-banjir"
-        },
-        {
-          "label": "JPNN",
-          "url": "https://www.jpnn.com/news/jangan-paksakan-mobil-listrik-menerobos-banjir-kenali-batas-amannya"
-        }
-      ],
-      "wilayah": "id",
-      "image": "/gambar/artikel/artikel-id-2026-12-21-banjir-mobil-motor-listrik.webp",
-      "seoTitle": "Panduan Aman Mobil Listrik Saat Banjir: Batas Air dan Tips Practical",
-      "keywords": "banjir, mobil listrik, motor listrik, batas air, Jakarta",
-      "noindex": false,
-      "featured": false,
-      "aiAssisted": false,
-      "auto": false,
-      "date": "2026-12-21",
-      "status": "published",
-      "publishAt": "2026-12-21T08:00:00+07:00",
-      "updatedAt": "2026-12-21T00:00:00.000Z",
-      "updatedBy": "Redaksi EVKita"
-    },
-    {
       "id": "artikel-us-2026-12-21-voltpost-lamppost-charging",
       "title": "Connecticut Just Turned Its Lamposts Into EV Chargers",
       "slug": "voltpost-lamppost-charging-2026-12-21",
@@ -30667,7 +30628,7 @@
           "url": "https://www.consumerreports.org/cars/hybrids-evs/"
         }
       ],
-      "image": "/gambar/artikel/artikel-us-2026-12-29-battery-health-us.jpg",
+      "image": "/gambar/artikel/artikel-us-2026-12-29-battery-health-us.webp",
       "noindex": false,
       "featured": false,
       "aiAssisted": false,
@@ -31337,7 +31298,8 @@
       "publishAt": "2027-01-02T06:00:00+07:00",
       "status": "published",
       "updatedAt": "2027-01-02T04:29:10.073Z",
-      "updatedBy": "Redaksi EVKita"
+      "updatedBy": "Redaksi EVKita",
+      "wilayah": "id"
     },
     {
       "id": "artikel-id-2027-01-02-cek-soh-mobil-bekas",
@@ -31376,7 +31338,8 @@
       "publishAt": "2027-01-02T06:30:00+07:00",
       "status": "published",
       "updatedAt": "2027-01-02T04:29:10.074Z",
-      "updatedBy": "Redaksi EVKita"
+      "updatedBy": "Redaksi EVKita",
+      "wilayah": "id"
     },
     {
       "id": "artikel-us-2027-01-02-ohio-direct-sales-guide",
@@ -31405,7 +31368,7 @@
           "url": "https://www.legislature.ohio.gov/legislation/136/hb428"
         }
       ],
-      "image": "/gambar/artikel/artikel-us-2026-12-29-battery-health-us.jpg",
+      "image": "/gambar/artikel/artikel-us-2027-01-02-ohio-direct-sales-guide.jpg",
       "noindex": false,
       "featured": false,
       "aiAssisted": false,
@@ -31414,7 +31377,8 @@
       "publishAt": "2026-12-29T06:00:00+07:00",
       "status": "published",
       "updatedAt": "2027-01-02T04:29:10.074Z",
-      "updatedBy": "Redaksi EVKita"
+      "updatedBy": "Redaksi EVKita",
+      "wilayah": "us"
     },
     {
       "id": "artikel-cn-2027-01-02-byd-2026-nianbao",
@@ -31452,7 +31416,8 @@
       "publishAt": "2027-01-02T07:00:00+07:00",
       "status": "published",
       "updatedAt": "2027-01-02T04:29:10.074Z",
-      "updatedBy": "Redaksi EVKita"
+      "updatedBy": "Redaksi EVKita",
+      "wilayah": "cn"
     },
     {
       "id": "artikel-cn-2027-01-02-nio-2026-jiaofu",
@@ -31490,6 +31455,46 @@
       "publishAt": "2027-01-02T07:30:00+07:00",
       "status": "published",
       "updatedAt": "2027-01-02T04:29:10.074Z",
+      "updatedBy": "Redaksi EVKita",
+      "wilayah": "cn"
+    },
+    {
+      "id": "artikel-us-2027-01-02-ev-battery-health-guide",
+      "title": "EV Battery Health in 2027: SOH, Warranty and Fast-Charging Tips for U.S. Owners",
+      "slug": "ev-battery-health-2027-soh-warranty-fast-charging-tips",
+      "excerpt": "How to read battery state-of-health, protect warranty coverage and fast-charge smartly for long battery life in the U.S. market.",
+      "body": "## Read SOH\n\nState of health (SOH) shows remaining capacity. Check via OBD or dealer app.\n\n## Warranty\n\nMost U.S. EV batteries carry 8-year/100k-mile warranty. Keep records.\n\n## Fast charging\n\nLimit DC fast charge to 80% for longevity; charge at home AC when possible.\n\n## Conclusion\n\nSimple habits extend battery life and protect resale value.",
+      "author": "Redaksi EVKita",
+      "category": "Tips",
+      "tags": [
+        "battery",
+        "SOH",
+        "warranty",
+        "fast charging",
+        "US"
+      ],
+      "sources": [
+        {
+          "label": "InsideEVs",
+          "url": "https://insideevs.com/"
+        },
+        {
+          "label": "Electrek",
+          "url": "https://electrek.co/"
+        }
+      ],
+      "wilayah": "us",
+      "image": "",
+      "seoTitle": "EV Battery Health in 2027: SOH, Warranty and Fast-Charging Tips for U.S. Owners",
+      "keywords": "battery, SOH, warranty, fast charging, EV, US",
+      "noindex": false,
+      "featured": false,
+      "aiAssisted": false,
+      "auto": false,
+      "date": "2027-01-02",
+      "status": "published",
+      "publishAt": "",
+      "updatedAt": "2027-01-02T08:56:40.902Z",
       "updatedBy": "Redaksi EVKita"
     }
   ],
